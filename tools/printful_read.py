@@ -61,6 +61,15 @@ def show(path):
         p = r.get('product', {})
         print(p.get('id'), p.get('brand'), p.get('model'), '|', p.get('title'), '| variants:', len(r.get('variants', [])))
         return
+    if path.startswith('/orders') and isinstance(r, list):   # order list: one line per order, items and parcels (28 Nov 2026)
+        import datetime
+        for o in r:
+            when = datetime.datetime.utcfromtimestamp(o.get('created', 0)).strftime('%Y-%m-%d')
+            print(f"order {o.get('id')} {o.get('external_id')} {o.get('status')} created {when} total {(o.get('costs') or {}).get('total')}")
+            for it in o.get('items', []): print(f"   item {it.get('id')} x{it.get('quantity')} {it.get('name')}")
+            for sh in o.get('shipments', []):
+                print(f"   parcel {sh.get('id')} {sh.get('carrier')} {sh.get('service')} shipped {sh.get('ship_date')} tracking {sh.get('tracking_number')} items {[x.get('item_id') for x in sh.get('items', [])]}")
+        return
     print(json.dumps(r)[:4000])
 
 
