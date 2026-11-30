@@ -2,8 +2,9 @@
 """The site menu, in one place (26 Nov 2026: 13 links cut to five: Shop, Dive sites, Custom, Our story, Cart).
 
 Shop and Our story open a drop-down (<details>, so it works without JavaScript):
-  Shop       By collection: All collections, the five lines, Organic
-             By gear:       Rash guards, Caps, Cap & tee pairs (the store's pairs collection), Jackets, Stickers, Towels
+  Shop       By collection: All collections, Signature, Certified-ish, Surface Interval, Organic, then the off-topic lines
+             By gear:       Cap & tee pairs (the store's pairs collection), Caps, Jackets, Rash guards, Stickers, Towels
+             (the shop's deck order since 30 Nov 2026)
   Our story  About us, Logbook, Workshop, Contact
 
 The inner links keep their old Umami event names (nav-collections, nav-hats, ...) so the numbers carry on.
@@ -21,14 +22,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COLLECTIONS = [('/#lines', 'All collections', 'nav-collections'),
                ('/signature/', 'Signature Series', 'nav-signature'),
                ('/certified-ish/', 'Certified-ish', 'nav-certified-ish'),
-               ('/off-world/', 'Off-World Hunt Club', 'nav-off-world'),
-               ('/1n73ll1g3nc3/', '1N73LL1G3NC3', 'nav-n73'),
                ('/surface-interval/', 'Surface Interval', 'nav-surface-interval'),
-               ('/organic/', 'Organic', 'nav-organic')]
-GEAR = [('/rash-guards/', 'Rash guards', 'nav-rashguards'),
+               ('/organic/', 'Organic', 'nav-organic'),
+               ('/off-world/', 'Off-World Hunt Club', 'nav-off-world'),          # off topic last, as in the shop
+               ('/1n73ll1g3nc3/', '1N73LL1G3NC3', 'nav-n73')]
+GEAR = [('https://shop.doolittlescuba.com/collections/pairs', 'Cap &amp; tee pairs', 'nav-pairs'),  # first, as in the shop (30 Nov)
         ('/caps/', 'Caps', 'nav-hats'),
-        ('https://shop.doolittlescuba.com/collections/pairs', 'Cap &amp; tee pairs', 'nav-pairs'),
         ('/jackets/', 'Jackets', 'nav-jackets'),
+        ('/rash-guards/', 'Rash guards', 'nav-rashguards'),
         ('/stickers/', 'Stickers', 'nav-stickers'),
         ('/towels/', 'Towels', 'nav-towels')]
 STORY = [('/about/', 'About us', 'nav-about'),
