@@ -61,6 +61,12 @@ def show(path):
         p = r.get('product', {})
         print(p.get('id'), p.get('brand'), p.get('model'), '|', p.get('title'), '| variants:', len(r.get('variants', [])))
         return
+    if re.match(r'^/orders/\d+$', path) and isinstance(r, dict):   # one order: each item's print files and positions (2 Dec 2026)
+        for it in r.get('items', []):
+            print(f"item {it.get('id')} {it.get('name')}")
+            for f in it.get('files', []):
+                print(f"   {f.get('type'):14s} {(f.get('filename') or f.get('url') or '')[-70:]}  pos={json.dumps(f.get('position'))}")
+        return
     if path.startswith('/orders') and isinstance(r, list):   # order list: one line per order, items and parcels (28 Nov 2026)
         import datetime
         for o in r:
