@@ -8,7 +8,7 @@ Known paths get a compact summary; anything else is printed as JSON, trimmed to 
   /mockup-generator/templates/<product>    the mockup templates, one line per placement, with the print-area box
   /products/<product>                       blank name, model and its variant count
 """
-import time, json, os, sys, urllib.request, urllib.error
+import time, json, os, re, sys, urllib.request, urllib.error
 
 TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
