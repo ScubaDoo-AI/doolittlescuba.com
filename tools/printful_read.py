@@ -65,7 +65,7 @@ def show(path):
         for it in r.get('items', []):
             print(f"item {it.get('id')} {it.get('name')}")
             for f in it.get('files', []):
-                print(f"   {f.get('type'):14s} {(f.get('filename') or f.get('url') or '')[-70:]}  pos={json.dumps(f.get('position'))}  {f.get('width')}x{f.get('height')} dpi={f.get('dpi')}  url={f.get('url') or f.get('preview_url')}")
+                print(f"   {f.get('type'):14s} {(f.get('filename') or f.get('url') or '')[-70:]}  pos={json.dumps(f.get('position'))}  {f.get('width')}x{f.get('height')} dpi={f.get('dpi')}  url={f.get("url") or f.get("preview_url")} file_id={f.get("id")}")
         return
     if path.startswith('/orders') and isinstance(r, list):   # order list: one line per order, items and parcels (28 Nov 2026)
         import datetime

@@ -1,0 +1,30 @@
+name: Printful file
+# Download original files from the Printful file library by id → artifact (tools/printful_file.py). Read-only.
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: 'Printful file ids, space-separated'
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          IDS: ${{ inputs.ids }}
+        run: |
+          [[ "$IDS" =~ ^[0-9\ ]+$ ]] || { echo "::error::ids: numbers only"; exit 1; }
+          python tools/printful_file.py printful-files $IDS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: printful-files
+          path: printful-files/
+          retention-days: 7
