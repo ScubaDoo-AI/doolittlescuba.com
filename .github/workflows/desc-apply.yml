@@ -1,0 +1,31 @@
+# Apply reviewed product descriptions (tools/desc/plan.json). Runs on a push that changes the plan, or by hand.
+name: Description apply
+on:
+  push:
+    branches: [main]
+    paths: ['tools/desc/plan.json']
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'dry | apply', default: 'dry' }
+permissions:
+  contents: read
+concurrency: desc-apply
+jobs:
+  apply:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: python tools/desc_apply.py "${{ inputs.mode || 'apply' }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: desc-apply
+          path: desc-report.json
+          retention-days: 90
