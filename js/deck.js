@@ -225,6 +225,20 @@ window.DS=(function(){
   }
   DS.deck=deck; DS.esc=esc; DS.MARK=MARK;
 
+  // a search result for an item that is neither a design nor a deck card (/towels/#d-dive-boat-bingo, /stickers/#d-achievement-freshly-certified,
+  // /jackets/#d-jacket-...): scroll to that card and outline it for a few seconds. Decks and the designs grid handle their own links first.
+  function markFromHash(){ var m=(location.hash||'').match(/^#d-([a-z0-9-]+)$/); if(!m) return;
+    setTimeout(function(){
+      if(document.querySelector('.dz.hit')) return;
+      if([].some.call(document.querySelectorAll('.sh-open'),function(o){ return !o.hidden; })) return;
+      var s=m[1], el=document.querySelector('[data-umami-event-sticker="'+s+'"]')||document.getElementById('t-'+s)||document.querySelector('figure[data-slug="'+s+'"]');
+      var t=el&&(el.closest('figure')||el); if(!t||!t.offsetParent) return;
+      t.style.outline='3px solid #c8102e'; t.style.outlineOffset='4px'; t.scrollIntoView({block:'center'});
+      setTimeout(function(){ t.style.outline=''; t.style.outlineOffset=''; },4000);
+    },350); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',markFromHash); else markFromHash();
+  window.addEventListener('hashchange',markFromHash);
+
 
   // The shirts deck: one config for every line, so a collection page passes only the lines it holds.
   // Tee prices by line, S–XL (2XL and 3XL are $3 more). Final per-series prices, 15 Nov 2026; personalized Surface Interval tees are $45.

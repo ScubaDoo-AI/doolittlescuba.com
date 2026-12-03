@@ -630,6 +630,10 @@ def main():
     except Exception as e: print('rash guard entries not added:', e)
     json.dump(index, open(f'{SITE}/js/designs.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('js/designs.json', len(index), 'designs'); sitemap(); print('sitemap.xml')
+    try:   # widen the search to every item and add the product descriptions (tools/search_extra.py)
+        import search_extra; search_extra.main()
+    except Exception as e:
+        print('search_extra skipped:', e)
 
 
 if __name__ == '__main__':
