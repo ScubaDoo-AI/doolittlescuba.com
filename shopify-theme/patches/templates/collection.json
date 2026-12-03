@@ -1,0 +1,32 @@
+{
+  "_note": "3 Dec 2026, Eric: add Caps & beanies to the shop deck; home and collection decks match the site.",
+  "sections": {
+    "ds_deck": {
+      "add_blocks": {
+        "t_caps": {
+          "type": "tab",
+          "settings": {
+            "collection": "hats",
+            "label": "Caps & beanies"
+          }
+        }
+      },
+      "block_order": [
+        "t_pairs",
+        "t_sig",
+        "t_cert",
+        "t_si",
+        "t_caps",
+        "t_org",
+        "t_jk",
+        "t_rg",
+        "t_st",
+        "t_wh",
+        "t_custom",
+        "g_off",
+        "t_n73",
+        "t_ow"
+      ]
+    }
+  }
+}
