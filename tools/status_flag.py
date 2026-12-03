@@ -12,13 +12,13 @@ visitors who dismissed the previous one.
 import html, pathlib, re, sys
 
 STATUS = {
-    "id": "2026-11-27-samples-en-route",
+    "id": "2026-12-03-final-checks",
     "label": "Shop status",
-    "state": "Proofing",
-    "updated": "Updated 27 Nov 2026",
-    "message": ("New: Signature Series rash guards, the Water Hazard golf towels, and a guide for every dive site "
-                "showing everything made for it. The last samples reach us by early December; until they pass, "
-                "items stay “Coming soon”. The Achievement Unlocked UV stickers are in stock for day one."),
+    "state": "Final checks",
+    "updated": "Updated 3 Dec 2026",
+    "message": ("Nearly open: the samples are in and the first have passed, including the new Do A Little Scuba visor, "
+                "the Water Hazard hand towels and the Hyper Maze beach towel. We're on the last checks now; until the "
+                "doors open, items stay “Coming soon”."),
     "link_text": "Get word when it opens",
     "link_href": "mailto:shop@doolittlescuba.com?subject=Tell%20me%20when%20the%20shop%20opens",
 }
