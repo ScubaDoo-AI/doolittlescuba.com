@@ -14,6 +14,11 @@ The shop is the reference; the theme was not changed. Commit 1fad1ac.
 New home tiles: Jackets, Stickers, Hand towels, Custom (Shopify CDN mockups). Tools updated: home_collections.py (ORDER), site_nav.py, organic_site.py (LINES).
 Note: organic_site.py also rewrites deck.js and drops image versions; this time only its line order and card order were kept.
 
-Still different on the shop itself:
-- Home deck has no Caps & beanies tab; collection pages put Cap & tee pairs 5th. (Shopify refused the 30 Nov template publish.)
+## 09:24 · shop decks fixed (Eric: "Add them to the shop deck")
+Caps & beanies tab added to the shop home deck after Surface Interval; the collection-page deck now opens on Cap & tee pairs.
+Both shop decks and the site now read: Pairs · Signature · Certified-ish · Surface Interval · Caps & beanies · Organic · Jackets ·
+Rash guards · Stickers · Hand towels · Custom · Off topic (1N73LL1G3NC3, Off-World). Written with tools/theme_push.py using the
+new in-place patches (shopify-theme/patches/templates/), so theme-editor settings were kept; old copies are in the run's backup artifact.
+
+Still to do:
 - Not on either yet: the Woven Home line (Draft) and the visor.
