@@ -27,9 +27,15 @@ for e in plan:
         rep['skipped_changed'].append(e['title']); continue
     if mode != 'apply':
         rep['updated'].append(e['title']); continue
-    d = gql(M, {'p': {'id': e['id'], 'descriptionHtml': e['new']}}).get('productUpdate') or {}
-    if d.get('userErrors') or not d.get('product'):
-        rep['errors'].append([e['title'], d.get('userErrors')])
+    d, err = {}, None
+    for attempt in range(4):
+        try:
+            d = gql(M, {'p': {'id': e['id'], 'descriptionHtml': e['new']}}).get('productUpdate') or {}
+            err = None; break
+        except BaseException as x:  # gql may sys.exit or raise HTTPError; retry, then record
+            err = repr(x)[:300]; time.sleep(5 + attempt * 5)
+    if err or d.get('userErrors') or not d.get('product'):
+        rep['errors'].append([e['title'], err or d.get('userErrors')]); print('ERROR', e['title'], err or d.get('userErrors'), flush=True)
     else:
         rep['updated'].append(e['title'])
     time.sleep(0.25)
