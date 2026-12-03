@@ -143,7 +143,6 @@
       {%- endfor -%}
     {%- endif -%}
 
-    {%- if linked_tabs and active_h == "woven-home" -%}{%- render "ds-woven-styles", base: page_coll, label: active_l -%}{%- endif -%}
     {%- if linked_tabs -%}
       <div class="dsd-panel is-on">
         {%- paginate page_coll.products by 250 -%}
@@ -187,7 +186,6 @@
               </div>
             {%- endif -%}
           {%- endfor -%}
-          {%- if c.handle == "woven-home" -%}{%- render "ds-woven-styles", base: c, label: lbl -%}{%- endif -%}
           {%- paginate c.products by 250 -%}
           {%- render 'ds-deck-cards', products: c.products, coll: c, label: lbl, limit: section.settings.limit, hide_organic: section.settings.hide_organic, see_all: true -%}
           {%- endpaginate -%}
