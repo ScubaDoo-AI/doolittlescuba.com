@@ -7,7 +7,7 @@ Modes: dry (report only) | apply. Writes desc-report.json.
 """
 import hashlib, json, sys, time
 sys.path.insert(0, 'tools')
-import aquatic_order as AO
+from store_seo_audit import gql
 
 mode = sys.argv[1] if len(sys.argv) > 1 else 'dry'
 plan = json.load(open('tools/desc/plan.json'))
@@ -16,7 +16,7 @@ M = 'mutation($p:ProductUpdateInput!){ productUpdate(product:$p){ product{ id de
 cur = {}
 for i in range(0, len(plan), 50):
     ids = [e['id'] for e in plan[i:i+50]]
-    for n in AO.shopify(Q, {'ids': ids})['nodes']:
+    for n in gql(Q, {'ids': ids})['nodes']:
         if n: cur[n['id']] = n['descriptionHtml']
 rep = dict(mode=mode, updated=[], skipped_changed=[], missing=[], errors=[], already=[])
 for e in plan:
@@ -27,7 +27,7 @@ for e in plan:
         rep['skipped_changed'].append(e['title']); continue
     if mode != 'apply':
         rep['updated'].append(e['title']); continue
-    d = AO.shopify(M, {'p': {'id': e['id'], 'descriptionHtml': e['new']}}).get('productUpdate') or {}
+    d = gql(M, {'p': {'id': e['id'], 'descriptionHtml': e['new']}}).get('productUpdate') or {}
     if d.get('userErrors') or not d.get('product'):
         rep['errors'].append([e['title'], d.get('userErrors')])
     else:

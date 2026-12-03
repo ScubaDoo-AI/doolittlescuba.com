@@ -1,4 +1,4 @@
-# Apply reviewed product descriptions (tools/desc/plan.json). Runs on a push that changes the plan, or by hand.
+# Apply reviewed product descriptions (tools/desc/plan.json, run 2). Runs on a push that changes the plan, or by hand.
 name: Description apply
 on:
   push:
