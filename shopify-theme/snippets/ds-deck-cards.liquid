@@ -492,7 +492,7 @@
           <div class="r"><span class="p">{% if p.tags contains 'rash-guard' and rg_min > 0 %}From {{ rg_min | money }}{% else %}{{ p.price_min | money }}{% if p.price_varies %}+{% endif %}{% endif %}</span><a href="{{ p.url }}">View &rarr;</a></div>
         </div>
         <a class="dk-face" href="{{ p.url }}" aria-label="{{ p.title | escape }}, {{ p.price_min | money }}">
-          <span class="dk-spine"><span>{{ nm | replace: '’', "'" | escape }}</span></span>
+          <span class="dk-spine"><span>{{ nm | remove: ' (Blanket + 2 Pillows)' | replace: '’', "'" | escape }}</span></span>
           <span class="dk-pic{% if img3 %} n3{% elsif img2 %} n2{% else %} n1{% endif %}">
             {%- if v_front -%}
               <img {% if shown <= 2 %}src{% else %}data-src{% endif %}="{{ v_front | image_url: width: 700 }}" alt="" width="700" height="700" loading="lazy">
