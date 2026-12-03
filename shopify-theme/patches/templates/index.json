@@ -1,5 +1,5 @@
 {
-  "_note": "3 Dec 2026, Eric: add Caps & beanies to the shop deck; home and collection decks match the site.",
+  "_note": "3 Dec 2026, Eric: Beach towels and Blankets & pillows tabs after Hand towels (earlier: Caps & beanies; decks match the site).",
   "sections": {
     "ds_deck_home": {
       "add_blocks": {
@@ -8,6 +8,20 @@
           "settings": {
             "collection": "hats",
             "label": "Caps & beanies"
+          }
+        },
+        "t_bt": {
+          "type": "tab",
+          "settings": {
+            "collection": "beach-towels",
+            "label": "Beach towels"
+          }
+        },
+        "t_wv": {
+          "type": "tab",
+          "settings": {
+            "collection": "woven-home",
+            "label": "Blankets & pillows"
           }
         }
       },
@@ -22,6 +36,8 @@
         "t_rg",
         "t_st",
         "t_wh",
+        "t_bt",
+        "t_wv",
         "t_custom",
         "g_off",
         "t_n73",

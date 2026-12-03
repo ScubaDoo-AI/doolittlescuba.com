@@ -18,7 +18,7 @@
   assign d_labels = 'Signature Series|Certified-ish|Surface Interval|Caps & beanies|Cap & tee pairs|Organic|Jackets|Stickers|Off topic|1N73LL1G3NC3|Off-World Hunt Club' | split: '|'
   # Series sub-collections (Eric, 25 Nov 2026: "All collections must use the scrolling tabs when viewing a series"):
   # a sub-collection page lights up its series tab and gets a row of linked chips for the series' other parts.
-  assign ds_parent_map = 'aquatic-comic-boat-banter:aquatic-comic|aquatic-comic-self-logged:aquatic-comic|aquatic-comic-buddy-check:aquatic-comic|aquatic-comic-buddy-system:aquatic-comic|aquatic-comic-till-surface:aquatic-comic|aquatic-comic-master-class:aquatic-comic|site-caps:hats|brand-caps:hats|achievement-unlocked:stickers|sticker-packs:stickers|die-cut-stickers:stickers|brand-stickers:stickers|eco:organic' | split: '|'
+  assign ds_parent_map = 'aquatic-comic-boat-banter:aquatic-comic|aquatic-comic-self-logged:aquatic-comic|aquatic-comic-buddy-check:aquatic-comic|aquatic-comic-buddy-system:aquatic-comic|aquatic-comic-till-surface:aquatic-comic|aquatic-comic-master-class:aquatic-comic|site-caps:hats|brand-caps:hats|achievement-unlocked:stickers|sticker-packs:stickers|die-cut-stickers:stickers|brand-stickers:stickers|eco:organic|woven-blankets:woven-home|woven-pillows:woven-home|blanket-pillow-sets:woven-home' | split: '|'
   assign ds_children = 'aquatic-comic:aquatic-comic-boat-banter,aquatic-comic-self-logged,aquatic-comic-buddy-check,aquatic-comic-buddy-system,aquatic-comic-till-surface,aquatic-comic-master-class|hats:site-caps,brand-caps|stickers:achievement-unlocked,sticker-packs,die-cut-stickers,brand-stickers' | split: '|'
   if use_default
     assign n = d_handles.size | minus: 1
