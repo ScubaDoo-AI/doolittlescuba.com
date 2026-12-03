@@ -1,0 +1,27 @@
+name: Copyright lines
+# Appends the VAu registration line to the Shopify descriptions of the covered Signature Series products (tools/copyright_reg.py).
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'dry | apply', default: 'dry' }
+permissions:
+  contents: read
+concurrency: copyright-reg
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          [[ "$MODE" == dry || "$MODE" == apply ]] || exit 1
+          python tools/copyright_reg.py shop "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: copyright-report, path: copyright-report.json, retention-days: 90 }
