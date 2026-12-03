@@ -212,7 +212,14 @@ window.DS=(function(){
     document.querySelectorAll('a[data-deck-line][href="#'+sectionId+'"]').forEach(function(a){ a.addEventListener('click',function(){ setLine(a.getAttribute('data-deck-line')); }); });
     build();
     // a line named in the URL hash opens that line: /off-world/#offworld-dark, /surface-interval/#aquatic-buddy-check
-    function fromHash(){ var k=(location.hash||'').replace(/^#/,''); if(!k||!cfg.lines.some(function(l){return l[0]===k;})) return false; setLine(k); return true; }
+    function fromHash(){ var k=(location.hash||'').replace(/^#/,''); if(!k) return false;
+      if(cfg.lines.some(function(l){return l[0]===k;})){ setLine(k); return true; }
+      // a design named in the hash on a page with no designs grid opens its card: /rash-guards/#d-rg-black-bart (the home-page search links this way)
+      var m=k.match(/^d-(?:rg-)?([a-z0-9-]+)$/); if(!m||document.getElementById('dz-grid')) return false;
+      for(var j=0;j<cfg.lines.length;j++){ var ln=cfg.lines[j][0], was=state.line; state.line=ln; var L=list(), idx=-1;
+        for(var x=0;x<L.length;x++){ if(L[x].slug===m[1]){ idx=x; break; } }
+        state.line=was; if(idx>=0){ state.line=null; setLine(ln); openIt(idx); return true; } }
+      return false; }
     if(fromHash()) setTimeout(function(){ wrap.scrollIntoView({block:'start'}); },0);
     window.addEventListener('hashchange',function(){ if(fromHash()) wrap.scrollIntoView({block:'start'}); });
   }
