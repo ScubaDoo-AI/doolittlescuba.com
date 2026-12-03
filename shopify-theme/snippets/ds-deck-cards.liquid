@@ -408,6 +408,25 @@
           endcase
           assign spine = 'linear-gradient(155deg, ' | append: cap_hex | append: ' calc(50% - .5px), ' | append: hex | append: ' calc(50% + .5px))'
         endif
+        # Woven blankets and pillows (Eric, 3 Dec 2026): the spine shows the design's style, the same art as its swatch in the style row, tiled down the spine.
+        assign pat = false
+        if p.tags contains 'woven-home'
+          assign dtag = ''
+          for t in p.tags
+            if t contains 'design:'
+              assign dtag = t
+            endif
+          endfor
+          for b in collections['woven-blankets'].products
+            if b.tags contains dtag
+              assign pimg = b.media[1].preview_image | default: b.featured_image
+              assign purl = pimg | image_url: width: 120, crop: 'region', crop_left: 360, crop_top: 210, crop_width: 1280, crop_height: 1580
+              assign spine = "url('" | append: purl | append: "') center top / 100% auto repeat-y, #0E1B33"
+              assign pat = true
+              break
+            endif
+          endfor
+        endif
         # Three views per card, front then side then back (Eric, 21 Nov 2026: all cards should have 3 placements).
         # Picked by image alt text so photo order does not matter; no front in the alts: the featured image.
         # A close-up stands in when there is no side; watermarked art previews are skipped.
@@ -465,7 +484,7 @@
           endif
         endif
       -%}
-      <article class="dk{% if light_pic %} dk--light{% endif %}"{% if sub != blank %} data-sub="{{ sub | escape }}"{% endif %} style="--hex: {{ hex }}; --ink: {{ ink }};{% if spine != blank %} --spine: {{ spine }};{% if ink == "#122A55" %} --spine-glow: rgba(255,255,255,.55);{% endif %}{% endif %}">
+      <article class="dk{% if light_pic %} dk--light{% endif %}{% if pat %} dk--pat{% endif %}"{% if sub != blank %} data-sub="{{ sub | escape }}"{% endif %} style="--hex: {{ hex }}; --ink: {{ ink }};{% if spine != blank %} --spine: {{ spine }};{% if ink == "#122A55" %} --spine-glow: rgba(255,255,255,.55);{% endif %}{% endif %}">
         <div class="dk-tag">
           <div class="ln">{{ ln | escape }}</div>
           <p class="t">{{ nm | escape }}</p>
