@@ -75,7 +75,7 @@ NEW.update({
                          'achievement-freshly-certified.jpg?v=1794624492',
                          'Stickers · the collection', 'Open the stickers',
                          'The Freshly Certified achievement sticker', 'Stickers', 'in stock, three to a sheet'),
-    'towels': cdn_tile('towels', 'Water Hazard · 16 × 24 in', '#F4F4F2', '/towels/',
+    'towels': cdn_tile('towels', 'Water Hazard · 16 × 24 in', '#1F2A43', '/towels/',
                        'Water Hazard hanging hand towels, grommet and ring included: hang one on the boat rail or the golf bag.',
                        'golf-towel-16x24-front-6b031feb9da8d.jpg?v=1795751833', 'golf-towel-16x24-front-6b032052e4070.jpg?v=1795753298',
                        'golf-towel-16x24-back-6b03a16108714_ef435a2a-3c06-4040-a8b0-e67a68baa5b7.jpg?v=1795751833',
