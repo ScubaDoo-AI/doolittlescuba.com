@@ -24,8 +24,9 @@ SHOP = 'https://shop.doolittlescuba.com'
 # 3 Dec 2026 (Eric: "bring website into alignment with the shop"): the shop's deck, tab for tab — the gear after Organic
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
-ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'stickers', 'towels',
-         'custom', 'n73', 'off-world']
+ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'towels',
+         'beach-towels', 'woven', 'stickers', 'custom', 'n73', 'off-world']
+# 3 Dec 2026 (Eric 11:50/11:52): Hand towels, Beach towels, Blankets & pillows, then Stickers, then Custom, as on the shop.
 STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-n73-h', 'line-offworld-h']
 
 
@@ -87,6 +88,22 @@ NEW.update({
                        'Custom · make it yours', 'Open the custom pieces',
                        'The Home Port cap: dive flag, your port name and coordinates (mockup)', 'Custom', 'made to order'),
 })
+NEW.update({
+    'beach-towels': cdn_tile('beach-towels', 'illusions · 36 × 72 in', '#2A6F8F', f'{SHOP}/collections/beach-towels',
+                             'Full-size beach towels printed edge to edge: lay one down and the sand turns into a maze.',
+                             'beach-towel-white-36x72-front-6b074bb077467.jpg?v=1795753764',
+                             'beach-towel-white-36x72-flat-6b074bb076b21.jpg?v=1795753503',
+                             'beach-towel-white-36x72-product-details-6b074bb07718f.jpg?v=1795753370',
+                             'Beach towels · the collection', 'Open the beach towels',
+                             'The Hyper Maze beach towel (Printful mockup)', 'Beach towels', '36 × 72 in, $59'),
+    'woven': cdn_tile('woven', 'woven · 12 designs', '#0E1B33', f'{SHOP}/collections/woven-home',
+                      'Woven blankets and pillows in twelve house designs, from Argyle to Diver Down, or the set of all three.',
+                      'ds-woven-24-blanket-50x60.jpg', 'ds-woven-24-pillow-a-woven.jpg', 'ds-woven-24-set.jpg',
+                      'Blankets &amp; pillows · the collection', 'Open the blankets and pillows',
+                      'The Argyle woven blanket with the DS octopus mark (woven preview)', 'Blankets &amp; pillows', 'woven, not printed'),
+})
+for _k in ('beach-towels', 'woven'):  # these two live on the shop, not on a site page
+    NEW[_k] = NEW[_k].replace('">the page</a>', '">the shop</a>').replace('.jpg&width=600', '.jpg?width=600')
 # the cap images are named -front / -left / -back, not the tile's '' / -side / -back
 NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-bart-front.webp')
                .replace('cap-dark-black-bart-side.webp', 'cap-dark-black-bart-left.webp')
