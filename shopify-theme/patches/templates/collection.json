@@ -1,5 +1,5 @@
 {
-  "_note": "3 Dec 2026, Eric: Beach towels and Blankets & pillows tabs after Hand towels (earlier: Caps & beanies; decks match the site).",
+  "_note": "3 Dec 2026, Eric 11:50: Stickers after Blankets & pillows, before Custom (earlier: Beach towels and Blankets & pillows after Hand towels; Caps & beanies).",
   "sections": {
     "ds_deck": {
       "add_blocks": {
@@ -34,10 +34,10 @@
         "t_org",
         "t_jk",
         "t_rg",
-        "t_st",
         "t_wh",
         "t_bt",
         "t_wv",
+        "t_st",
         "t_custom",
         "g_off",
         "t_n73",
