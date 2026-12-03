@@ -408,7 +408,7 @@
           endcase
           assign spine = 'linear-gradient(155deg, ' | append: cap_hex | append: ' calc(50% - .5px), ' | append: hex | append: ' calc(50% + .5px))'
         endif
-        # Woven blankets and pillows (Eric, 3 Dec 2026): the spine shows the design's style, the same art as its swatch in the style row, tiled down the spine.
+        # Woven blankets and pillows (Eric, 3 Dec 2026): the spine shows the design's style, one sample of its swatch art at the top of the spine (Eric 10:36: "only the single at the top").
         assign pat = false
         if p.tags contains 'woven-home'
           assign dtag = ''
@@ -421,7 +421,7 @@
             if b.tags contains dtag
               assign pimg = b.media[1].preview_image | default: b.featured_image
               assign purl = pimg | image_url: width: 120, crop: 'region', crop_left: 360, crop_top: 210, crop_width: 1280, crop_height: 1580
-              assign spine = "url('" | append: purl | append: "') center top / 100% auto repeat-y, #0E1B33"
+              assign spine = "url('" | append: purl | append: "') center top / 100% auto no-repeat, #0E1B33"
               assign pat = true
               break
             endif
