@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """The home page collections deck and the Shop menu, in the shop's order (30 Nov 2026).
 
+3 Dec 2026: matched tab for tab to the shop's home deck (see ORDER).
 The shop (shop.doolittlescuba.com) deck opens on Cap & tee pairs, then the shirt series, then Caps,
 Organic, the gear, and the off-topic lines last. The site follows it:
 
@@ -20,8 +21,12 @@ import os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOP = 'https://shop.doolittlescuba.com'
-ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'rash-guards', 'off-world', 'n73']
-STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-offworld-h', 'line-n73-h']
+# 3 Dec 2026 (Eric: "bring website into alignment with the shop"): the shop's deck, tab for tab — the gear after Organic
+# (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
+# after Surface Interval, where the shop's collection-page deck has it.
+ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'stickers', 'towels',
+         'custom', 'n73', 'off-world']
+STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-n73-h', 'line-offworld-h']
 
 
 def tile(slug, colour, hexc, guide, text, img, cap, label, alt, title, sub, link):
@@ -44,6 +49,44 @@ NEW = {
                  'The Black Bart cap, navy Flexfit 6277: the site front embroidered across the front panels (Printful mockup)',
                  'Caps &amp; beanies', 'every site, embroidered', '<a href="/caps/">the page</a>'),
 }
+CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
+
+
+def cdn_tile(slug, colour, hexc, guide, text, front, sleeve, back, cap, label, alt, title, sub):
+    return (f'<figure class="sh" data-line="coll" data-slug="{slug}" data-colour="{colour}" data-hex="{hexc}" data-guide="{guide}" '
+            f'data-text="{text}" hidden><button type="button" class="sh-img" data-front="{CDN}{front}" data-sleeve="{CDN}{sleeve}" '
+            f'data-back="{CDN}{back}" data-cap="{cap}" aria-label="{label}"><img src="{CDN}{front}&width=600" width="600" height="600" '
+            f'loading="lazy" decoding="async" alt="{alt}"></button><figcaption><span class="dz-row"><span class="dz-t">{title}</span></span>'
+            f'<span class="dz-s">{sub} · <a href="{guide}">the page</a></span></figcaption></figure>')
+
+
+NEW.update({
+    'jackets': cdn_tile('jackets', 'windbreaker · anorak', '#212327', '/jackets/',
+                        'The DS mark on a windbreaker and a packable anorak, for the boat ride home.',
+                        'unisex-basic-windbreaker-black-front-6b03be372393d.jpg?v=1795753324',
+                        'unisex-basic-windbreaker-navy-front-6b03be3723dac.jpg?v=1795753099',
+                        'unisex-champion-packable-anorak-black-front-6b03bd5508355.jpg?v=1795753298',
+                        'Jackets · the collection', 'Open the jackets',
+                        'The Mark windbreaker in black, the DS mark on the chest (Printful mockup)', 'Jackets', 'the DS mark, embroidered'),
+    'stickers': cdn_tile('stickers', 'UV achievement stickers', '#C8202A', '/stickers/',
+                         'Achievement Unlocked: UV stickers for the things every diver earns, three to a sheet or one at a time.',
+                         'achievement-freshly-certified.jpg?v=1794624492', 'achievement-not-on-my-watch.jpg?v=1794624492',
+                         'achievement-freshly-certified.jpg?v=1794624492',
+                         'Stickers · the collection', 'Open the stickers',
+                         'The Freshly Certified achievement sticker', 'Stickers', 'in stock, three to a sheet'),
+    'towels': cdn_tile('towels', 'Water Hazard · 16 × 24 in', '#F4F4F2', '/towels/',
+                       'Water Hazard hanging hand towels, grommet and ring included: hang one on the boat rail or the golf bag.',
+                       'golf-towel-16x24-front-6b031feb9da8d.jpg?v=1795751833', 'golf-towel-16x24-front-6b032052e4070.jpg?v=1795753298',
+                       'golf-towel-16x24-back-6b03a16108714_ef435a2a-3c06-4040-a8b0-e67a68baa5b7.jpg?v=1795751833',
+                       'Hand towels · the collection', 'Open the hand towels',
+                       'The Dive Boat Bingo hanging hand towel (Printful mockup)', 'Hand towels', 'Water Hazard, with ring'),
+    'custom': cdn_tile('custom', 'your port · your name', '#1F2A43', '/custom/',
+                       'Make it yours: your home port on a cap, your name and dive site on a tee.',
+                       'hp-cap-your-port-front.jpg?v=1795752456', 'cap-dark-home-port-front.jpg?v=1795752411',
+                       'hd-black-bart-plates-front_5fee6a7c-5485-46fd-b6be-9349046d3f23.webp?v=1795752423',
+                       'Custom · make it yours', 'Open the custom pieces',
+                       'The Home Port cap: dive flag, your port name and coordinates (mockup)', 'Custom', 'made to order'),
+})
 # the cap images are named -front / -left / -back, not the tile's '' / -side / -back
 NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-bart-front.webp')
                .replace('cap-dark-black-bart-side.webp', 'cap-dark-black-bart-left.webp')

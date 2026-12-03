@@ -16,9 +16,10 @@ import organic, organic_mockups as OM
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAN = json.load(open(f'{SITE}/img/organic/manifest.json'))
+# the shop's organic sub-tabs, in its order (3 Dec 2026)
 LINES = [('org-signature', 'Signature Series', 'signature'), ('org-certifiedish', 'Certified-ish', 'certifiedish'),
-         ('org-offworld', 'Off-World Hunt Club', 'offworld'), ('org-n73', '1N73LL1G3NC3', 'n73'),
-         ('org-aquatic', 'Surface Interval', 'aquatic'), ('org-hats', 'Caps & beanie', 'caps')]
+         ('org-aquatic', 'Surface Interval', 'aquatic'), ('org-hats', 'Caps & beanie', 'caps'),
+         ('org-n73', '1N73LL1G3NC3', 'n73'), ('org-offworld', 'Off-World Hunt Club', 'offworld')]
 BLANK = {'tee': 'Stanley/Stella Creator 2.0 · 100% organic cotton', 'cap': 'Econscious EC7000 · organic cotton cap',
          'beanie': 'Atlantis organic rib beanie · 100% organic cotton'}
 SITES = {x['slug']: x for x in json.loads(re.search(r'<script type="application/json" id="sites-data">(.*?)</script>',

@@ -6,6 +6,7 @@ The chat connector can't write the published theme; the bot app can once it has 
   tools/theme_push.py --apply blocks/aquatic-personalize.liquid        # writes them
   --theme <numeric id>   another theme instead of the live (MAIN) one
 
+JSON templates with a shopify-theme/patches/<path> file are patched in place (tab order etc.), not replaced.
 Each file is compared with the theme's copy first and only changed files are sent. Before writing, the theme's current
 copy is saved to theme-backups/<theme id>/<path> (an artifact of the run), so a change can be put back.
 """
@@ -27,10 +28,33 @@ if not tid:
 cur = AO.shopify('query($id: ID!, $f: [String!]) { theme(id: $id) { name files(first: 50, filenames: $f) { nodes { filename '
                  'body { ... on OnlineStoreThemeFileBodyText { content } } } } } }', {'id': tid, 'f': paths})['theme']
 have = {n['filename']: (n.get('body') or {}).get('content') for n in cur['files']['nodes']}
+def patched(old, patch):
+    """JSON templates: apply shopify-theme/patches/<path> to the theme's live copy instead of replacing it, so edits made in
+    the theme editor survive. Per section: 'add_blocks' (added only if missing) and 'block_order' (replaced)."""
+    head = ''
+    body = old
+    if body.lstrip().startswith('/*'):
+        end = body.index('*/') + 2; head, body = body[:end], body[end:]
+    t = json.loads(body)
+    for sid, ch in patch.get('sections', {}).items():
+        sec = t['sections'][sid]
+        for bid, blk in ch.get('add_blocks', {}).items():
+            sec.setdefault('blocks', {}).setdefault(bid, blk)
+        if 'block_order' in ch:
+            missing = [b for b in ch['block_order'] if b not in sec['blocks']]
+            if missing: sys.exit(f'{sid}: unknown blocks {missing}')
+            sec['block_order'] = ch['block_order'] + [b for b in sec['block_order'] if b not in ch['block_order']]
+    return head + ('\n' if head else '') + json.dumps(t, indent=2, ensure_ascii=False) + '\n'
+
 send = []
 for p in paths:
-    new = open(os.path.join(ROOT, p), encoding='utf-8').read()
+    pp = os.path.join(ROOT, 'patches', p)
     old = have.get(p)
+    if os.path.exists(pp):
+        if old is None: sys.exit(f'{p}: no live copy to patch')
+        new = patched(old, json.load(open(pp, encoding='utf-8')))
+    else:
+        new = open(os.path.join(ROOT, p), encoding='utf-8').read()
     if old == new: print('same     ', p); continue
     print('CHANGED  ' if old is not None else 'NEW      ', p, f'({len(old or "")} → {len(new)} chars)')
     if old is not None:
