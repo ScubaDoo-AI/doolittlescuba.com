@@ -5,7 +5,7 @@
     (Eric, 14 Nov); ' and ’ both accepted, printed as ’
   - periods and commas (Eric, 3 Dec): a period after any letter group (E.J., St. John, Jr.), a comma at the end
     of a word ("Doolittle, Jr."); printed as typed
-  - at most ONE space: one or two words ("John Eric")
+  - at most TWO spaces: up to three words ("John Eric", "J. Doolittle, Jr."; Eric, 3 Dec — was one space)
   - the only special character is @, and only at the start: "@name"
   - no vulgarity, profanity or slurs
 
@@ -28,7 +28,7 @@ ASSET = os.path.join(os.path.dirname(HERE), 'shopify-theme', 'assets', 'ds-name-
 
 LETTERS = 'A-Za-zÀ-ÖØ-öø-ÿ0-9'
 WORD = rf"[{LETTERS}]+\.?(?:[-'’]?[{LETTERS}]+\.?)*,?"   # Eric, 3 Dec: periods and commas (E.J., St. John, Doolittle, Jr.)
-FORMAT = re.compile(rf'^@?{WORD}(?: {WORD})?$')
+FORMAT = re.compile(rf'^@?{WORD}(?: {WORD}){{0,2}}$')   # up to three words (Eric, 3 Dec)
 LEET = str.maketrans({'0': 'o', '1': 'i', '3': 'e', '4': 'a', '5': 's', '7': 't', '8': 'b', '9': 'g'})
 ALLOW = set('''
 dick willy fanny paddy guido woody wang dong titi massa seaman seamen gay gays hebe randy rusty
@@ -64,7 +64,7 @@ def problem(name):
     s = re.sub(r'\s+', ' ', name or '').strip()
     if not s: return 'empty name'
     if not FORMAT.match(s):
-        if s.count(' ') > 1: return 'more than one space'
+        if s.count(' ') > 2: return 'more than two spaces'
         if '@' in s[1:] or s == '@': return '@ only at the start, as @name'
         if re.search(r"[-'’]", s): return "hyphens and apostrophes only between letters (Mary-Jo, O'Brien)"
         if re.search(r'[.,]', s): return 'periods after letters and commas at the end of a word only (E.J., Doolittle, Jr.)'
