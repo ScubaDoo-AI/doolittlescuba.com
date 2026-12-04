@@ -43,3 +43,11 @@ Surface Interval, 1N73LL1G3NC3, Off-World in the new inks, and anything on the R
 1. Design: print masters in the three schemes, the order scripts picking the scheme from the shirt colour, Shopify and
    Printful colour options, one sample per scheme. Then open the cart for the request-only cases (`requestOnly()` in
    `js/ds-custom.js`).
+
+## Later the same day: no centre-chest prints
+Eric: "Nothing I have created should go center chest other than intelligence series", "or rash guards".
+- The custom shirt builder no longer offers **Centre chest**: every chest print (site block, seal, DS mark, shark mark, logo) is left chest.
+- **Certified-ish on the front** (full front) is no longer offered there either; Certified-ish prints on the back. This
+  replaces the 13 Nov rule that allowed it full front.
+- 1N73LL1G3NC3 still prints full front. Rash guards are not built on this page, so nothing changed for them.
+- An old link that asks for a centre print or a Certified-ish front opens on the left-chest site block.

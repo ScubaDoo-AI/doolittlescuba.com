@@ -296,7 +296,9 @@
   function lock(s,on,why){ var n=$(s); if(n){ n.disabled=on; n.title=on?why:''; } }
   function render(keepNames){
     ensureMark();
-    if(S.chest==='cert') S.cpos='center';
+    /* Eric, 4 Dec 2026: nothing prints centre chest except 1N73LL1G3NC3 (its art is drawn full front on its own). Chest prints are left chest;
+       an old link asking for a centre print or a Certified-ish front opens on the left-chest site block. */
+    if(S.product!=='cap'){ if(S.chest==='cert') S.chest='site'; S.cpos='left'; }
     if(certBack()) S.bsize='full';   /* a Certified-ish design is full front or full back, nothing smaller */
     var cap=S.product==='cap', c=colour();
     if(!cap&&S.view==='side') S.view='front';
