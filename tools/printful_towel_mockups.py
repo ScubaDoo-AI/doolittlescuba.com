@@ -12,9 +12,8 @@ TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 TOWELS = {  # key: (sync variant id, mockup art: 2000 px copy turned 90° counter-clockwise)
-    # 13:03 coin versions; earlier: OI12 (5666738053), OI20 (5666782211), OI01 (5666686009)
-    'OI06_Sandy-Sinkhole':  (5666694250, CDN + 'DS-OI_OI06_Sandy-Sinkhole_mockup-art-ccw-coin.jpg'),
-    'OI16_Hungry-Sinkhole': (5666771574, CDN + 'DS-OI_OI16_Hungry-Sinkhole_mockup-art-ccw-coin-sunk.jpg'),
+    # 15:04 Clockwork Abyss gears; earlier: OI12 (5666738053), OI20 (5666782211), OI01 (5666686009), OI06 (5666694250), OI16 (5666771574)
+    'OI15_Clockwork-Abyss': (5666767397, CDN + 'DS-OI_OI15_Clockwork-Abyss_mockup-art-ccw-gears.jpg'),
 }
 
 
