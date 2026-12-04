@@ -1,5 +1,5 @@
 {
-  "_note": "3 Dec 2026, Eric 11:50: Stickers after Blankets & pillows, before Custom (earlier: Beach towels and Blankets & pillows after Hand towels; Caps & beanies).",
+  "_note": "3 Dec 2026, Eric 11:50: Stickers after Blankets & pillows, before Custom (earlier: Beach towels and Blankets & pillows after Hand towels; Caps & beanies). House Colors after Hand towels (Eric 3 Dec 20:54 \"Add them\").",
   "sections": {
     "ds_deck": {
       "add_blocks": {
@@ -23,6 +23,13 @@
             "collection": "woven-home",
             "label": "Blankets & pillows"
           }
+        },
+        "t_hc": {
+          "type": "tab",
+          "settings": {
+            "collection": "house-colors",
+            "label": "House Colors"
+          }
         }
       },
       "block_order": [
@@ -35,6 +42,7 @@
         "t_jk",
         "t_rg",
         "t_wh",
+        "t_hc",
         "t_bt",
         "t_wv",
         "t_st",

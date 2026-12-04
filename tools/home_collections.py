@@ -25,7 +25,7 @@ SHOP = 'https://shop.doolittlescuba.com'
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
 ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'towels',
-         'beach-towels', 'woven', 'stickers', 'custom', 'n73', 'off-world']
+         'house-colors', 'beach-towels', 'woven', 'stickers', 'custom', 'n73', 'off-world']
 # 3 Dec 2026 (Eric 11:50/11:52): Hand towels, Beach towels, Blankets & pillows, then Stickers, then Custom, as on the shop.
 STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-n73-h', 'line-offworld-h']
 
@@ -104,6 +104,13 @@ NEW.update({
 })
 for _k in ('beach-towels', 'woven'):  # these two live on the shop, not on a site page
     NEW[_k] = NEW[_k].replace('">the page</a>', '">the shop</a>').replace('.jpg&width=600', '.jpg?width=600')
+# House Colors (Eric 3 Dec 20:54 "Add them"): after Hand towels, opens its section on /towels/
+NEW['house-colors'] = cdn_tile('house-colors', '12 designs · $28', '#1F2A43', '/towels/#house-colors',
+                               'The brand hand towels: Doolittle Scuba in navy, white and red, from Breton Stripe to the diver-down flag.',
+                               'golf-towel-16x24-front-6b105e3e950c2.jpg?v=1796306938', 'golf-towel-16x24-front-6b105eb78fd7f.jpg?v=1796306938',
+                               'golf-towel-16x24-front-6b10624629d26.jpg?v=1796306939',
+                               'House Colors · the collection', 'Open the House Colors towels',
+                               'The Breton Stripe hand towel: navy stripes, the seal and a rope border (Printful mockup)', 'House Colors', 'navy, white and red')
 # the cap images are named -front / -left / -back, not the tile's '' / -side / -back
 NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-bart-front.webp')
                .replace('cap-dark-black-bart-side.webp', 'cap-dark-black-bart-left.webp')
