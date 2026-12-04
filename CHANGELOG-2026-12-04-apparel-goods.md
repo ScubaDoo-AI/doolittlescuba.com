@@ -40,3 +40,10 @@ Eric chose **Two rows, no dropdown** over dropdown menus: tapping a heading show
   - Tiles are tagged by group (`data-line` apparel / goods / offtopic), and the deck's own line bar is switched on: Apparel 9 · Goods 3 · Off topic 2.
   - `tools/home_collections.py` now has GROUPS / GROUP_OF and rewrites the DS.deck config; tile order follows Apparel, Goods, Off topic.
   - `css/site.css`: on phones the bar gets 30 px below it, so the card label no longer covers it. Checked at 1280 / 390 / 360.
+
+## 10:49 · Water Hazard and House Colors under Hand Towels (Eric, marked-up screenshot of /collections/towels) — LIVE
+- **Towels chip row:** All · Hand Towels · Beach Blanket Towels.
+- **Hand Towels, Water Hazard and House Colors pages:** these keep **Hand Towels** lit and add a second chip row below, marked with a red line: All hand towels · Water Hazard · House Colors.
+- **How it works:** new `ds_sub_parent` map (water-hazard / house-colors → hand-towels) and a `hand-towels:` entry in `ds_children`. The second row (`.dsd-subs2`) is drawn for the chip's own parts. The same mechanism works for any future line with parts.
+- **Preview:** checked in theme_bash on /collections/water-hazard, desktop and mobile.
+- **Live write:** Actions → Theme push, `sections/ds-deck.liquid` only.
