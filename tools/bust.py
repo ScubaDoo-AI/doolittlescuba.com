@@ -67,7 +67,7 @@ def bust_html(path):
             else:
                 missing.append(k)
         # keep any art the page references but the map forgot
-        for folder in ('art', 't'):
+        for folder in ('art', 't', 'deck'):
             d = os.path.join(page_dir, folder)
             if os.path.isdir(d):
                 for fn in sorted(os.listdir(d)):
