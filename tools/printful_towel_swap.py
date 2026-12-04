@@ -16,8 +16,8 @@ TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 SWAPS = {
-    'Satellite City': CDN + 'DS-OI_OI12_Satellite-City_PF-beach-towel_150dpi_FINAL_master.bin',
-    'Summer Lawn':    CDN + 'DS-OI_OI20_Summer-Lawn_PF-beach-towel_150dpi_FINAL_master.bin',
+    'Satellite City': CDN + 'DS-OI_OI12_Satellite-City_PF-beach-towel_150dpi_FINAL.pdf',
+    'Summer Lawn':    CDN + 'DS-OI_OI20_Summer-Lawn_PF-beach-towel_150dpi_FINAL.pdf',
 }
 APPLY = '--apply' in sys.argv
 
