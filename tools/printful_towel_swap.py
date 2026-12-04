@@ -15,9 +15,11 @@ import os, sys, json, time, urllib.request, urllib.error
 TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
-SWAPS = {
-    'Satellite City': CDN + 'DS-OI_OI12_Satellite-City_PF-beach-towel_FINAL_5700x11100.pdf',
-    'Summer Lawn':    CDN + 'DS-OI_OI20_Summer-Lawn_PF-beach-towel_FINAL_5700x11100.pdf',
+SWAPS = {  # 4 Dec 11:34 (Eric: "These 3 pass make them live"): Comfy Cloud rerenders, see CHANGELOG-2026-12-04-beach-blanket-towels
+    # earlier the same morning: 'Satellite City' / 'Summer Lawn' -> DS-OI_OI12_… / DS-OI_OI20_…_PF-beach-towel_FINAL_5700x11100.pdf (done)
+    'Sandy Sinkhole':  CDN + 'DS-OI_OI06_Sandy-Sinkhole_PF-beach-towel_FINAL_5700x11100.pdf',
+    'Hungry Sinkhole': CDN + 'DS-OI_OI16_Hungry-Sinkhole_PF-beach-towel_FINAL_5700x11100.pdf',
+    'Blue Hole':       CDN + 'DS-OI_OI01_Blue-Hole_PF-beach-towel_FINAL_5700x11100.pdf',
 }
 APPLY = '--apply' in sys.argv
 
