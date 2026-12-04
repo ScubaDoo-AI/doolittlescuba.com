@@ -44,6 +44,12 @@ Checked headless at 390 and 1280 px:
   - Product-page series tabs (`sections/ds-series-tabs.liquid`): House Colors after Hand towels, and listed first in the priority, so House Colors products light that tab.
   - Repo: `shopify-theme/patches/templates/*.json`, `sections/ds-series-tabs.liquid`.
 - **How it was written:**
-  - Actions → Theme push wrote the files, but the storefront still served the older deck. It showed House Colors as an extra tab at the front.
-  - Redone through theme_bash on the live theme as **theme commit 29f0d11**. The screenshot of that version shows the tab after Hand towels.
-  - The commit is **awaiting publish**. Publishing also releases the earlier saved changes still waiting: `sections/footer-group.json` and `snippets/ds-woven-styles.liquid` (the woven style swatches).
+  - Actions → Theme push (run after commit 5d…/main) wrote `templates/index.json`, `templates/collection.json` and `sections/ds-series-tabs.liquid` to the live theme. That is the live copy.
+  - A theme_bash copy was also saved as **theme commit 29f0d11**, but **do not publish it**.
+    - Shopify refused to publish it (20:5x) because seven files changed on Shopify since that copy was loaded: `assets/ds-name-rules.json`, `blocks/aquatic-personalize.liquid`, `sections/ds-deck.liquid`, `sections/footer-group.json`, `snippets/ds-deck-cards.liquid`, `snippets/view-transition-opt-in.liquid`, `templates/index.json`.
+    - Publishing it would overwrite today's name rules and the other pushed work with older copies.
+  - **Correction to the morning's lesson:**
+    - theme_screenshot renders the theme_bash copy, which can be older than the theme's files. It is not the storefront.
+    - The "storefront kept serving the old deck" reading came from that screenshot.
+    - Actions → Theme push writes the theme's real files.
+    - Not seen on the storefront itself: it is behind its password, and the editor preview could not be viewed in the browser pane.
