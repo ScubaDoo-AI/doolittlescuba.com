@@ -1,5 +1,5 @@
 {
-  "_note": "3 Dec 2026, Eric 11:50: Stickers after Blankets & pillows, before Custom (earlier: Beach towels and Blankets & pillows after Hand towels; Caps & beanies). House Colors after Hand towels (Eric 3 Dec 20:54 \"Add them\"). 4 Dec: House Colors moved under Hand towels (tab = collection hand-towels, chips Water Hazard / House Colors). 4 Dec 10:03: Beach towels renamed Beach blanket towels.",
+  "_note": "3 Dec 2026, Eric 11:50: Stickers after Blankets & pillows, before Custom (earlier: Beach towels and Blankets & pillows after Hand towels; Caps & beanies). House Colors after Hand towels (Eric 3 Dec 20:54 \"Add them\"). 4 Dec: House Colors moved under Hand towels (tab = collection hand-towels, chips Water Hazard / House Colors). 4 Dec 10:03: Beach towels renamed Beach blanket towels. 4 Dec 10:24: one Towels tab (collection towels) with chips Hand Towels, Water Hazard, House Colors, Beach Blanket Towels.",
   "sections": {
     "ds_deck": {
       "add_blocks": {
@@ -8,13 +8,6 @@
           "settings": {
             "collection": "hats",
             "label": "Caps & beanies"
-          }
-        },
-        "t_bt": {
-          "type": "tab",
-          "settings": {
-            "collection": "beach-towels",
-            "label": "Beach blanket towels"
           }
         },
         "t_wv": {
@@ -35,7 +28,6 @@
         "t_jk",
         "t_rg",
         "t_wh",
-        "t_bt",
         "t_wv",
         "t_st",
         "t_custom",
@@ -47,19 +39,13 @@
         "t_wh": {
           "type": "tab",
           "settings": {
-            "collection": "hand-towels",
-            "label": "Hand towels"
-          }
-        },
-        "t_bt": {
-          "type": "tab",
-          "settings": {
-            "collection": "beach-towels",
-            "label": "Beach blanket towels"
+            "collection": "towels",
+            "label": "Towels"
           }
         }
       },
       "remove_blocks": [
+        "t_bt",
         "t_hc"
       ]
     }
