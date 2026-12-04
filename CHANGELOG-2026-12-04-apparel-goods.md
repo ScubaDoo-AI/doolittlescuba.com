@@ -20,3 +20,23 @@ Eric chose **Two groups in one bar**: the same tab bar, with headed groups.
   - `tools/site_nav.py` now has a GOODS list.
   - `css/nav.css` has new `.dd-three` rules: on desktop the panel is anchored right of Shop so it stays on screen (checked at 1280 / 1024 / 390). On phones it uses two columns, with Goods below.
 - **bust.py:** ran it. nav.css now has a version hash.
+
+## 10:39 · Two rows: Apparel / Goods / Off topic, then that group's lines (Eric: "Is there a better way? Maybe apparel with a drop down, next goods with a drop down then off topic") — LIVE
+Eric chose **Two rows, no dropdown** over dropdown menus: tapping a heading shows its lines right below, on phones too.
+
+- **Shop decks** (`sections/ds-deck.liquid`):
+  - Group blocks no longer draw a divider label. They become buttons in a new top row (`.dsd-groups`, `.dsd-g`, pill buttons with the active one in red).
+  - Every tab carries `data-g`, and only the chosen group's tabs show (`.g-off`).
+  - Collection pages open on the group of their line, e.g. /collections/towels → GOODS.
+  - On the home deck, tapping a group also opens its first line.
+  - Order: APPAREL (Pairs … Rash guards, Custom) · GOODS (Towels, Blankets & pillows, Stickers) · OFF TOPIC (1N73LL1G3NC3, Off-World Hunt Club).
+  - Template block order is now g_app … t_custom, g_goods, t_wh, t_wv, t_st, g_off, t_n73, t_ow.
+  - Sub-chips (e.g. Water Hazard / House Colors) stay as the third row.
+- **Product-page tabs** (`sections/ds-series-tabs.liquid`): the same group row above the tabs, opened on the product's own group.
+- **Push and preview:**
+  - Pushed with Actions → Theme push: ds-deck.liquid 26034 → 28408, ds-series-tabs 7797 → 9505; the templates were unchanged in size.
+  - Previewed in theme_bash at desktop and mobile on /collections/towels and the home page. For this preview the preview copy was patched with awk fragments, not by pasting whole files.
+- **doolittlescuba.com home collections deck:**
+  - Tiles are tagged by group (`data-line` apparel / goods / offtopic), and the deck's own line bar is switched on: Apparel 9 · Goods 3 · Off topic 2.
+  - `tools/home_collections.py` now has GROUPS / GROUP_OF and rewrites the DS.deck config; tile order follows Apparel, Goods, Off topic.
+  - `css/site.css`: on phones the bar gets 30 px below it, so the card label no longer covers it. Checked at 1280 / 390 / 360.

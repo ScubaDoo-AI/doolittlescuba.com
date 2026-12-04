@@ -516,3 +516,7 @@ section{padding-block:clamp(40px,7vw,72px);border-top:1px solid var(--rule)}
    script nudges the open card's label back inside the screen; --tip keeps its pointer on the card. */
 .deck-coll .dk-tag::after{left:calc(50% + var(--tip,0px))}
 @media (max-width:359px){.deck-coll .deck-row,.deck-coll .dk{--step:32px!important}.deck-coll .deck-row{gap:3px}.deck-coll{--open-w:calc(100vw - 2 * var(--gut,16px) - 175px)}.deck-coll .dk-tab .nm{font-size:14px}}
+
+/* 4 Dec 2026: Apparel / Goods / Off topic bar on the home collections deck; on phones the card label rises above the deck, so leave it room */
+.deck-wrap.deck-coll .deck-bar{margin-bottom:6px}
+@media (max-width:620px){.deck-wrap.deck-coll .deck-bar{margin-bottom:30px}}

@@ -25,8 +25,12 @@ SHOP = 'https://shop.doolittlescuba.com'
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
 # 4 Dec 2026 (Eric 10:25 "bigger yet apparel and goods"): apparel first (lines, gear, custom, off topic), then goods.
-ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'custom', 'n73',
-         'off-world', 'towels', 'woven', 'stickers']
+ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'custom', 'towels',
+         'woven', 'stickers', 'n73', 'off-world']
+# 4 Dec 2026 (Eric 10:39 "apparel with a drop down, next goods ... then off topic"; two rows, no dropdown): each tile
+# belongs to a group, and the deck's line bar (Apparel / Goods / Off topic) shows one group at a time, as on the shop.
+GROUPS = [('apparel', 'Apparel'), ('goods', 'Goods'), ('offtopic', 'Off topic')]
+GROUP_OF = {'towels': 'goods', 'woven': 'goods', 'stickers': 'goods', 'n73': 'offtopic', 'off-world': 'offtopic'}
 # 3 Dec 2026 (Eric 11:50/11:52): Hand towels, Beach towels, Blankets & pillows, then Stickers, then Custom, as on the shop.
 STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-n73-h', 'line-offworld-h']
 
@@ -122,7 +126,7 @@ def main():
     p = os.path.join(ROOT, 'index.html'); s = open(p, encoding='utf-8').read()
     m = re.search(r'(<div class="sh-grid" id="co-grid">)(.*?)(</div>\s*<div class="lines">)', s, re.S)
     tiles = {re.search(r'data-slug="([^"]+)"', f).group(1): f
-             for f in re.findall(r'<figure class="sh" data-line="coll".*?</figure>', m.group(2), re.S)}
+             for f in re.findall(r'<figure class="sh" data-line="(?:coll|apparel|goods|offtopic)".*?</figure>', m.group(2), re.S)}
     for k, v in NEW.items():
         if k in REPLACE:
             tiles[k] = v
@@ -131,8 +135,14 @@ def main():
     for k in DROP:
         tiles.pop(k, None)
     rest = [k for k in tiles if k not in ORDER]
-    grid = ''.join(tiles[k] for k in ORDER + rest if k in tiles)
+    def grouped(k):
+        return re.sub(r'data-line="[^"]*"', f'data-line="{GROUP_OF.get(k, "apparel")}"', tiles[k], count=1)
+    grid = ''.join(grouped(k) for k in ORDER + rest if k in tiles)
     s = s[:m.start(2)] + grid + s[m.end(2):]
+    lines = ', '.join(f"['{k}','{v}']" for k, v in GROUPS)
+    steps = ', '.join(f'{k}:64' for k, _ in GROUPS)
+    s = re.sub(r"lines:\[\[.*?\]\], step:\{[^}]*\}, noun:'collection', bar:(?:false|true),",
+               f"lines:[{lines}], step:{{{steps}}}, noun:'collection', bar:true,", s, count=1)
 
     m = re.search(r'(<div class="lines">\s*)(.*?)(\s*</div>\s*<form class="find")', s, re.S)
     arts = re.findall(r'<article class="line" aria-labelledby="([^"]+)">.*?</article>', m.group(2), re.S)
