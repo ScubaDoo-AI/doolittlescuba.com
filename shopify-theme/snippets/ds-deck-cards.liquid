@@ -429,7 +429,8 @@
         endif
         # Water Hazard hand towels (Eric, 3 Dec 2026: extend the woven spine sample to the brand hand towels): a square
         # sample of the towel's own front (its centre graphic, from the Printful mockup) at the top of the spine.
-        if p.tags contains 'water-hazard'
+        # House Colors hand towels too (Eric, 4 Dec 2026: "Add design thumbnails to their tabs to match blankets").
+        if p.tags contains 'water-hazard' or p.tags contains 'house-colors'
           assign pimg = p.media[0].preview_image | default: p.featured_image
           if pimg != blank
             assign purl = pimg | image_url: width: 120, crop: 'region', crop_left: 560, crop_top: 600, crop_width: 880, crop_height: 880
