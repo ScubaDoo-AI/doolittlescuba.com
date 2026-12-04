@@ -53,3 +53,12 @@ Checked headless at 390 and 1280 px:
     - The "storefront kept serving the old deck" reading came from that screenshot.
     - Actions → Theme push writes the theme's real files.
     - Not seen on the storefront itself: it is behind its password, and the editor preview could not be viewed in the browser pane.
+
+## 4 Dec 09:39 · Design thumbnails on the House Colors tabs (Eric: "Add design thumbnails to their tabs to match blankets") — LIVE
+- On every deck, each House Colors hand towel card's spine has a square sample of its own towel at the top: the centre of its front mockup, the same crop as the Water Hazard towels. The rest of the spine stays as it was.
+- White towels (tag `colour:white`, i.e. Checker Border) get a navy spine under the sample. The name on these spines is light, so on a white spine it disappeared.
+- Changes are in `snippets/ds-deck-cards.liquid`:
+  - the Water Hazard spine condition now also matches `house-colors`
+  - a new `sbg` variable holds the spine colour
+- Pushed with Actions → Theme push in two runs (21077 → 21227 → 21459 chars).
+- Previewed with theme_bash, uncommitted, at desktop and mobile on /collections/house-colors: all 12 show their sample.
