@@ -62,3 +62,27 @@ Checked headless at 390 and 1280 px:
   - a new `sbg` variable holds the spine colour
 - Pushed with Actions → Theme push in two runs (21077 → 21227 → 21459 chars).
 - Previewed with theme_bash, uncommitted, at desktop and mobile on /collections/house-colors: all 12 show their sample.
+
+## 4 Dec 09:54 · House Colors moved under Hand towels (Eric: "House Colors hand towels should be under the towels tab") — LIVE
+- **New Shopify collection:** **Hand Towels** (`hand-towels`, id 494886715578).
+  - Its source is the two sub-collections, Water Hazard + House Colors, so it fills itself: 25 towels.
+  - Sorted by date created. It has its own description and SEO.
+  - Published to the same two channels as House Colors.
+- **Shop decks** (home and collection pages):
+  - The Hand towels tab (`t_wh`) now shows the Hand Towels collection.
+  - The separate House Colors tab (`t_hc`) is removed.
+  - The Hand towels tab has chips: All · Water Hazard · House Colors. Pages: `/collections/hand-towels`, and `/collections/water-hazard` and `/collections/house-colors` each light Hand towels with their own chip.
+  - Code: `ds_parent_map` / `ds_children` in `sections/ds-deck.liquid`.
+- **Product-page series tabs** (`sections/ds-series-tabs.liquid`):
+  - The tab list goes Hand towels (`hand-towels`) and then Beach towels. House Colors is no longer its own tab.
+  - A towel lights Hand towels, with a back chip "← Water Hazard" or "← House Colors".
+- **Shop main menu:** "Hand towels" (By gear) now links to `/collections/hand-towels`, not `/collections/water-hazard`. No other menu item changed.
+- **doolittlescuba.com:**
+  - The House Colors tile is off the home deck, and the House Colors link is out of the Shop menu.
+  - The Hand towels tile now reads "Water Hazard · House Colors", and its views are Dive Boat Bingo, Breton Stripe and Diver Down.
+  - `/towels/` keeps both sections.
+  - Code: `tools/home_collections.py` (REPLACE / DROP) and `tools/site_nav.py`.
+- **Tooling:** `tools/theme_push.py` patches can now `set_blocks` and `remove_blocks`.
+- **How it went live:**
+  - Previewed with theme_bash (uncommitted) on `/collections/house-colors` (desktop) and `/collections/hand-towels` (mobile, 25 designs).
+  - Then written by Actions → Theme push: index.json 15969 → 15784, collection.json 10688 → 10503, ds-deck.liquid 25897 → 25985, ds-series-tabs.liquid 7835 → 7820.
