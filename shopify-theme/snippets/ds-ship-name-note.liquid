@@ -1,0 +1,32 @@
+{%- comment -%}
+  Doolittle Scuba (Eric, 3 Dec 2026): tell buyers, before checkout, which characters the shipping name can use.
+  Printful refuses a recipient name with special characters (it stopped order #1013 on "J Doolittle, Jr."), so an order
+  with one waits until we fix the name by hand. Shopify's checkout can't be given this check on our plan, so the note sits
+  above every Checkout button: the cart page and the cart drawer. Rendered once in <head> from view-transition-opt-in.
+  This is about the name on the parcel, not a name printed on a shirt (those rules allow periods and commas).
+{%- endcomment -%}
+<style>
+  .ds-shipname{font-size:.8125rem;line-height:1.45;opacity:.85;margin:0 0 .75rem;text-align:left}
+  .ds-shipname strong{font-weight:600}
+</style>
+<script>
+  (function () {
+    var TXT = '<strong>Name for shipping:</strong> at checkout, please use letters, spaces, hyphens and apostrophes only. '
+      + 'Leave out commas, periods and symbols (J Doolittle Jr, not J. Doolittle, Jr.). '
+      + 'Our print partner can’t label a parcel with them, so the order would wait while we fix it.';
+    function add() {
+      document.querySelectorAll('[name="checkout"], #checkout, .cart__checkout-button').forEach(function (b) {
+        var box = b.parentElement;
+        if (!box || box.querySelector('.ds-shipname') || (box.previousElementSibling && box.previousElementSibling.classList.contains('ds-shipname'))) return;
+        var p = document.createElement('p'); p.className = 'ds-shipname'; p.innerHTML = TXT;
+        box.insertBefore(p, b);
+      });
+    }
+    var t; function soon() { clearTimeout(t); t = setTimeout(add, 60); }
+    function start() {
+      add();
+      new MutationObserver(soon).observe(document.body, { childList: true, subtree: true });
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+  })();
+</script>
