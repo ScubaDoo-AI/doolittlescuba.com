@@ -84,7 +84,11 @@
       {%- if section.settings.text != blank and page_coll == blank -%}<div class="dsd-sub">{{ section.settings.text }}</div>{%- endif -%}
     </div>
 
-    <nav class="dsd-tabs" aria-label="Collections" {% unless linked_tabs %}role="tablist"{% endunless %}>
+    {%- comment -%} Apparel / Goods / Off topic (Eric, 4 Dec 2026: "apparel ... next goods ... then off topic", two rows, no
+      dropdown): a group block starts a group; the top row picks a group, the tab row shows only that group's lines. {%- endcomment -%}
+    {%- assign cur_g = '' -%}
+    {%- assign grow = '' -%}
+    {%- capture tabrow -%}
       {%- if linked_tabs and matched == false -%}
         <a class="dsd-tab is-on" href="{{ page_coll.url }}" aria-current="page">{{ page_coll.title }}</a>
       {%- endif -%}
@@ -113,18 +117,24 @@
             assign attrs = b.shopify_attributes
           endif
         -%}
-        {%- if is_group -%}<span class="dsd-group" {{ attrs }}>{{ glabel | escape }}</span>{%- continue -%}{%- endif -%}
+        {%- if is_group -%}
+          {%- assign cur_g = glabel | handleize -%}
+          {%- capture grow -%}{{ grow }}<button type="button" class="dsd-g" data-g="{{ cur_g }}" aria-pressed="false" {{ attrs }}>{{ glabel | escape }}</button>{%- endcapture -%}
+          {%- continue -%}
+        {%- endif -%}
         {%- if c == blank or c.handle == blank -%}{%- continue -%}{%- endif -%}
         {%- assign is_on = false -%}
         {%- if linked_tabs -%}
           {%- if c.handle == page_coll.handle or c.handle == parent_h -%}{%- assign is_on = true -%}{%- endif -%}
-          <a class="dsd-tab{% if is_on %} is-on{% endif %}" href="{{ c.url }}" {% if is_on %}aria-current="page"{% endif %} {{ attrs }}>{{ lbl }}</a>
+          <a class="dsd-tab{% if is_on %} is-on{% endif %}" href="{{ c.url }}" data-g="{{ cur_g }}" {% if is_on %}aria-current="page"{% endif %} {{ attrs }}>{{ lbl }}</a>
         {%- else -%}
           {%- if first_tab == -1 -%}{%- assign first_tab = i -%}{%- assign is_on = true -%}{%- endif -%}
-          <button type="button" class="dsd-tab{% if is_on %} is-on{% endif %}" role="tab" id="dsd-t-{{ section.id }}-{{ bid }}" aria-controls="dsd-p-{{ section.id }}-{{ bid }}" aria-selected="{{ is_on }}" {{ attrs }}>{{ lbl }}</button>
+          <button type="button" class="dsd-tab{% if is_on %} is-on{% endif %}" role="tab" id="dsd-t-{{ section.id }}-{{ bid }}" aria-controls="dsd-p-{{ section.id }}-{{ bid }}" aria-selected="{{ is_on }}" data-g="{{ cur_g }}" {{ attrs }}>{{ lbl }}</button>
         {%- endif -%}
       {%- endfor -%}
-    </nav>
+    {%- endcapture -%}
+    {%- if grow != '' -%}<div class="dsd-groups" role="group" aria-label="Shop by">{{ grow }}</div>{%- endif -%}
+    <nav class="dsd-tabs{% if grow != '' %} dsd-grouped{% endif %}" aria-label="Collections" {% unless linked_tabs %}role="tablist"{% endunless %}>{{ tabrow }}</nav>
     {%- if linked_tabs and active_h != blank -%}
       {%- for pair in ds_children -%}
         {%- assign kv = pair | split: ':' -%}
@@ -201,6 +211,23 @@
 (function(){
   var root=document.currentScript.previousElementSibling;
   if(!root||!root.matches('[data-dsd]')) return;
+  /* Group row (4 Dec 2026): show one group's tabs; on the home deck also open its first line. */
+  var gbtn=[].slice.call(root.querySelectorAll('.dsd-g'));
+  function showGroup(key,pick){
+    gbtn.forEach(function(b){ var on=b.dataset.g===key; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
+    var tabs=[].slice.call(root.querySelectorAll('.dsd-tab'));
+    tabs.forEach(function(t){ t.classList.toggle('g-off',!!t.dataset.g && t.dataset.g!==key); });
+    var bar=root.querySelector('.dsd-tabs'); if(bar){ bar.scrollLeft=0; bar.dispatchEvent(new Event('scroll')); }
+    if(pick){
+      var cur=root.querySelector('button.dsd-tab.is-on');
+      if(!cur || cur.dataset.g!==key){ var first=tabs.filter(function(t){ return t.tagName==='BUTTON' && t.dataset.g===key; })[0]; if(first) first.click(); }
+    }
+  }
+  if(gbtn.length){
+    var on0=root.querySelector('.dsd-tab.is-on');
+    showGroup(on0 && on0.dataset.g ? on0.dataset.g : gbtn[0].dataset.g, false);
+    gbtn.forEach(function(b){ b.addEventListener('click',function(){ showGroup(b.dataset.g,true); }); });
+  }
   /* Scrolling tab bars (25 Nov 2026): the current tab is brought into view, a fade shows there is more to scroll,
      and a mouse wheel scrolls the bar sideways. */
   root.querySelectorAll('.dsd-tabs,.dsd-links').forEach(function(bar){
@@ -299,6 +326,12 @@
 .dsd-tabs::-webkit-scrollbar{display:none}
 .dsd-tab{flex:0 0 auto;appearance:none;border:0;background:transparent;color:inherit;font:inherit;font-size:15px;padding:10px 14px 9px;cursor:pointer;text-decoration:none;white-space:nowrap;opacity:.72;border-bottom:3px solid transparent;margin-bottom:-5px}
 .dsd-tab:hover{opacity:1}
+.dsd-groups{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.dsd-g{appearance:none;border:1px solid rgb(var(--color-foreground-rgb) / .28);background:transparent;color:inherit;font:inherit;font-size:13px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:9px 18px;border-radius:999px;cursor:pointer;opacity:.8}
+.dsd-g:hover{opacity:1}
+.dsd-g.on{background:#C8202A;border-color:#C8202A;color:#fff;opacity:1}
+.dsd-g:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
+.dsd-tab.g-off{display:none}
 .dsd-group{flex:0 0 auto;align-self:center;margin-left:14px;padding:4px 10px 4px 14px;border-left:1px solid rgb(var(--color-foreground-rgb) / .25);font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;white-space:nowrap}
 .dsd-tab.is-on{opacity:1;font-weight:600;border-bottom-color:#C8202A}
 .dsd-tab:focus-visible{outline:2px solid #C8202A;outline-offset:2px}

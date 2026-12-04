@@ -5,8 +5,8 @@
   The tab list mirrors the deck tabs in templates/collection.json; keep the two in step when a tab is added.
 {%- endcomment -%}
 {%- liquid
-  assign t_handles = '*|pairs|signature-series|certified-ish|aquatic-comic|hats|organic|jackets|rash-guards|custom|*|1n73ll1g3nc3|off-world-hunt-club|*|towels|woven-home|stickers' | split: '|'
-  assign t_labels = 'Apparel|Cap & tee pairs|Signature Series|Certified-ish|Surface Interval|Caps & beanies|Organic|Jackets|Rash guards|Custom|Off topic|1N73LL1G3NC3|Off-World Hunt Club|Goods|Towels|Blankets & pillows|Stickers' | split: '|'
+  assign t_handles = '*|pairs|signature-series|certified-ish|aquatic-comic|hats|organic|jackets|rash-guards|custom|*|towels|woven-home|stickers|*|1n73ll1g3nc3|off-world-hunt-club' | split: '|'
+  assign t_labels = 'Apparel|Cap & tee pairs|Signature Series|Certified-ish|Surface Interval|Caps & beanies|Organic|Jackets|Rash guards|Custom|Goods|Towels|Blankets & pillows|Stickers|Off topic|1N73LL1G3NC3|Off-World Hunt Club' | split: '|'
   # which tab a product belongs to, most specific first
   assign priority = 'custom|towels|woven-home|rash-guards|pairs|organic|jackets|stickers|hats|1n73ll1g3nc3|off-world-hunt-club|certified-ish|aquatic-comic|signature-series' | split: '|'
   assign subs = 'aquatic-comic-boat-banter|aquatic-comic-self-logged|aquatic-comic-buddy-check|aquatic-comic-buddy-system|aquatic-comic-till-surface|aquatic-comic-master-class|site-caps|brand-caps|achievement-unlocked|sticker-packs|die-cut-stickers|brand-stickers|woven-blankets|woven-pillows|blanket-pillow-sets|water-hazard|house-colors|beach-towels' | split: '|'
@@ -44,14 +44,23 @@
 -%}
 {%- if active != '' -%}
 <div class="dss section-{{ section.id }}">
-  <nav class="dsd-tabs" aria-label="Collections">
+  {%- comment -%} Apparel / Goods / Off topic row (4 Dec 2026), as on the collection decks {%- endcomment -%}
+  {%- assign cur_g = '' -%}
+  {%- assign grow = '' -%}
+  {%- capture tabrow -%}
     {%- for h in t_handles -%}
-      {%- if h == '*' -%}<span class="dsd-group">{{ t_labels[forloop.index0] }}</span>{%- continue -%}{%- endif -%}
+      {%- if h == '*' -%}
+        {%- assign cur_g = t_labels[forloop.index0] | handleize -%}
+        {%- capture grow -%}{{ grow }}<button type="button" class="dsd-g" data-g="{{ cur_g }}" aria-pressed="false">{{ t_labels[forloop.index0] }}</button>{%- endcapture -%}
+        {%- continue -%}
+      {%- endif -%}
       {%- assign c = collections[h] -%}
       {%- if c == blank or c.handle == blank -%}{%- continue -%}{%- endif -%}
-      <a class="dsd-tab{% if h == active %} is-on{% endif %}" href="{{ c.url }}"{% if h == active %} aria-current="true"{% endif %}>{{ t_labels[forloop.index0] }}</a>
+      <a class="dsd-tab{% if h == active %} is-on{% endif %}" href="{{ c.url }}" data-g="{{ cur_g }}"{% if h == active %} aria-current="true"{% endif %}>{{ t_labels[forloop.index0] }}</a>
     {%- endfor -%}
-  </nav>
+  {%- endcapture -%}
+  {%- if grow != '' -%}<div class="dsd-groups" role="group" aria-label="Shop by">{{ grow }}</div>{%- endif -%}
+  <nav class="dsd-tabs" aria-label="Collections">{{ tabrow }}</nav>
   {%- if sub_c != blank -%}
     <div class="dss-back"><a href="{{ sub_c.url }}">&larr; {{ sub_c.title }}</a></div>
   {%- elsif active != '' -%}
@@ -78,6 +87,16 @@
 (function(){
   var root=document.currentScript.previousElementSibling; if(!root) return;
   var bar=root.querySelector('.dsd-tabs'); if(!bar) return;
+  var gbtn=[].slice.call(root.querySelectorAll('.dsd-g'));
+  function showGroup(key){
+    gbtn.forEach(function(b){ var on=b.dataset.g===key; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
+    bar.querySelectorAll('.dsd-tab').forEach(function(t){ t.classList.toggle('g-off',!!t.dataset.g && t.dataset.g!==key); });
+  }
+  if(gbtn.length){
+    var on0=bar.querySelector('.dsd-tab.is-on');
+    showGroup(on0 && on0.dataset.g ? on0.dataset.g : gbtn[0].dataset.g);
+    gbtn.forEach(function(b){ b.addEventListener('click',function(){ showGroup(b.dataset.g); bar.scrollLeft=0; }); });
+  }
   function edge(){ var l=bar.scrollLeft>4, r=bar.scrollLeft+bar.clientWidth<bar.scrollWidth-4; bar.classList.toggle('fade-l',l&&!r); bar.classList.toggle('fade-r',r&&!l); bar.classList.toggle('fade-lr',l&&r); }
   function centre(){ var on=bar.querySelector('.is-on'); if(on){ bar.scrollLeft=Math.max(0,on.offsetLeft-(bar.clientWidth-on.offsetWidth)/2); } edge(); }
   bar.addEventListener('scroll',edge,{passive:true});
@@ -92,6 +111,12 @@
 .dss .dsd-tabs::-webkit-scrollbar{display:none}
 .dss .dsd-tab{flex:0 0 auto;color:inherit;font-size:15px;padding:10px 14px 9px;text-decoration:none;white-space:nowrap;opacity:.72;border-bottom:3px solid transparent;margin-bottom:-5px}
 .dss .dsd-tab:hover{opacity:1}
+.dss .dsd-groups{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.dss .dsd-g{appearance:none;border:1px solid rgb(var(--color-foreground-rgb) / .28);background:transparent;color:inherit;font:inherit;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:7px 15px;border-radius:999px;cursor:pointer;opacity:.8}
+.dss .dsd-g:hover{opacity:1}
+.dss .dsd-g.on{background:#C8202A;border-color:#C8202A;color:#fff;opacity:1}
+.dss .dsd-g:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
+.dss .dsd-tab.g-off{display:none}
 .dss .dsd-tab.is-on{opacity:1;font-weight:600;border-bottom-color:#C8202A}
 .dss .dsd-tab:focus-visible,.dss-back a:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
 .dss .dsd-group{flex:0 0 auto;align-self:center;margin-left:14px;padding:4px 10px 4px 14px;border-left:1px solid rgb(var(--color-foreground-rgb) / .25);font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;white-space:nowrap}
