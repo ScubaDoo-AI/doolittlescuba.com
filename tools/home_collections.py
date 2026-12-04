@@ -75,12 +75,12 @@ NEW.update({
                          'achievement-freshly-certified.jpg?v=1794624492',
                          'Stickers · the collection', 'Open the stickers',
                          'The Freshly Certified achievement sticker', 'Stickers', 'in stock, three to a sheet'),
-    'towels': cdn_tile('towels', 'Water Hazard · House Colors', '#1F2A43', '/towels/',
-                       'Hanging hand towels, grommet and ring included: the Water Hazard jokes and the House Colors designs in navy, white and red.',
+    'towels': cdn_tile('towels', 'hand · beach blanket', '#1F2A43', '/towels/',
+                       'Hanging hand towels for the dive boat (Water Hazard, House Colors) and soft 36 × 72 in beach blanket towels.',
                        'golf-towel-16x24-front-6b031feb9da8d.jpg?v=1795751833', 'golf-towel-16x24-front-6b105e3e950c2.jpg?v=1796306938',
                        'golf-towel-16x24-front-6b105eb78fd7f.jpg?v=1796306938',
-                       'Hand towels · the collection', 'Open the hand towels',
-                       'The Dive Boat Bingo hanging hand towel (Printful mockup)', 'Hand towels', 'Water Hazard · House Colors'),
+                       'Towels · the collection', 'Open the towels',
+                       'The Dive Boat Bingo hanging hand towel (Printful mockup)', 'Towels', 'hand towels · beach blanket towels'),
     'custom': cdn_tile('custom', 'your port · your name', '#1F2A43', '/custom/',
                        'Make it yours: your home port on a cap, your name and dive site on a tee.',
                        'hp-cap-your-port-front.jpg?v=1795752456', 'cap-dark-home-port-front.jpg?v=1795752411',
@@ -114,7 +114,7 @@ NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-b
 
 # tiles rebuilt from NEW even when the page already has them, and tiles taken off the deck
 REPLACE = {'towels', 'beach-towels'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
-DROP = {'house-colors'}  # 4 Dec 2026: under the Hand towels tile
+DROP = {'house-colors', 'beach-towels'}  # beach-towels: 4 Dec 10:24, under the one Towels tile  # 4 Dec 2026: under the Hand towels tile
 
 
 def main():

@@ -4,7 +4,7 @@
 Shop and Our story open a drop-down (<details>, so it works without JavaScript):
   Shop       the shop's Main menu, item for item (3 Dec 2026):
              By collection: Signature, Certified-ish, Off-World Hunt Club, 1N73LL1G3NC3, Surface Interval, Organic, Everything
-             By gear:       Rash guards, Caps & beanies, Cap & tee pairs, Jackets, Hand towels, Beach blanket towels, Blankets & pillows, Stickers
+             By gear:       Rash guards, Caps & beanies, Cap & tee pairs, Jackets, Towels, Blankets & pillows, Stickers
   Our story  About us, Logbook, Workshop, Contact
 
 The inner links keep their old Umami event names (nav-collections, nav-hats, ...) so the numbers carry on.
@@ -31,8 +31,7 @@ GEAR = [('/rash-guards/', 'Rash guards', 'nav-rashguards'),
         ('/caps/', 'Caps &amp; beanies', 'nav-hats'),
         ('https://shop.doolittlescuba.com/collections/pairs', 'Cap &amp; tee pairs', 'nav-pairs'),
         ('/jackets/', 'Jackets', 'nav-jackets'),
-        ('/towels/', 'Hand towels', 'nav-towels'),
-        ('https://shop.doolittlescuba.com/collections/beach-towels', 'Beach blanket towels', 'nav-beach-towels'),
+        ('/towels/', 'Towels', 'nav-towels'),
         ('https://shop.doolittlescuba.com/collections/woven-home', 'Blankets &amp; pillows', 'nav-woven'),
         ('/stickers/', 'Stickers', 'nav-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),
