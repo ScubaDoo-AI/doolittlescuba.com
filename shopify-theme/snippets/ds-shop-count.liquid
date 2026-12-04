@@ -1,0 +1,21 @@
+{%- comment -%}
+  Number of items the shop carries, next to "Shop" in the header menu and the phone menu drawer (Eric, 4 Dec 2026).
+  Every published product, less the bundles (cap & tee pairs, woven sets).
+{%- endcomment -%}
+{%- liquid
+  assign ds_total = collections.all.products_count | minus: collections['pairs'].products_count | minus: collections['blanket-pillow-sets'].products_count
+-%}
+<style>.ds-shop-n{margin-left:.35em;opacity:.6;font-weight:400;font-variant-numeric:tabular-nums}</style>
+<script>
+(function(){
+  var n={{ ds_total | json }};
+  function add(){
+    document.querySelectorAll('.menu-list__link-title, .menu-drawer__menu-item-text').forEach(function(el){
+      if(el.dataset.dsN || el.textContent.trim()!=='Shop') return;
+      el.dataset.dsN='1';
+      var s=document.createElement('span'); s.className='ds-shop-n'; s.textContent='('+n+')'; el.appendChild(s);
+    });
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',add); else add();
+})();
+</script>

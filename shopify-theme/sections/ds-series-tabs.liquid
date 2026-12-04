@@ -51,12 +51,12 @@
     {%- for h in t_handles -%}
       {%- if h == '*' -%}
         {%- assign cur_g = t_labels[forloop.index0] | handleize -%}
-        {%- capture grow -%}{{ grow }}<button type="button" class="dsd-g" data-g="{{ cur_g }}" aria-pressed="false">{{ t_labels[forloop.index0] }}</button>{%- endcapture -%}
+        {%- capture grow -%}{{ grow }}<button type="button" class="dsd-g" data-g="{{ cur_g }}" aria-pressed="false">{{ t_labels[forloop.index0] }}{% render 'ds-count', h: cur_g %}</button>{%- endcapture -%}
         {%- continue -%}
       {%- endif -%}
       {%- assign c = collections[h] -%}
       {%- if c == blank or c.handle == blank -%}{%- continue -%}{%- endif -%}
-      <a class="dsd-tab{% if h == active %} is-on{% endif %}" href="{{ c.url }}" data-g="{{ cur_g }}"{% if h == active %} aria-current="true"{% endif %}>{{ t_labels[forloop.index0] }}</a>
+      <a class="dsd-tab{% if h == active %} is-on{% endif %}" href="{{ c.url }}" data-g="{{ cur_g }}"{% if h == active %} aria-current="true"{% endif %}>{{ t_labels[forloop.index0] }}{% render 'ds-count', h: h %}</a>
     {%- endfor -%}
   {%- endcapture -%}
   {%- if grow != '' -%}<div class="dsd-groups" role="group" aria-label="Shop by">{{ grow }}</div>{%- endif -%}
@@ -117,6 +117,9 @@
 .dss .dsd-g.on{background:#C8202A;border-color:#C8202A;color:#fff;opacity:1}
 .dss .dsd-g:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
 .dss .dsd-tab.g-off{display:none}
+.dss .ds-n{margin-left:.35em;opacity:.65;font-weight:400;font-variant-numeric:tabular-nums}
+.dss .dsd-g .ds-n{letter-spacing:0}
+@media (max-width:480px){.dss .dsd-groups{flex-wrap:nowrap;gap:6px}.dss .dsd-g{flex:1 1 auto;padding:7px 8px;font-size:11px;letter-spacing:.06em;white-space:nowrap}.dss .dsd-g .ds-n{margin-left:.25em}}
 .dss .dsd-tab.is-on{opacity:1;font-weight:600;border-bottom-color:#C8202A}
 .dss .dsd-tab:focus-visible,.dss-back a:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
 .dss .dsd-group{flex:0 0 auto;align-self:center;margin-left:14px;padding:4px 10px 4px 14px;border-left:1px solid rgb(var(--color-foreground-rgb) / .25);font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;white-space:nowrap}

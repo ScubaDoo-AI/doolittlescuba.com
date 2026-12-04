@@ -1,0 +1,23 @@
+{%- comment -%}
+  Item count for a collection, shown as "(N)" next to a deck button or chip (Eric, 4 Dec 2026: "list the number of items
+  (x) next to each button ... Bundles excluded"). Bundles are the cap & tee pairs (tag pair, also in Caps & beanies) and
+  the woven sets (tag woven-set, also in Woven Home): they are taken out of those counts, and bundle-only collections
+  show no number. The Apparel / Goods / Off topic collections already leave bundles out.
+  Usage: {% render 'ds-count', h: collection_handle %}
+{%- endcomment -%}
+{%- liquid
+  assign cc = collections[h]
+  assign n = -1
+  if cc != blank and cc.handle != blank
+    assign n = cc.products_count
+    case h
+      when 'pairs', 'blanket-pillow-sets'
+        assign n = -1
+      when 'hats'
+        assign n = n | minus: collections['pairs'].products_count
+      when 'woven-home'
+        assign n = n | minus: collections['blanket-pillow-sets'].products_count
+    endcase
+  endif
+-%}
+{%- if n >= 0 -%}<span class="ds-n">({{ n }})</span>{%- endif -%}

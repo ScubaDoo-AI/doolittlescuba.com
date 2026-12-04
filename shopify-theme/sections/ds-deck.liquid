@@ -122,17 +122,17 @@
         -%}
         {%- if is_group -%}
           {%- assign cur_g = glabel | handleize -%}
-          {%- capture grow -%}{{ grow }}<button type="button" class="dsd-g" data-g="{{ cur_g }}" aria-pressed="false" {{ attrs }}>{{ glabel | escape }}</button>{%- endcapture -%}
+          {%- capture grow -%}{{ grow }}<button type="button" class="dsd-g" data-g="{{ cur_g }}" aria-pressed="false" {{ attrs }}>{{ glabel | escape }}{% render 'ds-count', h: cur_g %}</button>{%- endcapture -%}
           {%- continue -%}
         {%- endif -%}
         {%- if c == blank or c.handle == blank -%}{%- continue -%}{%- endif -%}
         {%- assign is_on = false -%}
         {%- if linked_tabs -%}
           {%- if c.handle == page_coll.handle or c.handle == parent_h -%}{%- assign is_on = true -%}{%- endif -%}
-          <a class="dsd-tab{% if is_on %} is-on{% endif %}" href="{{ c.url }}" data-g="{{ cur_g }}" {% if is_on %}aria-current="page"{% endif %} {{ attrs }}>{{ lbl }}</a>
+          <a class="dsd-tab{% if is_on %} is-on{% endif %}" href="{{ c.url }}" data-g="{{ cur_g }}" {% if is_on %}aria-current="page"{% endif %} {{ attrs }}>{{ lbl }}{% render 'ds-count', h: c.handle %}</a>
         {%- else -%}
           {%- if first_tab == -1 -%}{%- assign first_tab = i -%}{%- assign is_on = true -%}{%- endif -%}
-          <button type="button" class="dsd-tab{% if is_on %} is-on{% endif %}" role="tab" id="dsd-t-{{ section.id }}-{{ bid }}" aria-controls="dsd-p-{{ section.id }}-{{ bid }}" aria-selected="{{ is_on }}" data-g="{{ cur_g }}" {{ attrs }}>{{ lbl }}</button>
+          <button type="button" class="dsd-tab{% if is_on %} is-on{% endif %}" role="tab" id="dsd-t-{{ section.id }}-{{ bid }}" aria-controls="dsd-p-{{ section.id }}-{{ bid }}" aria-selected="{{ is_on }}" data-g="{{ cur_g }}" {{ attrs }}>{{ lbl }}{% render 'ds-count', h: c.handle %}</button>
         {%- endif -%}
       {%- endfor -%}
     {%- endcapture -%}
@@ -145,7 +145,7 @@
           {%- assign kids = kv[1] | split: ',' -%}
           {%- assign pc = collections[active_h] -%}
           <div class="dsd-subs dsd-links" role="group" aria-label="{{ active_l | default: pc.title | escape }}: parts of the series">
-            {%- unless active_h == "woven-home" -%}<a href="{{ pc.url }}"{% if page_coll.handle == active_h %} class="on" aria-current="page"{% endif %}>All</a>{%- endunless -%}
+            {%- unless active_h == "woven-home" -%}<a href="{{ pc.url }}"{% if page_coll.handle == active_h %} class="on" aria-current="page"{% endif %}>All{% render 'ds-count', h: active_h %}</a>{%- endunless -%}
             {%- liquid
               assign mid_h = ''
               for sp in ds_sub_parent
@@ -166,9 +166,9 @@
             {%- for k in kids -%}
               {%- assign kc = collections[k] -%}
               {%- if kc == blank or kc.products_count == 0 -%}{%- continue -%}{%- endif -%}
-              <a href="{{ kc.url }}"{% if page_coll.handle == k or mid_h == k %} class="on"{% endif %}{% if page_coll.handle == k %} aria-current="page"{% endif %}>{{ kc.title | split: ' · ' | last }}</a>
+              <a href="{{ kc.url }}"{% if page_coll.handle == k or mid_h == k %} class="on"{% endif %}{% if page_coll.handle == k %} aria-current="page"{% endif %}>{{ kc.title | split: ' · ' | last }}{% render 'ds-count', h: k %}</a>
             {%- endfor -%}
-            {%- if active_h == "woven-home" -%}<a href="{{ pc.url }}"{% if page_coll.handle == active_h %} class="on" aria-current="page"{% endif %}>All</a>{%- endif -%}
+            {%- if active_h == "woven-home" -%}<a href="{{ pc.url }}"{% if page_coll.handle == active_h %} class="on" aria-current="page"{% endif %}>All{% render 'ds-count', h: active_h %}</a>{%- endif -%}
           </div>
           {%- if mid_h != '' -%}
             {%- for pair2 in ds_children -%}
@@ -177,11 +177,11 @@
                 {%- assign kids2 = kv2[1] | split: ',' -%}
                 {%- assign mc = collections[mid_h] -%}
                 <div class="dsd-subs dsd-links dsd-subs2" role="group" aria-label="{{ mc.title | escape }}: lines">
-                  <a href="{{ mc.url }}"{% if page_coll.handle == mid_h %} class="on" aria-current="page"{% endif %}>All {{ mc.title | downcase }}</a>
+                  <a href="{{ mc.url }}"{% if page_coll.handle == mid_h %} class="on" aria-current="page"{% endif %}>All {{ mc.title | downcase }}{% render 'ds-count', h: mid_h %}</a>
                   {%- for k in kids2 -%}
                     {%- assign kc = collections[k] -%}
                     {%- if kc == blank or kc.products_count == 0 -%}{%- continue -%}{%- endif -%}
-                    <a href="{{ kc.url }}"{% if page_coll.handle == k %} class="on" aria-current="page"{% endif %}>{{ kc.title }}</a>
+                    <a href="{{ kc.url }}"{% if page_coll.handle == k %} class="on" aria-current="page"{% endif %}>{{ kc.title }}{% render 'ds-count', h: k %}</a>
                   {%- endfor -%}
                 </div>
               {%- endif -%}
@@ -225,13 +225,13 @@
             {%- if kv[0] == c.handle -%}
               {%- assign kids = kv[1] | split: ',' -%}
               <div class="dsd-subs dsd-links" role="group" aria-label="{{ lbl | escape }}: parts of the series">
-                {%- unless c.handle == "woven-home" -%}<a href="{{ c.url }}">All {{ lbl }}</a>{%- endunless -%}
+                {%- unless c.handle == "woven-home" -%}<a href="{{ c.url }}">All {{ lbl }}{% render 'ds-count', h: c.handle %}</a>{%- endunless -%}
                 {%- for k in kids -%}
                   {%- assign kc = collections[k] -%}
                   {%- if kc == blank or kc.products_count == 0 -%}{%- continue -%}{%- endif -%}
-                  <a href="{{ kc.url }}">{{ kc.title | split: ' · ' | last }}</a>
+                  <a href="{{ kc.url }}">{{ kc.title | split: ' · ' | last }}{% render 'ds-count', h: k %}</a>
                 {%- endfor -%}
-                {%- if c.handle == "woven-home" -%}<a href="{{ c.url }}">All {{ lbl }}</a>{%- endif -%}
+                {%- if c.handle == "woven-home" -%}<a href="{{ c.url }}">All {{ lbl }}{% render 'ds-count', h: c.handle %}</a>{%- endif -%}
               </div>
             {%- endif -%}
           {%- endfor -%}
@@ -369,6 +369,9 @@
 .dsd-g.on{background:#C8202A;border-color:#C8202A;color:#fff;opacity:1}
 .dsd-g:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
 .dsd-tab.g-off{display:none}
+.dsd .ds-n{margin-left:.35em;opacity:.65;font-weight:400;font-variant-numeric:tabular-nums}
+.dsd-g .ds-n{letter-spacing:0}
+@media (max-width:480px){.dsd-groups{flex-wrap:nowrap;gap:6px}.dsd-g{flex:1 1 auto;padding:8px 8px;font-size:11px;letter-spacing:.06em;white-space:nowrap}.dsd-g .ds-n{margin-left:.25em}}
 .dsd-subs2{margin-top:8px;padding-left:14px;border-left:2px solid #C8202A}
 .dsd-subs2 a{font-size:.92em}
 .dsd-group{flex:0 0 auto;align-self:center;margin-left:14px;padding:4px 10px 4px 14px;border-left:1px solid rgb(var(--color-foreground-rgb) / .25);font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;white-space:nowrap}
