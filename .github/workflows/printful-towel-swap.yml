@@ -1,0 +1,28 @@
+name: Printful towel swap
+# Replace the print file on the OI12 Satellite City and OI20 Summer Lawn beach towels (tools/printful_towel_swap.py).
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: 'Apply (send the new files). Off = dry run'
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency: printful
+jobs:
+  swap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          set -o pipefail
+          if [ "$APPLY" = "true" ]; then FLAG=--apply; else FLAG=; fi
+          python tools/printful_towel_swap.py $FLAG | tee swap.log
+          { echo '## Printful towel swap'; echo; echo '```'; cat swap.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
