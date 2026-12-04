@@ -30,7 +30,7 @@ cur = AO.shopify('query($id: ID!, $f: [String!]) { theme(id: $id) { name files(f
 have = {n['filename']: (n.get('body') or {}).get('content') for n in cur['files']['nodes']}
 def patched(old, patch):
     """JSON templates: apply shopify-theme/patches/<path> to the theme's live copy instead of replacing it, so edits made in
-    the theme editor survive. Per section: 'add_blocks' (added only if missing) and 'block_order' (replaced)."""
+    the theme editor survive. Per section: 'add_blocks' (added only if missing), 'set_blocks' (replaced), 'remove_blocks' and 'block_order' (replaced)."""
     head = ''
     body = old
     if body.lstrip().startswith('/*'):
@@ -40,6 +40,11 @@ def patched(old, patch):
         sec = t['sections'][sid]
         for bid, blk in ch.get('add_blocks', {}).items():
             sec.setdefault('blocks', {}).setdefault(bid, blk)
+        for bid, blk in ch.get('set_blocks', {}).items():  # replaced outright (e.g. a tab pointed at another collection)
+            sec.setdefault('blocks', {})[bid] = blk
+        for bid in ch.get('remove_blocks', []):
+            sec.get('blocks', {}).pop(bid, None)
+            sec['block_order'] = [b for b in sec.get('block_order', []) if b != bid]
         if 'block_order' in ch:
             missing = [b for b in ch['block_order'] if b not in sec['blocks']]
             if missing: sys.exit(f'{sid}: unknown blocks {missing}')

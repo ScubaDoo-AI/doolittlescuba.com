@@ -25,7 +25,7 @@ SHOP = 'https://shop.doolittlescuba.com'
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
 ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'towels',
-         'house-colors', 'beach-towels', 'woven', 'stickers', 'custom', 'n73', 'off-world']
+         'beach-towels', 'woven', 'stickers', 'custom', 'n73', 'off-world']
 # 3 Dec 2026 (Eric 11:50/11:52): Hand towels, Beach towels, Blankets & pillows, then Stickers, then Custom, as on the shop.
 STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-n73-h', 'line-offworld-h']
 
@@ -75,12 +75,12 @@ NEW.update({
                          'achievement-freshly-certified.jpg?v=1794624492',
                          'Stickers · the collection', 'Open the stickers',
                          'The Freshly Certified achievement sticker', 'Stickers', 'in stock, three to a sheet'),
-    'towels': cdn_tile('towels', 'Water Hazard · 16 × 24 in', '#1F2A43', '/towels/',
-                       'Water Hazard hanging hand towels, grommet and ring included: hang one on the boat rail or the golf bag.',
-                       'golf-towel-16x24-front-6b031feb9da8d.jpg?v=1795751833', 'golf-towel-16x24-front-6b032052e4070.jpg?v=1795753298',
-                       'golf-towel-16x24-back-6b03a16108714_ef435a2a-3c06-4040-a8b0-e67a68baa5b7.jpg?v=1795751833',
+    'towels': cdn_tile('towels', 'Water Hazard · House Colors', '#1F2A43', '/towels/',
+                       'Hanging hand towels, grommet and ring included: the Water Hazard jokes and the House Colors designs in navy, white and red.',
+                       'golf-towel-16x24-front-6b031feb9da8d.jpg?v=1795751833', 'golf-towel-16x24-front-6b105e3e950c2.jpg?v=1796306938',
+                       'golf-towel-16x24-front-6b105eb78fd7f.jpg?v=1796306938',
                        'Hand towels · the collection', 'Open the hand towels',
-                       'The Dive Boat Bingo hanging hand towel (Printful mockup)', 'Hand towels', 'Water Hazard, with ring'),
+                       'The Dive Boat Bingo hanging hand towel (Printful mockup)', 'Hand towels', 'Water Hazard · House Colors'),
     'custom': cdn_tile('custom', 'your port · your name', '#1F2A43', '/custom/',
                        'Make it yours: your home port on a cap, your name and dive site on a tee.',
                        'hp-cap-your-port-front.jpg?v=1795752456', 'cap-dark-home-port-front.jpg?v=1795752411',
@@ -104,17 +104,17 @@ NEW.update({
 })
 for _k in ('beach-towels', 'woven'):  # these two live on the shop, not on a site page
     NEW[_k] = NEW[_k].replace('">the page</a>', '">the shop</a>').replace('.jpg&width=600', '.jpg?width=600')
-# House Colors (Eric 3 Dec 20:54 "Add them"): after Hand towels, opens its section on /towels/
-NEW['house-colors'] = cdn_tile('house-colors', '12 designs · $28', '#1F2A43', '/towels/#house-colors',
-                               'The brand hand towels: Doolittle Scuba in navy, white and red, from Breton Stripe to the diver-down flag.',
-                               'golf-towel-16x24-front-6b105e3e950c2.jpg?v=1796306938', 'golf-towel-16x24-front-6b105eb78fd7f.jpg?v=1796306938',
-                               'golf-towel-16x24-front-6b10624629d26.jpg?v=1796306939',
-                               'House Colors · the collection', 'Open the House Colors towels',
-                               'The Breton Stripe hand towel: navy stripes, the seal and a rope border (Printful mockup)', 'House Colors', 'navy, white and red')
+# House Colors had its own tile 3 Dec; 4 Dec ("House Colors hand towels should be under the towels tab") it is part of
+# the Hand towels tile.
 # the cap images are named -front / -left / -back, not the tile's '' / -side / -back
 NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-bart-front.webp')
                .replace('cap-dark-black-bart-side.webp', 'cap-dark-black-bart-left.webp')
                .replace('cap-dark-black-bart-t.webp', 'cap-dark-black-bart-front-t.webp'))
+
+
+# tiles rebuilt from NEW even when the page already has them, and tiles taken off the deck
+REPLACE = {'towels'}  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
+DROP = {'house-colors'}  # 4 Dec 2026: under the Hand towels tile
 
 
 def main():
@@ -123,7 +123,12 @@ def main():
     tiles = {re.search(r'data-slug="([^"]+)"', f).group(1): f
              for f in re.findall(r'<figure class="sh" data-line="coll".*?</figure>', m.group(2), re.S)}
     for k, v in NEW.items():
-        tiles.setdefault(k, v)
+        if k in REPLACE:
+            tiles[k] = v
+        else:
+            tiles.setdefault(k, v)
+    for k in DROP:
+        tiles.pop(k, None)
     rest = [k for k in tiles if k not in ORDER]
     grid = ''.join(tiles[k] for k in ORDER + rest if k in tiles)
     s = s[:m.start(2)] + grid + s[m.end(2):]

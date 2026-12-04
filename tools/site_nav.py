@@ -32,7 +32,6 @@ GEAR = [('/rash-guards/', 'Rash guards', 'nav-rashguards'),
         ('https://shop.doolittlescuba.com/collections/pairs', 'Cap &amp; tee pairs', 'nav-pairs'),
         ('/jackets/', 'Jackets', 'nav-jackets'),
         ('/towels/', 'Hand towels', 'nav-towels'),
-        ('/towels/#house-colors', 'House Colors', 'nav-house-colors'),
         ('https://shop.doolittlescuba.com/collections/beach-towels', 'Beach towels', 'nav-beach-towels'),
         ('https://shop.doolittlescuba.com/collections/woven-home', 'Blankets &amp; pillows', 'nav-woven'),
         ('/stickers/', 'Stickers', 'nav-stickers')]
