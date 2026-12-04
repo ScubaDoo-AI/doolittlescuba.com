@@ -41,6 +41,27 @@ LINES = [('sig', 'Signature Series', 'Back print shown. The chest flag and sleev
          ('si', 'Surface Interval', 'Front and back shown. Names print as typed.'),
          ('ow', 'Off-World Hunt Club', 'Back print shown.'),
          ('n73', '1N73LL1G3NC3', 'Keeps its own colours: light art on bright shirts, dark art on dark shirts.')]
+CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
+
+
+def catalog_refs(designs):
+    """Builder slug → the HD catalog mockups of that design as the shop sells it (tools/mockups_hd_manifest.json):
+    {'l': base, 'd': base} for the light and dark editions; a view is CDN + base + '-front|back|side.webp'."""
+    man = json.load(open(os.path.join(HERE, 'mockups_hd_manifest.json'))); out = {}
+    ed = {'plates': 'l', 'dark': 'd', 'certifiedish': 'l', 'certifiedish-dark': 'd', 'offworld': 'l', 'offworld-dark': 'd', 'n73': 'l'}
+    si = {d['c'].lower(): 'si-' + d['c'].lower() for d in designs['si']}
+    for key, v in man.items():
+        page, line, slug = key.split('|')
+        if page.startswith('organic/'): continue
+        f = v['files']; base = f['front'][:-len('-front.webp')]
+        if not (f['front'] == base + '-front.webp' and f['back'] == base + '-back.webp' and f['side'] == base + '-side.webp'): continue
+        if line.startswith('aquatic-'):
+            m = re.match(r'ac-([a-z]\d\d)-', slug)
+            if m and m.group(1) in si: out.setdefault(si[m.group(1)], {})['d'] = base
+        elif line in ed: out.setdefault(slug, {})[ed[line]] = base
+    return out
+
+
 BLOCK = lambda i: re.compile(r'(<script type="application/json" id="%s">)(.*?)(</script>)' % i, re.S)
 
 
@@ -73,7 +94,7 @@ def main():
     s = s[:m.start(2)] + json.dumps(d, separators=(',', ':'), ensure_ascii=False) + s[m.end(2):]
 
     designs = json.load(open(os.path.join(HERE, 'miy_decks_designs.json'), encoding='utf-8'))
-    deck = dict(col=[[sl, n, hx, sch] for sl, n, hx, sch, _ in COLOURS], sch=SCHEMES, lines=LINES, data=designs)
+    deck = dict(col=[[sl, n, hx, sch] for sl, n, hx, sch, _ in COLOURS], sch=SCHEMES, lines=LINES, data=designs, cdn=CDN, ref=catalog_refs(designs))
     js = json.dumps(deck, separators=(',', ':'), ensure_ascii=False).replace('</', '<\\/')
     m2 = BLOCK('decks-data').search(s)
     if not m2: sys.exit('custom/index.html: no decks-data block')

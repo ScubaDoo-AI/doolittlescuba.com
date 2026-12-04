@@ -291,6 +291,21 @@
   }
 
   function certBack(){ return S.product!=='cap' && S.back!=='none' && !!(byId[S.back]&&!byId[S.back].flag); }
+  /* For reference while building: the design's catalog shirt (the shop's own mockups), front, back and sleeve turning over.
+     The edition follows the shirt colour: the light one on bright shirts, the dark one on dark shirts, whichever exists. */
+  var REF={key:'',i:0,views:[],timer:null}, RVIEWS=[['front','Front'],['back','Back'],['side','Sleeve']];
+  function refPaint(){ var v=REF.views[REF.i]; if(!v) return; $('#ref-img').src=v[0]; $('#ref-img').alt=REF.name+' catalog shirt, '+v[1].toLowerCase(); $('#ref-view').textContent=v[1]+' · '+(REF.i+1)+' of '+REF.views.length+' · tap the photo for the next view'; }
+  function refShow(){
+    var box=$('#ref'); if(!box||!K||!K.ref) return;
+    var d=S.back!=='none'&&byId[S.back], r=d&&K.ref[d.slug], ed=r&&(scheme()==='A'?(r.l||r.d):(r.d||r.l)), key=ed||'';
+    if(key===REF.key) return; REF.key=key; clearInterval(REF.timer); box.hidden=!ed; if(!ed) return;
+    REF.i=0; REF.name=d.name; REF.views=RVIEWS.map(function(v){ return [K.cdn+ed+'-'+v[0]+'.webp?width=600',v[1]]; });
+    REF.views.forEach(function(v){ var im=new Image(); im.src=v[0]; });
+    $('#ref-name').textContent=d.name+(r.l&&r.d?(ed===r.l?' · light edition':' · dark edition'):'');
+    refPaint();
+    if(!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)) REF.timer=setInterval(function(){ REF.i=(REF.i+1)%REF.views.length; refPaint(); },3200);
+  }
+  var refBtn=$('#ref-btn'); if(refBtn) refBtn.addEventListener('click',function(){ if(!REF.views.length) return; REF.i=(REF.i+1)%REF.views.length; refPaint(); });
   function show(s,on){ var n=$(s); if(n) n.style.display=on?'':'none'; }
   function setVal(s,v){ var n=$(s); if(n) n.value=v; }
   function lock(s,on,why){ var n=$(s); if(n){ n.disabled=on; n.title=on?why:''; } }
@@ -331,7 +346,7 @@
     lock('#cpos-left',S.chest==='cert','A Certified-ish design goes full front, not on the pocket');
     $('#line').value=S.text;
     show('#tee-front',S.view==='front'); show('#tee-back',S.view==='back');
-    grid(); if(cap) drawCap(); else draw(); summary();
+    grid(); if(cap) drawCap(); else { draw(); refShow(); } summary();
   }
 
   /* ---------- colour suggestion: the red diver-down flag sits better on cool colours, the blue alpha flag on warm ones ---------- */

@@ -53,3 +53,7 @@ Eric: "Nothing I have created should go center chest other than intelligence ser
 - An old link that asks for a centre print or a Certified-ish front opens on the left-chest site block.
 - **Opens on White** (Eric, same day): the custom shirts page, deck and builder, now starts on the White shirt with the
   black print (Signature Series first). It used to start on Chambray (the old "Light blue").
+- **Catalog shirt for reference** (Eric, same day): under the builder mockup, the chosen design's catalog shirt (the
+  shop's HD mockups) turns over front, back, sleeve every 3 seconds; tap for the next view. It shows the light edition on
+  bright shirts and the dark one on dark shirts. Bubble Watcher and "No back print" have no catalog shirt, so nothing shows.
+  Data: `ref` in `decks-data`, from `tools/mockups_hd_manifest.json` (`tools/miy_decks.py`).
