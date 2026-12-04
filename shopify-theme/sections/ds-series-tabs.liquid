@@ -5,8 +5,8 @@
   The tab list mirrors the deck tabs in templates/collection.json; keep the two in step when a tab is added.
 {%- endcomment -%}
 {%- liquid
-  assign t_handles = 'signature-series|certified-ish|aquatic-comic|hats|pairs|organic|jackets|rash-guards|towels|woven-home|stickers|custom|*|1n73ll1g3nc3|off-world-hunt-club' | split: '|'
-  assign t_labels = 'Signature Series|Certified-ish|Surface Interval|Caps & beanies|Cap & tee pairs|Organic|Jackets|Rash guards|Towels|Blankets & pillows|Stickers|Custom|Off topic|1N73LL1G3NC3|Off-World Hunt Club' | split: '|'
+  assign t_handles = '*|pairs|signature-series|certified-ish|aquatic-comic|hats|organic|jackets|rash-guards|custom|*|1n73ll1g3nc3|off-world-hunt-club|*|towels|woven-home|stickers' | split: '|'
+  assign t_labels = 'Apparel|Cap & tee pairs|Signature Series|Certified-ish|Surface Interval|Caps & beanies|Organic|Jackets|Rash guards|Custom|Off topic|1N73LL1G3NC3|Off-World Hunt Club|Goods|Towels|Blankets & pillows|Stickers' | split: '|'
   # which tab a product belongs to, most specific first
   assign priority = 'custom|towels|woven-home|rash-guards|pairs|organic|jackets|stickers|hats|1n73ll1g3nc3|off-world-hunt-club|certified-ish|aquatic-comic|signature-series' | split: '|'
   assign subs = 'aquatic-comic-boat-banter|aquatic-comic-self-logged|aquatic-comic-buddy-check|aquatic-comic-buddy-system|aquatic-comic-till-surface|aquatic-comic-master-class|site-caps|brand-caps|achievement-unlocked|sticker-packs|die-cut-stickers|brand-stickers|woven-blankets|woven-pillows|blanket-pillow-sets|water-hazard|house-colors|beach-towels' | split: '|'

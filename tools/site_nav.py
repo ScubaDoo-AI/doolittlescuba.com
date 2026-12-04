@@ -4,7 +4,8 @@
 Shop and Our story open a drop-down (<details>, so it works without JavaScript):
   Shop       the shop's Main menu, item for item (3 Dec 2026):
              By collection: Signature, Certified-ish, Off-World Hunt Club, 1N73LL1G3NC3, Surface Interval, Organic, Everything
-             By gear:       Rash guards, Caps & beanies, Cap & tee pairs, Jackets, Towels, Blankets & pillows, Stickers
+             Apparel gear:  Rash guards, Caps & beanies, Cap & tee pairs, Jackets
+             Goods:         Towels, Blankets & pillows, Stickers (4 Dec 2026)
   Our story  About us, Logbook, Workshop, Contact
 
 The inner links keep their old Umami event names (nav-collections, nav-hats, ...) so the numbers carry on.
@@ -30,8 +31,9 @@ COLLECTIONS = [('/signature/', 'Signature Series', 'nav-signature'),
 GEAR = [('/rash-guards/', 'Rash guards', 'nav-rashguards'),
         ('/caps/', 'Caps &amp; beanies', 'nav-hats'),
         ('https://shop.doolittlescuba.com/collections/pairs', 'Cap &amp; tee pairs', 'nav-pairs'),
-        ('/jackets/', 'Jackets', 'nav-jackets'),
-        ('/towels/', 'Towels', 'nav-towels'),
+        ('/jackets/', 'Jackets', 'nav-jackets')]
+# 4 Dec 2026: apparel and goods, as on the shop
+GOODS = [('/towels/', 'Towels', 'nav-towels'),
         ('https://shop.doolittlescuba.com/collections/woven-home', 'Blankets &amp; pillows', 'nav-woven'),
         ('/stickers/', 'Stickers', 'nav-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),
@@ -54,7 +56,7 @@ def _dd(name, ev, cols, cur, cls=''):
     hit = any(h == cur for _, links in cols for h, _, _ in links)
     body = ''.join((f'<div class="dd-col"><p class="dd-h">{head}</p>' if head else '<div class="dd-col">')
                    + ''.join(_a(*l, cur) for l in links) + '</div>' for head, links in cols)
-    two = ' dd-two' if len(cols) > 1 else ''
+    two = {2: ' dd-two', 3: ' dd-three'}.get(len(cols), '')
     return (f'<details class="dd{cls}"><summary{" class=\"cur\"" if hit else ""} data-umami-event="{ev}">{name}</summary>'
             f'<div class="dd-panel{two}">{body}</div></details>')
 
@@ -62,7 +64,7 @@ def _dd(name, ev, cols, cur, cls=''):
 def html(cur=''):
     """The menu for the page at path `cur` (e.g. '/signature/'; site guides pass '/#map')."""
     return ('<nav aria-label="Site">'
-            + _dd('Shop', 'nav-shop', [('By collection', COLLECTIONS), ('By gear', GEAR)], cur)
+            + _dd('Shop', 'nav-shop', [('By collection', COLLECTIONS), ('Apparel gear', GEAR), ('Goods', GOODS)], cur)
             + _a('/#map', 'Dive sites', 'nav-map', cur)
             + _a('/custom/', 'Custom', 'nav-custom', cur)
             + _dd('Our story', 'nav-story', [('', STORY)], cur, ' dd-r')

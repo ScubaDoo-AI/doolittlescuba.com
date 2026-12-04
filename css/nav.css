@@ -11,6 +11,8 @@
 .top nav summary:focus-visible{outline:2px solid var(--on-deep);outline-offset:3px;border-radius:2px}
 .dd-panel{position:absolute;top:calc(100% + 12px);left:-18px;z-index:40;display:grid;min-width:200px;padding:14px 18px 12px;background:var(--deep);border:1px solid rgba(255,255,255,.18);border-radius:10px;box-shadow:0 16px 36px rgba(0,0,0,.38)}
 .dd-two{grid-template-columns:repeat(2,minmax(170px,auto));gap:0 30px}
+.dd-three{grid-template-columns:repeat(3,minmax(150px,auto));gap:0 28px}
+.dd-panel.dd-three{left:auto;right:-18px}
 .dd-r .dd-panel{left:auto;right:-18px}
 .dd-col{display:grid;align-content:start}
 .dd-h{margin:0 0 6px;padding-bottom:7px;border-bottom:1px solid rgba(255,255,255,.14);font-family:var(--f-data);font-size:.6875rem;letter-spacing:.1em;text-transform:uppercase;color:var(--on-deep-muted)}
@@ -21,7 +23,8 @@
   .top nav{position:relative;width:100%;gap:12px 16px}
   .top nav .dd{position:static}
   .dd-panel,.dd-r .dd-panel{left:0;right:0;min-width:0}
-  .dd-two{grid-template-columns:1fr 1fr;gap:0 16px}
+  .dd-two,.dd-three{grid-template-columns:1fr 1fr;gap:0 16px}
+  .dd-panel.dd-three{left:0;right:0}
   .top nav .dd-panel a{white-space:normal}
 }
 @media (max-width:420px){.top nav{gap:10px 11px}.top nav>a,.top nav summary{letter-spacing:.02em}}
