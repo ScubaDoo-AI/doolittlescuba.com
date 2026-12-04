@@ -6,7 +6,7 @@
 
 Added 4 Dec 2026 (Eric: "Yes these 2") for the reworked OI12 Satellite City and OI20 Summer Lawn masters
 (5700 x 11100 px, 150 dpi, 38 x 74 in canvas), hosted as Shopify generic files.
-They are sent as PDFs (the JPEG wrapped unchanged by img2pdf, 38 x 74 in page): Shopify's CDN sends .jpg/.png through its
+They are sent as PDFs (the JPEG wrapped unchanged by img2pdf, one point per pixel, 5700 x 11100 pt page, because Printful rasterises PDFs at 72 dpi): Shopify's CDN sends .jpg/.png through its
 image service, which refuses images over 25 megapixels (these are 63 MP) and answers 404, and Printful only takes
 jpg/jpeg/png/pdf names. The CDN serves PDFs as-is.
 """
@@ -16,8 +16,8 @@ TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 SWAPS = {
-    'Satellite City': CDN + 'DS-OI_OI12_Satellite-City_PF-beach-towel_150dpi_FINAL.pdf',
-    'Summer Lawn':    CDN + 'DS-OI_OI20_Summer-Lawn_PF-beach-towel_150dpi_FINAL.pdf',
+    'Satellite City': CDN + 'DS-OI_OI12_Satellite-City_PF-beach-towel_FINAL_5700x11100.pdf',
+    'Summer Lawn':    CDN + 'DS-OI_OI20_Summer-Lawn_PF-beach-towel_FINAL_5700x11100.pdf',
 }
 APPLY = '--apply' in sys.argv
 
