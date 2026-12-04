@@ -33,3 +33,17 @@ Checked headless at 390 and 1280 px:
 - 12 House Colors cards and 13 Water Hazard cards
 - no page errors or failed requests
 - the Artwork switch and the lightbox work
+
+## 20:54 · House Colors added to the decks and menus (Eric: "Add them")
+- **doolittlescuba.com:**
+  - Home collections deck: a House Colors tile after Hand towels. It is the Breton Stripe mockup and opens `/towels/#house-colors`.
+  - Shop menu → By gear: "House Colors" after Hand towels, on all 30 pages.
+  - Tools: `tools/home_collections.py` (ORDER, NEW) and `tools/site_nav.py` (GEAR).
+- **Shop theme:**
+  - Home deck and collection-page deck: a House Colors tab (`t_hc`, collection `house-colors`) after Hand towels.
+  - Product-page series tabs (`sections/ds-series-tabs.liquid`): House Colors after Hand towels, and listed first in the priority, so House Colors products light that tab.
+  - Repo: `shopify-theme/patches/templates/*.json`, `sections/ds-series-tabs.liquid`.
+- **How it was written:**
+  - Actions → Theme push wrote the files, but the storefront still served the older deck. It showed House Colors as an extra tab at the front.
+  - Redone through theme_bash on the live theme as **theme commit 29f0d11**. The screenshot of that version shows the tab after Hand towels.
+  - The commit is **awaiting publish**. Publishing also releases the earlier saved changes still waiting: `sections/footer-group.json` and `snippets/ds-woven-styles.liquid` (the woven style swatches).
