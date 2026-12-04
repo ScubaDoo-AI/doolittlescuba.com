@@ -7,7 +7,7 @@
   var FONTS={hand:'"Almendra","Palatino Linotype",Palatino,Georgia,serif',plain:'"Alegreya Sans","Gill Sans","Trebuchet MS",system-ui,sans-serif',mono:'"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace'};
   /* One script, two pages (4 Dec 2026): /custom/ builds shirts, /custom/hats/ builds caps. The page says which with
      <body data-product>, and data-base is the path back to /custom/ for the art. An old cap link to /custom/ moves on. */
-  var PAGE=document.body.getAttribute('data-product')==='cap'?'cap':'shirt', BASE=document.body.getAttribute('data-base')||'', DEFCOL=PAGE==='cap'?'navy':'light-blue';
+  var PAGE=document.body.getAttribute('data-product')==='cap'?'cap':'shirt', BASE=document.body.getAttribute('data-base')||'', DEFCOL=PAGE==='cap'?'navy':'white';   /* Eric, 4 Dec 2026: the shirt page opens on the White shirt, black print */
   function toHats(){ if(PAGE==='shirt'&&/(^|[#&])product=cap(&|$)/.test(location.hash)){ location.replace('/custom/hats/'+location.hash); return true; } return false; }
   if(toHats()) return;
   function tabList(t){ return t==='plates'?D.plates:t==='certs'?D.certs:t==='offworld'?(D.offworld||[]):t==='si'?SI:t==='n73'?N73:[]; }

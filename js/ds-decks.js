@@ -10,7 +10,7 @@
   var $=function(id){ return document.getElementById(id); };
   var deck=$('dk-deck'), chips=$('dk-chips'), cols=$('dk-cols'), tabs=$('dk-tabs'), n1=$('dk-n1'), n2=$('dk-n2'), bar=$('dk-bar'), hint=$('dk-hint'), totop=$('dk-totop');
   var LINES=K.lines, COL=K.col, SCH=K.sch, DATA=K.data;
-  var line=LINES[0][0], col=0, cur=-1, cards=[], set='', sets=[];
+  var line=LINES[0][0], col=Math.max(0,COL.map(function(c){ return c[0]; }).indexOf('white')), cur=-1, cards=[], set='', sets=[];
   function u(p){ return p+(V[p]?'?v='+V[p]:''); }
   function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function txt(s){ var a=esc(n1.value.trim()||'Sam'), b=esc(n2.value.trim()||'Chris'); return esc(s).replace(/\{(N|B|W)\}/g,a).replace(/\{(D|A|H)\}/g,b).replace(/\*(.+?)\*/g,'<span class="r">$1</span>'); }
@@ -53,6 +53,7 @@
     col=k; var c=COL[k], s=c[3], sc=SCH[s], st=box.style;
     st.setProperty('--shirt',c[2]); st.setProperty('--dki',sc.ink); st.setProperty('--dka',sc.acc); st.setProperty('--dkr',sc.rule);
     [].forEach.call(cols.children,function(b,i){ b.setAttribute('aria-pressed',i===k?'true':'false'); });
+    var cb=cols.children[k]; if(cb) cols.scrollTo({left:cb.offsetLeft-cols.clientWidth/2+cb.clientWidth/2});   /* keep the chosen colour in view */
     $('dk-cap').textContent=c[1]+' · '+(line==='n73'?(s==='A'?'light art':'dark art'):(line==='sig'||line==='cert')?(s==='A'?'black ink':'white ink'):sc.label);
     render();
   }

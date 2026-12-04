@@ -51,3 +51,5 @@ Eric: "Nothing I have created should go center chest other than intelligence ser
   replaces the 13 Nov rule that allowed it full front.
 - 1N73LL1G3NC3 still prints full front. Rash guards are not built on this page, so nothing changed for them.
 - An old link that asks for a centre print or a Certified-ish front opens on the left-chest site block.
+- **Opens on White** (Eric, same day): the custom shirts page, deck and builder, now starts on the White shirt with the
+  black print (Signature Series first). It used to start on Chambray (the old "Light blue").
