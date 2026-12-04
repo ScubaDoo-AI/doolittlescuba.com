@@ -12,10 +12,9 @@ TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 TOWELS = {  # key: (sync variant id, mockup art: 2000 px copy turned 90° counter-clockwise)
-    # 4 Dec 11:34 batch; the 10:30 batch was OI12_Satellite-City (5666738053) and OI20_Summer-Lawn (5666782211)
-    'OI06_Sandy-Sinkhole':  (5666694250, CDN + 'DS-OI_OI06_Sandy-Sinkhole_mockup-art-ccw-2026-12-04.jpg'),
-    'OI16_Hungry-Sinkhole': (5666771574, CDN + 'DS-OI_OI16_Hungry-Sinkhole_mockup-art-ccw-2026-12-04.jpg'),
-    'OI01_Blue-Hole':       (5666686009, CDN + 'DS-OI_OI01_Blue-Hole_mockup-art-ccw-2026-12-04.jpg'),
+    # 13:03 coin versions; earlier: OI12 (5666738053), OI20 (5666782211), OI01 (5666686009)
+    'OI06_Sandy-Sinkhole':  (5666694250, CDN + 'DS-OI_OI06_Sandy-Sinkhole_mockup-art-ccw-coin.jpg'),
+    'OI16_Hungry-Sinkhole': (5666771574, CDN + 'DS-OI_OI16_Hungry-Sinkhole_mockup-art-ccw-coin-sunk.jpg'),
 }
 
 
