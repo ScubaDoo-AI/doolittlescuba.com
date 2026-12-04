@@ -12,12 +12,13 @@ visitors who dismissed the previous one.
 import html, pathlib, re, sys
 
 STATUS = {
-    "id": "2026-12-03-final-checks",
+    "id": "2026-12-03-house-colors",
     "label": "Shop status",
     "state": "Final checks",
     "updated": "Updated 3 Dec 2026",
     "message": ("Nearly open: the samples are in and the first have passed, including the new Do A Little Scuba visor, "
-                "the Water Hazard hand towels and the Hyper Maze beach towel. We're on the last checks now; until the "
+                "the Water Hazard hand towels and the Hyper Maze beach towel. New beside Water Hazard: House Colors, twelve hand towels in "
+                "navy, white and red. We're on the last checks now; until the "
                 "doors open, items stay “Coming soon”."),
     "link_text": "Get word when it opens",
     "link_href": "mailto:shop@doolittlescuba.com?subject=Tell%20me%20when%20the%20shop%20opens",

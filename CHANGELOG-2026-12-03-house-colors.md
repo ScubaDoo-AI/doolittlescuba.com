@@ -1,0 +1,35 @@
+# 3 Dec 2026 · /towels/: House Colors and the Snot Rag (website handoff "towels-page-house-colors")
+
+Shopify work was already done (collection `house-colors`, 12 products; Snot Rag `snot-rag-hand-towel` in Water Hazard). Website steps:
+
+1. **House Colors section** on /towels/ (`#house-colors`), after the Water Hazard sets. Twelve cards built exactly like the Water Hazard cards:
+   - mockup that opens large on tap
+   - name, code and one line
+   - $28 price
+   - "In the shop →" link to `shop.doolittlescuba.com/products/<handle>`
+   - Towel / Artwork switch
+   Codes: TWL-02 Breton Stripe, TWL-06 Diver Down, TWL-09 Tartan, TWL-11 Life Ring, TWL-12 Compass Rose, TWL-13 Bubbles, TWL-14 Waves, TWL-15 Checker Border, TWL-21 Stamp, TWL-22 Racing Stripes, TWL-24 Argyle, WHF1 Diver Down Classic.
+   Section button "Shop the set" → `shop.doolittlescuba.com/collections/house-colors`. Water Hazard got its own "Shop the Water Hazard set" button.
+2. **Snot Rag (WHF3)** added to Water Hazard as "The flag towel", after set two (SKU 9420913_44137).
+3. **Images:**
+   - Mockups: the Shopify product images (image 1, front on navy), sized by Shopify (`&width=1400`; thumbnails `&width=480&height=700&crop=center`).
+   - Artwork: `img/towels/<slug>-art.webp` (1008 × 1470) and `-art-t.webp` (480 × 700), downscaled from `DS-TWL_Brand_Golf_Towel_Print_Files.zip`.
+   - Image 2 (the white back) is not used, matching the Water Hazard cards.
+4. **Data kept for rebuilds:**
+   - `tools/towels_page.py`: HOUSE list, MOCK, the WHF3 row, the section and copy. Copy says "sublimated" and "made to order", never "screen printed".
+   - `tools/search_extra.py`: House Colors results read "House Colors hand towel" and match the codes. The descriptions snapshot was refreshed (797 products).
+   - `js/designs.json`: 25 towel results.
+   - `js/catalog.json`: towels 25/25 linked.
+   - `js/deck.js` needed no change: search links to `/towels/#d-<slug>` already find the `t-<slug>` cards.
+5. **Page copy:**
+   - Hero: 25 hand towels, with buttons for Water Hazard and House Colors.
+   - Title, description and og tags now name both lines.
+6. **Banner** (`tools/status_flag.py`, all 30 pages):
+   - New id `2026-12-03-house-colors`, so visitors who dismissed the last one see it again.
+   - It adds: "New beside Water Hazard: House Colors, twelve hand towels in navy, white and red." The samples sentence still names only items that passed.
+7. **Busting:** `tools/bust.py` ran; home-deck images were unchanged (checked).
+
+Checked headless at 390 and 1280 px:
+- 12 House Colors cards and 13 Water Hazard cards
+- no page errors or failed requests
+- the Artwork switch and the lightbox work

@@ -105,8 +105,9 @@ def main():
     # hand towels
     for f in figures('towels'):
         name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
-        add(attr(f, 'data-slug'), name, 'Water Hazard hand towel', 'Hand towels', '/towels/', attr(f, 'src'),
-            ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), 'towel']), find_product(attr(f, 'data-buy')))
+        series = 'House Colors' if attr(f, 'data-line') == 'house-colors' else 'Water Hazard'  # 3 Dec 2026: House Colors on /towels/
+        add(attr(f, 'data-slug'), name, series + ' hand towel', 'Hand towels', '/towels/', attr(f, 'src'),
+            ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), series, 'towel']), find_product(attr(f, 'data-buy')))
     # jackets
     for f in figures('jackets'):
         name, sub = inner(f, 'dz-t') or attr(f, 'data-cap').split(' · ')[0], inner(f, 'dz-s')

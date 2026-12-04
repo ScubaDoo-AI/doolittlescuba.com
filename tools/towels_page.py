@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""The Water Hazard towels page, /towels/ (Eric, 22 Nov 2026: "Add towels to the website and shop").
+"""The hand towels page, /towels/: Water Hazard (13, with the WHF3 Snot Rag) and House Colors (12, 3 Dec 2026). First built (Eric, 22 Nov 2026: "Add towels to the website and shop").
 
-Twelve 16 x 24 in sublimated hanging hand towels (Eric, 25 Nov: "Change the current 12 towels to hanging hand towels, beach towels line is in progress") in two sets of six, printed to order by Printful (product 1423), $28 each.
+Twelve 16 x 24 in sublimated hanging hand towels (Eric, 25 Nov: "Change the current 12 towels to hanging hand towels, beach towels line is in progress") in two sets of six, plus the WHF3 Snot Rag (3 Dec), and the twelve House Colors brand towels (3 Dec: TWL-02 … TWL-24 and WHF1), all made to order by Printful (product 1423), $28 each. House Colors and Snot Rag mockups are the Shopify product images (MOCK); their artwork webps are downscaled from DS-TWL_Brand_Golf_Towel_Print_Files.zip.
 The shell (head, status banner, nav, footer, scripts) is copied from stickers/index.html so the shared tools keep it in
 step; the main block is written from TOWELS below. Each card carries data-sku = the Printful variant SKU, which
 tools/catalog_map.py turns into data-buy for the cart.
@@ -30,9 +30,33 @@ TOWELS = [
     ('WH10', 'Where the Air Went', 'where-the-air-went', 'where-the-air-went', '7214799_44137', 'One tank, 3,000 psi, fully accounted for. It was a grouper.'),
     ('WH11', 'Signal Flags', 'signal-flags', 'signal-flags', '9875933_44137', 'Six dive-boat flags. Only the first one is real. Respect the first one.'),
     ('WH12', 'House Rules', 'house-rules', 'house-rules', '6503382_44137', 'Dive boat. Effective immediately. Last one up the ladder buys the first round.'),
+    # 3 Dec 2026: the flag towel, Water Hazard but coded WHF3 (Shopify tag design:whf3); mockups from the Shopify product
+    ('WHF3', 'Snot Rag', 'snot-rag', 'snot-rag', '9420913_44137', 'Every diver knows the move: mask off, nose a faucet, and one towel in reach. Free defog.'),
 ]
+# Shopify product images (front mockup, white back) for towels whose mockups are not in img/towels/
+CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
+MOCK = {'snot-rag': 'golf-towel-16x24-front-6b106303a57ec.jpg?v=1796306939'}
+
+# House Colors (3 Dec 2026): the brand towels, Doolittle Scuba in navy, white and red. $28, same blank (Printful 1423).
+# code, title, slug, handle stem, Printful SKU, one line, Shopify front mockup
+HOUSE = [
+    ('TWL-02', 'Breton Stripe', 'breton-stripe', 'breton-stripe', '7758179_44137', 'Navy sailor stripes, the seal in a red-ringed medallion and a braided rope border.', 'golf-towel-16x24-front-6b105e3e950c2.jpg?v=1796306938'),
+    ('TWL-06', 'Diver Down', 'diver-down', 'diver-down', '5496059_44137', 'The red-and-white diver-down flag with the octopus mark on watch.', 'golf-towel-16x24-front-6b105eb78fd7f.jpg?v=1796306938'),
+    ('TWL-09', 'Tartan', 'tartan', 'tartan', '7176176_44137', 'Navy and red tartan, for the diver who owns a good wool sweater and a better drysuit.', 'golf-towel-16x24-front-6b105f29de485.jpg?v=1796306938'),
+    ('TWL-11', 'Life Ring', 'life-ring', 'life-ring', '1971802_44137', 'A ring buoy and a flotilla of inner tubes. In case of emergency, dry hands.', 'golf-towel-16x24-front-6b105f8b767b7.jpg?v=1796306938'),
+    ('TWL-12', 'Compass Rose', 'compass-rose', 'compass-rose', '9208839_44137', 'A navy compass rose; hung from the grommet, north points straight up.', 'golf-towel-16x24-front-6b105ff008f67.jpg?v=1796306939'),
+    ('TWL-13', 'Bubbles', 'bubbles', 'bubbles', '6660568_44137', 'Rising bubbles on navy, small at the bottom and big at the top. Thank you, Boyle.', 'golf-towel-16x24-front-6b10604aad048.jpg?v=1796306939'),
+    ('TWL-14', 'Waves', 'waves', 'waves', '2643466_44137', 'Red, white and navy waves, the octopus breaking the surface.', 'golf-towel-16x24-front-6b1060a7d8d94.jpg?v=1796306939'),
+    ('TWL-15', 'Checker Border', 'checker-border', 'checker-border', '5917814_44137', 'A navy checker border around a clean white field: the finish flag for the safety stop.', 'golf-towel-16x24-front-6b1060ff967c8.jpg?v=1796306939'),
+    ('TWL-21', 'Stamp', 'stamp', 'stamp', '5609021_44137', 'The seal on a postage stamp, franked Dive Post · Surface Mail.', 'golf-towel-16x24-front-6b106158cfac9.jpg?v=1796306939'),
+    ('TWL-22', 'Racing Stripes', 'racing-stripes', 'racing-stripes', '3356052_44137', 'Twin red racing stripes on navy. Won’t help your air consumption.', 'golf-towel-16x24-front-6b1061b43c522.jpg?v=1796306939'),
+    ('TWL-24', 'Argyle', 'argyle', 'argyle', '7952669_44137', 'Navy and red argyle. The golf course called; we said no, we’re diving.', 'golf-towel-16x24-front-6b10624629d26.jpg?v=1796306939'),
+    ('WHF1', 'Diver Down Classic', 'diver-down-classic', 'diver-down-classic', '9228407_44137', 'No jokes, no slogans: just the flag and the octopus on the stripe.', 'golf-towel-16x24-front-6b1062a4a4f13.jpg?v=1796306939'),
+]
+MOCK.update({h[2]: h[6] for h in HOUSE})
 SETS = [('set-1', 'Set one', 'The first six: bingo, the mood gauge, the departures board, the forecast, the approved uses and the lost-property tag.', TOWELS[:6]),
-        ('set-2', 'Set two', 'Six more for the bag: the briefing translated, the surface interval, the safety stop, the air, the flags and the house rules.', TOWELS[6:])]
+        ('set-2', 'Set two', 'Six more for the bag: the briefing translated, the surface interval, the safety stop, the air, the flags and the house rules.', TOWELS[6:12]),
+        ('flag', 'The flag towel', 'One for the mask: the diver-down flag, and everyone knows where it’s been.', TOWELS[12:])]
 
 E = html.escape
 
@@ -43,14 +67,18 @@ def ver(rel):
     return hashlib.sha1(open(f'{ROOT}/{rel}', 'rb').read()).hexdigest()[:8]
 
 
-def card(t):
-    code, title, slug, handle, sku, line = t
+def card(t, series='water-hazard', label='Water Hazard'):
+    code, title, slug, handle, sku, line = t[:6]
     img = lambda n: f'/img/towels/{n}.webp?v={ver(f"img/towels/{n}.webp")}'
+    if slug in MOCK:  # the mockup is the Shopify product image; Shopify sizes and crops it
+        front, thumb = f'{CDN}{MOCK[slug]}&width=1400', f'{CDN}{MOCK[slug]}&width=480&height=700&crop=center'
+    else:
+        front, thumb = img(slug), img(slug + '-t')
     url = f'{SHOP}/products/{handle}-hand-towel'
-    return (f'<figure class="sh tw" id="t-{slug}" data-kind="towel" data-line="water-hazard" data-slug="{slug}" data-code="{code}" data-sku="{sku}" data-price="{PRICE}" data-colour="Navy" data-hex="#102A54">'
-            f'<button type="button" class="sh-img" data-front="{img(slug)}" data-back="{img(slug + "-art")}" '
-            f'data-cap="{E(title)} — Water Hazard hanging hand towel · 16 × 24 in · {PRICE}" data-umami-event="towel-open" data-umami-event-towel="{code}">'
-            f'<img src="{img(slug + "-t")}" width="480" height="700" loading="lazy" decoding="async" draggable="false" alt="{E(title)} Water Hazard hanging hand towel: Printful mockup"></button>'
+    return (f'<figure class="sh tw" id="t-{slug}" data-kind="towel" data-line="{series}" data-slug="{slug}" data-code="{code}" data-sku="{sku}" data-price="{PRICE}" data-colour="Navy" data-hex="#102A54">'
+            f'<button type="button" class="sh-img" data-front="{front}" data-back="{img(slug + "-art")}" '
+            f'data-cap="{E(title)} — {label} hanging hand towel · 16 × 24 in · {PRICE}" data-umami-event="towel-open" data-umami-event-towel="{code}">'
+            f'<img src="{thumb}" width="480" height="700" loading="lazy" decoding="async" draggable="false" alt="{E(title)} {label} hanging hand towel: Printful mockup"></button>'
             f'<figcaption><span class="dz-row"><span class="dz-t">{E(title)}</span><span class="mono tw-code">{code}</span></span>'
             f'<span class="dz-s">{E(line)}</span>'
             f'<span class="tw-buy"><span class="price">{PRICE}</span><a class="txt" href="{url}" data-umami-event="towel-shop" data-umami-event-towel="{code}">In the shop &rarr;</a></span>'
@@ -75,6 +103,8 @@ STYLE = '''<style>
 .tw-specs{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;max-width:72ch}
 .tw-specs dt{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .tw-specs dd{margin:0}
+.tw-house .sh-img{background:#0C1829}
+.tw-shopset{margin:18px 0 0}
 .tw-next{margin:18px 0 0;padding:12px 16px;border-left:3px solid #B8862B;background:rgba(184,134,43,.08);max-width:72ch}
 </style>'''
 
@@ -89,14 +119,14 @@ def main_block():
       <div class="hero-copy">
         <p class="eyebrow">Doolittle Scuba &middot; Water Hazard</p>
         <h1>Hang one on the boat rail.</h1>
-        <p class="lede">Twelve hanging hand towels for the dive boat: the briefing translated, where the air went, dive boat bingo and nine more. 16 &times; 24 in microfiber, printed edge to edge on navy, with a gold grommet and ring. {PRICE} each.</p>
+        <p class="lede">Hanging hand towels for the dive boat: thirteen Water Hazard jokes, from the briefing translated to the snot rag, and twelve House Colors designs in navy, white and red. 16 &times; 24 in microfiber, printed edge to edge on navy, with a gold grommet and ring. {PRICE} each.</p>
         <div class="cta">
-          <a class="btn" data-umami-event="hero-towels" href="#towels">The hand towels</a>
-          <a class="btn ghost" data-umami-event="hero-towels-shop" href="{SHOP}/collections/water-hazard">Shop the set</a>
+          <a class="btn" data-umami-event="hero-towels" href="#towels">Water Hazard</a>
+          <a class="btn ghost" data-umami-event="hero-towels-house" href="#house-colors">House Colors</a>
         </div>
       </div>
       <figure class="sheet" style="margin:0">
-        <div class="coord mono" aria-label="12 hanging hand towels, 16 by 24 inches, $28 each">12 HAND TOWELS &nbsp;&middot;&nbsp; 16 &times; 24 IN &nbsp;&middot;&nbsp; {PRICE}</div>
+        <div class="coord mono" aria-label="25 hanging hand towels, 16 by 24 inches, $28 each">25 HAND TOWELS &nbsp;&middot;&nbsp; 16 &times; 24 IN &nbsp;&middot;&nbsp; {PRICE}</div>
         <img src="{hero}" alt="Three Water Hazard towels side by side: Dive Briefing Translated, Dive Boat Bingo and Signal Flags" width="1800" height="900">
       </figure>
     </div>
@@ -105,10 +135,20 @@ def main_block():
 
     <section id="towels" aria-labelledby="towels-h">
       <div class="head">
-        <h2 id="towels-h">The hanging hand towels</h2>
-        <p>Two sets of six, {PRICE} each. Tap a towel to see it large; switch a card to <em>Artwork</em> for the print itself.</p>
+        <h2 id="towels-h">Water Hazard</h2>
+        <p>Water Hazard: two sets of six and the flag towel, {PRICE} each. Tap a towel to see it large; switch a card to <em>Artwork</em> for the print itself.</p>
       </div>
 {sets}
+      <p class="tw-shopset"><a class="btn ghost" href="{SHOP}/collections/water-hazard" data-umami-event="towels-shop-water-hazard">Shop the Water Hazard set</a></p>
+    </section>
+
+    <section id="house-colors" class="tw-house" aria-labelledby="house-h">
+      <div class="head">
+        <h2 id="house-h">House Colors</h2>
+        <p>Doolittle Scuba in navy, white and red: stripes, tartan, argyle, the diver-down flag and the seal, on the same hanging hand towel. Twelve designs, {PRICE} each. Tap a towel to see it large; switch a card to <em>Artwork</em> for the print itself.</p>
+      </div>
+      <div class="sh-grid tw-grid">{"".join(card(h, 'house-colors', 'House Colors') for h in HOUSE)}</div>
+      <p class="tw-shopset"><a class="btn" href="{SHOP}/collections/house-colors" data-umami-event="towels-shop-house-colors">Shop the set</a></p>
       <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
 
@@ -117,9 +157,9 @@ def main_block():
       <dl class="tw-specs">
         <dt>Size</dt><dd>16 &times; 24 in</dd>
         <dt>Fabric</dt><dd>Microfiber, 80% polyester, 20% polyamide; absorbent and quick-drying, about 4 oz</dd>
-        <dt>Print</dt><dd>Sublimated on the front, edge to edge, navy ground; white back</dd>
+        <dt>Print</dt><dd>Sublimated on the front, edge to edge; white back</dd>
         <dt>Hardware</dt><dd>Gold grommet and ring in the corner, for the boat rail or the BC</dd>
-        <dt>Made</dt><dd>Printed to order by Printful &middot; machine wash cold</dd>
+        <dt>Made</dt><dd>Made to order by Printful &middot; machine wash cold</dd>
         <dt>Price</dt><dd>{PRICE}</dd>
       </dl>
       <p class="tw-next"><strong>Beach towels are in the works.</strong> A full-size Water Hazard beach towel line is being drawn now; <a href="/#contact" data-umami-event="towels-beach-news">get word when it lands</a>.</p>
@@ -145,8 +185,8 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Water Hazard hanging hand towels · Doolittle Scuba'
-DESC = 'Water Hazard: twelve 16 × 24 in hanging hand towels for the dive boat — Dive Briefing Translated, Where the Air Went, Dive Boat Bingo and more. Printed edge to edge on navy, gold grommet and ring, $28. Beach towels coming soon.'
+HEAD_TITLE = 'Hanging hand towels: Water Hazard and House Colors · Doolittle Scuba'
+DESC = '16 × 24 in hanging hand towels for the dive boat: Water Hazard (Dive Briefing Translated, Where the Air Went, Snot Rag and more) and House Colors (Breton Stripe, Diver Down, Tartan, Argyle and more). Sublimated edge to edge, gold grommet and ring, made to order, $28.'
 
 
 def build():
@@ -157,18 +197,18 @@ def build():
     head = re.sub(r'<title>.*?</title>', f'<title>{E(HEAD_TITLE)}</title>', head)
     head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + E(DESC), head)
     head = head.replace('https://doolittlescuba.com/stickers/', 'https://doolittlescuba.com/towels/')
-    head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1Water Hazard · hanging hand towels for the dive boat', head)
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1Hanging hand towels for the dive boat: Water Hazard and House Colors', head)
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', r'\1https://doolittlescuba.com/img/og/towels.jpg', head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1Three Water Hazard towels on navy', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Water Hazard hanging hand towels · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hanging hand towels · Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/towels/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
     out = head + main_block() + tail
     os.makedirs(f'{ROOT}/towels', exist_ok=True)
     open(f'{ROOT}/towels/index.html', 'w', encoding='utf-8').write(out)
-    print('towels/index.html:', len(TOWELS), 'towels')
+    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors')
 
 
 if __name__ == '__main__':
