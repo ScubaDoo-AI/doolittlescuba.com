@@ -40,9 +40,14 @@ for key, (svid, art) in TOWELS.items():
     vid, pid = sv['variant_id'], sv['product']['product_id']
     pf = call(f'/mockup-generator/printfiles/{pid}')['result']
     print(key, 'catalog product', pid, 'variant', vid, '| options:', pf.get('options'), '| option groups:', pf.get('option_groups'))
+    pfile = next(f for f in pf['printfiles'] if f['printfile_id'] == pf['variant_printfiles'][0]['placements']['default'])
+    W, H = pfile['width'], pfile['height']
+    print('  printfile', W, 'x', H, '@', pfile.get('dpi'), 'dpi, fill', pfile.get('fill_mode'))
+    # the art has the printfile's aspect, so it fills the whole area, as the print file does
     body = {'variant_ids': [vid], 'format': 'jpg', 'width': 2000,
-            'files': [{'placement': 'default', 'image_url': art}]}
-    if pf.get('option_groups'): body['option_groups'] = pf['option_groups']
+            'options': ['Flat', 'Front', 'Product details'], 'option_groups': ['Flat', 'Default', 'Product details'],
+            'files': [{'placement': 'default', 'image_url': art,
+                       'position': {'area_width': W, 'area_height': H, 'width': W, 'height': H, 'top': 0, 'left': 0}}]}
     task = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
     if 'result' not in task: print('  create-task failed:', task); continue
     tk = task['result']['task_key']
