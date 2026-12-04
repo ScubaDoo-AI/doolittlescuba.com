@@ -35,3 +35,20 @@ Eric chose **Rename + rewrite** (titles, collection, tabs, menus and copy). Hand
 - Their Printful files are the new masters from this morning (CHANGELOG-2026-12-04-towel-files).
 - **Beach blanket towels deck:** now 3 designs (Summer Lawn, Satellite City, Hyper Maze). The other 17 are still Draft.
 - **Not yet done:** their photos' alt text still reads "Product mockup". Hyper Maze's photos use the same Printful views.
+
+## 10:24 · One Towels tab (Eric: "Put these towels and the hand towels under the over arching Towels tab") — LIVE
+- **New Shopify collection:** **Towels** (`towels`, id 494887469242).
+  - It is built from three sub-collections: Water Hazard, House Colors and Beach Blanket Towels. It holds 28 active towels: 25 hand towels and 3 beach blanket towels.
+  - Published to the same 2 channels as the other towel collections.
+- **Shop decks:**
+  - The tab `t_wh` is now "Towels" (collection `towels`). The separate Beach blanket towels tab (`t_bt`) is removed.
+  - The Towels tab has chips: All · Hand Towels · Water Hazard · House Colors · Beach Blanket Towels.
+  - The pages for Hand Towels, Water Hazard, House Colors and Beach Blanket Towels each highlight Towels, with their own chip selected.
+  - Product-page series tabs now show one "Towels" tab. Back links go to the towel's own line.
+  - Previewed in theme_bash at desktop and mobile. Actions → Theme push: index.json 15792 → 15590, collection.json 10511 → 10309, ds-deck.liquid 25985 → 26034, ds-series-tabs 7828 → 7779.
+- **Shop main menu → By gear:** one "Towels" item (`/collections/towels`) replaces "Hand towels" and "Beach blanket towels".
+- **doolittlescuba.com:**
+  - Home deck: one "Towels" tile ("hand · beach blanket"). The beach-towels tile has been dropped.
+  - Shop menu: one "Towels" link, to /towels/.
+  - /towels/ still links to the beach blanket towels in the shop.
+- **Not done:** beach blanket towel spines have no design thumbnail, unlike the hand towels.
