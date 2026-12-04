@@ -1,10 +1,10 @@
-# 4 Dec 2026: Make it yours decks (branch `miy-decks`, NOT live)
+# 4 Dec 2026: Make it yours decks (live)
 
 Built from the Design & Production handoff "Make it yours: colour-and-design decks" (4 Dec 2026) and the approved test
-"Make It Yours Decks". Eric asked for it to be **built and held for review**: this is on the branch `miy-decks` only.
-Nothing here is on `main`, so nothing here is on doolittlescuba.com.
+"Make It Yours Decks". Built on the branch `miy-decks`, previewed, then **merged to `main` on 4 Dec 2026 on Eric's go-ahead**:
+it is live on doolittlescuba.com/custom/. The cart limits below stay until Design delivers.
 
-## What is on the branch
+## What changed
 - **Decks on `/custom/`** (custom shirts), above the builder, as in the approved test: line tabs, the Surface Interval
   set row, the 16 colour dots, live names, compact cards that pile up as you scroll, a design counter, "Next set" and
   "Top". Tabs, sets and colours scroll sideways, as approved. Line order follows the site rule: Signature Series,
@@ -21,7 +21,7 @@ Nothing here is on `main`, so nothing here is on doolittlescuba.com.
 - **Bubble Watcher** (18 designs, three sets) is in the decks and the builder.
 - The line pages' "Open Make it yours" links (`#tab=aquatic`, `#tab=n73`) now open the right line.
 
-## Cart rule on the branch
+## Cart rule
 Add to cart works only where today's order job prints what the mockup shows: **Signature Series, Certified-ish and
 no-back shirts, in every colour except Red**. Request-only ("Coming soon to the cart") until Design delivers:
 Surface Interval, 1N73LL1G3NC3, Off-World in the new inks, and anything on the Red shirt.
@@ -39,9 +39,7 @@ Surface Interval, 1N73LL1G3NC3, Off-World in the new inks, and anything on the R
   from `/custom/`, so its list will drop to the 16 the next time it runs after this merges.
 - Shopify, Printful: no change.
 
-## Before merging to main
-1. Eric reviews the preview.
-2. Design: print masters in the three schemes, the order scripts picking the scheme from the shirt colour, Shopify and
+## Still to do
+1. Design: print masters in the three schemes, the order scripts picking the scheme from the shirt colour, Shopify and
    Printful colour options, one sample per scheme. Then open the cart for the request-only cases (`requestOnly()` in
    `js/ds-custom.js`).
-3. Run `tools/bust.py`, then merge `miy-decks` into `main`.
