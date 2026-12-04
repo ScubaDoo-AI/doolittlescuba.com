@@ -434,7 +434,12 @@
           assign pimg = p.media[0].preview_image | default: p.featured_image
           if pimg != blank
             assign purl = pimg | image_url: width: 120, crop: 'region', crop_left: 560, crop_top: 600, crop_width: 880, crop_height: 880
-            assign spine = "url('" | append: purl | append: "') center top / 100% auto no-repeat, " | append: hex
+            # the name on these spines is light, so a white towel (Checker Border) keeps a navy spine
+            assign sbg = hex
+            if p.tags contains 'colour:white'
+              assign sbg = '#1F2A43'
+            endif
+            assign spine = "url('" | append: purl | append: "') center top / 100% auto no-repeat, " | append: sbg
             assign pat = true
           endif
         endif
