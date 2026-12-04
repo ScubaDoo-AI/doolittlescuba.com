@@ -28,3 +28,10 @@ Eric chose **Rename + rewrite** (titles, collection, tabs, menus and copy). Hand
 - **Banner:** now says "the Hyper Maze beach blanket towel".
 - **/towels/:** the old note "Beach towels are in the works" is replaced, because the line now exists. The new note reads "Want something bigger? The beach blanket towels are 36 × 72 in, soft enough to stretch out on …", and links to the shop collection.
 - **Rebuild:** I refreshed the search index and catalog map, and ran bust.py.
+
+## 10:22 · Summer Lawn and Satellite City live (Eric: "Grass and city to be live")
+- **OI20 Summer Lawn** (10478649999546, SKU 7853467_22610) and **OI12 Satellite City** (10478602289338, SKU 2224523_22610) were changed from Draft to **Active**.
+- Both are published to the same 2 channels as Hyper Maze, at $59.
+- Their Printful files are the new masters from this morning (CHANGELOG-2026-12-04-towel-files).
+- **Beach blanket towels deck:** now 3 designs (Summer Lawn, Satellite City, Hyper Maze). The other 17 are still Draft.
+- **Not yet done:** their photos' alt text still reads "Product mockup". Hyper Maze's photos use the same Printful views.
