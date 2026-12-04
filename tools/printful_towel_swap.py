@@ -6,6 +6,8 @@
 
 Added 4 Dec 2026 (Eric: "Yes these 2") for the reworked OI12 Satellite City and OI20 Summer Lawn masters
 (5700 x 11100 px, 150 dpi, 38 x 74 in canvas), hosted as Shopify generic files.
+They carry a .bin name on purpose: Shopify's CDN sends .jpg/.png through its image service, which refuses images over
+25 megapixels (these are 63 MP) and answers 404, so Printful's first fetch failed. As .bin the CDN serves the JPEG whole.
 """
 import os, sys, json, time, urllib.request, urllib.error
 
@@ -13,8 +15,8 @@ TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 SWAPS = {
-    'Satellite City': CDN + 'DS-OI_OI12_Satellite-City_PF-beach-towel_150dpi_FINAL.jpg?v=1796392923',
-    'Summer Lawn':    CDN + 'DS-OI_OI20_Summer-Lawn_PF-beach-towel_150dpi_FINAL.jpg?v=1796392923',
+    'Satellite City': CDN + 'DS-OI_OI12_Satellite-City_PF-beach-towel_150dpi_FINAL_master.bin',
+    'Summer Lawn':    CDN + 'DS-OI_OI20_Summer-Lawn_PF-beach-towel_150dpi_FINAL_master.bin',
 }
 APPLY = '--apply' in sys.argv
 
