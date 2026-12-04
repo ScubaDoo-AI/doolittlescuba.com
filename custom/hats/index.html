@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Custom hats · Make it yours · Doolittle Scuba</title>
+<meta name="description" content="Build your own Doolittle Scuba cap: pick a colour, put a dive-site block or a Doolittle Scuba front on it, choose the side and back, add your own line, and see it embroidered on the Flexfit 6277 before you order.">
+<link rel="canonical" href="https://doolittlescuba.com/custom/hats/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Doolittle Scuba">
+<meta property="og:title" content="Custom hats · Make it yours · Doolittle Scuba">
+<meta property="og:description" content="Pick a cap colour, choose the front, side and back, add your own line, and see it on the cap.">
+<meta property="og:url" content="https://doolittlescuba.com/custom/hats/">
+<meta property="og:image" content="https://doolittlescuba.com/img/og/custom.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A Doolittle Scuba shirt mockup with the Black Bart plate on the back, in a row of garment colours">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico?v=5c954975" sizes="32x32">
+<link rel="icon" type="image/png" href="/img/brand/icon.png?v=6714032e">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=cbbce314">
+<meta name="theme-color" content="#122A55">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Almendra:wght@400;700&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root{
+  --paper:#EDF1F2; --panel:#F7F9F9; --text:#15223A; --muted:#56657A;
+  --ink:#122A55; --red:#C8202A; --blue:#1F4FA3; --rule:#C6D0D8; --contour:#CFD9DF;
+  --f-display:"Almendra", "Palatino Linotype", Palatino, Georgia, serif;
+  --f-body:"Alegreya Sans", "Gill Sans", "Trebuchet MS", system-ui, sans-serif;
+  --f-data:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --s-1:.8125rem; --s0:1.0625rem; --s1:1.3rem; --s2:1.75rem; --s3:2.5rem; --s4:clamp(2.6rem,6vw,4.4rem);
+  --wrap:1120px; --gut:clamp(16px,4vw,40px);
+  --deep:#122A55; --deep-2:#0E2147; --on-deep:#F3F6F9; --on-deep-muted:#A9B9CF; --brand-red:#C8202A;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0C1829; --panel:#11213A; --text:#E3EAF2; --muted:#94A4B9;
+  --ink:#DCE5F0; --red:#E5535A; --blue:#7FA6E8; --rule:#243650; --contour:#15284A; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0C1829; --panel:#11213A; --text:#E3EAF2; --muted:#94A4B9;
+  --ink:#DCE5F0; --red:#E5535A; --blue:#7FA6E8; --rule:#243650; --contour:#15284A; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{background:var(--paper);color:var(--text);font-family:var(--f-body);font-size:var(--s0);line-height:1.55;margin:0;padding-left:max(var(--gut),env(safe-area-inset-left,0px));padding-right:max(var(--gut),env(safe-area-inset-right,0px))}
+#sea{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.wrap{position:relative;z-index:1;max-width:var(--wrap);margin-inline:auto}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:2px}
+h1,h2,h3{font-family:var(--f-display);font-weight:700;line-height:1.1;text-wrap:balance;margin:0}
+p{margin:0}
+.eyebrow{font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--f-data);font-variant-numeric:tabular-nums}
+
+/* Title block */
+.deep{background:var(--deep);color:var(--on-deep);margin-inline:calc(-1 * var(--gut));padding-inline:var(--gut);position:relative;z-index:1}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding-block:18px 16px;border-bottom:1px solid rgba(255,255,255,.14)}
+.brand{display:block;line-height:0}
+.brand img{height:clamp(38px,5vw,52px);width:auto;max-width:100%}
+.top nav{display:flex;gap:20px;flex-wrap:wrap}
+.top nav a{text-decoration:none;font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.06em;text-transform:uppercase;color:var(--on-deep-muted)}
+.top nav a:hover{color:var(--on-deep)}
+.foot-band{border-top:5px solid var(--brand-red);margin-top:clamp(24px,5vw,48px)}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px;padding-block:clamp(32px,5vw,52px)}
+.foot-lockup{width:clamp(200px,26vw,280px);height:auto}
+.foot-meta{display:flex;flex-direction:column;gap:6px;color:var(--on-deep-muted);font-size:var(--s-1);text-align:right}
+.foot-meta .mono{color:var(--on-deep);overflow-wrap:anywhere}
+@media (max-width:640px){.foot-meta{text-align:left}}
+/* Social links (footer) */
+.social{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0;justify-content:flex-end}
+.social a{display:inline-flex;align-items:center;gap:8px;font:500 var(--s-1)/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;text-decoration:none;color:var(--on-deep);border:1.5px solid rgba(255,255,255,.45);border-radius:3px;padding:9px 12px}
+.social a:hover{background:var(--on-deep);color:var(--deep)}
+.social svg{width:16px;height:16px;fill:currentColor;flex:none}
+@media (max-width:640px){.social{justify-content:flex-start}}
+/* Make it yours: live mockup on the left, the choices on the right. */
+.intro{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,56px);align-items:end;padding-block:clamp(32px,6vw,56px) clamp(24px,4vw,40px)}
+.intro-copy{display:flex;flex-direction:column;gap:14px;min-width:0}
+.intro h1{font-size:var(--s4);color:var(--on-deep)}
+.intro p.lede{font-size:var(--s1);color:var(--on-deep);max-width:40ch}
+.intro p{color:var(--on-deep-muted);max-width:56ch}
+.intro-band{border-bottom:5px solid var(--brand-red)}
+.rules{display:grid;gap:8px;font-size:var(--s-1);color:var(--on-deep-muted);border-left:1.5px solid rgba(255,255,255,.25);padding-left:16px}
+.rules b{color:var(--on-deep);font-weight:500}
+.back{font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.06em;text-transform:uppercase;color:var(--on-deep-muted);text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);align-self:flex-start}
+.back:hover{color:var(--on-deep)}
+
+.builder{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,4vw,48px);padding-block:clamp(28px,5vw,48px)}
+.stage{position:sticky;top:16px;align-self:start;display:flex;flex-direction:column;gap:12px}
+.stage-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
+.seg{display:inline-flex;border:1.5px solid var(--rule);border-radius:999px;overflow:hidden;background:var(--panel)}
+.seg button{font:500 .72rem/1 var(--f-data);letter-spacing:.06em;text-transform:uppercase;background:transparent;color:var(--muted);border:0;padding:8px 13px;cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--paper)}
+.tee-wrap{background:var(--panel);border:1px solid var(--rule);border-radius:3px;padding:clamp(8px,2vw,20px);position:relative}
+.tee-wrap svg{display:block;width:100%;height:auto;max-height:78vh}
+.swatch-name{font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.stage-note{font-size:var(--s-1);color:var(--muted);max-width:60ch}
+.stage-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.stage-actions .status{font-family:var(--f-data);font-size:var(--s-1);color:var(--muted)}
+
+.panel{display:flex;flex-direction:column;gap:clamp(22px,3vw,30px);min-width:0}
+.step{border-top:1.5px solid var(--ink);padding-top:14px;display:flex;flex-direction:column;gap:12px}
+.step-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.step-h h2{font-size:var(--s1);color:var(--ink)}
+.step-h .n{font-family:var(--f-data);font-size:var(--s-1);color:var(--red);letter-spacing:.06em}
+.step-h .sub{font-size:var(--s-1);color:var(--muted)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.lbl{font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:4px}
+.chip{font:500 var(--s-1)/1 var(--f-data);letter-spacing:.05em;text-transform:uppercase;background:var(--panel);color:var(--ink);border:1.5px solid var(--rule);border-radius:999px;padding:9px 14px;cursor:pointer}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.chip[disabled]{opacity:.45;cursor:not-allowed}
+.swatches{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
+.sw{display:flex;flex-direction:column;align-items:center;gap:5px;background:transparent;border:0;padding:0;cursor:pointer;font:inherit;color:var(--muted)}
+.sw i{display:block;width:100%;aspect-ratio:1;border-radius:50%;border:1.5px solid rgba(0,0,0,.12);box-shadow:inset 0 0 0 0 var(--paper);transition:box-shadow .15s}
+.sw.on i{box-shadow:inset 0 0 0 3px var(--paper),0 0 0 2px var(--ink)}
+.sw span{font-family:var(--f-data);font-size:.62rem;letter-spacing:.04em;text-transform:uppercase;text-align:center;line-height:1.2}
+.sw.sug i{border-color:var(--ink)}
+.sw.sug span::after{content:" ·";color:var(--red)}
+.sug-note{font-size:var(--s-1);color:var(--muted);max-width:60ch}
+.sug-note b{color:var(--text);font-weight:500}
+#tee .body{fill:var(--tee,#C9DCEC)}
+#tee .collar{stroke:rgba(0,0,0,.20);stroke-width:8;stroke-linecap:round;fill:none}
+#tee .collar-in{stroke:rgba(0,0,0,.12);stroke-width:4;fill:none}
+#tee .seam{stroke:rgba(0,0,0,.14);stroke-width:1.5;fill:none}
+#tee .mock-label,#cap .mock-label{font-family:var(--f-data);font-size:9px;letter-spacing:.08em;text-transform:uppercase;fill:var(--muted)}
+#cap .crown{fill:var(--cap,#C9DCEC)}
+#cap .brim{fill:var(--cap,#C9DCEC)}
+#cap .seam{stroke:rgba(0,0,0,.16);stroke-width:1.5;fill:none}
+#cap .band{stroke:rgba(0,0,0,.22);stroke-width:3;fill:none}
+#cap .eyelet{fill:rgba(0,0,0,.28)}
+#cap .stretch{fill:rgba(0,0,0,.20)}
+.stage-top .segs{display:flex;flex-wrap:wrap;gap:8px}
+.panel{counter-reset:step}
+.step:not([hidden]){counter-increment:step}
+.step-h .n::before{content:counter(step)}
+.step[hidden]{display:none}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:10px;max-height:380px;overflow:auto;padding:2px;border:1px solid var(--rule);border-radius:3px;background:var(--panel)}
+.dz{display:flex;flex-direction:column;gap:5px;background:transparent;border:0;padding:4px;cursor:pointer;font:inherit;color:var(--text);text-align:left;border-radius:3px}
+.dz img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:2px;border:1px solid var(--rule);background:#fff}
+.dz.on{outline:2px solid var(--ink);outline-offset:-2px;background:var(--paper)}
+.dz span{font-size:.78rem;line-height:1.2}
+.dz small{font-family:var(--f-data);font-size:.62rem;color:var(--muted);letter-spacing:.04em}
+.field{display:flex;flex-direction:column;gap:4px}.field[hidden],.price[hidden]{display:none}
+main [hidden]{display:none!important}   /* rows, swatches, sizes: shirt-only or cap-only parts hide when the other product is shown */
+.field label,.req label{font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.field input,.field select,.req input,.req select,.req textarea{font:inherit;color:var(--text);background:var(--panel);border:1.5px solid var(--rule);border-radius:3px;padding:10px 12px;width:100%;min-width:0}
+.field input:focus-visible,.req input:focus-visible,.req select:focus-visible,.req textarea:focus-visible{outline:2px solid var(--red);outline-offset:1px;border-color:var(--ink)}
+.hint{font-size:var(--s-1);color:var(--muted)}
+.filebox{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.filebox input[type=file]{font-size:var(--s-1);max-width:100%}
+.logo-prev{width:52px;height:52px;object-fit:contain;border:1px solid var(--rule);border-radius:3px;background:#fff;display:none}
+.logo-prev.show{display:block}
+.sizes{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.size{display:flex;flex-direction:column;gap:4px;align-items:stretch}
+.size span{font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);text-align:center}
+.size input{font:inherit;text-align:center;padding:8px 6px;border:1.5px solid var(--rule);border-radius:3px;background:var(--panel);color:var(--text);width:100%;min-width:0}
+.req{display:flex;flex-direction:column;gap:12px}
+.req .row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px}
+.req textarea{min-height:84px;resize:vertical}
+.req [aria-invalid="true"]{border-color:var(--red)}
+.req .go{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:4px}
+.btn{font:500 var(--s0)/1 var(--f-body);border:0;border-radius:3px;padding:13px 20px;background:var(--brand-red);color:#fff;cursor:pointer;text-decoration:none}
+.btn:hover{filter:brightness(1.08)}
+.btn.quiet{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--rule)}
+.req .status{font-family:var(--f-data);font-size:var(--s-1);color:var(--muted);min-height:1.4em}
+.summary{font-family:var(--f-data);font-size:var(--s-1);color:var(--muted);white-space:pre-wrap;background:var(--panel);border:1px solid var(--rule);border-radius:3px;padding:12px;max-height:200px;overflow:auto}
+.fine{font-size:var(--s-1);color:var(--muted);max-width:70ch;padding-block:8px 0}
+.price{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;margin-bottom:12px;padding:12px 14px;background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--red);border-radius:3px}.price .each{font-family:var(--f-display);font-weight:700;font-size:var(--s2);color:var(--ink);line-height:1.1}.price .why{font-size:var(--s-1);color:var(--muted);flex:1 1 16ch}.price .total{font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.04em;color:var(--ink)}.price .total:empty{display:none}
+@media (max-width:860px){.builder,.intro{grid-template-columns:minmax(0,1fr)}.stage{position:static}.tee-wrap svg{max-height:60vh}.rules{border-left:0;padding-left:0}}
+@media (max-width:480px){.top nav{gap:14px}.req .row2{grid-template-columns:minmax(0,1fr)}.dgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* 4 Dec 2026: shirts and hats are separate pages; fixed option grids, not wrapping pills; no scrolling box in the page. */
+.kind{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding-top:clamp(20px,4vw,32px)}
+.kind a{display:flex;flex-direction:column;gap:3px;text-decoration:none;padding:12px 16px;border:1.5px solid var(--rule);border-radius:3px;background:var(--panel);color:var(--ink)}
+.kind a b{font-family:var(--f-display);font-size:var(--s1);line-height:1.1}
+.kind a span{font-family:var(--f-data);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.kind a:hover{border-color:var(--ink)}
+.kind a[aria-current]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.kind a[aria-current] span{color:var(--paper);opacity:.78}
+.builder{padding-top:clamp(18px,3vw,28px)}
+.seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);border-radius:3px;flex:1 1 200px;max-width:320px}
+.seg button{padding:11px 10px;min-height:40px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1.5px solid var(--ink);border-radius:3px;overflow:hidden;background:var(--panel)}
+.tabs button{font:500 .72rem/1.25 var(--f-data);letter-spacing:.05em;text-transform:uppercase;background:transparent;color:var(--ink);border:0;border-left:1px solid var(--rule);padding:10px 6px;min-height:44px;cursor:pointer}
+.tabs button:first-child{border-left:0}
+.tabs button.on{background:var(--ink);color:var(--paper)}
+.grp{display:flex;flex-direction:column;gap:6px}
+.grp .lbl{margin:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.opts.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.opts.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.opts .chip{border-radius:3px;padding:10px 8px;min-height:44px;line-height:1.25;text-align:center}
+.field select{appearance:auto}
+.dgrid{grid-template-columns:repeat(3,minmax(0,1fr));max-height:none;overflow:visible;border:0;background:transparent;padding:0}
+.dz{border:1px solid var(--rule);background:var(--panel)}
+.dz img{height:auto}
+.dz small{line-height:1.3}
+.more{font:500 var(--s-1)/1 var(--f-data);letter-spacing:.05em;text-transform:uppercase;background:transparent;color:var(--ink);border:1.5px dashed var(--rule);border-radius:3px;padding:12px;cursor:pointer;width:100%}
+.more:hover{border-color:var(--ink)}
+#back-pick{color:var(--text)}
+@media (max-width:480px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button:nth-child(odd){border-left:0}.tabs button:nth-child(n+3){border-top:1px solid var(--rule)}.kind a{padding:10px 12px}}
+</style>
+<!-- WIDE:START --><style>@media (min-width:1800px){html{zoom:1.15;--ds-z:1.15}}@media (min-width:2100px){html{zoom:1.3;--ds-z:1.3}}@media (min-width:2400px){html{zoom:1.5;--ds-z:1.5}}@media (min-width:3000px){html{zoom:1.75;--ds-z:1.75}}@media (min-width:3600px){html{zoom:2.0;--ds-z:2.0}}</style><!-- WIDE:END -->
+<link rel="stylesheet" href="/css/nav.css?v=2313baf6">
+</head>
+<body data-product="cap" data-base="../">
+<!-- STATUS:START --><style>
+.ds-status{--sz:calc(clamp(.95rem,.5rem + .5vw,1.5rem) / var(--ds-z,1));position:relative;z-index:5;margin-inline:calc(-1 * var(--gut,0px));background:#C8202A;background-image:linear-gradient(90deg,#B01B24,#C8202A 45%,#D22A33);color:#fff;border-bottom:.2em solid #0E2147;box-shadow:0 .15em .6em rgba(8,18,40,.35);font-family:var(--f-body,system-ui,sans-serif);font-size:var(--sz);line-height:1.4}
+.ds-status[hidden]{display:none}
+.ds-status__in{max-width:90em;margin:0 auto;padding:.7em clamp(16px,4vw,3em);display:flex;align-items:center;gap:.6em 1.2em;flex-wrap:wrap}
+.ds-status__tag{display:inline-flex;align-items:center;gap:.6em;font-family:var(--f-data,ui-monospace,Menlo,monospace);font-size:.85em;font-weight:600;letter-spacing:.1em;text-transform:uppercase;white-space:nowrap}
+.ds-status__tag svg{width:1.9em;height:1.3em;flex:none;display:block;outline:.12em solid #fff;outline-offset:0;border-radius:1px}
+.ds-status__state{display:inline-flex;align-items:center;gap:.45em;color:#B01B24;background:#fff;border-radius:.3em;padding:.2em .6em;font-weight:700}
+.ds-status__state::before{content:"";width:.55em;height:.55em;border-radius:50%;background:#C8202A;box-shadow:0 0 0 0 rgba(200,32,42,.6);animation:ds-pulse 2s ease-out infinite}
+@keyframes ds-pulse{0%{box-shadow:0 0 0 0 rgba(200,32,42,.6)}70%{box-shadow:0 0 0 .5em rgba(200,32,42,0)}100%{box-shadow:0 0 0 0 rgba(200,32,42,0)}}
+@media (prefers-reduced-motion:reduce){.ds-status__state::before{animation:none}}
+.ds-status__msg{flex:1 1 20em;margin:0;color:#fff;font-weight:500}
+.ds-status__msg a{color:#fff;font-weight:700;text-decoration-thickness:.08em;text-underline-offset:.2em;white-space:nowrap}
+.ds-status__msg a:hover{text-decoration-thickness:.14em}
+.ds-status__when{font-family:var(--f-data,ui-monospace,Menlo,monospace);font-size:.78em;color:#FFE3E4;white-space:nowrap}
+.ds-status__x{background:none;border:0;color:#fff;font:inherit;font-size:1.4em;line-height:1;padding:.2em .35em;margin:-.2em -.35em -.2em 0;cursor:pointer;border-radius:.2em;opacity:.85}
+.ds-status__x:hover,.ds-status__x:focus-visible{opacity:1;outline:2px solid #fff;outline-offset:1px}
+@media (max-width:560px){.ds-status__in{padding-right:44px}.ds-status__x{position:absolute;top:.35em;right:.4em;margin:0}}
+</style><aside class="ds-status" id="ds-status" data-id="2026-12-03-house-colors" role="status" aria-label="Shop status"><div class="ds-status__in"><span class="ds-status__tag"><svg viewBox="0 0 26 18" aria-hidden="true"><rect width="26" height="18" fill="#C8202A"/><path d="M0 0h4.5L26 14.5V18h-4.5L0 3.5z" fill="#fff"/></svg>Shop status <span class="ds-status__state">Final checks</span></span><p class="ds-status__msg">Nearly open: the samples are in and the first have passed, including the new Do A Little Scuba visor, the Water Hazard hand towels and the Hyper Maze beach towel. New beside Water Hazard: House Colors, twelve hand towels in navy, white and red. We&#x27;re on the last checks now; until the doors open, items stay “Coming soon”. <a href="mailto:shop@doolittlescuba.com?subject=Tell%20me%20when%20the%20shop%20opens" data-umami-event="status-flag-notify">Get word when it opens</a></p><span class="ds-status__when">Updated 3 Dec 2026</span><button type="button" class="ds-status__x" aria-label="Dismiss shop status" data-umami-event="status-flag-dismiss">&times;</button></div></aside><script>(function(){var b=document.getElementById('ds-status');if(!b)return;var k='ds-status-dismissed',id=b.getAttribute('data-id');
+try{if(localStorage.getItem(k)===id)b.hidden=true;}catch(e){}
+b.querySelector('.ds-status__x').addEventListener('click',function(){b.hidden=true;try{localStorage.setItem(k,id);}catch(e){}});})();</script><!-- STATUS:END -->
+<div class="deep">
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="/" data-umami-event="nav-home" aria-label="Doolittle Scuba home"><img src="/img/brand/lockup-h-dark.png?v=2ce3a157" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="900" height="193"></a>
+      <nav aria-label="Site"><details class="dd"><summary data-umami-event="nav-shop">Shop</summary><div class="dd-panel dd-two"><div class="dd-col"><p class="dd-h">By collection</p><a href="/signature/" data-umami-event="nav-signature">Signature Series</a><a href="/certified-ish/" data-umami-event="nav-certified-ish">Certified-ish</a><a href="/off-world/" data-umami-event="nav-off-world">Off-World Hunt Club</a><a href="/1n73ll1g3nc3/" data-umami-event="nav-n73">1N73LL1G3NC3</a><a href="/surface-interval/" data-umami-event="nav-surface-interval">Surface Interval</a><a href="/organic/" data-umami-event="nav-organic">Organic</a><a href="/#lines" data-umami-event="nav-collections">Everything</a></div><div class="dd-col"><p class="dd-h">By gear</p><a href="/rash-guards/" data-umami-event="nav-rashguards">Rash guards</a><a href="/caps/" data-umami-event="nav-hats">Caps &amp; beanies</a><a href="https://shop.doolittlescuba.com/collections/pairs" data-umami-event="nav-pairs">Cap &amp; tee pairs</a><a href="/jackets/" data-umami-event="nav-jackets">Jackets</a><a href="/towels/" data-umami-event="nav-towels">Hand towels</a><a href="/towels/#house-colors" data-umami-event="nav-house-colors">House Colors</a><a href="https://shop.doolittlescuba.com/collections/beach-towels" data-umami-event="nav-beach-towels">Beach towels</a><a href="https://shop.doolittlescuba.com/collections/woven-home" data-umami-event="nav-woven">Blankets &amp; pillows</a><a href="/stickers/" data-umami-event="nav-stickers">Stickers</a></div></div></details><a href="/#map" data-umami-event="nav-map">Dive sites</a><a href="/custom/" aria-current="page" data-umami-event="nav-custom">Custom</a><details class="dd dd-r"><summary data-umami-event="nav-story">Our story</summary><div class="dd-panel"><div class="dd-col"><a href="/about/" data-umami-event="nav-about">About us</a><a href="/#logbook" data-umami-event="nav-logbook">Logbook</a><a href="/workshop/" data-umami-event="nav-workshop">Workshop</a><a href="/#contact" data-umami-event="nav-contact">Contact</a></div></div></details><a href="https://shop.doolittlescuba.com/cart" data-umami-event="nav-cart">Cart</a></nav>
+    </header>
+  </div>
+</div>
+<div class="deep intro-band">
+  <div class="wrap intro">
+    <div class="intro-copy">
+      <p class="eyebrow" style="color:var(--on-deep-muted)">Make it yours</p>
+      <h1>Custom hats</h1>
+      <p class="lede">Pick a cap colour, choose what goes on the front, the side and the back, add a line of your own, and see it on the cap before you send it.</p>
+      <p>Every cap is embroidered to order on the Flexfit 6277 fitted cap, S/M or L/XL. A personalized cap is <strong>$40</strong>, or <strong>$41</strong> with your own line, plus a one-time <strong>$7</strong> to digitize your line for embroidery ($9.95 for a line on the front and the back), charged once per design however many caps. <strong>Logo caps are for dive shops, clubs and resellers</strong>, priced by quantity. We reply with a proof before anything is stitched.</p>
+      <a class="back" href="/caps/" data-umami-event="custom-back">&larr; Back to the hats</a>
+    </div>
+    <div class="rules" aria-label="How the placements work">
+      <p><b>Front</b>: a dive-site block (flag, site name and coordinates), a Doolittle Scuba front (the Mark, the Seal, the Stack or the Wordmark), or a line of your own.</p>
+      <p><b>Side</b>: the DS mark, on the left or the right panel.</p>
+      <p><b>Back</b>: the Do - A - Little Scuba tagline, the DS mark, or your line. The back is 2 in wide, so about 20 characters fit, on up to two lines.</p>
+      <p><b>Every cap carries Doolittle Scuba branding</b>: a Doolittle Scuba front or the DS mark. If you take the last of it off, the DS mark comes back on the side.</p>
+      <p><b>Everything is embroidered.</b> Only your own line needs a new stitch file, which is what the one-time digitizing covers.</p>
+    </div>
+  </div>
+</div>
+
+
+<main class="wrap">
+  <nav class="kind" aria-label="Shirts or hats"><a href="/custom/" data-umami-event="custom-kind" data-umami-event-kind="shirts"><b>Custom shirts</b><span>Comfort Colors tee · from $47</span></a><a href="/custom/hats/" aria-current="page" data-umami-event="custom-kind" data-umami-event-kind="hats"><b>Custom hats</b><span>Flexfit fitted cap · from $40</span></a></nav>
+  <div class="builder">
+    <section class="stage" aria-label="Cap preview">
+      <div class="stage-top">
+        <div class="seg" role="group" aria-label="Show the front, the side or the back"><button type="button" class="on" data-view="front" aria-pressed="true">Front</button><button type="button" data-view="side" aria-pressed="false">Side</button><button type="button" data-view="back" aria-pressed="false">Back</button></div>
+        <span class="swatch-name" id="sw-name">Navy cap</span>
+      </div>
+      <div class="tee-wrap">
+        <svg id="cap" viewBox="0 0 1000 1060" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-label="Cap mockup">
+          <!-- Printful studio photo of the blank Flexfit 6277 in the chosen colour; the real stitch files on top at true size (tools/cap_preview.py) -->
+          <image id="cap-photo" x="0" y="0" width="1000" height="1000" preserveAspectRatio="xMidYMid meet"/>
+          <g id="cap-prints"></g>
+          <text x="500" y="1045" text-anchor="middle" class="mock-label" style="font-size:15px">Mockup · not a proof · © 2026 Doolittle Scuba L.L.C.</text>
+        </svg>
+      </div>
+      <p class="stage-note" id="mark-note" style="color:var(--red)" role="status" aria-live="polite"></p>
+      <p class="stage-note" id="stage-note">The cap is Printful's photo of the blank Flexfit 6277 in your colour, with the real embroidery files at true size where they are stitched. Your own line is set in type here. It is a mockup, not a proof: we send a real proof before anything is stitched.</p>
+      <div class="stage-actions">
+        <button type="button" class="btn quiet" id="copy-link" data-umami-event="custom-copy-link">Copy a link to this mockup</button>
+        <span class="status" id="link-status"></span>
+      </div>
+    </section>
+
+    <section class="panel" aria-label="Your choices">
+      <div class="step" id="st-colour">
+        <div class="step-h"><span class="n"></span><h2 id="colour-h">Cap colour</h2><span class="sub" id="colour-sub">Flexfit 6277 fitted cap · S/M or L/XL</span></div>
+        <div class="swatches" id="swatches"></div>
+        <p class="sug-note" id="sug-note"></p>
+      </div>
+
+      <div class="step" id="st-cfront">
+        <div class="step-h"><span class="n"></span><h2>Front</h2><span class="sub">the front panels of the cap</span></div>
+        <div class="opts"><button type="button" class="chip on" data-cf="site">Site block</button><button type="button" class="chip" data-cf="stack">DS stack</button><button type="button" class="chip" data-cf="wordmark">Wordmark</button><button type="button" class="chip" data-cf="dsmark">DS mark</button><button type="button" class="chip" data-cf="seal">Seal</button><button type="button" class="chip" data-cf="line">Your line</button><button type="button" class="chip" data-cf="logo" data-needs-logo disabled hidden>Your logo</button><button type="button" class="chip" data-cf="none">Nothing</button></div>
+        <div class="field" id="cap-site-row"><label for="cap-site">Dive site</label><select id="cap-site"></select></div>
+      </div>
+
+      <div class="step" id="st-cside">
+        <div class="step-h"><span class="n"></span><h2>Side</h2><span class="sub">a small mark on a side panel</span></div>
+        <div class="opts two"><button type="button" class="chip on" data-cs="dsmark">DS mark</button><button type="button" class="chip" data-cs="none">Nothing</button></div>
+        <div class="grp" id="cap-side-row"><span class="lbl">Which side</span><div class="opts two"><button type="button" class="chip on" data-csp="left">Left</button><button type="button" class="chip" data-csp="right">Right</button></div></div>
+      </div>
+
+      <div class="step" id="st-cback">
+        <div class="step-h"><span class="n"></span><h2>Back</h2><span class="sub">the arch above the strap</span></div>
+        <div class="opts"><button type="button" class="chip on" data-cb="tagline">Do - A - Little Scuba</button><button type="button" class="chip" data-cb="line">Your line</button><button type="button" class="chip" data-cb="dsmark">DS mark</button><button type="button" class="chip" data-cb="logo" data-needs-logo disabled hidden>Your logo</button><button type="button" class="chip" data-cb="none">Nothing</button></div>
+      </div>
+
+      <div class="step" id="st-text">
+        <div class="step-h"><span class="n"></span><h2>Your line</h2><span class="sub">a boat, a club, a trip, a name</span></div>
+        <p class="hint">Your line goes where you put it: choose "Your line" under Front or Back above. About 20 characters fit on the back, on up to two lines.</p>
+        <div class="field"><label for="line">Text <span style="text-transform:none;letter-spacing:0">(up to 28 characters)</span></label><input id="line" maxlength="28" placeholder="e.g. Dive Boat Calypso" autocomplete="off"><small id="line-bad" role="alert" hidden style="color:#C8202A;font-weight:600">That line can't be printed. Please choose other words.</small></div>
+        <div class="grp"><span class="lbl">Lettering</span><div class="opts three"><button type="button" class="chip on" data-font="hand">Hand-lettered</button><button type="button" class="chip" data-font="plain">Plain</button><button type="button" class="chip" data-font="mono">Mono</button></div></div>
+      </div>
+
+      <div class="step" id="st-logo">
+        <div class="step-h"><span class="n"></span><h2>Your logo</h2><span class="sub">dive shops &amp; wholesale</span></div>
+        <div class="filebox"><input type="file" id="logo" accept="image/png,image/jpeg,image/svg+xml,image/webp"><img class="logo-prev" id="logo-prev" alt=""><button type="button" class="chip" id="logo-clear" hidden>Remove</button></div>
+        <p class="hint">For dive shops, clubs and resellers: caps with your logo are made to order and priced by quantity, so they go by request, not the cart. Your file stays in your browser; nothing is uploaded. Once it is on the mockup, "Your logo" appears as a choice for the front and the back, and the DS mark goes on the side. Attach the file to the request email. One-colour artwork stitches best.</p>
+      </div>
+
+      <div class="step" id="st-order">
+        <div class="step-h"><span class="n"></span><h2 id="order-h">How many, and the request</h2></div>
+        <div class="price" id="price" aria-live="polite"><span class="each" id="price-each"></span><span class="why" id="price-why"></span><span class="total" id="price-total"></span></div>
+        <div class="field" style="max-width:320px"><span class="lbl" style="display:block">Caps <span style="text-transform:none;letter-spacing:0">(Flexfit 6277 fitted)</span></span><div style="display:flex;gap:12px"><label style="flex:1">S/M <span style="text-transform:none;letter-spacing:0">(6⅞–7¼)</span><input id="cap-qty-sm" data-capsize="SM" type="number" min="0" max="500" inputmode="numeric" placeholder="0"></label><label style="flex:1">L/XL <span style="text-transform:none;letter-spacing:0">(7⅛–7⅝)</span><input id="cap-qty-lxl" data-capsize="LXL" type="number" min="0" max="500" inputmode="numeric" placeholder="0"></label></div></div>
+        <form class="req" id="custom-form" novalidate data-to="shop@doolittlescuba.com" data-subject="Custom cap">
+          <div class="row2">
+            <div><label for="c-name">Your name</label><input id="c-name" required autocomplete="name"></div>
+            <div><label for="c-email">Email</label><input id="c-email" type="email" required autocomplete="email" inputmode="email"></div>
+          </div>
+          <div id="c-shop-row" hidden><label for="c-shop">Dive shop or business</label><input id="c-shop" autocomplete="organization" placeholder="Shop, club or resort name"></div>
+          <div><label for="c-notes">Anything else <span style="text-transform:none;letter-spacing:0">(optional)</span></label><textarea id="c-notes" placeholder="Thread colour, a date you need them by, questions."></textarea></div>
+          <details><summary class="lbl" style="cursor:pointer">What the email will say</summary><pre class="summary" id="summary"></pre></details>
+          <div class="go"><button class="btn" type="button" id="buy-now" data-umami-event="custom-buy">Add to cart</button><button class="btn quiet" type="submit" data-umami-event="custom-submit">Write my request email</button><button type="button" class="btn quiet" id="copy-summary" data-umami-event="custom-copy-summary">Copy the summary</button><p class="status" role="status" aria-live="polite" id="form-status"></p></div>
+        </form>
+        <p class="fine">Custom caps are embroidered to order after you approve a proof. Artwork &copy; 2026 Doolittle Scuba L.L.C.; your own logo stays yours, and we only stitch logos you have the right to use.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="deep foot-band">
+  <div class="wrap foot">
+    <img class="foot-lockup" src="/img/brand/lockup-stack-dark.png?v=6ab1d1c8" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="760" height="485" loading="lazy">
+    <div class="foot-meta">
+      <p>Based in Newnan, Georgia</p>
+<!-- SOCIAL:START --><nav class="social" aria-label="Doolittle Scuba on social media"><a href="https://instagram.com/doolittlescuba" target="_blank" rel="me noopener" data-umami-event="social" data-umami-event-net="instagram"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h9v9h-2V6.4l-7.3 7.3-1.4-1.4L9.6 5H4z"/></svg>Instagram</a><a href="https://facebook.com/Doolittlescuba" target="_blank" rel="me noopener" data-umami-event="social" data-umami-event-net="facebook"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h9v9h-2V6.4l-7.3 7.3-1.4-1.4L9.6 5H4z"/></svg>Facebook</a><a href="https://tiktok.com/@doolittlescuba" target="_blank" rel="me noopener" data-umami-event="social" data-umami-event-net="tiktok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h9v9h-2V6.4l-7.3 7.3-1.4-1.4L9.6 5H4z"/></svg>TikTok</a><a href="https://x.com/DoolittleScuba" target="_blank" rel="me noopener" data-umami-event="social" data-umami-event-net="x"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h9v9h-2V6.4l-7.3 7.3-1.4-1.4L9.6 5H4z"/></svg>X</a><a href="https://www.snapchat.com/add/doolittlescuba" target="_blank" rel="me noopener" data-umami-event="social" data-umami-event-net="snapchat"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h9v9h-2V6.4l-7.3 7.3-1.4-1.4L9.6 5H4z"/></svg>Snapchat</a></nav><!-- SOCIAL:END -->
+      <p class="mono"><a href="mailto:shop@doolittlescuba.com" style="color:inherit" data-umami-event="contact" data-umami-event-via="email">shop@doolittlescuba.com</a></p>
+      <!-- POLICIES:START --><nav class="policies mono" aria-label="Store policies"><a href="/privacy/" data-umami-event="policy" data-umami-event-doc="privacy">Privacy</a> &middot; <a href="/terms/" data-umami-event="policy" data-umami-event-doc="terms">Terms</a> &middot; <a href="/shipping/" data-umami-event="policy" data-umami-event-doc="shipping">Shipping</a> &middot; <a href="/returns/" data-umami-event="policy" data-umami-event-doc="returns">Returns</a></nav><!-- POLICIES:END -->
+      <p>&copy; 2026 Doolittle Scuba L.L.C. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+<script type="application/json" id="custom-data">{"colours":[{"slug":"navy","name":"Navy","hex":"#1F2A43","tone":"cool","dark":true,"cap":true,"tee":true},{"slug":"black","name":"Black","hex":"#212327","tone":"neutral","dark":true,"cap":true,"tee":true},{"slug":"dark-grey","name":"Dark grey","hex":"#484A4B","tone":"neutral","dark":true,"cap":true},{"slug":"olive","name":"Olive","hex":"#4A4C33","tone":"warm","dark":true,"cap":true},{"slug":"royal-blue","name":"Royal blue","hex":"#1E4597","tone":"cool","dark":true,"cap":true},{"slug":"grey","name":"Grey","hex":"#A7A9AC","tone":"neutral","cap":true},{"slug":"white","name":"White","hex":"#F4F4F2","tone":"neutral","cap":true},{"slug":"khaki","name":"Khaki","hex":"#BDAA97","tone":"warm","cap":true},{"slug":"red","name":"Red","hex":"#B3262E","tone":"warm","dark":true,"cap":true}],"plates":[{"slug":"black-bart","name":"Black Bart","place":"Panama City Beach, FL","flag":"us","coords":"30°03.650 N  085°49.430 W"},{"slug":"bridge-span-14","name":"Bridge Span 14","place":"Panama City Beach, FL","flag":"us","coords":"30°04.291 N  085°48.876 W"},{"slug":"blue-grotto","name":"Blue Grotto","place":"Williston, FL","flag":"us","coords":"29°23.274 N  082°29.191 W"},{"slug":"blue-water-park","name":"Blue Water Park","place":"Pelham, AL","flag":"us","coords":"33°17.782 N  086°49.032 W"},{"slug":"dampier-strait","name":"Dampier Strait","place":"Raja Ampat, Indonesia","flag":"intl","coords":"00°32.929 S  130°37.905 E"},{"slug":"bali","name":"Bali","place":"Bali, Indonesia","flag":"intl","coords":"08°16.500 S  115°35.600 E"},{"slug":"rainbow-river","name":"Rainbow River","place":"Dunnellon, FL","flag":"us","coords":"29°05.867 N  082°26.171 W"},{"slug":"navy-llcat","name":"Navy LLCAT","place":"Panama City Beach, FL","flag":"us","coords":"30°04.249 N  085°48.725 W"},{"slug":"dive-land-park","name":"Dive Land Park","place":"Glencoe, AL","flag":"us","coords":"33°55.425 N  085°54.462 W"},{"slug":"thurmond-dam","name":"Thurmond Dam","place":"Lake Thurmond, GA","flag":"us","coords":"33°39.742 N  082°11.531 W"},{"slug":"thistlegorm","name":"The Thistlegorm","place":"Red Sea, Egypt","flag":"intl","coords":"27°48.900 N  033°55.200 E"},{"slug":"somosomo-strait","name":"Somosomo Strait","place":"Taveuni, Fiji","flag":"intl","coords":"16°46.831 S  179°57.273 E"},{"slug":"rainbow-reef","name":"Rainbow Reef","place":"Taveuni, Fiji","flag":"intl","coords":"16°47.175 S  179°55.358 E"},{"slug":"vuna-reef","name":"Vuna Reef","place":"Taveuni, Fiji","flag":"intl","coords":"16°58.074 S  179°53.075 E"}],"extra":[{"slug":"home-port","name":"Home Port","place":"Newnan, GA","flag":"us","coords":"33°22.84 N  084°47.98 W"}],"marks":{"mark":[400,262],"ds-mark":[551,600],"seal":[560,560],"stack":[760,485],"wordmark":[760,176]},"certs":[],"offworld":[],"sizes":[]}</script>
+<script type="application/json" id="cap-preview">{"areas":{"embroidery_back":{"inches":[2.0,1.0],"rect":[391,692,219,109],"view":"back"},"embroidery_front":{"inches":[4.0,1.75],"rect":[292,401,416,182],"view":"front"},"embroidery_front_large":{"inches":[5.9,2.0],"rect":[192,343,616,240],"view":"front"},"embroidery_left":{"inches":[2.0,1.0],"rect":[574,598,172,86],"view":"left"},"embroidery_right":{"inches":[2.0,1.0],"rect":[254,598,172,86],"view":"right"}},"art":{"back:dsmark":{"dark":{"h":1.1,"src":"../img/cap/stitch/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_white-red.webp?v=1b28e14a","w":1.013},"light":{"h":1.1,"src":"../img/cap/stitch/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_navy-red.webp?v=5aebf7fe","w":1.013},"red":{"h":1.1,"src":"../img/cap/stitch/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_white-navy.webp?v=44c9e2cb","w":1.013}},"back:tagline":{"dark":{"h":0.767,"src":"../img/cap/stitch/DS_tagline_PF-cap-back_DO-A-LITTLE-over-SCUBA_2.00x0.67in_white.webp?v=f3928b12","w":2.107},"light":{"h":0.767,"src":"../img/cap/stitch/DS_tagline_PF-cap-back_DO-A-LITTLE-over-SCUBA_2.00x0.67in_navy.webp?v=04fa4f3b","w":2.107},"red":{"h":0.767,"src":"../img/cap/stitch/DS_tagline_PF-cap-back_DO-A-LITTLE-over-SCUBA_2.00x0.67in_white.webp?v=f3928b12","w":2.107}},"mark:dsmark":{"dark":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-mark_2.00in-tall_white-red.webp?v=e37c72da","w":1.93},"light":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-mark_2.00in-tall_navy-red.webp?v=47fe5962","w":1.93},"red":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-mark_2.00in-tall_white-navy.webp?v=7f7d71b6","w":1.93}},"mark:seal":{"dark":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-seal_A2-bezel-star_2.00in-tall_white-red.webp?v=ea9f6910","w":2.1},"light":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-seal_A2-bezel-star_2.00in-tall_navy-red.webp?v=03124f42","w":2.1},"red":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-seal_A2-bezel-star_2.00in-tall_white-navy.webp?v=49aaffe1","w":2.1}},"mark:stack":{"dark":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-stack_2.00in-tall_white-red.webp?v=e3821603","w":4.21},"light":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-stack_2.00in-tall_navy-red.webp?v=614a7a80","w":4.21},"red":{"h":2.1,"src":"../img/cap/stitch/DS_PF-cap-front_the-stack_2.00in-tall_white-navy.webp?v=b7272920","w":4.21}},"mark:wordmark":{"dark":{"h":2.02,"src":"../img/cap/stitch/DS_PF-cap-front_the-wordmark_4.50x1.93in_white-red.webp?v=16a7fcfa","w":4.6},"light":{"h":2.02,"src":"../img/cap/stitch/DS_PF-cap-front_the-wordmark_4.50x1.93in_navy-red.webp?v=91a30515","w":4.6},"red":{"h":2.02,"src":"../img/cap/stitch/DS_PF-cap-front_the-wordmark_4.50x1.93in_white-navy.webp?v=c1247e18","w":4.6}},"side:dsmark":{"dark":{"h":1.1,"src":"../img/cap/stitch/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_white-red.webp?v=1b28e14a","w":1.013},"light":{"h":1.1,"src":"../img/cap/stitch/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_navy-red.webp?v=5aebf7fe","w":1.013},"red":{"h":1.1,"src":"../img/cap/stitch/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_white-navy.webp?v=44c9e2cb","w":1.013}},"site:bali":{"dark":{"h":1.983,"src":"../img/cap/stitch/DS-BAL_Bali_PF-cap-front_2.46x1.88in_white-blue.webp?v=e6db5cdf","w":2.557},"light":{"h":1.983,"src":"../img/cap/stitch/DS-BAL_Bali_PF-cap-front_2.46x1.88in_navy-blue.webp?v=6d666c25","w":2.557},"red":{"h":1.983,"src":"../img/cap/stitch/DS-BAL_Bali_PF-cap-front_2.46x1.88in_white-blue.webp?v=e6db5cdf","w":2.557}},"site:black-bart":{"dark":{"h":1.98,"src":"../img/cap/stitch/DS-BBT_Black_Bart_PF-cap-front_2.83x1.88in_white-red.webp?v=04a27379","w":2.933},"light":{"h":1.98,"src":"../img/cap/stitch/DS-BBT_Black_Bart_PF-cap-front_2.83x1.88in_navy-red.webp?v=47891d4d","w":2.933},"red":{"h":1.98,"src":"../img/cap/stitch/DS-BBT_Black_Bart_PF-cap-front_2.83x1.88in_white-red.webp?v=04a27379","w":2.933}},"site:blue-grotto":{"dark":{"h":1.977,"src":"../img/cap/stitch/DS-BGR_Blue_Grotto_PF-cap-front_2.68x1.88in_white-red.webp?v=c8965314","w":2.78},"light":{"h":1.977,"src":"../img/cap/stitch/DS-BGR_Blue_Grotto_PF-cap-front_2.68x1.88in_navy-red.webp?v=865ccf1c","w":2.78},"red":{"h":1.977,"src":"../img/cap/stitch/DS-BGR_Blue_Grotto_PF-cap-front_2.68x1.88in_white-red.webp?v=c8965314","w":2.78}},"site:blue-water-park":{"dark":{"h":1.98,"src":"../img/cap/stitch/DS-BWP_Blue_Water_Park_PF-cap-front_3.95x1.88in_white-red.webp?v=e2e96fc4","w":4.047},"light":{"h":1.98,"src":"../img/cap/stitch/DS-BWP_Blue_Water_Park_PF-cap-front_3.95x1.88in_navy-red.webp?v=da73eba4","w":4.047},"red":{"h":1.98,"src":"../img/cap/stitch/DS-BWP_Blue_Water_Park_PF-cap-front_3.95x1.88in_white-red.webp?v=e2e96fc4","w":4.047}},"site:bridge-span-14":{"dark":{"h":2.087,"src":"../img/cap/stitch/DS-BSP_Bridge_Span_14_PF-cap-front_3.44x1.99in_white-red.webp?v=8886ea9e","w":3.537},"light":{"h":2.087,"src":"../img/cap/stitch/DS-BSP_Bridge_Span_14_PF-cap-front_3.44x1.99in_navy-red.webp?v=d1eb355f","w":3.537},"red":{"h":2.087,"src":"../img/cap/stitch/DS-BSP_Bridge_Span_14_PF-cap-front_3.44x1.99in_white-red.webp?v=8886ea9e","w":3.537}},"site:dampier-strait":{"dark":{"h":2.087,"src":"../img/cap/stitch/DS-DAM_Dampier_Strait_PF-cap-front_3.57x1.99in_white-blue.webp?v=651bc298","w":3.667},"light":{"h":2.087,"src":"../img/cap/stitch/DS-DAM_Dampier_Strait_PF-cap-front_3.57x1.99in_navy-blue.webp?v=d93bf044","w":3.667},"red":{"h":2.087,"src":"../img/cap/stitch/DS-DAM_Dampier_Strait_PF-cap-front_3.57x1.99in_white-blue.webp?v=651bc298","w":3.667}},"site:dive-land-park":{"dark":{"h":1.983,"src":"../img/cap/stitch/DS-DLP_Dive_Land_Park_PF-cap-front_3.61x1.88in_white-red.webp?v=f43f4897","w":3.713},"light":{"h":1.983,"src":"../img/cap/stitch/DS-DLP_Dive_Land_Park_PF-cap-front_3.61x1.88in_navy-red.webp?v=3bb85112","w":3.713},"red":{"h":1.983,"src":"../img/cap/stitch/DS-DLP_Dive_Land_Park_PF-cap-front_3.61x1.88in_white-red.webp?v=f43f4897","w":3.713}},"site:home-port":{"dark":{"h":1.987,"src":"../img/cap/stitch/DS-HMP_Newnan_PF-cap-front_2.96x1.99in_white-red.webp?v=c4f50295","w":2.96},"light":{"h":1.987,"src":"../img/cap/stitch/DS-HMP_Newnan_PF-cap-front_2.96x1.99in_white-red.webp?v=c4f50295","w":2.96},"red":{"h":1.987,"src":"../img/cap/stitch/DS-HMP_Newnan_PF-cap-front_2.96x1.99in_white-red.webp?v=c4f50295","w":2.96}},"site:navy-llcat":{"dark":{"h":2.057,"src":"../img/cap/stitch/DS-NAV_Navy_LLCAT_PF-cap-front_2.81x1.96in_white-red.webp?v=49daccac","w":2.913},"light":{"h":2.057,"src":"../img/cap/stitch/DS-NAV_Navy_LLCAT_PF-cap-front_2.81x1.96in_navy-red.webp?v=6c596411","w":2.913},"red":{"h":2.057,"src":"../img/cap/stitch/DS-NAV_Navy_LLCAT_PF-cap-front_2.81x1.96in_white-red.webp?v=49daccac","w":2.913}},"site:rainbow-reef":{"dark":{"h":2.09,"src":"../img/cap/stitch/DS-RRF_Rainbow_Reef_PF-cap-front_3.33x1.99in_white-blue.webp?v=a1940a18","w":3.433},"light":{"h":2.09,"src":"../img/cap/stitch/DS-RRF_Rainbow_Reef_PF-cap-front_3.33x1.99in_navy-blue.webp?v=f3c635f9","w":3.433},"red":{"h":2.09,"src":"../img/cap/stitch/DS-RRF_Rainbow_Reef_PF-cap-front_3.33x1.99in_white-blue.webp?v=a1940a18","w":3.433}},"site:rainbow-river":{"dark":{"h":1.987,"src":"../img/cap/stitch/DS-RRV_Rainbow_River_PF-cap-front_3.57x1.89in_white-red.webp?v=c97dd239","w":3.673},"light":{"h":1.987,"src":"../img/cap/stitch/DS-RRV_Rainbow_River_PF-cap-front_3.57x1.89in_navy-red.webp?v=f89ed7b7","w":3.673},"red":{"h":1.987,"src":"../img/cap/stitch/DS-RRV_Rainbow_River_PF-cap-front_3.57x1.89in_white-red.webp?v=c97dd239","w":3.673}},"site:somosomo-strait":{"dark":{"h":1.987,"src":"../img/cap/stitch/DS-SOM_Somosomo_Strait_PF-cap-front_4.02x1.89in_white-blue.webp?v=00123b89","w":4.12},"light":{"h":1.987,"src":"../img/cap/stitch/DS-SOM_Somosomo_Strait_PF-cap-front_4.02x1.89in_navy-blue.webp?v=6b881eb0","w":4.12},"red":{"h":1.987,"src":"../img/cap/stitch/DS-SOM_Somosomo_Strait_PF-cap-front_4.02x1.89in_white-blue.webp?v=00123b89","w":4.12}},"site:thistlegorm":{"dark":{"h":2.1,"src":"../img/cap/stitch/DS-THI_Thistlegorm_PF-cap-front_3.93x2.00in_white-blue.webp?v=5f0184b5","w":4.03},"light":{"h":2.1,"src":"../img/cap/stitch/DS-THI_Thistlegorm_PF-cap-front_3.93x2.00in_navy-blue.webp?v=835af432","w":4.03},"red":{"h":2.1,"src":"../img/cap/stitch/DS-THI_Thistlegorm_PF-cap-front_3.93x2.00in_white-blue.webp?v=5f0184b5","w":4.03}},"site:thurmond-dam":{"dark":{"h":1.993,"src":"../img/cap/stitch/DS-THD_Thurmond_Dam_PF-cap-front_3.78x1.89in_white-red.webp?v=c95bf016","w":3.88},"light":{"h":1.993,"src":"../img/cap/stitch/DS-THD_Thurmond_Dam_PF-cap-front_3.78x1.89in_navy-red.webp?v=874f3230","w":3.88},"red":{"h":1.993,"src":"../img/cap/stitch/DS-THD_Thurmond_Dam_PF-cap-front_3.78x1.89in_white-red.webp?v=c95bf016","w":3.88}},"site:vuna-reef":{"dark":{"h":2.073,"src":"../img/cap/stitch/DS-VUN_Vuna_Reef_PF-cap-front_2.46x1.97in_white-blue.webp?v=af9d2a48","w":2.557},"light":{"h":2.073,"src":"../img/cap/stitch/DS-VUN_Vuna_Reef_PF-cap-front_2.46x1.97in_navy-blue.webp?v=a448dc67","w":2.557},"red":{"h":2.073,"src":"../img/cap/stitch/DS-VUN_Vuna_Reef_PF-cap-front_2.46x1.97in_white-blue.webp?v=af9d2a48","w":2.557}}},"cls":{"black":"dark","dark-grey":"dark","grey":"light","khaki":"light","navy":"dark","olive":"dark","red":"red","royal-blue":"dark","white":"light"},"ink":{"dark":"#FFFFFF","light":"#333366","red":"#FFFFFF"},"photos":{"black":{"back":"../img/cap/black-back.webp?v=9e6f2eec","front":"../img/cap/black-front.webp?v=507ba56d","left":"../img/cap/black-left.webp?v=b1e3f558","right":"../img/cap/black-right.webp?v=92aa5f89"},"dark-grey":{"back":"../img/cap/dark-grey-back.webp?v=d510b9d8","front":"../img/cap/dark-grey-front.webp?v=299bfb48","left":"../img/cap/dark-grey-left.webp?v=a3119941","right":"../img/cap/dark-grey-right.webp?v=af806b4b"},"grey":{"back":"../img/cap/grey-back.webp?v=fbb4b22a","front":"../img/cap/grey-front.webp?v=a45f97c4","left":"../img/cap/grey-left.webp?v=069c5f34","right":"../img/cap/grey-right.webp?v=d86b75e0"},"khaki":{"back":"../img/cap/khaki-back.webp?v=416f37d9","front":"../img/cap/khaki-front.webp?v=b0c650de","left":"../img/cap/khaki-left.webp?v=c8dde422","right":"../img/cap/khaki-right.webp?v=0840fa75"},"navy":{"back":"../img/cap/navy-back.webp?v=b1c69c02","front":"../img/cap/navy-front.webp?v=61735832","left":"../img/cap/navy-left.webp?v=5a741935","right":"../img/cap/navy-right.webp?v=69f1de7d"},"olive":{"back":"../img/cap/olive-back.webp?v=f391e8f2","front":"../img/cap/olive-front.webp?v=c271b966","left":"../img/cap/olive-left.webp?v=5970a4d5","right":"../img/cap/olive-right.webp?v=192ab325"},"red":{"back":"../img/cap/red-back.webp?v=8aab0bc4","front":"../img/cap/red-front.webp?v=33ee0e3b","left":"../img/cap/red-left.webp?v=84a2dd40","right":"../img/cap/red-right.webp?v=3b981033"},"royal-blue":{"back":"../img/cap/royal-blue-back.webp?v=23ae586d","front":"../img/cap/royal-blue-front.webp?v=bb78591b","left":"../img/cap/royal-blue-left.webp?v=9b17a875","right":"../img/cap/royal-blue-right.webp?v=355cc221"},"white":{"back":"../img/cap/white-back.webp?v=b94d2bd9","front":"../img/cap/white-front.webp?v=14be9597","left":"../img/cap/white-left.webp?v=1567746c","right":"../img/cap/white-right.webp?v=b046582b"}}}</script>
+<script src="/js/ds-custom.js?v=3cb66e8c"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="97eb29ce-9e01-43d7-8047-5d59024eeea7" data-domains="doolittlescuba.com,www.doolittlescuba.com"></script>
+<!-- SRC:START --><script>(function(){try{var K='ds-src',D=30*864e5,q=new URLSearchParams(location.search),s=q.get('src'),now=Date.now();if(s&&/^[a-z0-9-]{1,40}$/.test(s)){localStorage.setItem(K,JSON.stringify({s:s,t:now}));}else{var r=JSON.parse(localStorage.getItem(K)||'null');s=r&&now-r.t<D?r.s:null;}if(!s)return;var u='utm_source='+encodeURIComponent(s)+'&utm_medium=partner';window.DS_SRC_UTM=u;function add(h){return h.indexOf('utm_source=')>-1?h:h+(h.indexOf('?')>-1?'&':'?')+u;}function stamp(){document.querySelectorAll('a[href^="https://shop.doolittlescuba.com"]').forEach(function(a){a.href=add(a.href);});document.querySelectorAll('form[action^="https://shop.doolittlescuba.com"]').forEach(function(f){f.action=add(f.action);});}stamp();document.addEventListener('DOMContentLoaded',function(){stamp();if(window.umami&&umami.track)umami.track('partner',{src:s});});document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="https://shop.doolittlescuba.com"]');if(a)a.href=add(a.href);},true);}catch(e){}})();</script><!-- SRC:END -->
+<script defer src="/js/nav.js?v=4fbf7e5a"></script>
+</body>
+</html>

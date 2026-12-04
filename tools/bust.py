@@ -7,7 +7,7 @@ serving the old bytes until its URL changes. Run this last, after any asset chan
 Covers src, href, data-front, data-back, data-sleeve, data-full, data-art and poster attributes in every *.html under the site
 (relative paths resolve against the page; absolute ones against the site root), and the
 `"v": {...}` map inside the Make it yours page data (custom/index.html), whose keys are paths
-relative to /custom/. External URLs, anchors and mailto: links are left alone. A reference to a
+relative to /custom/. The custom hats page (custom/hats/) gets its copy of the cap data refreshed first (tools/custom_hats.py). External URLs, anchors and mailto: links are left alone. A reference to a
 file that does not exist is reported and left alone.
 
 Usage: tools/bust.py            (from anywhere; edits the files in place, prints what changed)
@@ -83,6 +83,7 @@ def bust_html(path):
 if __name__ == '__main__':
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import printful_images; printful_images.apply()   # put the Printful images back over any rebuilt page first
+    import custom_hats; custom_hats.sync()            # the custom hats page carries a copy of the shirt page's cap data
     changed = []
     for dirpath, dirs, files in os.walk(ROOT):
         dirs[:] = [d for d in dirs if not d.startswith('.') and d != 'tools']

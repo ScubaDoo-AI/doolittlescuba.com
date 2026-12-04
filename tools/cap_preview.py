@@ -110,9 +110,9 @@ def main(index):
     for a in A.values():
         for k in a: a[k] = dict(a[k], src=ver(a[k]['src'])) if not a[k]['src'].startswith('../') else a[k]
     js = json.dumps(data, separators=(',', ':'), sort_keys=True)
-    page = os.path.join(ROOT, 'custom', 'index.html'); h = open(page, encoding='utf-8').read()
+    page = os.path.join(ROOT, 'custom', 'hats', 'index.html'); h = open(page, encoding='utf-8').read()   # the custom hats page (paths stay relative to /custom/: the page sets data-base="../")
     h2 = re.sub(r'(<script type="application/json" id="cap-preview">).*?(</script>)', lambda m: m.group(1) + js + m.group(2), h, count=1, flags=re.S)
-    if h2 == h and js not in h: sys.exit('custom/index.html: no cap-preview block')
+    if h2 == h and js not in h: sys.exit('custom/hats/index.html: no cap-preview block')
     open(page, 'w', encoding='utf-8').write(h2)
     print(f'{sum(len(v) for v in P.values())} photos, {len(A)} art choices, {len(os.listdir(ART))} stitch files')
 
