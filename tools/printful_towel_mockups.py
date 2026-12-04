@@ -12,8 +12,8 @@ TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 TOWELS = {  # key: (sync variant id, mockup art: 2000 px copy turned 90° counter-clockwise)
-    # 15:04 Clockwork Abyss gears; earlier: OI12 (5666738053), OI20 (5666782211), OI01 (5666686009), OI06 (5666694250), OI16 (5666771574)
-    'OI15_Clockwork-Abyss': (5666767397, CDN + 'DS-OI_OI15_Clockwork-Abyss_mockup-art-ccw-gears.jpg'),
+    # 17:54 Circuit Board backlit; earlier: OI12 (5666738053), OI20 (5666782211), OI01 (5666686009), OI06 (5666694250), OI16 (5666771574), OI15 (5666767397)
+    'OI11_Circuit-Board': (5666719570, CDN + 'DS-OI_OI11_Circuit-Board_mockup-art-ccw-backlit.jpg'),
 }
 
 

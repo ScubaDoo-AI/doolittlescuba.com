@@ -15,9 +15,9 @@ import os, sys, json, time, urllib.request, urllib.error
 TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
-SWAPS = {  # 4 Dec 15:04 (Eric): Clockwork Abyss rerender A, real machined gears (Draft product)
-    # earlier the same day: OI12, OI20 (10:30); OI06, OI16, OI01 Comfy rerenders (11:50); OI06/OI16 coin versions (13:03)
-    'Clockwork Abyss': CDN + 'DS-OI_OI15_Clockwork-Abyss_PF-beach-towel_FINAL-gears_5700x11100.pdf',
+SWAPS = {  # 4 Dec 17:54 (Eric): Circuit Board render B with the stronger backlight (Draft product)
+    # earlier the same day: OI12, OI20 (10:30); OI06, OI16, OI01 rerenders (11:50); OI06/OI16 coin versions (13:03); OI15 gears (15:04)
+    'Circuit Board': CDN + 'DS-OI_OI11_Circuit-Board_PF-beach-towel_FINAL-backlit_5700x11100.pdf',
 }
 APPLY = '--apply' in sys.argv
 
