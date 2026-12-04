@@ -60,7 +60,7 @@ window.DS=(function(){
     var wrap=h('div','deck-wrap'+(cfg.cls?' '+cfg.cls:'')), bar=h('div','deck-bar'); bar.setAttribute('role','group'); bar.setAttribute('aria-label','Choose a line');
     var chips={};
     if(cfg.bar!==false) cfg.lines.forEach(function(l){
-      var c=h('button','chip',esc(l[1])+' <span class="mono">'+items.filter(function(x){return x.line===l[0];}).length+'</span>'); c.type='button'; c.dataset.deckLine=l[0];
+      var c=h('button','chip',esc(l[1])+' <span class="mono">'+(cfg.counts&&cfg.counts[l[0]]!=null?cfg.counts[l[0]]:items.filter(function(x){return x.line===l[0];}).length)+'</span>'); c.type='button'; c.dataset.deckLine=l[0];
       c.addEventListener('click',function(){ setLine(l[0]); track('deck-line',{deck:gridId,line:l[0]}); }); bar.appendChild(c); chips[l[0]]=c;
     });
     var dk=h('div','deck'+(cfg.cls?' '+cfg.cls:'')), hint=h('p','deck-hint',''), row=h('div','deck-row'); dk.appendChild(hint); dk.appendChild(row);

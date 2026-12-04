@@ -27,4 +27,6 @@
   .dd-panel.dd-three{left:0;right:0}
   .top nav .dd-panel a{white-space:normal}
 }
-@media (max-width:420px){.top nav{gap:10px 11px}.top nav>a,.top nav summary{letter-spacing:.02em}}
+@media (max-width:480px){.top nav{gap:10px 8px}.top nav>a,.top nav summary{letter-spacing:0}.nav-n{margin-left:.15em;font-size:.85em}}
+.nav-n{margin-left:.3em;opacity:.65;font-variant-numeric:tabular-nums;letter-spacing:0}
+@media (max-width:389px){.top nav{gap:10px 7px}.top nav>a,.top nav summary{font-size:12px}}

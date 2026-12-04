@@ -16,7 +16,7 @@ Usage: tools/site_nav.py   rewrites the header menu on every page that has one, 
        (line_pages.py, stickers_page.py, towels_page.py, rashguards_page.py, ...), since they copy shells from other pages.
        tools/line_pages.py's nav() calls html() here, so new pages start with the right menu.
 """
-import glob, os, re
+import glob, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -41,6 +41,12 @@ STORY = [('/about/', 'About us', 'nav-about'),
          ('/workshop/', 'Workshop', 'nav-workshop'),
          ('/#contact', 'Contact', 'nav-contact')]
 CART = 'https://shop.doolittlescuba.com/cart'
+# Shop (N): items the shop carries, bundles excluded (js/counts.json, tools/site_counts.py; Eric 4 Dec 2026)
+try:
+    _N = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'js', 'counts.json')))['total']
+    SHOP_LABEL = f'Shop <span class="nav-n">({_N})</span>'
+except Exception:
+    SHOP_LABEL = 'Shop'
 
 NAV_RE = re.compile(r'<nav aria-label="(?:Site|Sections)"[^>]*>.*?</nav>', re.S)
 CSS_TAG = '<link rel="stylesheet" href="/css/nav.css">'
@@ -64,7 +70,7 @@ def _dd(name, ev, cols, cur, cls=''):
 def html(cur=''):
     """The menu for the page at path `cur` (e.g. '/signature/'; site guides pass '/#map')."""
     return ('<nav aria-label="Site">'
-            + _dd('Shop', 'nav-shop', [('By collection', COLLECTIONS), ('Apparel gear', GEAR), ('Goods', GOODS)], cur)
+            + _dd(SHOP_LABEL, 'nav-shop', [('By collection', COLLECTIONS), ('Apparel gear', GEAR), ('Goods', GOODS)], cur)
             + _a('/#map', 'Dive sites', 'nav-map', cur)
             + _a('/custom/', 'Custom', 'nav-custom', cur)
             + _dd('Our story', 'nav-story', [('', STORY)], cur, ' dd-r')

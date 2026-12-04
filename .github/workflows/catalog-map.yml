@@ -19,12 +19,15 @@ jobs:
       - name: Refresh catalog and card links
         run: |
           python tools/catalog_map.py
+          python tools/site_counts.py
+          python tools/home_collections.py
+          python tools/site_nav.py
           python tools/bust.py
       - name: Commit if changed
         run: |
           git config user.name 'catalog-map'
           git config user.email 'actions@users.noreply.github.com'
-          git add -A js/catalog.json '*.html' '*/index.html' 'sites/*/index.html'
+          git add -A js/catalog.json js/counts.json '*.html' '*/index.html' 'sites/*/index.html'
           if git diff --cached --quiet; then echo 'No changes.'; exit 0; fi
           git commit -m 'catalog-map: daily refresh of the site cart catalog'
           for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1

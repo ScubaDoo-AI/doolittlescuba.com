@@ -17,7 +17,7 @@ The Shop menu order is in tools/site_nav.py (COLLECTIONS, GEAR).
 
 Usage: tools/home_collections.py, then tools/bust.py
 """
-import os, re
+import json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOP = 'https://shop.doolittlescuba.com'
@@ -141,8 +141,12 @@ def main():
     s = s[:m.start(2)] + grid + s[m.end(2):]
     lines = ', '.join(f"['{k}','{v}']" for k, v in GROUPS)
     steps = ', '.join(f'{k}:64' for k, _ in GROUPS)
-    s = re.sub(r"lines:\[\[.*?\]\], step:\{[^}]*\}, noun:'collection', bar:(?:false|true),",
-               f"lines:[{lines}], step:{{{steps}}}, noun:'collection', bar:true,", s, count=1)
+    # item counts on the bar (js/counts.json from tools/site_counts.py; bundles excluded), else the number of tiles
+    cp = os.path.join(ROOT, 'js', 'counts.json')
+    cnt = json.load(open(cp)) if os.path.exists(cp) else {}
+    counts = ', '.join(f'{k}:{cnt[k]}' for k, _ in GROUPS if cnt.get(k) is not None)
+    s = re.sub(r"lines:\[\[.*?\]\], step:\{[^}]*\}, noun:'collection', bar:(?:false|true),(?: counts:\{[^}]*\},)?",
+               f"lines:[{lines}], step:{{{steps}}}, noun:'collection', bar:true, counts:{{{counts}}},", s, count=1)
 
     m = re.search(r'(<div class="lines">\s*)(.*?)(\s*</div>\s*<form class="find")', s, re.S)
     arts = re.findall(r'<article class="line" aria-labelledby="([^"]+)">.*?</article>', m.group(2), re.S)
