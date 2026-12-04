@@ -12,8 +12,8 @@ TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 TOWELS = {  # key: (sync variant id, mockup art)
-    'OI12_Satellite-City': (5666738053, CDN + 'DS-OI_OI12_Satellite-City_mockup-art-landscape-2026-12-04.jpg'),
-    'OI20_Summer-Lawn':    (5666782211, CDN + 'DS-OI_OI20_Summer-Lawn_mockup-art-landscape-2026-12-04.jpg'),
+    'OI12_Satellite-City': (5666738053, CDN + 'DS-OI_OI12_Satellite-City_mockup-art-ccw-2026-12-04.jpg'),
+    'OI20_Summer-Lawn':    (5666782211, CDN + 'DS-OI_OI20_Summer-Lawn_mockup-art-ccw-2026-12-04.jpg'),
 }
 
 
@@ -43,7 +43,7 @@ for key, (svid, art) in TOWELS.items():
     pfile = next(f for f in pf['printfiles'] if f['printfile_id'] == pf['variant_printfiles'][0]['placements']['default'])
     W, H = pfile['width'], pfile['height']
     print('  printfile', W, 'x', H, '@', pfile.get('dpi'), 'dpi, fill', pfile.get('fill_mode'))
-    # the mockup print area is landscape (9300 x 4800); the art is portrait, so it goes in turned 90° clockwise
+    # the mockup print area is landscape (9300 x 4800); the art is portrait, so it goes in turned 90° counter-clockwise
     # (pre-rotated copy on the CDN), as on the photos that were up before. The flat shot is turned back upright after.
     body = {'variant_ids': [vid], 'format': 'jpg', 'width': 2000,
             'options': [o for o in pf.get('options', []) if o], 'option_groups': pf.get('option_groups', []),
