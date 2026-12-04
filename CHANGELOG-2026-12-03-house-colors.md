@@ -44,7 +44,7 @@ Checked headless at 390 and 1280 px:
   - Product-page series tabs (`sections/ds-series-tabs.liquid`): House Colors after Hand towels, and listed first in the priority, so House Colors products light that tab.
   - Repo: `shopify-theme/patches/templates/*.json`, `sections/ds-series-tabs.liquid`.
 - **How it was written:**
-  - Actions → Theme push (run after commit 5d…/main) wrote `templates/index.json`, `templates/collection.json` and `sections/ds-series-tabs.liquid` to the live theme. That is the live copy.
+  - Actions → Theme push wrote `templates/index.json`, `templates/collection.json` and `sections/ds-series-tabs.liquid` to the live theme. That is the live copy.
   - A theme_bash copy was also saved as **theme commit 29f0d11**, but **do not publish it**.
     - Shopify refused to publish it (20:5x) because seven files changed on Shopify since that copy was loaded: `assets/ds-name-rules.json`, `blocks/aquatic-personalize.liquid`, `sections/ds-deck.liquid`, `sections/footer-group.json`, `snippets/ds-deck-cards.liquid`, `snippets/view-transition-opt-in.liquid`, `templates/index.json`.
     - Publishing it would overwrite today's name rules and the other pushed work with older copies.
