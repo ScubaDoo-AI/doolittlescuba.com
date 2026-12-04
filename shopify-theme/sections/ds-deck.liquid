@@ -19,7 +19,10 @@
   # Series sub-collections (Eric, 25 Nov 2026: "All collections must use the scrolling tabs when viewing a series"):
   # a sub-collection page lights up its series tab and gets a row of linked chips for the series' other parts.
   assign ds_parent_map = 'aquatic-comic-boat-banter:aquatic-comic|aquatic-comic-self-logged:aquatic-comic|aquatic-comic-buddy-check:aquatic-comic|aquatic-comic-buddy-system:aquatic-comic|aquatic-comic-till-surface:aquatic-comic|aquatic-comic-master-class:aquatic-comic|site-caps:hats|brand-caps:hats|achievement-unlocked:stickers|sticker-packs:stickers|die-cut-stickers:stickers|brand-stickers:stickers|eco:organic|woven-blankets:woven-home|woven-pillows:woven-home|blanket-pillow-sets:woven-home|water-hazard:towels|house-colors:towels|hand-towels:towels|beach-towels:towels' | split: '|'
-  assign ds_children = 'aquatic-comic:aquatic-comic-boat-banter,aquatic-comic-self-logged,aquatic-comic-buddy-check,aquatic-comic-buddy-system,aquatic-comic-till-surface,aquatic-comic-master-class|hats:site-caps,brand-caps|stickers:achievement-unlocked,sticker-packs,die-cut-stickers,brand-stickers|woven-home:blanket-pillow-sets,woven-blankets,woven-pillows|towels:hand-towels,water-hazard,house-colors,beach-towels' | split: '|'
+  # A chip that has parts of its own (Eric, 4 Dec 2026: Water Hazard and House Colors go under Hand Towels): on those
+  # pages the chip stays lit and its parts show as a further row.
+  assign ds_sub_parent = 'water-hazard:hand-towels|house-colors:hand-towels' | split: '|'
+  assign ds_children = 'aquatic-comic:aquatic-comic-boat-banter,aquatic-comic-self-logged,aquatic-comic-buddy-check,aquatic-comic-buddy-system,aquatic-comic-till-surface,aquatic-comic-master-class|hats:site-caps,brand-caps|stickers:achievement-unlocked,sticker-packs,die-cut-stickers,brand-stickers|woven-home:blanket-pillow-sets,woven-blankets,woven-pillows|towels:hand-towels,beach-towels|hand-towels:water-hazard,house-colors' | split: '|'
   if use_default
     assign n = d_handles.size | minus: 1
   else
@@ -143,13 +146,47 @@
           {%- assign pc = collections[active_h] -%}
           <div class="dsd-subs dsd-links" role="group" aria-label="{{ active_l | default: pc.title | escape }}: parts of the series">
             {%- unless active_h == "woven-home" -%}<a href="{{ pc.url }}"{% if page_coll.handle == active_h %} class="on" aria-current="page"{% endif %}>All</a>{%- endunless -%}
+            {%- liquid
+              assign mid_h = ''
+              for sp in ds_sub_parent
+                assign spv = sp | split: ':'
+                if spv[0] == page_coll.handle
+                  assign mid_h = spv[1]
+                endif
+              endfor
+              if mid_h == ''
+                for pair2 in ds_children
+                  assign kv2 = pair2 | split: ':'
+                  if kv2[0] == page_coll.handle and kids contains page_coll.handle
+                    assign mid_h = page_coll.handle
+                  endif
+                endfor
+              endif
+            -%}
             {%- for k in kids -%}
               {%- assign kc = collections[k] -%}
               {%- if kc == blank or kc.products_count == 0 -%}{%- continue -%}{%- endif -%}
-              <a href="{{ kc.url }}"{% if page_coll.handle == k %} class="on" aria-current="page"{% endif %}>{{ kc.title | split: ' · ' | last }}</a>
+              <a href="{{ kc.url }}"{% if page_coll.handle == k or mid_h == k %} class="on"{% endif %}{% if page_coll.handle == k %} aria-current="page"{% endif %}>{{ kc.title | split: ' · ' | last }}</a>
             {%- endfor -%}
             {%- if active_h == "woven-home" -%}<a href="{{ pc.url }}"{% if page_coll.handle == active_h %} class="on" aria-current="page"{% endif %}>All</a>{%- endif -%}
           </div>
+          {%- if mid_h != '' -%}
+            {%- for pair2 in ds_children -%}
+              {%- assign kv2 = pair2 | split: ':' -%}
+              {%- if kv2[0] == mid_h -%}
+                {%- assign kids2 = kv2[1] | split: ',' -%}
+                {%- assign mc = collections[mid_h] -%}
+                <div class="dsd-subs dsd-links dsd-subs2" role="group" aria-label="{{ mc.title | escape }}: lines">
+                  <a href="{{ mc.url }}"{% if page_coll.handle == mid_h %} class="on" aria-current="page"{% endif %}>All {{ mc.title | downcase }}</a>
+                  {%- for k in kids2 -%}
+                    {%- assign kc = collections[k] -%}
+                    {%- if kc == blank or kc.products_count == 0 -%}{%- continue -%}{%- endif -%}
+                    <a href="{{ kc.url }}"{% if page_coll.handle == k %} class="on" aria-current="page"{% endif %}>{{ kc.title }}</a>
+                  {%- endfor -%}
+                </div>
+              {%- endif -%}
+            {%- endfor -%}
+          {%- endif -%}
         {%- endif -%}
       {%- endfor -%}
     {%- endif -%}
@@ -332,6 +369,8 @@
 .dsd-g.on{background:#C8202A;border-color:#C8202A;color:#fff;opacity:1}
 .dsd-g:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
 .dsd-tab.g-off{display:none}
+.dsd-subs2{margin-top:8px;padding-left:14px;border-left:2px solid #C8202A}
+.dsd-subs2 a{font-size:.92em}
 .dsd-group{flex:0 0 auto;align-self:center;margin-left:14px;padding:4px 10px 4px 14px;border-left:1px solid rgb(var(--color-foreground-rgb) / .25);font-size:11px;letter-spacing:.12em;text-transform:uppercase;opacity:.55;white-space:nowrap}
 .dsd-tab.is-on{opacity:1;font-weight:600;border-bottom-color:#C8202A}
 .dsd-tab:focus-visible{outline:2px solid #C8202A;outline-offset:2px}
