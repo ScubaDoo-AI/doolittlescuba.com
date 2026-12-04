@@ -162,7 +162,7 @@ def main_block():
         <dt>Made</dt><dd>Made to order by Printful &middot; machine wash cold</dd>
         <dt>Price</dt><dd>{PRICE}</dd>
       </dl>
-      <p class="tw-next"><strong>Beach towels are in the works.</strong> A full-size Water Hazard beach towel line is being drawn now; <a href="/#contact" data-umami-event="towels-beach-news">get word when it lands</a>.</p>
+      <p class="tw-next"><strong>Want something bigger?</strong> The beach blanket towels are 36 &times; 72 in, soft enough to stretch out on, with optical illusions printed edge to edge; <a href="{SHOP}/collections/beach-towels" data-umami-event="towels-beach-blankets">see them in the shop</a>.</p>
     </section>
 
     <section id="make" aria-labelledby="make-h">

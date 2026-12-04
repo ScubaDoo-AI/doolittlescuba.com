@@ -90,12 +90,12 @@ NEW.update({
 })
 NEW.update({
     'beach-towels': cdn_tile('beach-towels', 'illusions · 36 × 72 in', '#2A6F8F', f'{SHOP}/collections/beach-towels',
-                             'Full-size beach towels printed edge to edge: lay one down and the sand turns into a maze.',
+                             'Beach blanket towels, soft enough to stretch out on and printed edge to edge: lay one down and the sand turns into a maze.',
                              'beach-towel-white-36x72-front-6b074bb077467.jpg?v=1795753764',
                              'beach-towel-white-36x72-flat-6b074bb076b21.jpg?v=1795753503',
                              'beach-towel-white-36x72-product-details-6b074bb07718f.jpg?v=1795753370',
-                             'Beach towels · the collection', 'Open the beach towels',
-                             'The Hyper Maze beach towel (Printful mockup)', 'Beach towels', '36 × 72 in, $59'),
+                             'Beach blanket towels · the collection', 'Open the beach blanket towels',
+                             'The Hyper Maze beach blanket towel (Printful mockup)', 'Beach blanket towels', '36 × 72 in, soft, $59'),
     'woven': cdn_tile('woven', 'woven · 12 designs', '#0E1B33', f'{SHOP}/collections/woven-home',
                       'Woven blankets and pillows in twelve house designs, from Argyle to Diver Down, or the set of all three.',
                       'ds-woven-24-blanket-50x60.jpg', 'ds-woven-24-pillow-a-woven.jpg', 'ds-woven-24-set.jpg',
@@ -113,7 +113,7 @@ NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-b
 
 
 # tiles rebuilt from NEW even when the page already has them, and tiles taken off the deck
-REPLACE = {'towels'}  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
+REPLACE = {'towels', 'beach-towels'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
 DROP = {'house-colors'}  # 4 Dec 2026: under the Hand towels tile
 
 

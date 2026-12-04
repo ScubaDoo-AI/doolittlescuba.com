@@ -103,6 +103,11 @@
           assign nm = last_part
           assign ln = first_part
         endif
+        if p.tags contains 'beach-towel'
+          # beach blanket towels (Eric, 4 Dec 2026): spine shows the design name, tag line says what it is
+          assign nm = p.title | remove: ' Beach Blanket Towel' | remove: ' Beach Towel'
+          assign ln = 'Beach blanket towel'
+        endif
         # Line labels that came out as a bare word from the title (25 Nov 2026 review): "Bali — Dark cap" read "Dark",
         # "Bali — organic cap" read "organic", "The Side Mark — cap" read "cap".
         assign is_capish = false
