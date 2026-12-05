@@ -16,7 +16,7 @@ from catalog_map import TOKEN, API
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GROUPS = {'apparel': 'apparel', 'goods': 'goods', 'offtopic': 'off-topic'}
 LINES = ['signature-series', 'certified-ish', 'aquatic-comic', 'hats', 'organic', 'jackets', 'rash-guards', 'custom',
-         'towels', 'hand-towels', 'water-hazard', 'house-colors', 'beach-towels', 'woven-home', 'stickers',
+         'his-and-hers-swim', 'towels', 'hand-towels', 'water-hazard', 'house-colors', 'beach-towels', 'woven-home', 'body-pillows', 'stickers',
          '1n73ll1g3nc3', 'off-world-hunt-club']
 BUNDLE = {'pair', 'woven-set'}
 

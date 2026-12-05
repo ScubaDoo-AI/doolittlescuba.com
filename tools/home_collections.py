@@ -25,12 +25,12 @@ SHOP = 'https://shop.doolittlescuba.com'
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
 # 4 Dec 2026 (Eric 10:25 "bigger yet apparel and goods"): apparel first (lines, gear, custom, off topic), then goods.
-ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'custom', 'towels',
-         'woven', 'stickers', 'n73', 'off-world']
+ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'swim', 'custom', 'towels',
+         'woven', 'body-pillows', 'stickers', 'n73', 'off-world']  # 4 Dec 2026 21:20: swim after rash guards, body pillows after blankets & pillows
 # 4 Dec 2026 (Eric 10:39 "apparel with a drop down, next goods ... then off topic"; two rows, no dropdown): each tile
 # belongs to a group, and the deck's line bar (Apparel / Goods / Off topic) shows one group at a time, as on the shop.
 GROUPS = [('apparel', 'Apparel'), ('goods', 'Goods'), ('offtopic', 'Off topic')]
-GROUP_OF = {'towels': 'goods', 'woven': 'goods', 'stickers': 'goods', 'n73': 'offtopic', 'off-world': 'offtopic'}
+GROUP_OF = {'towels': 'goods', 'woven': 'goods', 'body-pillows': 'goods', 'stickers': 'goods', 'n73': 'offtopic', 'off-world': 'offtopic'}
 # 3 Dec 2026 (Eric 11:50/11:52): Hand towels, Beach towels, Blankets & pillows, then Stickers, then Custom, as on the shop.
 STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-n73-h', 'line-offworld-h']
 
@@ -107,6 +107,19 @@ NEW.update({
                       'Blankets &amp; pillows · the collection', 'Open the blankets and pillows',
                       'The Argyle woven blanket with the DS octopus mark (woven preview)', 'Blankets &amp; pillows', 'woven, not printed'),
 })
+# 4 Dec 2026 21:20 (Eric: "Add these and beach blankets and body pillows to DoolittleScuba.com"): the swim pairs and the body pillows
+NEW.update({
+    'swim': cdn_tile('swim', '41 pairs · one-piece · trunks · board shorts', '#122A55', '/swim/',
+                     'His and hers swim: a one-piece for her, swim trunks or board shorts for him, in patterns that belong together without matching.',
+                     'all-over-print-one-piece-swimsuit-white-front-6b1316db15554.jpg?v=1796429052', 'all-over-print-recycled-swim-trunks-white-front-6b13177b978fd.jpg?v=1796428021', 'all-over-print-mens-board-shorts-black-front-6b13192bc3901.jpg?v=1796428021',
+                     'His &amp; hers swim · the collection', 'Open the swim pairs',
+                     'The Mermaid Treasury one-piece swimsuit, half of the Plunder &amp; Pearl pair (Printful mockup)', 'His &amp; hers swim', '41 pairs, from $49'),
+    'body-pillows': cdn_tile('body-pillows', '22 designs · 20 × 54 in', '#122A55', '/body-pillows/',
+                             'Body pillows printed on both sides: a manatee, a whale shark, an octopus, a scuba tank and a mermaid tail, 54 inches long.',
+                             'ds-bp-01-front-back.jpg?v=1796436058', 'ds-bp-09-front-back.jpg?v=1796436058', 'ds-bp-22-front-back.jpg?v=1796408734',
+                             'Body pillows · the collection', 'Open the body pillows',
+                             'The West Indian Manatee body pillow, front above back (preview)', 'Body pillows', '20 × 54 in, two-sided'),
+})
 for _k in ('beach-towels', 'woven'):  # these two live on the shop, not on a site page
     NEW[_k] = NEW[_k].replace('">the page</a>', '">the shop</a>').replace('.jpg&width=600', '.jpg?width=600')
 # House Colors had its own tile 3 Dec; 4 Dec ("House Colors hand towels should be under the towels tab") it is part of
@@ -118,7 +131,7 @@ NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-b
 
 
 # tiles rebuilt from NEW even when the page already has them, and tiles taken off the deck
-REPLACE = {'towels', 'beach-towels'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
+REPLACE = {'towels', 'beach-towels', 'swim', 'body-pillows'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
 DROP = {'house-colors', 'beach-towels'}  # beach-towels: 4 Dec 10:24, under the one Towels tile  # 4 Dec 2026: under the Hand towels tile
 
 

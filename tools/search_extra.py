@@ -105,9 +105,25 @@ def main():
     # hand towels
     for f in figures('towels'):
         name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
+        if attr(f, 'data-line') == 'beach-blanket':  # 4 Dec 2026: beach blanket towels on /towels/
+            add(attr(f, 'data-slug'), name, 'Beach blanket towel', 'Beach blanket towels', '/towels/', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'beach blanket towel illusion']), None)
+            continue
         series = 'House Colors' if attr(f, 'data-line') == 'house-colors' else 'Water Hazard'  # 3 Dec 2026: House Colors on /towels/
         add(attr(f, 'data-slug'), name, series + ' hand towel', 'Hand towels', '/towels/', attr(f, 'src'),
             ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), series, 'towel']), find_product(attr(f, 'data-buy')))
+    # 4 Dec 2026: the swim pairs (/swim/) and the body pillows (/body-pillows/)
+    if os.path.exists(f'{SITE}/swim/index.html'):
+        for f in figures('swim'):
+            name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
+            garment = sub.split(' · ')[0]
+            add(attr(f, 'data-slug'), f'{name} {garment.lower()}', 'His & hers swim · ' + inner(f, 'mono sw-who'), 'His & hers swim', '/swim/', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), 'swim swimsuit swimwear bathing suit pair couple']), None)
+    if os.path.exists(f'{SITE}/body-pillows/index.html'):
+        for f in figures('body-pillows'):
+            name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
+            add(attr(f, 'data-slug'), name + ' body pillow', 'Body pillow · 20 × 54 in', 'Body pillows', '/body-pillows/', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'body pillow']), None)
     # jackets
     for f in figures('jackets'):
         name, sub = inner(f, 'dz-t') or attr(f, 'data-cap').split(' · ')[0], inner(f, 'dz-s')

@@ -4,8 +4,8 @@
 Shop and Our story open a drop-down (<details>, so it works without JavaScript):
   Shop       the shop's Main menu, item for item (3 Dec 2026):
              By collection: Signature, Certified-ish, Off-World Hunt Club, 1N73LL1G3NC3, Surface Interval, Organic, Everything
-             Apparel gear:  Rash guards, Caps & beanies, Cap & tee pairs, Jackets
-             Goods:         Towels, Blankets & pillows, Stickers (4 Dec 2026)
+             Apparel gear:  Rash guards, His & hers swim (4 Dec), Caps & beanies, Cap & tee pairs, Jackets
+             Goods:         Towels, Blankets & pillows, Body pillows, Stickers (4 Dec 2026)
   Our story  About us, Logbook, Workshop, Contact
 
 The inner links keep their old Umami event names (nav-collections, nav-hats, ...) so the numbers carry on.
@@ -29,12 +29,14 @@ COLLECTIONS = [('/signature/', 'Signature Series', 'nav-signature'),
                ('/organic/', 'Organic', 'nav-organic'),
                ('/#lines', 'Everything', 'nav-collections')]
 GEAR = [('/rash-guards/', 'Rash guards', 'nav-rashguards'),
+        ('/swim/', 'His &amp; hers swim', 'nav-swim'),   # 4 Dec 2026
         ('/caps/', 'Caps &amp; beanies', 'nav-hats'),
         ('https://shop.doolittlescuba.com/collections/pairs', 'Cap &amp; tee pairs', 'nav-pairs'),
         ('/jackets/', 'Jackets', 'nav-jackets')]
 # 4 Dec 2026: apparel and goods, as on the shop
 GOODS = [('/towels/', 'Towels', 'nav-towels'),
         ('https://shop.doolittlescuba.com/collections/woven-home', 'Blankets &amp; pillows', 'nav-woven'),
+        ('/body-pillows/', 'Body pillows', 'nav-body-pillows'),   # 4 Dec 2026
         ('/stickers/', 'Stickers', 'nav-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),
          ('/#logbook', 'Logbook', 'nav-logbook'),

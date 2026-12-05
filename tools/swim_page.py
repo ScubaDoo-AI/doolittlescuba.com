@@ -1,0 +1,201 @@
+#!/usr/bin/env python3
+"""The His & Hers Swim page, /swim/ (Eric, 4 Dec 2026: "Add these and beach blankets and body pillows to DoolittleScuba.com").
+
+41 pairs, each a women's one-piece (hers) with men's swim trunks and board shorts (his) in a complementary pattern:
+123 products, all-over printed to order by Printful (272, 571, 1483). Shopify: tag series:swim-pairs, pairs share
+set:NN, collection his-and-hers-swim. The list is tools/swim.json (pair name, hers / his design names, product handles,
+Shopify image file names, trim colour); the images are the Shopify product mockups on the brand navy background.
+
+The shell (head, status banner, nav, footer, scripts) is copied from stickers/index.html, as tools/towels_page.py does.
+Cards link to the shop product pages; they carry no data-sku (sizes are picked in the shop).
+
+  tools/swim_page.py      # (re)build swim/index.html, then tools/site_nav.py, tools/search_extra.py and tools/bust.py
+"""
+import html, json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SHOP = 'https://shop.doolittlescuba.com'
+CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
+SETS = json.load(open(os.path.join(ROOT, 'tools', 'swim.json'), encoding='utf-8'))
+# key, garment, price from, price to, sizes
+KINDS = [('op', 'One-piece swimsuit', '$49', '$53', 'XS–3XL'),
+         ('tr', 'Swim trunks', '$68', '$78', '2XS–6XL'),
+         ('bs', 'Board shorts', '$72', '$82', '2XS–6XL')]
+E = html.escape
+
+
+def slug(s):
+    return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
+
+
+def card(s, key, garment, price, top, sizes):
+    p = s['p'][key]
+    who, name = ('Hers', s['hers']) if key == 'op' else ('His', s['his'])
+    front, back = (f'{CDN}{p["img"][v]}&width=1400' for v in ('front', 'back'))
+    thumb = f'{CDN}{p["img"]["front"]}&width=600'
+    url = f'{SHOP}/products/{p["handle"]}'
+    cid = f'{slug(name)}-{key}'
+    return (f'<figure class="sh sw" id="d-{cid}" data-kind="swim" data-line="swim" data-slug="{cid}" data-code="SWIM-{s["n"]}" data-set="{s["n"]}" data-price="{price}">'
+            f'<button type="button" class="sh-img" data-front="{front}" data-back="{back}" '
+            f'data-cap="{E(name)} — {garment.lower()} · {E(s["pair"])} · from {price}" data-umami-event="swim-open" data-umami-event-swim="{s["n"]}-{key}">'
+            f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(name)} {garment.lower()}, {who.lower()} half of the {E(s["pair"])} pair: front mockup"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(name)}</span><span class="mono sw-who">{who}</span></span>'
+            f'<span class="dz-s">{garment} · {sizes}</span>'
+            f'<span class="sw-buy"><span class="price">{price}–{top}</span><a class="txt" href="{url}" data-umami-event="swim-shop" data-umami-event-swim="{s["n"]}-{key}">In the shop &rarr;</a></span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the front or the back"><button type="button" class="on" data-side="front" aria-pressed="true">Front</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Back</button></span></figcaption></figure>')
+
+
+STYLE = '''<style>
+/* His & Hers Swim: brand navy, the mockups' own background */
+.hero .sheet img{width:100%;height:auto;display:block;border-radius:3px;border:1px solid rgba(255,255,255,.14)}
+.sw-pair{margin-top:clamp(26px,4vw,44px);scroll-margin-top:90px}
+.sw-pair h3{font-size:var(--s2);color:var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.sw-pair h3 .mono{font-size:var(--s-1);color:var(--muted)}
+.sw-pair > p{color:var(--muted);max-width:72ch;margin:6px 0 14px}
+.sw-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 20px;max-width:960px}
+@media (max-width:640px){.sw-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
+.sw .sh-img{aspect-ratio:1;border:1px solid #1B2C52;border-radius:8px;background:#122A55;box-shadow:0 10px 22px -18px rgba(18,42,85,.5)}
+.sw .sh-img img{border-radius:7px;object-fit:cover}
+.sw-who{font-size:var(--s-1);color:var(--muted);margin-left:auto;text-transform:uppercase;letter-spacing:.06em}
+.sw-buy{display:flex;align-items:baseline;gap:12px;margin-top:4px;flex-wrap:wrap}
+.sw-buy .price{font-weight:700;color:#C8202A}
+.sw-index{display:flex;flex-wrap:wrap;gap:8px 10px;margin:14px 0 0;padding:0;list-style:none;max-width:960px}
+.sw-index a{display:inline-block;padding:5px 11px;border:1px solid var(--rule);border-radius:999px;font-size:var(--s-1);text-decoration:none;color:var(--ink)}
+.sw-index a:hover{border-color:#C8202A;color:#C8202A}
+.sw-specs{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;max-width:72ch}
+.sw-specs dt{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.sw-specs dd{margin:0}
+.sw-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:960px}
+@media (max-width:760px){.sw-three{grid-template-columns:1fr}}
+.sw-three h3{font-size:var(--s1);margin:0 0 8px}
+</style>'''
+
+
+def main_block():
+    n = len(SETS)
+    pairs = ''.join(
+        f'<div class="sw-pair" id="pair-{s["n"]}"><h3>{E(s["pair"])} <span class="mono">pair {s["n"]}</span></h3>'
+        f'<p>Hers: {E(s["hers"])}, the one-piece. His: {E(s["his"])}, as swim trunks or board shorts.</p>'
+        f'<div class="sh-grid sw-grid">{"".join(card(s, *k) for k in KINDS)}</div></div>' for s in SETS)
+    index = ''.join(f'<li><a href="#pair-{s["n"]}">{E(s["pair"])}</a></li>' for s in SETS)
+    h = SETS[0]
+    hero = f'{CDN}{h["p"]["op"]["img"]["front"]}&width=900'
+    hero2 = f'{CDN}{h["p"]["bs"]["img"]["front"]}&width=900'
+    return f'''<main>
+  <div class="deep hero-band"><div class="wrap">
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Doolittle Scuba &middot; His &amp; Hers Swim</p>
+        <h1>Matched, not matching.</h1>
+        <p class="lede">{n} swim pairs for two: a one-piece for her and swim trunks or board shorts for him, in patterns that belong together without being the same. Pirates and mermaids, the kraken and the fleet, the wreck and the reef. Printed edge to edge and made to order, with a small DS mark on every piece.</p>
+        <div class="cta">
+          <a class="btn" data-umami-event="hero-swim" href="#pairs">See the pairs</a>
+          <a class="btn ghost" data-umami-event="hero-swim-shop" href="{SHOP}/collections/his-and-hers-swim">Shop the collection</a>
+        </div>
+      </div>
+      <figure class="sheet" style="margin:0">
+        <div class="coord mono" aria-label="{n} pairs, {n * 3} pieces, from $49">{n} PAIRS &nbsp;&middot;&nbsp; {n * 3} PIECES &nbsp;&middot;&nbsp; FROM $49</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <img src="{hero}" alt="The {E(h["hers"])} one-piece swimsuit, front" width="900" height="900">
+          <img src="{hero2}" alt="The {E(h["his"])} board shorts, front" width="900" height="900">
+        </div>
+      </figure>
+    </div>
+  </div></div>
+  <div class="wrap">
+
+    <section id="pairs" aria-labelledby="pairs-h">
+      <div class="head">
+        <h2 id="pairs-h">The pairs</h2>
+        <p>Each pair is three pieces: her one-piece, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
+      </div>
+      <ul class="sw-index" aria-label="Jump to a pair">{index}</ul>
+{pairs}
+      <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/his-and-hers-swim" data-umami-event="swim-shop-collection">Shop all {n} pairs</a></p>
+      <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs. Patterns are computer-generated artwork, finished and laid out by Doolittle Scuba. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
+    </section>
+
+    <section id="swim-specs" aria-labelledby="specs-h">
+      <div class="head"><h2 id="specs-h">The three pieces</h2></div>
+      <div class="sw-three">
+        <div>
+          <h3>One-piece swimsuit</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>XS to 3XL</dd>
+            <dt>Fit</dt><dd>Scoop neck, low scoop back, cheeky cut</dd>
+            <dt>Fabric</dt><dd>Polyester and elastane, four-way stretch, chlorine-resistant; double-layer front</dd>
+            <dt>Price</dt><dd>$49 (2XL $51, 3XL $53)</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Swim trunks</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>2XS to 6XL</dd>
+            <dt>Fit</dt><dd>Elastic waist with drawcord, mesh liner, mesh pockets</dd>
+            <dt>Fabric</dt><dd>Recycled polyester and spandex, quick-drying, UPF 50+</dd>
+            <dt>Price</dt><dd>$68, plus $2 a size above XL</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Board shorts</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>2XS to 6XL</dd>
+            <dt>Fit</dt><dd>Longer leg, drawcord waist, side pockets and a flap pocket at the back</dd>
+            <dt>Fabric</dt><dd>Polyester and spandex, quick-drying</dd>
+            <dt>Price</dt><dd>$72, plus $2 a size above XL</dd>
+          </dl>
+        </div>
+      </div>
+      <p class="dz-note" style="margin-top:16px">All three are printed to order by Printful. Board shorts take longer to arrive than the other two. Light and white areas of any printed swimwear can be less opaque when wet.</p>
+    </section>
+
+    <section id="make" aria-labelledby="make-h">
+      <div class="head"><h2 id="make-h">More from the shop</h2></div>
+      <div class="two">
+        <div class="card">
+          <h3>Rash guards</h3>
+          <p>The Signature Series dive sites, all-over printed on five cuts of rash guard.</p>
+          <a class="btn ghost" href="/rash-guards/" data-umami-event="make-rash-guards">See the rash guards</a>
+        </div>
+        <div class="card">
+          <h3>Towels</h3>
+          <p>Hanging hand towels for the boat rail and beach blanket towels for the sand.</p>
+          <a class="btn ghost" href="/towels/" data-umami-event="make-towels">See the towels</a>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</main>'''
+
+
+HEAD_TITLE = 'His & Hers Swim: matched swim pairs · Doolittle Scuba'
+DESC = ('Swim pairs for two: a one-piece swimsuit for her and swim trunks or board shorts for him, in complementary '
+        'patterns from pirates and mermaids to the wreck and the reef. 41 pairs, printed edge to edge and made to order, from $49.')
+
+
+def build():
+    src = open(f'{ROOT}/stickers/index.html', encoding='utf-8').read()
+    head, rest = src.split('<main>', 1)
+    tail = rest.split('</main>', 1)[1]
+    head = re.sub(r'<title>.*?</title>', f'<title>{E(HEAD_TITLE)}</title>', head)
+    head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + E(DESC), head)
+    head = head.replace('https://doolittlescuba.com/stickers/', 'https://doolittlescuba.com/swim/')
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1His &amp; Hers Swim: matched swim pairs', head)
+    og = f'{CDN}{SETS[0]["p"]["op"]["img"]["front"]}&amp;width=1200'
+    head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
+    head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Mermaid Treasury one-piece swimsuit on navy', head)
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>',
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "His & Hers Swim · Doolittle Scuba", '
+                  '"url": "https://doolittlescuba.com/swim/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
+    head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
+    assert '.sw-pair' in head, 'page style not placed'
+    tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
+    os.makedirs(f'{ROOT}/swim', exist_ok=True)
+    open(f'{ROOT}/swim/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
+    print('swim/index.html:', len(SETS), 'pairs,', len(SETS) * 3, 'pieces')
+
+
+if __name__ == '__main__':
+    build()

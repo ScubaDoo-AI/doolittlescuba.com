@@ -10,7 +10,7 @@ Images live in img/towels/: <slug>.webp (Printful mockup), <slug>-art.webp (the 
 
   tools/towels_page.py      # (re)build towels/index.html, then tools/catalog_map.py and tools/bust.py
 """
-import html, os, re
+import html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOP = 'https://shop.doolittlescuba.com'
@@ -60,6 +60,29 @@ SETS = [('set-1', 'Set one', 'The first six: bingo, the mood gauge, the departur
 
 E = html.escape
 
+# Beach blanket towels (4 Dec 2026, Eric: "Add these and beach blankets and body pillows to DoolittleScuba.com"): the
+# 36 x 72 in illusion and life-size towels (Shopify collection beach-towels, tag series:ds-oi, $59, Printful). The list
+# is tools/beach_blankets.json: code, title, handle, live (Active in the shop), the design line, and the Shopify image
+# file names for the flat and the hanging mockup. Drafts say "Coming soon" and carry no shop link; archived designs are left out.
+BEACH = json.load(open(os.path.join(ROOT, 'tools', 'beach_blankets.json'), encoding='utf-8'))
+BEACH_PRICE = '$59'
+
+
+def beach_card(b):
+    slug = b['handle'].replace('-beach-towel', '') + '-beach-blanket-towel'
+    flat, hang, thumb = f'{CDN}{b["flat"]}&width=1400', f'{CDN}{b["hang"]}&width=1400', f'{CDN}{b["flat"]}&width=600'
+    buy = (f'<a class="txt" href="{SHOP}/products/{b["handle"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}">In the shop &rarr;</a>'
+           if b['live'] else '<span class="bt-soon">Coming soon</span>')
+    return (f'<figure class="sh tw bt" id="d-{slug}" data-kind="towel" data-line="beach-blanket" data-slug="{slug}" data-code="{b["code"]}" data-price="{BEACH_PRICE}">'
+            f'<button type="button" class="sh-img" data-front="{flat}" data-back="{hang}" '
+            f'data-cap="{E(b["title"])} — beach blanket towel · 36 × 72 in · {BEACH_PRICE}" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
+            f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(b["title"])} beach blanket towel laid flat: Printful mockup"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["title"])}</span><span class="mono tw-code">{b["code"]}</span></span>'
+            f'<span class="dz-s">{E(b["line"])}</span>'
+            f'<span class="tw-buy"><span class="price">{BEACH_PRICE}</span>{buy}</span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the towel flat or hanging"><button type="button" class="on" data-side="front" aria-pressed="true">Flat</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Hanging</button></span></figcaption></figure>')
+
 
 def ver(rel):
     """the ?v= hash bust.py would give; bust.py rewrites it anyway"""
@@ -105,6 +128,8 @@ STYLE = '''<style>
 .tw-specs dd{margin:0}
 .tw-house .sh-img{background:#0C1829}
 .tw-shopset{margin:18px 0 0}
+.bt .sh-img{aspect-ratio:1;background:#122A55;border-color:#1B2C52}
+.bt-soon{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .tw-next{margin:18px 0 0;padding:12px 16px;border-left:3px solid #B8862B;background:rgba(184,134,43,.08);max-width:72ch}
 </style>'''
 
@@ -123,6 +148,7 @@ def main_block():
         <div class="cta">
           <a class="btn" data-umami-event="hero-towels" href="#towels">Water Hazard</a>
           <a class="btn ghost" data-umami-event="hero-towels-house" href="#house-colors">House Colors</a>
+          <a class="btn ghost" data-umami-event="hero-towels-beach" href="#beach-blanket-towels">Beach blanket towels</a>
         </div>
       </div>
       <figure class="sheet" style="margin:0">
@@ -152,6 +178,22 @@ def main_block():
       <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
 
+    <section id="beach-blanket-towels" aria-labelledby="beach-h">
+      <div class="head">
+        <h2 id="beach-h">Beach blanket towels</h2>
+        <p>The big ones: 36 &times; 72 in, soft enough to stretch out on, with the art printed edge to edge. Lay one down and the sand turns into a sinkhole, a maze or a life-size sea turtle. {len(BEACH)} designs, {BEACH_PRICE} each; {sum(1 for b in BEACH if b["live"])} are in the shop now. Tap a towel to see it large; switch a card to <em>Hanging</em> for the other view.</p>
+      </div>
+      <div class="sh-grid tw-grid">{"".join(beach_card(b) for b in BEACH)}</div>
+      <p class="tw-shopset"><a class="btn" href="{SHOP}/collections/beach-towels" data-umami-event="towels-shop-beach-blankets">Shop the beach blanket towels</a></p>
+      <dl class="tw-specs" style="margin-top:18px">
+        <dt>Size</dt><dd>36 &times; 72 in</dd>
+        <dt>Fabric</dt><dd>Soft, smooth polyester face over a cotton terry back</dd>
+        <dt>Print</dt><dd>Edge to edge on the face</dd>
+        <dt>Made</dt><dd>Made to order by Printful</dd>
+        <dt>Price</dt><dd>{BEACH_PRICE}</dd>
+      </dl>
+    </section>
+
     <section id="towel-specs" aria-labelledby="specs-h">
       <div class="head"><h2 id="specs-h">The hand towel</h2></div>
       <dl class="tw-specs">
@@ -162,7 +204,6 @@ def main_block():
         <dt>Made</dt><dd>Made to order by Printful &middot; machine wash cold</dd>
         <dt>Price</dt><dd>{PRICE}</dd>
       </dl>
-      <p class="tw-next"><strong>Want something bigger?</strong> The beach blanket towels are 36 &times; 72 in, soft enough to stretch out on, with optical illusions printed edge to edge; <a href="{SHOP}/collections/beach-towels" data-umami-event="towels-beach-blankets">see them in the shop</a>.</p>
     </section>
 
     <section id="make" aria-labelledby="make-h">
@@ -208,7 +249,7 @@ def build():
     out = head + main_block() + tail
     os.makedirs(f'{ROOT}/towels', exist_ok=True)
     open(f'{ROOT}/towels/index.html', 'w', encoding='utf-8').write(out)
-    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors')
+    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(BEACH), 'beach blanket towels')
 
 
 if __name__ == '__main__':
