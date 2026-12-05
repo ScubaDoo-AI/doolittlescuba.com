@@ -8,6 +8,9 @@ handle, live, kind, the product copy's opening lines, the Shopify image file, pr
 While a pillow is a Shopify draft its card says "Coming soon" and has no shop link; set "live": true in the json (or
 rebuild the json from the store) when it goes on sale and re-run.
 
+Copy rule (Eric, 5 Dec 2026): the artwork credit is "made, compiled and edited by Eric"; never mention AI or
+computer-generated imagery, and never say "drawn by hand" for this line.
+
 The shell is copied from stickers/index.html, as tools/towels_page.py does.
 
   tools/body_pillows_page.py      # (re)build body-pillows/index.html, then tools/site_nav.py, tools/search_extra.py, tools/bust.py
@@ -106,7 +109,7 @@ def main_block():
       </div>
 {sets}
       {shop}
-      <p class="dz-note">Previews made from our print files, not photographs. The pictures are computer-generated artwork, finished and branded by Doolittle Scuba. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
+      <p class="dz-note">Previews made from our print files, not photographs. Pictures made, compiled and edited by Eric Doolittle. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
 
     <section id="pillow-specs" aria-labelledby="specs-h">

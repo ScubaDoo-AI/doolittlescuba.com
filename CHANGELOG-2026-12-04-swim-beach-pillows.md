@@ -7,7 +7,7 @@ Done from the Design & Production project. Site only: the shop theme (deck tabs,
 - A row of pair chips at the top jumps to a pair (`#pair-NN`).
 - Built by `tools/swim_page.py` from `tools/swim.json` (pair names, handles, Shopify image file names, trim). Images are the Shopify mockups on the navy background.
 - Shopify: all 123 went Active at 21:12 (collection `his-and-hers-swim`, tag `series:swim-pairs`, pairs share `set:NN`). Prices $49–53 / $68–78 / $72–82.
-- Copy: "printed to order"; the patterns are described as computer-generated artwork, never "drawn by hand".
+- Copy: "printed to order". **5 Dec, Eric's rule for all site copy:** credit these as "made, compiled and edited by Eric"; always avoid or sidestep any AI or computer-generated imagery reference. Still never "drawn by hand" for this line. The /swim/ and /body-pillows/ notes were reworded to match.
 
 ## New page: /body-pillows/
 - 22 pillows in two groups: The animals (17) and Scenes and gear (5). One picture each, the front above the back; tap to open large.

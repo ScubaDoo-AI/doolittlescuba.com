@@ -6,6 +6,9 @@
 set:NN, collection his-and-hers-swim. The list is tools/swim.json (pair name, hers / his design names, product handles,
 Shopify image file names, trim colour); the images are the Shopify product mockups on the brand navy background.
 
+Copy rule (Eric, 5 Dec 2026): the artwork credit is "made, compiled and edited by Eric"; never mention AI or
+computer-generated imagery, and never say "drawn by hand" for this line.
+
 The shell (head, status banner, nav, footer, scripts) is copied from stickers/index.html, as tools/towels_page.py does.
 Cards link to the shop product pages; they carry no data-sku (sizes are picked in the shop).
 
@@ -113,7 +116,7 @@ def main_block():
       <ul class="sw-index" aria-label="Jump to a pair">{index}</ul>
 {pairs}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/his-and-hers-swim" data-umami-event="swim-shop-collection">Shop all {n} pairs</a></p>
-      <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs. Patterns are computer-generated artwork, finished and laid out by Doolittle Scuba. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
+      <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs. Patterns made, compiled and edited by Eric Doolittle. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
 
     <section id="swim-specs" aria-labelledby="specs-h">
