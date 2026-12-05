@@ -1,0 +1,28 @@
+# US shipping per item for the Printful profiles (tools/ship_units.py). By hand only: dry first, then apply.
+name: Shipping per item
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'dry | apply', default: 'dry' }
+permissions:
+  contents: read
+concurrency: ship-units
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: python tools/ship_units.py "${{ inputs.mode }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ship-units
+          path: ship-units-report.json
+          retention-days: 90
