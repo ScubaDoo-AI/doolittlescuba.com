@@ -114,12 +114,30 @@ def catalog(out='printkk_catalog.json', detail_words=None):
     print('saved', out, len(prods), 'products,', len(res['details']), 'details', flush=True)
 
 
+def search(words, out='printkk_catalog.json'):
+    """Name search (fuzzy) for each word, all pages → out {word: [products]}."""
+    res = {}
+    for w in words:
+        q = w.replace('_', ' '); got, cur = [], 1
+        while True:
+            time.sleep(1.05)
+            c, r = call('GET', '/api/v1/product/page', {'current': cur, 'size': 50, 'productName': q})
+            if c != 200 or not isinstance(r, dict): print('fail', q, cur, c, str(r)[:200], flush=True); break
+            d = r.get('data') or {}; recs = d.get('records') or []
+            got += recs
+            if not recs or len(got) >= int(d.get('total') or 0): break
+            cur += 1
+        res[q] = got; print(q, len(got), flush=True)
+        json.dump(res, open(out, 'w'), indent=1)
+
+
 if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
     if sys.argv[1] == 'raw':
         for u in sys.argv[2:]:
             t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:400000]}')
     elif sys.argv[1] == 'docs': docs(sys.argv[2:])
+    elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
     elif sys.argv[1] == 'get':
         code, r = get(sys.argv[2], dict(a.split('=', 1) for a in sys.argv[3:]))
