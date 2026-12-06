@@ -26,7 +26,9 @@ jobs:
           A: ${{ inputs.args }}
         run: |
           re='^(batch( [0-9]+)?|design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
-          python -u tools/printkk.py $A | tee out.log
+          set -o pipefail
+          command -v pdftoppm >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null
+          python -u tools/printkk.py $A 2>&1 | tee out.log
       - name: Save the design list
         if: always()
         run: |
