@@ -280,6 +280,8 @@ def bpcovers(nums=None):
     for n in (nums or sorted(BP_NAMES)):
         k = f'{n:02d}'
         if st.get(k, {}).get('design_code'): print(k, 'done already', st[k]['design_code'], flush=True); continue
+        code = bp_existing(k)
+        if code: finish_bp(st, k, n, None, code); continue
         f = upload(f'{raw}/printkk-art/ds-bp-{k}-front-kk.jpg', f'ds-bp-{k}-front-kk.jpg', keep=True)
         b = upload(f'{raw}/bp-backs-2026-12-06/ds-bp-{k}-back-kk.jpg', f'ds-bp-{k}-back-v2-kk.jpg', keep=True)
         if not (f and b): print(k, 'upload failed', flush=True); continue
@@ -289,23 +291,39 @@ def bpcovers(nums=None):
         c, r = call('POST', '/api/v1/design', body)
         task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
         if isinstance(task, dict): task = task.get('taskId')
-        if not task: print(k, 'design fail', c, str(r)[:300], flush=True); continue
-        st[k] = {'task': task, 'design_code': None}; json.dump(st, open(BP_KK, 'w'), indent=1)
-        for i in range(30):
-            time.sleep(8)
-            c, t = call('GET', f'/api/v1/design/task/{task}')
-            d = (t.get('data') or {}) if isinstance(t, dict) else {}
-            if d.get('designCode') or d.get('designTaskStatus') in ('completed', 'failed'): break
-        code = d.get('designCode')
-        if code:
-            c, dd = call('GET', f'/api/v1/design/{code}')
-            spec = ((dd.get('data') or {}).get('designSpecifications') or [{}])[0]
-            nm = f'Body Pillow Cover 20x54 DS-BP-{k} {BP_NAMES[n]} v2'
-            call('PUT', f'/api/v1/design/{code}', {'designName': nm})
-            st[k] = {'task': task, 'design_code': code, 'spec_code': spec.get('designSpecificationCode'),
-                     'image': (dd.get('data') or {}).get('designMainImageUrl'), 'name': nm}
-        print(k, json.dumps(st[k]), flush=True)
-        json.dump(st, open(BP_KK, 'w'), indent=1)
+        code = None
+        if task:
+            for i in range(30):
+                time.sleep(8)
+                c, t = call('GET', f'/api/v1/design/task/{task}')
+                d = (t.get('data') or {}) if isinstance(t, dict) else {}
+                if d.get('designCode') or d.get('designTaskStatus') in ('completed', 'failed'): break
+            code = d.get('designCode')
+        if not code:                                   # a 504 can still create the design: look before giving up
+            for i in range(6):
+                time.sleep(15); code = bp_existing(k)
+                if code: break
+        if not code: print(k, 'design not found after create', c, str(r)[:200], flush=True); continue
+        finish_bp(st, k, n, task, code)
+
+
+def bp_existing(k):
+    """The cover-v2 design already made for pillow k, if any (tags DS-BP-k + cover-v2)."""
+    c, r = call('GET', '/api/v1/design/page', {'current': 1, 'size': 50, 'designTag': f'DS-BP-{k}'})
+    for d in ((r.get('data') or {}).get('records') or []) if isinstance(r, dict) else []:
+        if 'cover-v2' in (d.get('designTags') or []) and d.get('designStatus') != 'deleted': return d['designCode']
+    return None
+
+
+def finish_bp(st, k, n, task, code):
+    c, dd = call('GET', f'/api/v1/design/{code}')
+    spec = ((dd.get('data') or {}).get('designSpecifications') or [{}])[0]
+    nm = f'Body Pillow Cover 20x54 DS-BP-{k} {BP_NAMES[n]} v2'
+    call('PUT', f'/api/v1/design/{code}', {'designName': nm})
+    st[k] = {'task': task, 'design_code': code, 'spec_code': spec.get('designSpecificationCode'),
+             'image': (dd.get('data') or {}).get('designMainImageUrl'), 'name': nm}
+    print(k, json.dumps(st[k]), flush=True)
+    json.dump(st, open(BP_KK, 'w'), indent=1)
 
 
 MANIFEST, STATE = 'tools/data/printkk_manifest.json', 'tools/data/printkk_designs.json'
