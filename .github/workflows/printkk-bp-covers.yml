@@ -7,6 +7,9 @@ on:
       shards:
         description: 'JSON list of space-separated pillow numbers, e.g. ["1 2 3","4 6"]'
         required: true
+      ver:
+        description: 'Design set: v2 or v3'
+        default: 'v2'
 permissions:
   contents: write
 jobs:
@@ -27,10 +30,12 @@ jobs:
           PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
           PRINTKK_WRITE: '1'
           N: ${{ matrix.nums }}
+          BP_VER: ${{ inputs.ver }}
         run: |
           re='^[0-9]+( [0-9]+)*$'; [[ "$N" =~ $re ]] || { echo "::error::bad input"; exit 1; }
-          echo "BP_STATE=tools/data/printkk_bp_covers_v2_$(echo $N | tr ' ' '-').json" >> $GITHUB_ENV
-          export BP_STATE=tools/data/printkk_bp_covers_v2_$(echo $N | tr ' ' '-').json
+          [[ "$BP_VER" =~ ^v[23]$ ]] || { echo "::error::bad ver"; exit 1; }
+          echo "BP_STATE=tools/data/printkk_bp_covers_${BP_VER}_$(echo $N | tr ' ' '-').json" >> $GITHUB_ENV
+          export BP_STATE=tools/data/printkk_bp_covers_${BP_VER}_$(echo $N | tr ' ' '-').json
           pip install -q pillow
           set -o pipefail
           python -u tools/printkk.py bpcovers $N 2>&1 | tee out.log

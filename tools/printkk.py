@@ -261,7 +261,9 @@ def design(code, areas, tags, fill='contain'):
     return None
 
 
-BP_KK = os.environ.get('BP_STATE', 'tools/data/printkk_bp_covers_v2.json')
+BP_VER = os.environ.get('BP_VER', 'v2')   # v3 (6 Dec evening): back turned 180° so it mirrors the front's outline
+BP_BACK = {'v2': 'back-kk', 'v3': 'back-kk3'}[BP_VER]
+BP_KK = os.environ.get('BP_STATE', f'tools/data/printkk_bp_covers_{BP_VER}.json')
 BP_BAD = {'nLcZjvndwji'}          # 6 Dec pilot made with fill=cover: art zoomed in. Never use.
 BP_NAMES = {1: 'West Indian Manatee', 2: 'Atlantic Tarpon', 3: 'Great Barracuda', 4: 'Sandbar Shark', 5: 'Goliath Grouper',
             6: 'Atlantic Sailfish', 7: 'Bottlenose Dolphin', 8: 'Harbor Seal', 9: 'Whale Shark', 11: 'Green Sea Turtle',
@@ -284,9 +286,9 @@ def bpcovers(nums=None):
         code = bp_existing(k)
         if code: finish_bp(st, k, n, None, code); continue
         f = upload(f'{raw}/printkk-art/ds-bp-{k}-front-kk.jpg', f'ds-bp-{k}-front-kk.jpg', keep=True)
-        b = upload(f'{raw}/bp-backs-2026-12-06/ds-bp-{k}-back-kk.jpg', f'ds-bp-{k}-back-v2-kk.jpg', keep=True)
+        b = upload(f'{raw}/bp-backs-2026-12-06/ds-bp-{k}-{BP_BACK}.jpg', f'ds-bp-{k}-back-{BP_VER}-kk.jpg', keep=True)
         if not (f and b): print(k, 'upload failed', flush=True); continue
-        body = {'designTags': [f'DS-BP-{k}', 'cover-v2'], 'isWhole': g['isWhole'], 'productCode': 'HTWX8R',
+        body = {'designTags': [f'DS-BP-{k}', f'cover-{BP_VER}'], 'isWhole': g['isWhole'], 'productCode': 'HTWX8R',
                 'productPrintAreas': [{'imageFillingMode': 'contain', 'imageId': f, 'printAreaCode': area['Front']},
                                       {'imageFillingMode': 'contain', 'imageId': b, 'printAreaCode': area['Back']}]}
         c, r = call('POST', '/api/v1/design', body)
@@ -312,14 +314,14 @@ def bp_existing(k):
     """The cover-v2 design already made for pillow k, if any (tags DS-BP-k + cover-v2)."""
     c, r = call('GET', '/api/v1/design/page', {'current': 1, 'size': 50, 'designTag': f'DS-BP-{k}'})
     for d in ((r.get('data') or {}).get('records') or []) if isinstance(r, dict) else []:
-        if 'cover-v2' in (d.get('designTags') or []) and d['designCode'] not in BP_BAD: return d['designCode']
+        if f'cover-{BP_VER}' in (d.get('designTags') or []) and d['designCode'] not in BP_BAD: return d['designCode']
     return None
 
 
 def finish_bp(st, k, n, task, code):
     c, dd = call('GET', f'/api/v1/design/{code}')
     spec = ((dd.get('data') or {}).get('designSpecifications') or [{}])[0]
-    nm = f'Body Pillow Cover 20x54 DS-BP-{k} {BP_NAMES[n]} v2'
+    nm = f'Body Pillow Cover 20x54 DS-BP-{k} {BP_NAMES[n]} {BP_VER}'
     call('PUT', f'/api/v1/design/{code}', {'designName': nm})
     st[k] = {'task': task, 'design_code': code, 'spec_code': spec.get('designSpecificationCode'),
              'image': (dd.get('data') or {}).get('designMainImageUrl'), 'name': nm}
@@ -395,7 +397,7 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'bpdump':          # read-only: design detail for every cover-v2 design → printkk_catalog.json
         import glob
         st = {}
-        for f in glob.glob('tools/data/printkk_bp_covers_v2*.json'): st.update(json.load(open(f)))
+        for f in glob.glob(f'tools/data/printkk_bp_covers_{(sys.argv[2] if len(sys.argv) > 2 else BP_VER)}*.json'): st.update(json.load(open(f)))
         out = {}
         for k, v in sorted(st.items()):
             if v.get('design_code'):
