@@ -131,12 +131,23 @@ def search(words, out='printkk_catalog.json'):
         json.dump(res, open(out, 'w'), indent=1)
 
 
+def details(codes, out='printkk_catalog.json'):
+    res = {}
+    for c in codes:
+        time.sleep(1.05)
+        st, r = call('GET', f'/api/v1/product/{c}')
+        res[c] = r.get('data') if isinstance(r, dict) else {'error': st, 'text': r}
+        print(c, st, flush=True)
+        json.dump(res, open(out, 'w'), indent=1)
+
+
 if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
     if sys.argv[1] == 'raw':
         for u in sys.argv[2:]:
             t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:400000]}')
     elif sys.argv[1] == 'docs': docs(sys.argv[2:])
+    elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
     elif sys.argv[1] == 'get':
