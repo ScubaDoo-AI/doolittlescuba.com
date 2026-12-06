@@ -11,7 +11,7 @@ over the parameters including timestamp (ms) and recvWindow.
 import os, sys, re, json, time, hmac, hashlib, urllib.request, urllib.parse, urllib.error
 
 DOCS = 'https://api-docs.printkk.com'
-API = os.environ.get('PRINTKK_API', 'https://openapi.printkk.com')
+API = os.environ.get('PRINTKK_API', 'https://api.printkk.com')
 
 
 def fetch(url):
@@ -45,20 +45,66 @@ def docs(pages):
             print(f'\n===== {n} =====\n{t[:20000]}')
 
 
+def ser(v):
+    if isinstance(v, list): return '[' + ', '.join(ser(x) for x in v) + ']'
+    if isinstance(v, dict): return '{' + ', '.join(f'{k}={ser(x)}' for k, x in v.items()) + '}'
+    if isinstance(v, bool): return str(v).lower()
+    return str(v)
+
+
 def sign(method, path, params):
-    s = '&'.join(f'{k}={params[k]}' for k in sorted(params))
-    return hmac.new(os.environ['PRINTKK_SECRET'].encode(), f'{method}\n{path}\n{s}'.encode(), hashlib.sha256).hexdigest()
+    n = {k: ser(v) for k, v in params.items() if k not in ('signature', 'file') and v not in (None, '', 'null')}
+    s = '&'.join(f'{k}={n[k]}' for k in sorted(n))
+    return hmac.new(os.environ['PRINTKK_SECRET'].encode(), f'{method.upper()}\n{path}\n{s}'.encode(), hashlib.sha256).hexdigest()
 
 
-def get(path, extra=None, header_names=('api-key', 'signature')):
-    params = dict(extra or {}); params.update(timestamp=str(int(time.time() * 1000)), recvWindow='5000')
-    sig = sign('GET', path, params)
-    q = urllib.parse.urlencode(dict(params, signature=sig))
-    req = urllib.request.Request(f'{API}{path}?{q}', headers={'api-key': os.environ['PRINTKK_KEY'], 'signature': sig,
-                                                              'Content-Type': 'application/json'})
-    try:
-        with urllib.request.urlopen(req, timeout=60) as r: return r.status, json.loads(r.read().decode() or '{}')
-    except urllib.error.HTTPError as e: return e.code, e.read().decode()[:1500]
+def call(method, path, params=None, tries=4):
+    """Signed request. GET/DELETE: params in the query; POST/PUT: JSON body. → (status, json|text)"""
+    for k in range(tries):
+        p = dict(params or {}); p.update(timestamp=int(time.time() * 1000), recvWindow=5000)
+        p['signature'] = sign(method, path, p)
+        h = {'api-key': os.environ['PRINTKK_KEY'], 'Content-Type': 'application/json'}
+        if method in ('GET', 'DELETE'):
+            q = urllib.parse.urlencode({x: (ser(y) if isinstance(y, (list, dict)) else y) for x, y in p.items()})
+            req = urllib.request.Request(f'{API}{path}?{q}', headers=h, method=method)
+        else:
+            req = urllib.request.Request(API + path, data=json.dumps(p).encode(), headers=h, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                t = r.read().decode() or '{}'; return r.status, json.loads(t)
+        except urllib.error.HTTPError as e:
+            t = e.read().decode()[:2000]
+            if e.code == 429 and k < tries - 1: time.sleep(5 * (k + 1)); continue
+            return e.code, t
+        except urllib.error.URLError as e:
+            if k < tries - 1: time.sleep(5); continue
+            return 0, str(e)
+
+
+def get(path, extra=None):
+    return call('GET', path, extra)
+
+
+def catalog(out='printkk_catalog.json'):
+    """Every product (list + detail) and the category tree → out."""
+    c, cats = call('GET', '/api/v1/product/category'); print('categories', c, str(cats)[:300])
+    prods, cur = [], 1
+    while True:
+        c, r = call('GET', '/api/v1/product/page', {'current': cur, 'size': 50})
+        if c != 200 or not isinstance(r, dict): print('page fail', c, str(r)[:500]); break
+        d = r.get('data') or {}
+        recs = d.get('records') or d.get('list') or []
+        prods += recs; print('page', cur, len(recs), 'total', d.get('total'))
+        if not recs or len(prods) >= int(d.get('total') or 0): break
+        cur += 1
+    details = {}
+    for i, p in enumerate(prods):
+        code = p.get('productCode') or p.get('code')
+        c, r = call('GET', f'/api/v1/product/{code}')
+        details[code] = r.get('data') if isinstance(r, dict) else {'error': c, 'text': r}
+        if i % 50 == 0: print('detail', i, code)
+    json.dump({'categories': cats, 'products': prods, 'details': details}, open(out, 'w'), indent=1)
+    print('saved', out, len(prods), 'products')
 
 
 if __name__ == '__main__':
@@ -67,6 +113,7 @@ if __name__ == '__main__':
         for u in sys.argv[2:]:
             t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:400000]}')
     elif sys.argv[1] == 'docs': docs(sys.argv[2:])
+    elif sys.argv[1] == 'catalog': catalog()
     elif sys.argv[1] == 'get':
         code, r = get(sys.argv[2], dict(a.split('=', 1) for a in sys.argv[3:]))
         print(code, json.dumps(r)[:20000] if not isinstance(r, str) else r)
