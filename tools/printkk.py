@@ -88,19 +88,21 @@ def get(path, extra=None):
 
 def catalog(out='printkk_catalog.json'):
     """Every product (list + detail) and the category tree → out."""
-    c, cats = call('GET', '/api/v1/product/category', {'productType': 'template'}); print('categories', c, str(cats)[:300])
+    cats = None
     prods, cur = [], 1
     while True:
-        c, r = call('GET', '/api/v1/product/page', {'current': cur, 'size': 50, 'productType': 'template'})
+        c, r = call('GET', '/api/v1/product/page', {'current': cur, 'size': 50})
         if c != 200 or not isinstance(r, dict): print('page fail', c, str(r)[:500]); break
         d = r.get('data') or {}
         recs = d.get('records') or d.get('list') or []
         prods += recs; print('page', cur, len(recs), 'total', d.get('total'))
         if not recs or len(prods) >= int(d.get('total') or 0): break
         cur += 1
+        time.sleep(1.05)
     details = {}
     for i, p in enumerate(prods):
         code = p.get('productCode') or p.get('code')
+        time.sleep(1.05)                                  # PrintKK: 60 requests a minute
         c, r = call('GET', f'/api/v1/product/{code}')
         details[code] = r.get('data') if isinstance(r, dict) else {'error': c, 'text': r}
         if i % 50 == 0: print('detail', i, code)
