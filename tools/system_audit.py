@@ -8,9 +8,59 @@ Output: audit/products.jsonl (bulk export: products, variants, inventory levels)
 locations, fulfilment services, delivery profiles, collections, publications), audit/printful.json (sync products
 and recent orders).
 """
-import os, sys, json, time, urllib.request
-sys.path.insert(0, os.path.dirname(__file__))
-from aquatic_order import shopify, printful, http
+import os, sys, json, time, urllib.request, urllib.error
+
+SHOP = os.environ.get('SHOPIFY_STORE', 'x00ytr-y9.myshopify.com')
+API_VER = '2026-10'
+PF_STORE = os.environ.get('PRINTFUL_STORE', '18960047')
+
+# ---------- HTTP ----------
+def http(method, url, headers=None, body=None, raw=None, tries=4):
+    data = raw if raw is not None else (json.dumps(body).encode() if body is not None else None)
+    for k in range(tries):
+        req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                txt = r.read().decode() or '{}'
+                return r.status, (json.loads(txt) if txt.strip().startswith(('{', '[')) else txt)
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode()[:800]
+            if e.code == 429 and k < tries - 1: time.sleep(20 * (k + 1)); continue
+            return e.code, msg
+
+
+_TOK = {}
+
+
+def shopify_token():
+    if os.environ.get('SHOPIFY_TOKEN'): return os.environ['SHOPIFY_TOKEN']
+    cid, sec = os.environ.get('SHOPIFY_CLIENT_ID'), os.environ.get('SHOPIFY_CLIENT_SECRET')
+    if not (cid and sec): sys.exit('set SHOPIFY_CLIENT_ID + SHOPIFY_CLIENT_SECRET (Dev Dashboard app) or SHOPIFY_TOKEN')
+    if 'tok' not in _TOK:
+        import urllib.parse
+        code, r = http('POST', f'https://{SHOP}/admin/oauth/access_token', {'Content-Type': 'application/x-www-form-urlencoded'},
+                       raw=urllib.parse.urlencode({'grant_type': 'client_credentials', 'client_id': cid, 'client_secret': sec}).encode())
+        if code != 200 or not isinstance(r, dict) or 'access_token' not in r: sys.exit(f'Shopify token exchange failed: {code} {r}')
+        _TOK['tok'] = r['access_token']
+    return _TOK['tok']
+
+
+def shopify(query, variables=None):
+    tok = shopify_token()
+    code, r = http('POST', f'https://{SHOP}/admin/api/{API_VER}/graphql.json',
+                   {'X-Shopify-Access-Token': tok, 'Content-Type': 'application/json'}, {'query': query, 'variables': variables or {}})
+    if code != 200 or not isinstance(r, dict) or r.get('errors'): sys.exit(f'Shopify {code}: {r}')
+    return r['data']
+
+
+def printful(method, path, body=None):
+    tok = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
+    code, r = http(method, 'https://api.printful.com' + path,
+                   {'Authorization': 'Bearer ' + tok, 'X-PF-Store-Id': PF_STORE, 'Content-Type': 'application/json'}, body)
+    if code >= 300: sys.exit(f'Printful {method} {path}: {code} {r}')
+    return r
+
+
 
 OUT = 'audit'
 os.makedirs(OUT, exist_ok=True)
