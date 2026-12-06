@@ -164,15 +164,18 @@ def details(codes, out='printkk_catalog.json'):
 def upload(url, name):
     """Download url, upload it to PrintKK's image library → imageId."""
     import uuid
-    raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()
+    try: raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()
+    except Exception as e: print('download failed', url[-80:], e, flush=True); return None
     if raw[:4] == b'%PDF':                                  # PrintKK takes JPG/PNG only: render the PDF's first page at 150 dpi
         import subprocess, tempfile
         with tempfile.TemporaryDirectory() as td:
             open(f'{td}/a.pdf', 'wb').write(raw)
-            subprocess.run(['pdftoppm', '-r', '150', '-png', '-singlefile', f'{td}/a.pdf', f'{td}/a'], check=True)
-            raw = open(f'{td}/a.png', 'rb').read()
-        name = os.path.splitext(name)[0] + '.png'
-        print('converted PDF to PNG', len(raw) // 1024, 'KB', flush=True)
+            for dpi, q in ((150, 92), (120, 88), (100, 85)):       # JPEG under PrintKK's 100 MB limit (PNG was over)
+                subprocess.run(['pdftoppm', '-r', str(dpi), '-jpeg', '-jpegopt', f'quality={q}', '-singlefile', f'{td}/a.pdf', f'{td}/a'], check=True)
+                raw = open(f'{td}/a.jpg', 'rb').read()
+                if len(raw) < 80 * 1024 * 1024: break
+        name = os.path.splitext(name)[0] + '.jpg'
+        print('converted PDF to JPEG', len(raw) // 1024, 'KB', flush=True)
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
     for k in range(6):

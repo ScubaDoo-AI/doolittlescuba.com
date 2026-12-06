@@ -1,600 +1,5 @@
 [
  {
-  "shopify_product_id": "10478649999546",
-  "name": "Summer Lawn Beach Blanket Towel",
-  "sku_stem": "7853467_22610",
-  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
-  "printkk": "N9Y2K",
-  "kind": "beach-towel",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI20_Summer-Lawn_PF-beach-towel_FINAL_5700x11100.pdf"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "7853467_22610",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10478630928570",
-  "name": "Hungry Sinkhole Beach Blanket Towel",
-  "sku_stem": "5344631_22610",
-  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
-  "printkk": "N9Y2K",
-  "kind": "beach-towel",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI16_Hungry-Sinkhole_PF-beach-towel_FINAL-coin-sunk_5700x11100.pdf"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "5344631_22610",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10478625095866",
-  "name": "Clockwork Abyss Beach Blanket Towel",
-  "sku_stem": "2619816_22610",
-  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
-  "printkk": "N9Y2K",
-  "kind": "beach-towel",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI15_Clockwork-Abyss_PF-beach-towel_FINAL-gears_5700x11100.pdf"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "2619816_22610",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10478602289338",
-  "name": "Satellite City Beach Blanket Towel",
-  "sku_stem": "2224523_22610",
-  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
-  "printkk": "N9Y2K",
-  "kind": "beach-towel",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI12_Satellite-City_PF-beach-towel_FINAL_5700x11100.pdf"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "2224523_22610",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10478594130106",
-  "name": "Circuit Board Beach Blanket Towel",
-  "sku_stem": "8205633_22610",
-  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
-  "printkk": "N9Y2K",
-  "kind": "beach-towel",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI11_Circuit-Board_PF-beach-towel_FINAL-backlit_5700x11100.pdf"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "8205633_22610",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10478565228730",
-  "name": "Sandy Sinkhole Beach Blanket Towel",
-  "sku_stem": "1294491_22610",
-  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
-  "printkk": "N9Y2K",
-  "kind": "beach-towel",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI06_Sandy-Sinkhole_PF-beach-towel_FINAL-coin_5700x11100.pdf"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "1294491_22610",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10478554513594",
-  "name": "Blue Hole Beach Blanket Towel",
-  "sku_stem": "3568203_22610",
-  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
-  "printkk": "N9Y2K",
-  "kind": "beach-towel",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI01_Blue-Hole_PF-beach-towel_FINAL_5700x11100.pdf"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "3568203_22610",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10463474188474",
-  "name": "Signal Flags \u2014 Hanging Hand Towel",
-  "sku_stem": "9875933_44137",
-  "printful_blank": "Generic brand",
-  "printkk": "QSMFWM",
-  "kind": "hand-towel",
-  "areas": {
-   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/87/8756a19904e3111b59dc9137a2adbc59?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020426Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=cdc62277ce5c9efdcae3d953738f608cef22880e71b4727d25fd813414ae4a18"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "9875933_44137",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10463473893562",
-  "name": "Dive Briefing, Translated \u2014 Hanging Hand Towel",
-  "sku_stem": "8396729_44137",
-  "printful_blank": "Generic brand",
-  "printkk": "QSMFWM",
-  "kind": "hand-towel",
-  "areas": {
-   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/43/43fecf07b3342b7318a2c5d3e148b32b?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020426Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=f0dd26c757b282e9360008f226842e7338488e08cb69c6d05625f3da6597e9fd"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "8396729_44137",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10463473631418",
-  "name": "Surface Interval \u2014 Hanging Hand Towel",
-  "sku_stem": "1530371_44137",
-  "printful_blank": "Generic brand",
-  "printkk": "QSMFWM",
-  "kind": "hand-towel",
-  "areas": {
-   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/63/63922701fe2738fc12ee22df2b0e77a2?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=61e3efe93f5a9ee111febcf8676be8381bc416e80e67f4aa5861b2524b068b4a"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "1530371_44137",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10463473303738",
-  "name": "Where the Air Went \u2014 Hanging Hand Towel",
-  "sku_stem": "7214799_44137",
-  "printful_blank": "Generic brand",
-  "printkk": "QSMFWM",
-  "kind": "hand-towel",
-  "areas": {
-   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/a0/a0699db95deaf8140c504534222904f9?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=31e44258281ed7be9943aa7d7087ac43030830b1abb50a9e001ad6dac36a5d6b"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "7214799_44137",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10463472910522",
-  "name": "Safety Stop \u2014 Hanging Hand Towel",
-  "sku_stem": "1170981_44137",
-  "printful_blank": "Generic brand",
-  "printkk": "QSMFWM",
-  "kind": "hand-towel",
-  "areas": {
-   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/81/8127f5a869bc60a8f4d951848b3a8a61?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=d6c15af4c6810fed1276ef4d0b07b850c0f599af82f61a17907339ad2fe87aa4"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "1170981_44137",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10463472484538",
-  "name": "House Rules \u2014 Hanging Hand Towel",
-  "sku_stem": "6503382_44137",
-  "printful_blank": "Generic brand",
-  "printkk": "QSMFWM",
-  "kind": "hand-towel",
-  "areas": {
-   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/a1/a16053ef4a2b3761917d08a95a176cad?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020424Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=6e41d3cd1761d8e6f05787567f4e0ca0e118ebbdf08bc61ab1932ffb20f56ce4"
-  },
-  "fill": "cover",
-  "order_colour": null,
-  "tags": [
-   "6503382_44137",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10456988025018",
-  "name": "The Side Mark \u2014 cap",
-  "sku_stem": "DS-SDM-BLACK",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-SDM-BLACK",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432500498618",
-  "name": "The Mark \u2014 SOL'S Basic Windbreaker",
-  "sku_stem": "DS-MRK-WND-BLK",
-  "printful_blank": "SOL'S Unisex Windbreaker 32000",
-  "printkk": "9R3M5C",
-  "kind": "jacket",
-  "areas": {
-   "Front Left": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-MRK-WND-BLK",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432500465850",
-  "name": "The Mark \u2014 Champion Packable Anorak",
-  "sku_stem": "DS-MRK-CHA-BLK",
-  "printful_blank": "Champion Packable Jacket CO200",
-  "printkk": "9R3M5C",
-  "kind": "jacket",
-  "areas": {
-   "Front Left": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-MRK-CHA-BLK",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343965882",
-  "name": "The Mark \u2014 organic beanie",
-  "sku_stem": "DS-MRK-BNO",
-  "printful_blank": "Organic Ribbed Beanie | Atlantis NELSON",
-  "printkk": "WJM6C",
-  "kind": "beanie",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-MRK-BNO",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343933114",
-  "name": "The Wordmark \u2014 organic cap",
-  "sku_stem": "DS-WDM",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-wordmark_4.50x1.93in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-WDM",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343834810",
-  "name": "The Stack \u2014 organic cap",
-  "sku_stem": "DS-STK",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-stack_2.00in-tall_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-STK",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343736506",
-  "name": "The Seal \u2014 organic cap",
-  "sku_stem": "DS-SEA",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-seal_A2-bezel-star_2.00in-tall_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-SEA",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343638202",
-  "name": "The Mark \u2014 organic cap",
-  "sku_stem": "DS-MRK",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-mark_2.00in-tall_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-MRK",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343572666",
-  "name": "Vuna Reef \u2014 Dive Site organic cap",
-  "sku_stem": "DS-VUN",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-VUN_Vuna_Reef_PF-cap-front_2.46x1.97in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-VUN",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343507130",
-  "name": "The Thistlegorm \u2014 Dive Site organic cap",
-  "sku_stem": "DS-THI",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-THI_Thistlegorm_PF-cap-front_3.93x2.00in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-THI",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343408826",
-  "name": "Somosomo Strait \u2014 Dive Site organic cap",
-  "sku_stem": "DS-SOM",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SOM_Somosomo_Strait_PF-cap-front_4.02x1.89in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-SOM",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343277754",
-  "name": "Rainbow River \u2014 Dive Site organic cap",
-  "sku_stem": "DS-RRV",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRV_Rainbow_River_PF-cap-front_3.57x1.89in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-RRV",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343212218",
-  "name": "Bridge Span 14 \u2014 Dive Site organic cap",
-  "sku_stem": "DS-BSP",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BSP_Bridge_Span_14_PF-cap-front_3.44x1.99in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BSP",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343179450",
-  "name": "Blue Grotto \u2014 Dive Site organic cap",
-  "sku_stem": "DS-BGR",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BGR_Blue_Grotto_PF-cap-front_2.68x1.88in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BGR",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432343113914",
-  "name": "Rainbow Reef \u2014 Dive Site organic cap",
-  "sku_stem": "DS-RRF",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRF_Rainbow_Reef_PF-cap-front_3.33x1.99in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-RRF",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432342982842",
-  "name": "Blue Water Park \u2014 Dive Site organic cap",
-  "sku_stem": "DS-BWP",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BWP_Blue_Water_Park_PF-cap-front_3.95x1.88in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BWP",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432342917306",
-  "name": "Dive Land Park \u2014 Dive Site organic cap",
-  "sku_stem": "DS-DLP",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DLP_Dive_Land_Park_PF-cap-front_3.61x1.88in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-DLP",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432342819002",
-  "name": "Black Bart \u2014 Dive Site organic cap",
-  "sku_stem": "DS-BBT",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BBT_Black_Bart_PF-cap-front_2.83x1.88in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BBT",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432342655162",
-  "name": "Thurmond Dam \u2014 Dive Site organic cap",
-  "sku_stem": "DS-THD",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-THD_Thurmond_Dam_PF-cap-front_3.78x1.89in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-THD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432342556858",
-  "name": "Navy LLCAT \u2014 Dive Site organic cap",
-  "sku_stem": "DS-NAV",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-NAV_Navy_LLCAT_PF-cap-front_2.81x1.96in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-NAV",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432342458554",
-  "name": "Dampier Strait \u2014 Dive Site organic cap",
-  "sku_stem": "DS-DAM",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DAM_Dampier_Strait_PF-cap-front_3.57x1.99in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-DAM",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10432342393018",
-  "name": "Bali \u2014 Dive Site organic cap",
-  "sku_stem": "DS-BAL",
-  "printful_blank": "econscious EC7000",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BAL_Bali_PF-cap-front_2.46x1.88in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BAL",
-   "backup"
-  ]
- },
- {
   "shopify_product_id": "10432338428090",
   "name": "Surface Interval \u00b7 Boat Banter \u2014 Bubbles organic tee",
   "sku_stem": "DS-ACS20-TDO",
@@ -3619,23 +3024,6 @@
   ]
  },
  {
-  "shopify_product_id": "10429487022266",
-  "name": "The Mark \u2014 Beanie",
-  "sku_stem": "DS-MRK-BN",
-  "printful_blank": "Stanley/Stella STAU295 | Rib Beanie 2.0",
-  "printkk": "WJM6C",
-  "kind": "beanie",
-  "areas": {
-   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-MRK-BN",
-   "backup"
-  ]
- },
- {
   "shopify_product_id": "10429403070650",
   "name": "Vuna Reef \u2014 Signature Series organic tee",
   "sku_stem": "DS-VUN-TO",
@@ -6480,312 +5868,6 @@
   ]
  },
  {
-  "shopify_product_id": "10398571036858",
-  "name": "Thurmond Dam \u2014 Dive Site cap",
-  "sku_stem": "DS-THD-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://doolittlescuba.com/renders/caps/DS-THD_Thurmond_Dam_PF-cap-front_3.78x1.89in_navy-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-THD-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398571004090",
-  "name": "The Wordmark \u2014 Brand cap",
-  "sku_stem": "DS-WDM-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://doolittlescuba.com/renders/caps/DS_PF-cap-front_the-wordmark_4.50x1.93in_navy-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-WDM-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398569922746",
-  "name": "The Stack \u2014 Brand cap",
-  "sku_stem": "DS-STK-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-stack_2.00in-tall_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-STK-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398569889978",
-  "name": "The Seal \u2014 Brand cap",
-  "sku_stem": "DS-SEA-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-seal_A2-bezel-star_2.00in-tall_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-SEA-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398569824442",
-  "name": "The Mark \u2014 Brand cap",
-  "sku_stem": "DS-MRK-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-mark_2.00in-tall_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-MRK-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398568775866",
-  "name": "Rainbow Reef \u2014 Dive Site cap",
-  "sku_stem": "DS-RRF-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRF_Rainbow_Reef_PF-cap-front_3.33x1.99in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-RRF-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398568743098",
-  "name": "Navy LLCAT \u2014 Dive Site cap",
-  "sku_stem": "DS-NAV-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-NAV_Navy_LLCAT_PF-cap-front_2.81x1.96in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-NAV-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398571069626",
-  "name": "Vuna Reef \u2014 Dive Site cap",
-  "sku_stem": "DS-VUN-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://doolittlescuba.com/renders/caps/DS-VUN_Vuna_Reef_PF-cap-front_2.46x1.97in_navy-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-VUN-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398570971322",
-  "name": "The Thistlegorm \u2014 Dive Site cap",
-  "sku_stem": "DS-THI-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-THI_Thistlegorm_PF-cap-front_3.93x2.00in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-THI-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398569791674",
-  "name": "Somosomo Strait \u2014 Dive Site cap",
-  "sku_stem": "DS-SOM-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://doolittlescuba.com/renders/caps/DS-SOM_Somosomo_Strait_PF-cap-front_4.02x1.89in_navy-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-SOM-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398569758906",
-  "name": "Rainbow River \u2014 Dive Site cap",
-  "sku_stem": "DS-RRV-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRV_Rainbow_River_PF-cap-front_3.57x1.89in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-RRV-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398568677562",
-  "name": "Dive Land Park \u2014 Dive Site cap",
-  "sku_stem": "DS-DLP-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DLP_Dive_Land_Park_PF-cap-front_3.61x1.88in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-DLP-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398568644794",
-  "name": "Dampier Strait \u2014 Dive Site cap",
-  "sku_stem": "DS-DAM-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DAM_Dampier_Strait_PF-cap-front_3.57x1.99in_white-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-DAM-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398567825594",
-  "name": "Bridge Span 14 \u2014 Dive Site cap",
-  "sku_stem": "DS-BSP-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BSP_Bridge_Span_14_PF-cap-front_3.44x1.99in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BSP-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398567792826",
-  "name": "Blue Water Park \u2014 Dive Site cap",
-  "sku_stem": "DS-BWP-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BWP_Blue_Water_Park_PF-cap-front_3.95x1.88in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BWP-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398567760058",
-  "name": "Blue Grotto \u2014 Dive Site cap",
-  "sku_stem": "DS-BGR-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://doolittlescuba.com/renders/caps/DS-BGR_Blue_Grotto_PF-cap-front_2.68x1.88in_navy-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BGR-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398567727290",
-  "name": "Black Bart \u2014 Dive Site cap",
-  "sku_stem": "DS-BBT-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BBT_Black_Bart_PF-cap-front_2.83x1.88in_white-red.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BBT-CD",
-   "backup"
-  ]
- },
- {
-  "shopify_product_id": "10398567661754",
-  "name": "Bali \u2014 Dive Site cap",
-  "sku_stem": "DS-BAL-CD",
-  "printful_blank": "Flexfit 6277 Structured Twill Cap",
-  "printkk": "N9Y5G",
-  "kind": "cap",
-  "areas": {
-   "A": "https://doolittlescuba.com/renders/caps/DS-BAL_Bali_PF-cap-front_2.46x1.88in_navy-blue.png"
-  },
-  "fill": "contain",
-  "order_colour": null,
-  "tags": [
-   "DS-BAL-CD",
-   "backup"
-  ]
- },
- {
   "shopify_product_id": "10398547181754",
   "name": "Bali \u2014 Signature Series Dark tee",
   "sku_stem": "DS-BAL-TD",
@@ -7466,6 +6548,924 @@
   "order_colour": "White",
   "tags": [
    "DS-BAL-T",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10456988025018",
+  "name": "The Side Mark \u2014 cap",
+  "sku_stem": "DS-SDM-BLACK",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-cap-left_FIT_0.92x1.00in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-SDM-BLACK",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343933114",
+  "name": "The Wordmark \u2014 organic cap",
+  "sku_stem": "DS-WDM",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-wordmark_4.50x1.93in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-WDM",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343834810",
+  "name": "The Stack \u2014 organic cap",
+  "sku_stem": "DS-STK",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-stack_2.00in-tall_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-STK",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343736506",
+  "name": "The Seal \u2014 organic cap",
+  "sku_stem": "DS-SEA",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-seal_A2-bezel-star_2.00in-tall_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-SEA",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343638202",
+  "name": "The Mark \u2014 organic cap",
+  "sku_stem": "DS-MRK",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-mark_2.00in-tall_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-MRK",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343572666",
+  "name": "Vuna Reef \u2014 Dive Site organic cap",
+  "sku_stem": "DS-VUN",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-VUN_Vuna_Reef_PF-cap-front_2.46x1.97in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-VUN",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343507130",
+  "name": "The Thistlegorm \u2014 Dive Site organic cap",
+  "sku_stem": "DS-THI",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-THI_Thistlegorm_PF-cap-front_3.93x2.00in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-THI",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343408826",
+  "name": "Somosomo Strait \u2014 Dive Site organic cap",
+  "sku_stem": "DS-SOM",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SOM_Somosomo_Strait_PF-cap-front_4.02x1.89in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-SOM",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343277754",
+  "name": "Rainbow River \u2014 Dive Site organic cap",
+  "sku_stem": "DS-RRV",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRV_Rainbow_River_PF-cap-front_3.57x1.89in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-RRV",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343212218",
+  "name": "Bridge Span 14 \u2014 Dive Site organic cap",
+  "sku_stem": "DS-BSP",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BSP_Bridge_Span_14_PF-cap-front_3.44x1.99in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BSP",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343179450",
+  "name": "Blue Grotto \u2014 Dive Site organic cap",
+  "sku_stem": "DS-BGR",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BGR_Blue_Grotto_PF-cap-front_2.68x1.88in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BGR",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343113914",
+  "name": "Rainbow Reef \u2014 Dive Site organic cap",
+  "sku_stem": "DS-RRF",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRF_Rainbow_Reef_PF-cap-front_3.33x1.99in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-RRF",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432342982842",
+  "name": "Blue Water Park \u2014 Dive Site organic cap",
+  "sku_stem": "DS-BWP",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BWP_Blue_Water_Park_PF-cap-front_3.95x1.88in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BWP",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432342917306",
+  "name": "Dive Land Park \u2014 Dive Site organic cap",
+  "sku_stem": "DS-DLP",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DLP_Dive_Land_Park_PF-cap-front_3.61x1.88in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-DLP",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432342819002",
+  "name": "Black Bart \u2014 Dive Site organic cap",
+  "sku_stem": "DS-BBT",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BBT_Black_Bart_PF-cap-front_2.83x1.88in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BBT",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432342655162",
+  "name": "Thurmond Dam \u2014 Dive Site organic cap",
+  "sku_stem": "DS-THD",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-THD_Thurmond_Dam_PF-cap-front_3.78x1.89in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-THD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432342556858",
+  "name": "Navy LLCAT \u2014 Dive Site organic cap",
+  "sku_stem": "DS-NAV",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-NAV_Navy_LLCAT_PF-cap-front_2.81x1.96in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-NAV",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432342458554",
+  "name": "Dampier Strait \u2014 Dive Site organic cap",
+  "sku_stem": "DS-DAM",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DAM_Dampier_Strait_PF-cap-front_3.57x1.99in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-DAM",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432342393018",
+  "name": "Bali \u2014 Dive Site organic cap",
+  "sku_stem": "DS-BAL",
+  "printful_blank": "econscious EC7000",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BAL_Bali_PF-cap-front_2.46x1.88in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BAL",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398571036858",
+  "name": "Thurmond Dam \u2014 Dive Site cap",
+  "sku_stem": "DS-THD-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://doolittlescuba.com/renders/caps/DS-THD_Thurmond_Dam_PF-cap-front_3.78x1.89in_navy-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-THD-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398571004090",
+  "name": "The Wordmark \u2014 Brand cap",
+  "sku_stem": "DS-WDM-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://doolittlescuba.com/renders/caps/DS_PF-cap-front_the-wordmark_4.50x1.93in_navy-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-WDM-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398569922746",
+  "name": "The Stack \u2014 Brand cap",
+  "sku_stem": "DS-STK-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-stack_2.00in-tall_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-STK-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398569889978",
+  "name": "The Seal \u2014 Brand cap",
+  "sku_stem": "DS-SEA-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-seal_A2-bezel-star_2.00in-tall_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-SEA-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398569824442",
+  "name": "The Mark \u2014 Brand cap",
+  "sku_stem": "DS-MRK-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_PF-cap-front_the-mark_2.00in-tall_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-MRK-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398568775866",
+  "name": "Rainbow Reef \u2014 Dive Site cap",
+  "sku_stem": "DS-RRF-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRF_Rainbow_Reef_PF-cap-front_3.33x1.99in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-RRF-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398568743098",
+  "name": "Navy LLCAT \u2014 Dive Site cap",
+  "sku_stem": "DS-NAV-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-NAV_Navy_LLCAT_PF-cap-front_2.81x1.96in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-NAV-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398571069626",
+  "name": "Vuna Reef \u2014 Dive Site cap",
+  "sku_stem": "DS-VUN-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://doolittlescuba.com/renders/caps/DS-VUN_Vuna_Reef_PF-cap-front_2.46x1.97in_navy-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-VUN-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398570971322",
+  "name": "The Thistlegorm \u2014 Dive Site cap",
+  "sku_stem": "DS-THI-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-THI_Thistlegorm_PF-cap-front_3.93x2.00in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-THI-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398569791674",
+  "name": "Somosomo Strait \u2014 Dive Site cap",
+  "sku_stem": "DS-SOM-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://doolittlescuba.com/renders/caps/DS-SOM_Somosomo_Strait_PF-cap-front_4.02x1.89in_navy-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-SOM-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398569758906",
+  "name": "Rainbow River \u2014 Dive Site cap",
+  "sku_stem": "DS-RRV-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-RRV_Rainbow_River_PF-cap-front_3.57x1.89in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-RRV-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398568677562",
+  "name": "Dive Land Park \u2014 Dive Site cap",
+  "sku_stem": "DS-DLP-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DLP_Dive_Land_Park_PF-cap-front_3.61x1.88in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-DLP-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398568644794",
+  "name": "Dampier Strait \u2014 Dive Site cap",
+  "sku_stem": "DS-DAM-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-DAM_Dampier_Strait_PF-cap-front_3.57x1.99in_white-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-DAM-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398567825594",
+  "name": "Bridge Span 14 \u2014 Dive Site cap",
+  "sku_stem": "DS-BSP-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BSP_Bridge_Span_14_PF-cap-front_3.44x1.99in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BSP-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398567792826",
+  "name": "Blue Water Park \u2014 Dive Site cap",
+  "sku_stem": "DS-BWP-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BWP_Blue_Water_Park_PF-cap-front_3.95x1.88in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BWP-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398567760058",
+  "name": "Blue Grotto \u2014 Dive Site cap",
+  "sku_stem": "DS-BGR-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://doolittlescuba.com/renders/caps/DS-BGR_Blue_Grotto_PF-cap-front_2.68x1.88in_navy-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BGR-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398567727290",
+  "name": "Black Bart \u2014 Dive Site cap",
+  "sku_stem": "DS-BBT-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-BBT_Black_Bart_PF-cap-front_2.83x1.88in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BBT-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10398567661754",
+  "name": "Bali \u2014 Dive Site cap",
+  "sku_stem": "DS-BAL-CD",
+  "printful_blank": "Flexfit 6277 Structured Twill Cap",
+  "printkk": "N9Y5G",
+  "kind": "cap",
+  "areas": {
+   "A": "https://doolittlescuba.com/renders/caps/DS-BAL_Bali_PF-cap-front_2.46x1.88in_navy-blue.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-BAL-CD",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432343965882",
+  "name": "The Mark \u2014 organic beanie",
+  "sku_stem": "DS-MRK-BNO",
+  "printful_blank": "Organic Ribbed Beanie | Atlantis NELSON",
+  "printkk": "WJM6C",
+  "kind": "beanie",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-MRK-BNO",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10429487022266",
+  "name": "The Mark \u2014 Beanie",
+  "sku_stem": "DS-MRK-BN",
+  "printful_blank": "Stanley/Stella STAU295 | Rib Beanie 2.0",
+  "printkk": "WJM6C",
+  "kind": "beanie",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-MRK-BN",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432500498618",
+  "name": "The Mark \u2014 SOL'S Basic Windbreaker",
+  "sku_stem": "DS-MRK-WND-BLK",
+  "printful_blank": "SOL'S Unisex Windbreaker 32000",
+  "printkk": "9R3M5C",
+  "kind": "jacket",
+  "areas": {
+   "Front Left": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-MRK-WND-BLK",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10432500465850",
+  "name": "The Mark \u2014 Champion Packable Anorak",
+  "sku_stem": "DS-MRK-CHA-BLK",
+  "printful_blank": "Champion Packable Jacket CO200",
+  "printkk": "9R3M5C",
+  "kind": "jacket",
+  "areas": {
+   "Front Left": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS_mark_HEAVY_PF-beanie-front_1.50x1.64in_white-red.png"
+  },
+  "fill": "contain",
+  "order_colour": null,
+  "tags": [
+   "DS-MRK-CHA-BLK",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10463474188474",
+  "name": "Signal Flags \u2014 Hanging Hand Towel",
+  "sku_stem": "9875933_44137",
+  "printful_blank": "Generic brand",
+  "printkk": "QSMFWM",
+  "kind": "hand-towel",
+  "areas": {
+   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/87/8756a19904e3111b59dc9137a2adbc59?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020426Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=cdc62277ce5c9efdcae3d953738f608cef22880e71b4727d25fd813414ae4a18"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "9875933_44137",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10463473893562",
+  "name": "Dive Briefing, Translated \u2014 Hanging Hand Towel",
+  "sku_stem": "8396729_44137",
+  "printful_blank": "Generic brand",
+  "printkk": "QSMFWM",
+  "kind": "hand-towel",
+  "areas": {
+   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/43/43fecf07b3342b7318a2c5d3e148b32b?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020426Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=f0dd26c757b282e9360008f226842e7338488e08cb69c6d05625f3da6597e9fd"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "8396729_44137",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10463473631418",
+  "name": "Surface Interval \u2014 Hanging Hand Towel",
+  "sku_stem": "1530371_44137",
+  "printful_blank": "Generic brand",
+  "printkk": "QSMFWM",
+  "kind": "hand-towel",
+  "areas": {
+   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/63/63922701fe2738fc12ee22df2b0e77a2?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=61e3efe93f5a9ee111febcf8676be8381bc416e80e67f4aa5861b2524b068b4a"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "1530371_44137",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10463473303738",
+  "name": "Where the Air Went \u2014 Hanging Hand Towel",
+  "sku_stem": "7214799_44137",
+  "printful_blank": "Generic brand",
+  "printkk": "QSMFWM",
+  "kind": "hand-towel",
+  "areas": {
+   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/a0/a0699db95deaf8140c504534222904f9?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=31e44258281ed7be9943aa7d7087ac43030830b1abb50a9e001ad6dac36a5d6b"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "7214799_44137",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10463472910522",
+  "name": "Safety Stop \u2014 Hanging Hand Towel",
+  "sku_stem": "1170981_44137",
+  "printful_blank": "Generic brand",
+  "printkk": "QSMFWM",
+  "kind": "hand-towel",
+  "areas": {
+   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/81/8127f5a869bc60a8f4d951848b3a8a61?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020425Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=d6c15af4c6810fed1276ef4d0b07b850c0f599af82f61a17907339ad2fe87aa4"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "1170981_44137",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10463472484538",
+  "name": "House Rules \u2014 Hanging Hand Towel",
+  "sku_stem": "6503382_44137",
+  "printful_blank": "Generic brand",
+  "printkk": "QSMFWM",
+  "kind": "hand-towel",
+  "areas": {
+   "Surface": "https://printful-upload.s3.us-west-1.amazonaws.com/upload/temp/a1/a16053ef4a2b3761917d08a95a176cad?response-content-disposition=inline&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIA262TUYH3FYGDM3X4%2F20261123%2Fus-west-1%2Fs3%2Faws4_request&X-Amz-Date=20261123T020424Z&X-Amz-SignedHeaders=host&X-Amz-Expires=259200&X-Amz-Signature=6e41d3cd1761d8e6f05787567f4e0ca0e118ebbdf08bc61ab1932ffb20f56ce4"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "6503382_44137",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10478649999546",
+  "name": "Summer Lawn Beach Blanket Towel",
+  "sku_stem": "7853467_22610",
+  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
+  "printkk": "N9Y2K",
+  "kind": "beach-towel",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI20_Summer-Lawn_PF-beach-towel_FINAL_5700x11100.pdf"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "7853467_22610",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10478630928570",
+  "name": "Hungry Sinkhole Beach Blanket Towel",
+  "sku_stem": "5344631_22610",
+  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
+  "printkk": "N9Y2K",
+  "kind": "beach-towel",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI16_Hungry-Sinkhole_PF-beach-towel_FINAL-coin-sunk_5700x11100.pdf"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "5344631_22610",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10478625095866",
+  "name": "Clockwork Abyss Beach Blanket Towel",
+  "sku_stem": "2619816_22610",
+  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
+  "printkk": "N9Y2K",
+  "kind": "beach-towel",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI15_Clockwork-Abyss_PF-beach-towel_FINAL-gears_5700x11100.pdf"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "2619816_22610",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10478602289338",
+  "name": "Satellite City Beach Blanket Towel",
+  "sku_stem": "2224523_22610",
+  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
+  "printkk": "N9Y2K",
+  "kind": "beach-towel",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI12_Satellite-City_PF-beach-towel_FINAL_5700x11100.pdf"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "2224523_22610",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10478594130106",
+  "name": "Circuit Board Beach Blanket Towel",
+  "sku_stem": "8205633_22610",
+  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
+  "printkk": "N9Y2K",
+  "kind": "beach-towel",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI11_Circuit-Board_PF-beach-towel_FINAL-backlit_5700x11100.pdf"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "8205633_22610",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10478565228730",
+  "name": "Sandy Sinkhole Beach Blanket Towel",
+  "sku_stem": "1294491_22610",
+  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
+  "printkk": "N9Y2K",
+  "kind": "beach-towel",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI06_Sandy-Sinkhole_PF-beach-towel_FINAL-coin_5700x11100.pdf"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "1294491_22610",
+   "backup"
+  ]
+ },
+ {
+  "shopify_product_id": "10478554513594",
+  "name": "Blue Hole Beach Blanket Towel",
+  "sku_stem": "3568203_22610",
+  "printful_blank": "Beach Towel 36\u2033\u00d772\u2033",
+  "printkk": "N9Y2K",
+  "kind": "beach-towel",
+  "areas": {
+   "Surface": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI01_Blue-Hole_PF-beach-towel_FINAL_5700x11100.pdf"
+  },
+  "fill": "cover",
+  "order_colour": null,
+  "tags": [
+   "3568203_22610",
    "backup"
   ]
  }
