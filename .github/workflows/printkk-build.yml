@@ -25,7 +25,7 @@ jobs:
           PRINTKK_WRITE: '1'
           A: ${{ inputs.args }}
         run: |
-          re='^(batch( [0-9]+)?|bpcovers( [0-9]+)*|design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
+          re='^(batch( [0-9]+)?|bpcovers( [0-9]+)*|retag [A-Za-z0-9]+( [A-Za-z0-9-]+)+|design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
           set -o pipefail
           command -v pdftoppm >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null
           pip install -q pillow

@@ -262,6 +262,7 @@ def design(code, areas, tags, fill='contain'):
 
 
 BP_KK = 'tools/data/printkk_bp_covers_v2.json'
+BP_BAD = {'nLcZjvndwji'}          # 6 Dec pilot made with fill=cover: art zoomed in. Never use.
 BP_NAMES = {1: 'West Indian Manatee', 2: 'Atlantic Tarpon', 3: 'Great Barracuda', 4: 'Sandbar Shark', 5: 'Goliath Grouper',
             6: 'Atlantic Sailfish', 7: 'Bottlenose Dolphin', 8: 'Harbor Seal', 9: 'Whale Shark', 11: 'Green Sea Turtle',
             12: 'Giant Pacific Octopus', 13: 'Purple Nudibranch', 14: 'Pineapple Sea Cucumber', 15: 'Caribbean Spiny Lobster',
@@ -286,8 +287,8 @@ def bpcovers(nums=None):
         b = upload(f'{raw}/bp-backs-2026-12-06/ds-bp-{k}-back-kk.jpg', f'ds-bp-{k}-back-v2-kk.jpg', keep=True)
         if not (f and b): print(k, 'upload failed', flush=True); continue
         body = {'designTags': [f'DS-BP-{k}', 'cover-v2'], 'isWhole': g['isWhole'], 'productCode': 'HTWX8R',
-                'productPrintAreas': [{'imageFillingMode': 'cover', 'imageId': f, 'printAreaCode': area['Front']},
-                                      {'imageFillingMode': 'cover', 'imageId': b, 'printAreaCode': area['Back']}]}
+                'productPrintAreas': [{'imageFillingMode': 'contain', 'imageId': f, 'printAreaCode': area['Front']},
+                                      {'imageFillingMode': 'contain', 'imageId': b, 'printAreaCode': area['Back']}]}
         c, r = call('POST', '/api/v1/design', body)
         task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
         if isinstance(task, dict): task = task.get('taskId')
@@ -311,7 +312,7 @@ def bp_existing(k):
     """The cover-v2 design already made for pillow k, if any (tags DS-BP-k + cover-v2)."""
     c, r = call('GET', '/api/v1/design/page', {'current': 1, 'size': 50, 'designTag': f'DS-BP-{k}'})
     for d in ((r.get('data') or {}).get('records') or []) if isinstance(r, dict) else []:
-        if 'cover-v2' in (d.get('designTags') or []) and d.get('designStatus') != 'deleted': return d['designCode']
+        if 'cover-v2' in (d.get('designTags') or []) and d['designCode'] not in BP_BAD: return d['designCode']
     return None
 
 
@@ -385,6 +386,9 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'batch':
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('batch needs the PrintKK build job (writes to PrintKK)')
         batch(int(sys.argv[2]) if len(sys.argv) > 2 else 1000)
+    elif sys.argv[1] == 'retag':           # retag <designCode> <tag> ... (PUT name/tags only; no artwork change is possible)
+        if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('retag needs the PrintKK build job')
+        print(call('PUT', f'/api/v1/design/{sys.argv[2]}', {'designTags': sys.argv[3:], 'designName': 'UNUSED zoomed test ' + sys.argv[2]}))
     elif sys.argv[1] == 'bpcovers':
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('bpcovers needs the PrintKK build job (writes to PrintKK)')
         bpcovers([int(x) for x in sys.argv[2:]] or None)
