@@ -5,10 +5,10 @@ on:
   workflow_dispatch:
     inputs:
       args:
-        description: 'design <productCode> <Area>=<url> ... tag=<tag> [fill=contain|cover|fill]'
+        description: 'batch [N]  |  design <productCode> <Area>=<url> ... tag=<tag> [fill=contain|cover|fill]'
         required: true
 permissions:
-  contents: read
+  contents: write
 concurrency: printkk
 jobs:
   build:
@@ -25,8 +25,17 @@ jobs:
           PRINTKK_WRITE: '1'
           A: ${{ inputs.args }}
         run: |
-          re='^design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
+          re='^(batch( [0-9]+)?|design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
           python -u tools/printkk.py $A | tee out.log
+      - name: Save the design list
+        if: always()
+        run: |
+          git config user.name printkk-build; git config user.email actions@users.noreply.github.com
+          [ -f tools/data/printkk_designs.json ] || exit 0
+          git add tools/data/printkk_designs.json
+          git diff --cached --quiet && exit 0
+          git commit -qm "PrintKK backup designs: state after run $GITHUB_RUN_ID"
+          for k in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((k*10)); done; exit 1
       - uses: actions/upload-artifact@v4
         if: always()
         with:

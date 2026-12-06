@@ -224,6 +224,50 @@ def design(code, areas, tags, fill='contain'):
     return None
 
 
+MANIFEST, STATE = 'tools/data/printkk_manifest.json', 'tools/data/printkk_designs.json'
+
+
+def batch(limit=1000, minutes=50):
+    """Build designs from the manifest that are not in the state file yet; the state is saved after each one.
+    State: {"designs": {shopify_product_id: {...}}, "images": {url: imageId}}."""
+    man = json.load(open(MANIFEST))
+    st = json.load(open(STATE)) if os.path.exists(STATE) else {'designs': {}, 'images': {}}
+    t_end, done, prod_cache = time.time() + minutes * 60, 0, {}
+    todo = [m for m in man if m['shopify_product_id'] not in st['designs']]
+    print('to build:', len(todo), 'of', len(man), flush=True)
+    for m in todo[:limit]:
+        if time.time() > t_end: print('time budget reached', flush=True); break
+        if m['printkk'] not in prod_cache:
+            c, r = call('GET', f"/api/v1/product/{m['printkk']}")
+            if c != 200: print('product fail', m['printkk'], c, str(r)[:200], flush=True); continue
+            prod_cache[m['printkk']] = r['data']
+        prod = prod_cache[m['printkk']]
+        group = next(((g['isWhole'], {a['printAreaName']: a['printAreaCode'] for a in g['printAreas']}) for g in prod['productPrintAreas']
+                      if all(n in {a['printAreaName'] for a in g['printAreas']} for n in m['areas'])), None)
+        if not group: print('no area group', m['name'], list(m['areas']), flush=True); continue
+        pa, ok = [], True
+        for n, url in m['areas'].items():
+            img = st['images'].get(url) or upload(url, url.split('/')[-1].split('?')[0])
+            if not img: ok = False; break
+            st['images'][url] = img
+            pa.append({'imageFillingMode': m['fill'], 'imageId': img, 'printAreaCode': group[1][n]})
+        if not ok: print('upload failed', m['name'], flush=True); json.dump(st, open(STATE, 'w'), indent=1); continue
+        c, r = call('POST', '/api/v1/design', {'designTags': m['tags'][:10], 'isWhole': group[0], 'productCode': m['printkk'], 'productPrintAreas': pa})
+        task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
+        if not task: print('design fail', m['name'], c, str(r)[:200], flush=True); continue
+        st['designs'][m['shopify_product_id']] = {'name': m['name'], 'sku_stem': m['sku_stem'], 'printkk_product': m['printkk'],
+                                                 'task': task, 'order_colour': m.get('order_colour'), 'design_code': None}
+        done += 1; print('built', done, m['name'], task, flush=True)
+        json.dump(st, open(STATE, 'w'), indent=1)
+    # resolve finished tasks to design codes
+    for k, v in st['designs'].items():
+        if v.get('design_code') or time.time() > t_end + 300: continue
+        c, t = call('GET', f"/api/v1/design/task/{v['task']}")
+        if c == 200 and isinstance(t, dict) and (t.get('data') or {}).get('designCode'): v['design_code'] = t['data']['designCode']
+    json.dump(st, open(STATE, 'w'), indent=1)
+    print('designs in state:', len(st['designs']), 'with code:', sum(1 for v in st['designs'].values() if v.get('design_code')), flush=True)
+
+
 if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
     if sys.argv[1] == 'raw':
@@ -236,6 +280,9 @@ if __name__ == '__main__':
         tags = [v for k, v in [x.split('=', 1) for x in sys.argv[3:]] if k == 'tag']
         fill = a.pop('fill', 'contain'); a = {k: v for k, v in a.items() if k != 'tag'}
         design(sys.argv[2], a, tags, fill)
+    elif sys.argv[1] == 'batch':
+        if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('batch needs the PrintKK build job (writes to PrintKK)')
+        batch(int(sys.argv[2]) if len(sys.argv) > 2 else 1000)
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
