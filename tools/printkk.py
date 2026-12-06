@@ -75,7 +75,7 @@ def call(method, path, params=None, tries=6):
                 t = r.read().decode() or '{}'; return r.status, json.loads(t)
         except urllib.error.HTTPError as e:
             t = e.read().decode()[:2000]
-            if (e.code == 429 or (e.code == 400 and method == 'GET')) and k < tries - 1:   # PrintKK's 400 on reads is intermittent
+            if e.code in (429, 400) and k < tries - 1:   # PrintKK's 400 'Param validation error' is intermittent; a 400 creates nothing
                 time.sleep(3 * (k + 1)); continue
             return e.code, t
         except urllib.error.URLError as e:
@@ -183,7 +183,7 @@ def design(code, areas, tags, fill='contain'):
     if not group: print('no print-area group has', list(areas), prod['productPrintAreas']); return None
     pa = []
     for n, url in areas.items():
-        img = upload(url, url.split('/')[-1].split('?')[0])
+        img = url[4:] if url.startswith('img:') else upload(url, url.split('/')[-1].split('?')[0])   # img:<id> reuses an upload
         if not img: return None
         pa.append({'imageFillingMode': fill, 'imageId': img, 'printAreaCode': group[1][n]})
     body = {'designTags': tags[:10], 'isWhole': group[0], 'productCode': code, 'productPrintAreas': pa}
