@@ -2,7 +2,9 @@
 """The His & Hers Swim page, /swim/ (Eric, 4 Dec 2026: "Add these and beach blankets and body pillows to DoolittleScuba.com").
 
 41 pairs, each a women's one-piece (hers) with men's swim trunks and board shorts (his) in a complementary pattern:
-123 products, all-over printed to order by Printful (272, 571, 1483). Shopify: tag series:swim-pairs, pairs share
+123 products, all-over printed to order by Printful (272, 571, 1483). Since 6 Dec 2026 the hers print is also on three
+bikini sets (high-waisted 468, string 667, bandeau 870), 123 more products, so each pair shows six pieces. Every piece
+is shown the same way: one front and one back mockup on navy (Eric, 6 Dec 2026). Shopify: tag series:swim-pairs, pairs share
 set:NN, collection his-and-hers-swim. The list is tools/swim.json (pair name, hers / his design names, product handles,
 Shopify image file names, trim colour); the images are the Shopify product mockups on the brand navy background.
 
@@ -22,6 +24,9 @@ CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 SETS = json.load(open(os.path.join(ROOT, 'tools', 'swim.json'), encoding='utf-8'))
 # key, garment, price from, price to, sizes
 KINDS = [('op', 'One-piece swimsuit', '$49', '$53', 'XS–3XL'),
+         ('hw', 'High-waisted bikini', '$59', '$63', 'XS–3XL'),
+         ('st', 'String bikini', '$49', '$59', '2XS–6XL'),
+         ('bd', 'Bandeau bikini', '$55', '$65', '2XS–6XL'),
          ('tr', 'Swim trunks', '$68', '$78', '2XS–6XL'),
          ('bs', 'Board shorts', '$72', '$82', '2XS–6XL')]
 E = html.escape
@@ -33,7 +38,7 @@ def slug(s):
 
 def card(s, key, garment, price, top, sizes):
     p = s['p'][key]
-    who, name = ('Hers', s['hers']) if key == 'op' else ('His', s['his'])
+    who, name = ('His', s['his']) if key in ('tr', 'bs') else ('Hers', s['hers'])
     front, back = (f'{CDN}{p["img"][v]}&width=1400' for v in ('front', 'back'))
     thumb = f'{CDN}{p["img"]["front"]}&width=600'
     url = f'{SHOP}/products/{p["handle"]}'
@@ -79,7 +84,7 @@ def main_block():
     n = len(SETS)
     pairs = ''.join(
         f'<div class="sw-pair" id="pair-{s["n"]}"><h3>{E(s["pair"])} <span class="mono">pair {s["n"]}</span></h3>'
-        f'<p>Hers: {E(s["hers"])}, the one-piece. His: {E(s["his"])}, as swim trunks or board shorts.</p>'
+        f'<p>Hers: {E(s["hers"])}, as a one-piece or one of three bikini sets. His: {E(s["his"])}, as swim trunks or board shorts.</p>'
         f'<div class="sh-grid sw-grid">{"".join(card(s, *k) for k in KINDS)}</div></div>' for s in SETS)
     index = ''.join(f'<li><a href="#pair-{s["n"]}">{E(s["pair"])}</a></li>' for s in SETS)
     h = SETS[0]
@@ -91,14 +96,14 @@ def main_block():
       <div class="hero-copy">
         <p class="eyebrow">Doolittle Scuba &middot; His &amp; Hers Swim</p>
         <h1>Matched, not matching.</h1>
-        <p class="lede">{n} swim pairs for two: a one-piece for her and swim trunks or board shorts for him, in patterns that belong together without being the same. Pirates and mermaids, the kraken and the fleet, the wreck and the reef. Printed edge to edge and made to order, with a small DS mark on every piece.</p>
+        <p class="lede">{n} swim pairs for two: a one-piece or a bikini for her and swim trunks or board shorts for him, in patterns that belong together without being the same. Pirates and mermaids, the kraken and the fleet, the wreck and the reef. Printed edge to edge and made to order, with a small DS mark on every piece.</p>
         <div class="cta">
           <a class="btn" data-umami-event="hero-swim" href="#pairs">See the pairs</a>
           <a class="btn ghost" data-umami-event="hero-swim-shop" href="{SHOP}/collections/his-and-hers-swim">Shop the collection</a>
         </div>
       </div>
       <figure class="sheet" style="margin:0">
-        <div class="coord mono" aria-label="{n} pairs, {n * 3} pieces, from $49">{n} PAIRS &nbsp;&middot;&nbsp; {n * 3} PIECES &nbsp;&middot;&nbsp; FROM $49</div>
+        <div class="coord mono" aria-label="{n} pairs, {n * len(KINDS)} pieces, from $49">{n} PAIRS &nbsp;&middot;&nbsp; {n * len(KINDS)} PIECES &nbsp;&middot;&nbsp; FROM $49</div>
         <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
           <img src="{hero}" alt="The {E(h["hers"])} one-piece swimsuit, front" width="900" height="900">
           <img src="{hero2}" alt="The {E(h["his"])} board shorts, front" width="900" height="900">
@@ -111,7 +116,7 @@ def main_block():
     <section id="pairs" aria-labelledby="pairs-h">
       <div class="head">
         <h2 id="pairs-h">The pairs</h2>
-        <p>Each pair is three pieces: her one-piece, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
+        <p>Each pair is six pieces: her pattern on a one-piece and on high-waisted, string and bandeau bikini sets, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
       </div>
       <ul class="sw-index" aria-label="Jump to a pair">{index}</ul>
 {pairs}
@@ -120,7 +125,7 @@ def main_block():
     </section>
 
     <section id="swim-specs" aria-labelledby="specs-h">
-      <div class="head"><h2 id="specs-h">The three pieces</h2></div>
+      <div class="head"><h2 id="specs-h">The six pieces</h2></div>
       <div class="sw-three">
         <div>
           <h3>One-piece swimsuit</h3>
@@ -129,6 +134,33 @@ def main_block():
             <dt>Fit</dt><dd>Scoop neck, low scoop back, cheeky cut</dd>
             <dt>Fabric</dt><dd>Polyester and elastane, four-way stretch, chlorine-resistant; double-layer front</dd>
             <dt>Price</dt><dd>$49 (2XL $51, 3XL $53)</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>High-waisted bikini</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>XS to 3XL</dd>
+            <dt>Fit</dt><dd>Scoop top with removable pads, high-waisted bottom</dd>
+            <dt>Fabric</dt><dd>Polyester and elastane, double-layered</dd>
+            <dt>Price</dt><dd>$59 (2XL $61, 3XL $63)</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>String bikini</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>2XS to 6XL</dd>
+            <dt>Fit</dt><dd>Triangle top with removable pads; ties you can style several ways</dd>
+            <dt>Fabric</dt><dd>Polyester and elastane, double-layered, UPF 50+</dd>
+            <dt>Price</dt><dd>$49, plus $2 a size above XL</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Bandeau bikini</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>2XS to 6XL</dd>
+            <dt>Fit</dt><dd>Strapless top, V-cut bottom with a high leg</dd>
+            <dt>Fabric</dt><dd>Polyester and elastane, soft and stretchy, UPF 50+</dd>
+            <dt>Price</dt><dd>$55, plus $2 a size above XL</dd>
           </dl>
         </div>
         <div>
@@ -150,7 +182,7 @@ def main_block():
           </dl>
         </div>
       </div>
-      <p class="dz-note" style="margin-top:16px">All three are printed to order by Printful. Board shorts take longer to arrive than the other two. Light and white areas of any printed swimwear can be less opaque when wet.</p>
+      <p class="dz-note" style="margin-top:16px">All six are printed to order by Printful. Board shorts take longer to arrive than the other two. Light and white areas of any printed swimwear can be less opaque when wet.</p>
     </section>
 
     <section id="make" aria-labelledby="make-h">
@@ -174,7 +206,7 @@ def main_block():
 
 
 HEAD_TITLE = 'His & Hers Swim: matched swim pairs · Doolittle Scuba'
-DESC = ('Swim pairs for two: a one-piece swimsuit for her and swim trunks or board shorts for him, in complementary '
+DESC = ('Swim pairs for two: a one-piece or bikini for her and swim trunks or board shorts for him, in complementary '
         'patterns from pirates and mermaids to the wreck and the reef. 41 pairs, printed edge to edge and made to order, from $49.')
 
 
@@ -197,7 +229,7 @@ def build():
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
     os.makedirs(f'{ROOT}/swim', exist_ok=True)
     open(f'{ROOT}/swim/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
-    print('swim/index.html:', len(SETS), 'pairs,', len(SETS) * 3, 'pieces')
+    print('swim/index.html:', len(SETS), 'pairs,', len(SETS) * len(KINDS), 'pieces')
 
 
 if __name__ == '__main__':

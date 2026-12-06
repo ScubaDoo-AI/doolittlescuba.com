@@ -109,8 +109,8 @@ NEW.update({
 })
 # 4 Dec 2026 21:20 (Eric: "Add these and beach blankets and body pillows to DoolittleScuba.com"): the swim pairs and the body pillows
 NEW.update({
-    'swim': cdn_tile('swim', '41 pairs · one-piece · trunks · board shorts', '#122A55', '/swim/',
-                     'His and hers swim: a one-piece for her, swim trunks or board shorts for him, in patterns that belong together without matching.',
+    'swim': cdn_tile('swim', '41 pairs · one-piece · bikinis · trunks · board shorts', '#122A55', '/swim/',
+                     'His and hers swim: a one-piece or a bikini for her, swim trunks or board shorts for him, in patterns that belong together without matching.',
                      'all-over-print-one-piece-swimsuit-white-front-6b1316db15554.jpg?v=1796429052', 'all-over-print-recycled-swim-trunks-white-front-6b13177b978fd.jpg?v=1796428021', 'all-over-print-mens-board-shorts-black-front-6b13192bc3901.jpg?v=1796428021',
                      'His &amp; hers swim · the collection', 'Open the swim pairs',
                      'The Mermaid Treasury one-piece swimsuit, half of the Plunder &amp; Pearl pair (Printful mockup)', 'His &amp; hers swim', '41 pairs, from $49'),
