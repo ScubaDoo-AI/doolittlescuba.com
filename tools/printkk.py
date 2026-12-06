@@ -86,28 +86,31 @@ def get(path, extra=None):
     return call('GET', path, extra)
 
 
-def catalog(out='printkk_catalog.json'):
-    """Every product (list + detail) and the category tree → out."""
-    cats = None
+def catalog(out='printkk_catalog.json', detail_words=None):
+    """Product list (all pages) → out; with detail_words, also the detail of every product whose name holds one."""
     prods, cur = [], 1
     while True:
         c, r = call('GET', '/api/v1/product/page', {'current': cur, 'size': 50})
-        if c != 200 or not isinstance(r, dict): print('page fail', c, str(r)[:500]); break
+        if c != 200 or not isinstance(r, dict): print('page fail', c, str(r)[:500], flush=True); break
         d = r.get('data') or {}
-        recs = d.get('records') or d.get('list') or []
-        prods += recs; print('page', cur, len(recs), 'total', d.get('total'))
+        recs = d.get('records') or []
+        prods += recs; print('page', cur, len(recs), 'total', d.get('total'), flush=True)
         if not recs or len(prods) >= int(d.get('total') or 0): break
-        cur += 1
-        time.sleep(1.05)
-    details = {}
-    for i, p in enumerate(prods):
-        code = p.get('productCode') or p.get('code')
-        time.sleep(1.05)                                  # PrintKK: 60 requests a minute
-        c, r = call('GET', f'/api/v1/product/{code}')
-        details[code] = r.get('data') if isinstance(r, dict) else {'error': c, 'text': r}
-        if i % 50 == 0: print('detail', i, code)
-    json.dump({'categories': cats, 'products': prods, 'details': details}, open(out, 'w'), indent=1)
-    print('saved', out, len(prods), 'products')
+        cur += 1; time.sleep(1.05)
+    res = {'products': prods, 'details': {}}
+    json.dump(res, open(out, 'w'), indent=1)
+    if detail_words:
+        words = [w.lower().replace('_', ' ') for w in detail_words]
+        pick = [p for p in prods if any(w in (p.get('productName') or '').lower() for w in words)]
+        print('details for', len(pick), 'products', flush=True)
+        for i, p in enumerate(pick):
+            time.sleep(1.05)
+            c, r = call('GET', f'/api/v1/product/{p["productCode"]}')
+            res['details'][p['productCode']] = r.get('data') if isinstance(r, dict) else {'error': c, 'text': r}
+            if i % 25 == 0:
+                print('detail', i, p['productCode'], flush=True); json.dump(res, open(out, 'w'), indent=1)
+        json.dump(res, open(out, 'w'), indent=1)
+    print('saved', out, len(prods), 'products,', len(res['details']), 'details', flush=True)
 
 
 if __name__ == '__main__':
@@ -116,7 +119,7 @@ if __name__ == '__main__':
         for u in sys.argv[2:]:
             t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:400000]}')
     elif sys.argv[1] == 'docs': docs(sys.argv[2:])
-    elif sys.argv[1] == 'catalog': catalog()
+    elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
     elif sys.argv[1] == 'get':
         code, r = get(sys.argv[2], dict(a.split('=', 1) for a in sys.argv[3:]))
         print(code, json.dumps(r)[:20000] if not isinstance(r, str) else r)

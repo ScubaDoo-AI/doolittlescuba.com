@@ -25,7 +25,7 @@ jobs:
         run: |
           re='^[A-Za-z0-9/_ ,.=?&:@-]+$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
           echo "key set: $([ -n "$PRINTKK_KEY" ] && echo yes || echo NO) · secret set: $([ -n "$PRINTKK_SECRET" ] && echo yes || echo NO)"
-          python tools/printkk.py $A | tee out.log
+          python -u tools/printkk.py $A | tee out.log
       - uses: actions/upload-artifact@v4
         if: always()
         with:
