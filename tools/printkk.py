@@ -146,6 +146,7 @@ def upload(url, name):
     import uuid
     raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()
     path = '/api/v1/image'
+    stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
     for k in range(6):
         f = {'fileName': name[:50], 'folderId': '0', 'timestamp': str(int(time.time() * 1000)), 'recvWindow': '5000'}
         f['signature'] = sign('POST', path, f)
@@ -160,6 +161,9 @@ def upload(url, name):
             with urllib.request.urlopen(req, timeout=300) as r: res = json.loads(r.read().decode())
             print('upload', name, json.dumps(res)[:300], flush=True)
             d = res.get('data') or {}
+            if res.get('code') not in (200, None) or not (d.get('imageId') or d.get('id')):
+                if k < 5: time.sleep(5 * (k + 1)); continue
+                return None
             return d.get('imageId') or d.get('id')
         except urllib.error.HTTPError as e:
             t = e.read().decode()[:500]; print('upload fail', e.code, t, flush=True)
