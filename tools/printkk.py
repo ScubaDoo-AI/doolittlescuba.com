@@ -186,8 +186,8 @@ def shrink(raw, name, max_side=3000, max_bytes=8 * 1024 * 1024):
         print('shrink skipped:', e, flush=True); return raw, name
 
 
-def upload(url, name):
-    """Download url, upload it to PrintKK's image library → imageId."""
+def upload(url, name, keep=False):
+    """Download url, upload it to PrintKK's image library → imageId. keep=True uploads the file at full size (no shrink)."""
     import uuid
     try: raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()
     except Exception as e: print('download failed', url[-80:], e, flush=True); return None
@@ -201,7 +201,7 @@ def upload(url, name):
                 if len(raw) < 80 * 1024 * 1024: break
         name = os.path.splitext(name)[0] + '.jpg'
         print('converted PDF to JPEG', len(raw) // 1024, 'KB', flush=True)
-    raw, name = shrink(raw, name)
+    if not keep: raw, name = shrink(raw, name)
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
     for k in range(6):
@@ -259,6 +259,53 @@ def design(code, areas, tags, fill='contain'):
                 st, dd = call('GET', f'/api/v1/design/{code_}'); print('design detail', st, json.dumps(dd)[:3000], flush=True)
             return t
     return None
+
+
+BP_KK = 'tools/data/printkk_bp_covers_v2.json'
+BP_NAMES = {1: 'West Indian Manatee', 2: 'Atlantic Tarpon', 3: 'Great Barracuda', 4: 'Sandbar Shark', 5: 'Goliath Grouper',
+            6: 'Atlantic Sailfish', 7: 'Bottlenose Dolphin', 8: 'Harbor Seal', 9: 'Whale Shark', 11: 'Green Sea Turtle',
+            12: 'Giant Pacific Octopus', 13: 'Purple Nudibranch', 14: 'Pineapple Sea Cucumber', 15: 'Caribbean Spiny Lobster',
+            16: 'Red Lionfish', 17: 'Seahorse', 18: 'Humboldt Squid', 19: 'Scuba Tank', 21: 'Hard-Hat Diver', 22: 'Mermaid Tail',
+            23: 'Kelp Forest', 24: 'Cenote'}
+
+
+def bpcovers(nums=None):
+    """Body pillow covers (HTWX8R), corrected backs (6 Dec): a NEW design per pillow, same front as before, new back,
+    full-size portrait art. Published designs are immutable, so the shop products are re-synced to these by hand.
+    State → BP_KK {NN: {design_code, spec_code, task}}."""
+    raw = 'https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com'
+    st = json.load(open(BP_KK)) if os.path.exists(BP_KK) else {}
+    c, r = call('GET', '/api/v1/product/HTWX8R'); g = r['data']['productPrintAreas'][0]
+    area = {a['printAreaName']: a['printAreaCode'] for a in g['printAreas']}
+    for n in (nums or sorted(BP_NAMES)):
+        k = f'{n:02d}'
+        if st.get(k, {}).get('design_code'): print(k, 'done already', st[k]['design_code'], flush=True); continue
+        f = upload(f'{raw}/printkk-art/ds-bp-{k}-front-kk.jpg', f'ds-bp-{k}-front-kk.jpg', keep=True)
+        b = upload(f'{raw}/bp-backs-2026-12-06/ds-bp-{k}-back-kk.jpg', f'ds-bp-{k}-back-v2-kk.jpg', keep=True)
+        if not (f and b): print(k, 'upload failed', flush=True); continue
+        body = {'designTags': [f'DS-BP-{k}', 'cover-v2'], 'isWhole': g['isWhole'], 'productCode': 'HTWX8R',
+                'productPrintAreas': [{'imageFillingMode': 'cover', 'imageId': f, 'printAreaCode': area['Front']},
+                                      {'imageFillingMode': 'cover', 'imageId': b, 'printAreaCode': area['Back']}]}
+        c, r = call('POST', '/api/v1/design', body)
+        task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
+        if isinstance(task, dict): task = task.get('taskId')
+        if not task: print(k, 'design fail', c, str(r)[:300], flush=True); continue
+        st[k] = {'task': task, 'design_code': None}; json.dump(st, open(BP_KK, 'w'), indent=1)
+        for i in range(30):
+            time.sleep(8)
+            c, t = call('GET', f'/api/v1/design/task/{task}')
+            d = (t.get('data') or {}) if isinstance(t, dict) else {}
+            if d.get('designCode') or d.get('designTaskStatus') in ('completed', 'failed'): break
+        code = d.get('designCode')
+        if code:
+            c, dd = call('GET', f'/api/v1/design/{code}')
+            spec = ((dd.get('data') or {}).get('designSpecifications') or [{}])[0]
+            nm = f'Body Pillow Cover 20x54 DS-BP-{k} {BP_NAMES[n]} v2'
+            call('PUT', f'/api/v1/design/{code}', {'designName': nm})
+            st[k] = {'task': task, 'design_code': code, 'spec_code': spec.get('designSpecificationCode'),
+                     'image': (dd.get('data') or {}).get('designMainImageUrl'), 'name': nm}
+        print(k, json.dumps(st[k]), flush=True)
+        json.dump(st, open(BP_KK, 'w'), indent=1)
 
 
 MANIFEST, STATE = 'tools/data/printkk_manifest.json', 'tools/data/printkk_designs.json'
@@ -320,6 +367,9 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'batch':
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('batch needs the PrintKK build job (writes to PrintKK)')
         batch(int(sys.argv[2]) if len(sys.argv) > 2 else 1000)
+    elif sys.argv[1] == 'bpcovers':
+        if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('bpcovers needs the PrintKK build job (writes to PrintKK)')
+        bpcovers([int(x) for x in sys.argv[2:]] or None)
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
