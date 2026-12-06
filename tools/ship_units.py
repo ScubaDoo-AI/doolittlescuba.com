@@ -17,23 +17,25 @@ which is what Shopify already adds up.
   python tools/ship_units.py apply   # write weights, then rates
 Report: ship-units-report.json
 """
-import json, sys, time
+import json, sys, time, datetime
 sys.path.insert(0, __import__('os').path.dirname(__file__))
 from store_seo_audit import gql
 
-# profile id → (label, extra per additional item, US method names to replace)
+# Printful's US holiday surcharge, $0.40 per order, 15 Oct 2026 - 17 Jan 2027 (Eric, 5 Dec: "Pass on the holiday charge").
+# Added to every band while it runs; run the workflow (apply) again on or after 18 Jan to take it off.
+SURCHARGE_END = datetime.date(2027, 1, 17)
+def surcharge():
+    return 0.40 if datetime.datetime.now(datetime.timezone.utc).date() <= SURCHARGE_END else 0.0
+
+# profile id → (label, base for 1 item, extra per additional item). Tees + jackets: tools/ship_apparel.py (one profile).
 PROFILES = {
-    'gid://shopify/DeliveryProfile/109169672378': ('Printful tees FRG1', 2.20),
-    'gid://shopify/DeliveryProfile/108926140602': ('Printful tees FRG1001', 2.20),
-    'gid://shopify/DeliveryProfile/109185663162': ('Custom tees', 2.20),
-    'gid://shopify/DeliveryProfile/109135036602': ('Printful caps FRG1096', 2.00),
-    'gid://shopify/DeliveryProfile/109146308794': ('Printful hats FRG96', 2.00),
-    'gid://shopify/DeliveryProfile/109169574074': ('Printful rash guards / beanie FRG42', 2.00),
-    'gid://shopify/DeliveryProfile/109175439546': ('Printful jackets FRG2', 2.50),
-    'gid://shopify/DeliveryProfile/109175472314': ('Printful jackets FRG1002', 2.50),
-    'gid://shopify/DeliveryProfile/109359431866': ('Printful hand towels FRG52', 2.00),
-    'gid://shopify/DeliveryProfile/109433258170': ('Printful beach towels FRG43', 2.50),
-    'gid://shopify/DeliveryProfile/109647364282': ('Printful board shorts FRG27', 2.20),
+    'gid://shopify/DeliveryProfile/109185663162': ('Custom tees', 4.95, 2.20),
+    'gid://shopify/DeliveryProfile/109135036602': ('Printful caps FRG1096', 4.69, 2.00),
+    'gid://shopify/DeliveryProfile/109146308794': ('Printful hats FRG96', 4.69, 2.00),
+    'gid://shopify/DeliveryProfile/109169574074': ('Printful rash guards / beanie FRG42', 4.69, 2.00),
+    'gid://shopify/DeliveryProfile/109359431866': ('Printful hand towels FRG52', 5.69, 2.00),
+    'gid://shopify/DeliveryProfile/109433258170': ('Printful beach towels FRG43', 8.29, 2.50),
+    'gid://shopify/DeliveryProfile/109647364282': ('Printful board shorts FRG27', 8.29, 2.20),
 }
 STANDARD = ('US Flat Rate', 'Standard (USPS Ground Advantage)')
 MAX = 12
@@ -50,7 +52,7 @@ def retry(f, *a):
 def profile(pid):
     q = '''query($id:ID!,$a:String){ deliveryProfile(id:$id){ name
       profileLocationGroups{ locationGroup{ id } locationGroupZones(first:20){ nodes{ zone{ id name countries{ code{ countryCode } } }
-        methodDefinitions(first:30){ nodes{ id name active rateProvider{ ... on DeliveryRateDefinition{ price{ amount currencyCode } } }
+        methodDefinitions(first:100){ nodes{ id name active rateProvider{ ... on DeliveryRateDefinition{ price{ amount currencyCode } } }
           methodConditions{ field } } } } } }
       profileItems(first:50, after:$a){ pageInfo{ hasNextPage endCursor } nodes{ product{ id title }
         variants(first:100){ nodes{ id inventoryItem{ measurement{ weight{ value unit } } } } } } } } }'''
@@ -75,7 +77,8 @@ def bands(base, extra):
 
 def main(mode):
     report = []
-    for pid, (label, extra) in PROFILES.items():
+    sc = surcharge(); print('holiday surcharge', sc)
+    for pid, (label, base, extra) in PROFILES.items():
         p, items = profile(pid)
         r = {'profile': label, 'id': pid, 'products': len(items), 'variants': 0, 'weights_set': 0, 'zones': []}
         # 1. weights: 1 lb per variant (only the ones not already 1 lb)
@@ -95,19 +98,16 @@ def main(mode):
             for z in g['locationGroupZones']['nodes']:
                 if [c['code']['countryCode'] for c in z['zone']['countries']] != ['US']: continue
                 ms = z['methodDefinitions']['nodes']
-                old = [m for m in ms if m['name'] in STANDARD and not m['methodConditions'] and m.get('rateProvider', {}).get('price')]
-                banded = [m for m in ms if m['name'] in STANDARD and m['methodConditions']]
-                if banded and not old:
-                    r['zones'].append({'zone': z['zone']['name'], 'skipped': 'already banded'}); continue
-                if len(old) != 1:
-                    r['zones'].append({'zone': z['zone']['name'], 'skipped': f'{len(old)} flat standard rates'}); continue
-                m = old[0]; base = float(m['rateProvider']['price']['amount'])
-                plan = bands(base, extra)
-                r['zones'].append({'zone': z['zone']['name'], 'method': m['name'], 'base': base, 'extra': extra,
-                                   'prices': [x[0] for x in plan]})
+                std = [m for m in ms if m['name'] in STANDARD]   # flat or banded: rebuilt every run (surcharge on/off)
+                if not std:
+                    r['zones'].append({'zone': z['zone']['name'], 'skipped': 'no standard rate'}); continue
+                m = std[0]
+                plan = bands(base + sc, extra)
+                r['zones'].append({'zone': z['zone']['name'], 'method': m['name'], 'base': base, 'surcharge': sc, 'extra': extra,
+                                   'replace': len(std), 'prices': [x[0] for x in plan]})
                 if mode != 'apply': continue
                 d = retry(gql, '''mutation($id:ID!,$p:DeliveryProfileInput!){ deliveryProfileUpdate(id:$id, profile:$p){ userErrors{ field message } } }''',
-                          {'id': pid, 'p': {'methodDefinitionsToDelete': [m['id']], 'locationGroupsToUpdate': [{'id': g['locationGroup']['id'],
+                          {'id': pid, 'p': {'methodDefinitionsToDelete': [x['id'] for x in std], 'locationGroupsToUpdate': [{'id': g['locationGroup']['id'],
                            'zonesToUpdate': [{'id': z['zone']['id'], 'methodDefinitionsToCreate': [
                                {'name': m['name'], 'active': True, 'rateDefinition': {'price': {'amount': pr, 'currencyCode': 'USD'}},
                                 'weightConditionsToCreate': c} for pr, c in plan]}]}]}})
