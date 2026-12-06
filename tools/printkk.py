@@ -61,9 +61,10 @@ def sign(method, path, params):
 def call(method, path, params=None, tries=4):
     """Signed request. GET/DELETE: params in the query; POST/PUT: JSON body. → (status, json|text)"""
     for k in range(tries):
-        p = dict(params or {}); p.update(timestamp=int(time.time() * 1000), recvWindow=5000)
+        p = dict(params or {}); p.update(timestamp=str(int(time.time() * 1000)), recvWindow='5000')
         p['signature'] = sign(method, path, p)
-        h = {'api-key': os.environ['PRINTKK_KEY'], 'Content-Type': 'application/json', 'Accept': 'application/json', 'User-Agent': 'doolittlescuba-backup/1.0'}
+        h = {'Api-Key': os.environ['PRINTKK_KEY'], 'Accept': '*/*'}
+        if method not in ('GET', 'DELETE'): h['Content-Type'] = 'application/json'
         if method in ('GET', 'DELETE'):
             q = urllib.parse.urlencode({x: (ser(y) if isinstance(y, (list, dict)) else y) for x, y in p.items()})
             req = urllib.request.Request(f'{API}{path}?{q}', headers=h, method=method)
