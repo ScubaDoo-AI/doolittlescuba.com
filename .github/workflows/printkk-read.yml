@@ -1,0 +1,31 @@
+name: PrintKK read
+# Read-only: PrintKK API docs text and signed GET calls (tools/printkk.py). Nothing is written.
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        description: 'docs [page ...]  |  get <path> [k=v ...]'
+        required: true
+        default: 'docs'
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Read
+        env:
+          PRINTKK_KEY: ${{ secrets.PRINTKK_KEY }}
+          PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
+          A: ${{ inputs.args }}
+        run: |
+          re='^[A-Za-z0-9/_ ,.=?&:@-]+$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
+          echo "key set: $([ -n "$PRINTKK_KEY" ] && echo yes || echo NO) · secret set: $([ -n "$PRINTKK_SECRET" ] && echo yes || echo NO)"
+          python tools/printkk.py $A | tee out.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: printkk-read, path: out.log, retention-days: 7 }
