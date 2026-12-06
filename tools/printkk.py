@@ -65,7 +65,7 @@ if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
     if sys.argv[1] == 'raw':
         for u in sys.argv[2:]:
-            t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:30000]}')
+            t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:400000]}')
     elif sys.argv[1] == 'docs': docs(sys.argv[2:])
     elif sys.argv[1] == 'get':
         code, r = get(sys.argv[2], dict(a.split('=', 1) for a in sys.argv[3:]))
