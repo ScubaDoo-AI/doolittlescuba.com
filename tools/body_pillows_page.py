@@ -78,7 +78,7 @@ def main_block():
     sets = ''.join(f'<div class="bp-set" id="{sid}"><h3>{name} <span class="mono">{len(ps)}</span></h3><p>{blurb}</p>'
                    f'<div class="sh-grid bp-grid">{"".join(card(p) for p in ps)}</div></div>'
                    for sid, name, blurb, ps in [
-                       ('animals', 'The animals', 'Nose to tail down the full length of the pillow. The back shows the same animal, with a small DS mark in the corner.', animals),
+                       ('animals', 'The animals', 'Nose to tail down the full length of the pillow. The back shows the other side of the animal, head at the same end, with the DS mark on a navy circle in the lower right corner.', animals),
                        ('scenes', 'Scenes and gear', 'These five stand upright, and the back is a different picture: flip the tank, the diver, the mermaid, the kelp forest or the cenote.', scenes)])
     shop = (f'<p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/body-pillows" data-umami-event="pillows-shop-collection">Shop the body pillows</a></p>'
             if live else '')
