@@ -87,10 +87,10 @@ def get(path, extra=None):
 
 def catalog(out='printkk_catalog.json'):
     """Every product (list + detail) and the category tree → out."""
-    c, cats = call('GET', '/api/v1/product/category'); print('categories', c, str(cats)[:300])
+    c, cats = call('GET', '/api/v1/product/category', {'productType': 'template'}); print('categories', c, str(cats)[:300])
     prods, cur = [], 1
     while True:
-        c, r = call('GET', '/api/v1/product/page', {'current': cur, 'size': 50})
+        c, r = call('GET', '/api/v1/product/page', {'current': cur, 'size': 50, 'productType': 'template'})
         if c != 200 or not isinstance(r, dict): print('page fail', c, str(r)[:500]); break
         d = r.get('data') or {}
         recs = d.get('records') or d.get('list') or []
