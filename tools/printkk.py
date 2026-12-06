@@ -209,7 +209,8 @@ def design(code, areas, tags, fill='contain'):
     body = {'designTags': tags[:10], 'isWhole': group[0], 'productCode': code, 'productPrintAreas': pa}
     st, r = call('POST', '/api/v1/design', body)
     print('design create', st, json.dumps(r)[:600], flush=True)
-    task = (r.get('data') or {}).get('taskId') if isinstance(r, dict) else None
+    task = r.get('data') if isinstance(r, dict) else None
+    if isinstance(task, dict): task = task.get('taskId')
     if not task: return r
     for k in range(30):
         time.sleep(10)
