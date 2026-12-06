@@ -261,7 +261,7 @@ def design(code, areas, tags, fill='contain'):
     return None
 
 
-BP_KK = 'tools/data/printkk_bp_covers_v2.json'
+BP_KK = os.environ.get('BP_STATE', 'tools/data/printkk_bp_covers_v2.json')
 BP_BAD = {'nLcZjvndwji'}          # 6 Dec pilot made with fill=cover: art zoomed in. Never use.
 BP_NAMES = {1: 'West Indian Manatee', 2: 'Atlantic Tarpon', 3: 'Great Barracuda', 4: 'Sandbar Shark', 5: 'Goliath Grouper',
             6: 'Atlantic Sailfish', 7: 'Bottlenose Dolphin', 8: 'Harbor Seal', 9: 'Whale Shark', 11: 'Green Sea Turtle',

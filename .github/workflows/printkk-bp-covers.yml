@@ -1,0 +1,50 @@
+name: PrintKK body pillow covers (parallel)
+# New body pillow cover designs with the corrected backs (6 Dec 2026), split over parallel jobs because uploads to
+# PrintKK are slow. Writes designs to PrintKK only: nothing is published, ordered or paid. tools/printkk.py bpcovers.
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: 'JSON list of space-separated pillow numbers, e.g. ["1 2 3","4 6"]'
+        required: true
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        nums: ${{ fromJSON(inputs.shards) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Build
+        env:
+          PRINTKK_KEY: ${{ secrets.PRINTKK_KEY }}
+          PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
+          PRINTKK_WRITE: '1'
+          N: ${{ matrix.nums }}
+        run: |
+          re='^[0-9]+( [0-9]+)*$'; [[ "$N" =~ $re ]] || { echo "::error::bad input"; exit 1; }
+          echo "BP_STATE=tools/data/printkk_bp_covers_v2_$(echo $N | tr ' ' '-').json" >> $GITHUB_ENV
+          export BP_STATE=tools/data/printkk_bp_covers_v2_$(echo $N | tr ' ' '-').json
+          pip install -q pillow
+          set -o pipefail
+          python -u tools/printkk.py bpcovers $N 2>&1 | tee out.log
+      - name: Save the state
+        if: always()
+        run: |
+          git config user.name printkk-build; git config user.email actions@users.noreply.github.com
+          [ -f "$BP_STATE" ] || exit 0
+          git add "$BP_STATE"; git diff --cached --quiet && exit 0
+          git commit -qm "PrintKK pillow covers: state after run $GITHUB_RUN_ID ($BP_STATE)"
+          for k in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; sleep $((k*10)); done; exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: printkk-bp-${{ strategy.job-index }}
+          path: out.log
+          retention-days: 30
