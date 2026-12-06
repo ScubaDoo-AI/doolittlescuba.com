@@ -221,7 +221,8 @@ def analyse(variants, sync, catalog, base, omap):
             R['untracked'].append(v)
         if s and not s['ignored'] and s['variant_id'] in catalog:
             c = catalog[s['variant_id']]
-            if v['status'] == 'ACTIVE' and not in_stock(c['us']) and not any(x['v']['sku'] == v['sku'] for x in R['soldout']):
+            # us=None: Printful lists no 'US' region for this blank (cut-sew/all-over items list 'north_america' in v2), so unknown, not out
+            if v['status'] == 'ACTIVE' and c['us'] is not None and not in_stock(c['us']) and not any(x['v']['sku'] == v['sku'] for x in R['soldout']):
                 R['blank_out'].append(dict(v=v, s=s))
     # Printful cost changes, grouped by blank
     users = {}
