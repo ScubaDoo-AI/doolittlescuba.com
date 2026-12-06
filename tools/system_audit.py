@@ -76,9 +76,9 @@ BULK = '''{ products { edges { node {
 } } } }'''
 
 
-def bulk_products():
+def bulk_products(q=None):
     r = shopify('mutation($q: String!) { bulkOperationRunQuery(query: $q) { bulkOperation { id status } userErrors { field message } } }',
-                {'q': BULK})['bulkOperationRunQuery']
+                {'q': q or BULK})['bulkOperationRunQuery']
     if r['userErrors']: sys.exit(f'bulk: {r["userErrors"]}')
     bid = r['bulkOperation']['id']
     for _ in range(240):
@@ -100,26 +100,29 @@ def pages(field, sel, first=100, extra=''):
         after = d['pageInfo']['endCursor']
 
 
+def safe(f):
+    try: return f()
+    except SystemExit as e: print('ERR', str(e)[:300]); return {'error': str(e)[:500]}
+
+
 def store():
     s = {}
-    s['shop'] = shopify('{ shop { name email myshopifyDomain primaryDomain { host } plan { displayName } currencyCode '
-                        'shipsToCountries } }')['shop']
-    s['publications'] = shopify('{ publications(first: 20) { nodes { id name } } }')['publications']['nodes']
-    s['locations'] = pages('locations', 'name isActive fulfillsOnlineOrders fulfillmentService { serviceName handle inventoryManagement }',
-                           50, ', includeInactive: true')
-    s['profiles'] = pages('deliveryProfiles', 'name default productVariantsCount { count } '
+    s['shop'] = safe(lambda: shopify('{ shop { name email myshopifyDomain primaryDomain { host } plan { displayName } currencyCode '
+                        'shipsToCountries } }')['shop'])
+    s['locations'] = safe(lambda: pages('locations', 'name isActive fulfillsOnlineOrders fulfillmentService { serviceName handle inventoryManagement }',
+                           50, ', includeInactive: true'))
+    s['profiles'] = safe(lambda: pages('deliveryProfiles', 'name default productVariantsCount { count } '
                           'profileLocationGroups { locationGroup { locations(first: 10) { nodes { name } } } '
                           'locationGroupZones(first: 20) { nodes { zone { name } methodDefinitions(first: 20) { nodes { name active '
-                          'rateProvider { ... on DeliveryRateDefinition { price { amount } } } } } } } }', 25)
-    s['collections'] = pages('collections', 'handle title productsCount { count } ruleSet { appliedDisjunctively } '
-                             'publishedOnCurrentPublication updatedAt')
-    s['orders'] = pages('orders', 'name createdAt test cancelledAt displayFinancialStatus displayFulfillmentStatus '
+                          'rateProvider { ... on DeliveryRateDefinition { price { amount } } } } } } } }', 25))
+    s['collections'] = safe(lambda: pages('collections', 'handle title productsCount { count } ruleSet { appliedDisjunctively } updatedAt'))
+    s['orders'] = safe(lambda: pages('orders', 'name createdAt test cancelledAt displayFinancialStatus displayFulfillmentStatus '
                         'totalPriceSet { shopMoney { amount } } tags '
                         'fulfillmentOrders(first: 10) { nodes { status assignedLocation { name } } } '
-                        'lineItems(first: 30) { nodes { sku quantity name } }', 100, ', sortKey: CREATED_AT, reverse: true')
-    s['draft_orders'] = pages('draftOrders', 'name status createdAt totalPriceSet { shopMoney { amount } } tags', 100)
+                        'lineItems(first: 30) { nodes { sku quantity name } }', 100, ', sortKey: CREATED_AT, reverse: true'))
+    s['draft_orders'] = safe(lambda: pages('draftOrders', 'name status createdAt totalPriceSet { shopMoney { amount } } tags', 100))
     json.dump(s, open(f'{OUT}/store.json', 'w'), indent=1)
-    print('orders', len(s['orders']), 'collections', len(s['collections']), 'locations', len(s['locations']))
+    print({k: (len(v) if isinstance(v, list) else 'err' if isinstance(v, dict) and 'error' in v else 1) for k, v in s.items()})
 
 
 def pf():
@@ -146,5 +149,6 @@ def pf():
 
 if __name__ == '__main__':
     store()
-    pf()
-    bulk_products()
+    safe(pf)
+    if isinstance(safe(bulk_products), dict):
+        bulk_products(BULK.replace(' publishedAt onlineStoreUrl', ''))
