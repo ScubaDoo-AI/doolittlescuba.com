@@ -11,3 +11,6 @@ Done from the Design & Production project. Site only: the shop theme was not tou
 ## Shopify (for reference)
 - The 123 bikini products went Active and were published to the same eight sales channels as the rest of the swim line.
 - Every swim product now carries exactly two images, front and back, on navy. The one-pieces' right and left views (82 images) were detached from their products; the files are still in Shopify Files.
+
+## Later on 6 Dec · DS mark check
+- Eric: "Verify DS mark appears clearly and cleanly on all swimsuit items." 51 bikini products had their print files corrected (all 41 bandeau: mark moved below the waistband seam; sets 18, 19, 23, 43, 48 on the high-waisted and string cuts: mark colours). Their mockups were regenerated, so `tools/swim.json` has new image names for those 51 products. No layout change.
