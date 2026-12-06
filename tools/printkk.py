@@ -161,6 +161,31 @@ def details(codes, out='printkk_catalog.json'):
         json.dump(res, open(out, 'w'), indent=1)
 
 
+def shrink(raw, name, max_side=3000, max_bytes=8 * 1024 * 1024):
+    """Big files outlast PrintKK's 60 s signature window in transit (slow link, then 400). Scale down to max_side and
+    re-encode: PNG (keeps transparency, optimized) or JPEG q90; smaller again until under max_bytes."""
+    try:
+        from PIL import Image
+        import io
+        Image.MAX_IMAGE_PIXELS = None
+        im = Image.open(io.BytesIO(raw)); im.load()
+        side = max_side
+        while True:
+            w, h = im.size; k = min(1.0, side / max(w, h))
+            j = im.resize((max(1, int(w * k)), max(1, int(h * k))), Image.LANCZOS) if k < 1 else im
+            buf = io.BytesIO()
+            if j.mode in ('RGBA', 'LA', 'P') and name.lower().endswith('.png'):
+                j.save(buf, 'PNG', optimize=True); out_name = os.path.splitext(name)[0] + '.png'
+            else:
+                j.convert('RGB').save(buf, 'JPEG', quality=90); out_name = os.path.splitext(name)[0] + '.jpg'
+            if buf.tell() <= max_bytes or side <= 1200: break
+            side = int(side * 0.8)
+        print(f'shrunk {len(raw) // 1024} KB to {buf.tell() // 1024} KB ({j.size[0]}x{j.size[1]})', flush=True)
+        return buf.getvalue(), out_name
+    except Exception as e:
+        print('shrink skipped:', e, flush=True); return raw, name
+
+
 def upload(url, name):
     """Download url, upload it to PrintKK's image library → imageId."""
     import uuid
@@ -176,6 +201,7 @@ def upload(url, name):
                 if len(raw) < 80 * 1024 * 1024: break
         name = os.path.splitext(name)[0] + '.jpg'
         print('converted PDF to JPEG', len(raw) // 1024, 'KB', flush=True)
+    raw, name = shrink(raw, name)
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
     for k in range(6):
