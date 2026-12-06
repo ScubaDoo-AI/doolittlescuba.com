@@ -62,7 +62,7 @@ def now_ms():
             if srv: _SKEW['d'] = srv - int((t0 + time.time()) / 2 * 1000)
             print('PrintKK clock offset ms:', _SKEW['d'], flush=True)
         except Exception as e: print('server time unavailable:', e, flush=True)
-    return str(int(time.time() * 1000) + _SKEW['d'])
+    return str(int(time.time() * 1000))       # no correction: PrintKK runs ~30 s ahead, inside the 60 s window; a future timestamp is refused
 
 
 def ser(v):
@@ -165,6 +165,14 @@ def upload(url, name):
     """Download url, upload it to PrintKK's image library → imageId."""
     import uuid
     raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()
+    if raw[:4] == b'%PDF':                                  # PrintKK takes JPG/PNG only: render the PDF's first page at 150 dpi
+        import subprocess, tempfile
+        with tempfile.TemporaryDirectory() as td:
+            open(f'{td}/a.pdf', 'wb').write(raw)
+            subprocess.run(['pdftoppm', '-r', '150', '-png', '-singlefile', f'{td}/a.pdf', f'{td}/a'], check=True)
+            raw = open(f'{td}/a.png', 'rb').read()
+        name = os.path.splitext(name)[0] + '.png'
+        print('converted PDF to PNG', len(raw) // 1024, 'KB', flush=True)
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
     for k in range(6):
