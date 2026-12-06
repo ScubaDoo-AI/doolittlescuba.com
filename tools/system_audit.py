@@ -128,7 +128,7 @@ def store():
 def pf():
     p, prods, off = {}, [], 0
     while True:
-        r = printful('GET', f'/store/products?limit=100&offset={off}')
+        r = printful('GET', f'/sync/products?limit=100&offset={off}')
         prods += r['result']
         off += 100
         if off >= r['paging']['total']: break
@@ -147,8 +147,34 @@ def pf():
     print('printful products', len(prods), 'orders', len(orders))
 
 
+PQ = """query($a: String) { products(first: 8, after: $a) { nodes {
+  id handle title status productType vendor tags createdAt updatedAt publishedAt onlineStoreUrl totalInventory tracksInventory
+  mediaCount { count } featuredMedia { id }
+  variants(first: 100) { nodes { id sku title price compareAtPrice inventoryQuantity inventoryPolicy availableForSale
+    inventoryItem { tracked unitCost { amount } } } }
+} pageInfo { hasNextPage endCursor } } }"""
+
+
+def products_paged():
+    out, after = [], None
+    with open(f'{OUT}/products.jsonl', 'w') as f:
+        while True:
+            for k in range(8):
+                code, r = http('POST', f'https://{SHOP}/admin/api/{API_VER}/graphql.json',
+                               {'X-Shopify-Access-Token': shopify_token(), 'Content-Type': 'application/json'}, {'query': PQ, 'variables': {'a': after}})
+                if code == 200 and isinstance(r, dict) and not r.get('errors'): break
+                print('retry', code, str(r)[:200]); time.sleep(10 * (k + 1))
+            else: sys.exit('products: gave up')
+            d = r['data']['products']
+            for n in d['nodes']: f.write(json.dumps(n) + '\n'); out.append(n['id'])
+            ts = r.get('extensions', {}).get('cost', {}).get('throttleStatus', {})
+            if ts.get('currentlyAvailable', 1000) < 400: time.sleep(4)
+            if not d['pageInfo']['hasNextPage']: break
+            after = d['pageInfo']['endCursor']
+    print('products', len(out))
+
+
 if __name__ == '__main__':
     store()
     safe(pf)
-    if isinstance(safe(bulk_products), dict):
-        bulk_products(BULK.replace(' publishedAt onlineStoreUrl', ''))
+    products_paged()
