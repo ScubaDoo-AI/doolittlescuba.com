@@ -392,6 +392,16 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'bpcovers':
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('bpcovers needs the PrintKK build job (writes to PrintKK)')
         bpcovers([int(x) for x in sys.argv[2:]] or None)
+    elif sys.argv[1] == 'bpdump':          # read-only: design detail for every cover-v2 design → printkk_catalog.json
+        import glob
+        st = {}
+        for f in glob.glob('tools/data/printkk_bp_covers_v2*.json'): st.update(json.load(open(f)))
+        out = {}
+        for k, v in sorted(st.items()):
+            if v.get('design_code'):
+                c, d = call('GET', f"/api/v1/design/{v['design_code']}"); out[k] = (d or {}).get('data') if isinstance(d, dict) else None
+                print(k, v['design_code'], c, len((out[k] or {}).get('designImageUrls') or []), flush=True)
+        json.dump(out, open('printkk_catalog.json', 'w'), indent=1)
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
