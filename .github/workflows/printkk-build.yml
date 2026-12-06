@@ -1,0 +1,35 @@
+name: PrintKK build
+# Creates designs in the PrintKK account (backup copies of our products). Writes to PrintKK only:
+# nothing is published to Shopify, nothing is ordered or paid. tools/printkk.py design.
+on:
+  workflow_dispatch:
+    inputs:
+      args:
+        description: 'design <productCode> <Area>=<url> ... tag=<tag> [fill=contain|cover|fill]'
+        required: true
+permissions:
+  contents: read
+concurrency: printkk
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Build
+        env:
+          PRINTKK_KEY: ${{ secrets.PRINTKK_KEY }}
+          PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
+          PRINTKK_WRITE: '1'
+          A: ${{ inputs.args }}
+        run: |
+          re='^design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
+          python -u tools/printkk.py $A | tee out.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: printkk-build
+          path: out.log
+          retention-days: 30

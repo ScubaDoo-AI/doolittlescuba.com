@@ -141,12 +141,76 @@ def details(codes, out='printkk_catalog.json'):
         json.dump(res, open(out, 'w'), indent=1)
 
 
+def upload(url, name):
+    """Download url, upload it to PrintKK's image library → imageId."""
+    import uuid
+    raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=300).read()
+    path = '/api/v1/image'
+    for k in range(6):
+        f = {'fileName': name[:50], 'folderId': '0', 'timestamp': str(int(time.time() * 1000)), 'recvWindow': '5000'}
+        f['signature'] = sign('POST', path, f)
+        b = uuid.uuid4().hex; body = b''
+        for kk, vv in f.items():
+            body += f'--{b}\r\nContent-Disposition: form-data; name="{kk}"\r\n\r\n{vv}\r\n'.encode()
+        mime = 'image/png' if name.lower().endswith('.png') else 'image/jpeg'
+        body += f'--{b}\r\nContent-Disposition: form-data; name="file"; filename="{name[:50]}"\r\nContent-Type: {mime}\r\n\r\n'.encode() + raw + f'\r\n--{b}--\r\n'.encode()
+        req = urllib.request.Request(API + path, data=body, method='POST', headers={
+            'Api-Key': os.environ['PRINTKK_KEY'], 'Accept': '*/*', 'Content-Type': f'multipart/form-data; boundary={b}'})
+        try:
+            with urllib.request.urlopen(req, timeout=300) as r: res = json.loads(r.read().decode())
+            print('upload', name, json.dumps(res)[:300], flush=True)
+            d = res.get('data') or {}
+            return d.get('imageId') or d.get('id')
+        except urllib.error.HTTPError as e:
+            t = e.read().decode()[:500]; print('upload fail', e.code, t, flush=True)
+            if e.code in (400, 429) and k < 5: time.sleep(5 * (k + 1)); continue
+            return None
+
+
+def design(code, areas, tags, fill='contain'):
+    """areas: {printAreaName: url}. Looks up the product's area codes, uploads each file, creates the design,
+    waits for the task → design detail."""
+    st, r = call('GET', f'/api/v1/product/{code}')
+    if st != 200: print('product', code, st, r); return None
+    prod = r['data']; group = None
+    for g in prod['productPrintAreas']:
+        names = {a['printAreaName']: a['printAreaCode'] for a in g['printAreas']}
+        if all(n in names for n in areas): group = (g['isWhole'], names); break
+    if not group: print('no print-area group has', list(areas), prod['productPrintAreas']); return None
+    pa = []
+    for n, url in areas.items():
+        img = upload(url, url.split('/')[-1].split('?')[0])
+        if not img: return None
+        pa.append({'imageFillingMode': fill, 'imageId': img, 'printAreaCode': group[1][n]})
+    body = {'designTags': tags[:10], 'isWhole': group[0], 'productCode': code, 'productPrintAreas': pa}
+    st, r = call('POST', '/api/v1/design', body)
+    print('design create', st, json.dumps(r)[:600], flush=True)
+    task = (r.get('data') or {}).get('taskId') if isinstance(r, dict) else None
+    if not task: return r
+    for k in range(30):
+        time.sleep(10)
+        st, t = call('GET', f'/api/v1/design/task/{task}')
+        print('task', st, json.dumps(t)[:600], flush=True)
+        if isinstance(t, dict) and (t.get('data') or {}).get('designTaskStatus') == 'completed':
+            code_ = (t['data'].get('designCode') or (t['data'].get('designCodes') or [None])[0])
+            if code_:
+                st, dd = call('GET', f'/api/v1/design/{code_}'); print('design detail', st, json.dumps(dd)[:3000], flush=True)
+            return t
+    return None
+
+
 if __name__ == '__main__':
     if len(sys.argv) < 2: sys.exit(__doc__)
     if sys.argv[1] == 'raw':
         for u in sys.argv[2:]:
             t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:400000]}')
     elif sys.argv[1] == 'docs': docs(sys.argv[2:])
+    elif sys.argv[1] == 'design':          # design <productCode> <Area>=<url> ... tag=<t> ... [fill=cover]
+        if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('design needs the PrintKK build job (writes to PrintKK)')
+        a = dict(x.split('=', 1) for x in sys.argv[3:])
+        tags = [v for k, v in [x.split('=', 1) for x in sys.argv[3:]] if k == 'tag']
+        fill = a.pop('fill', 'contain'); a = {k: v for k, v in a.items() if k != 'tag'}
+        design(sys.argv[2], a, tags, fill)
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
