@@ -147,6 +147,31 @@ def pf():
     print('printful products', len(prods), 'orders', len(orders))
 
 
+def pf_files():
+    """Every Printful sync product's variants with their catalog variant and print files → audit/printful_files.json."""
+    prods, off = [], 0
+    while True:
+        r = printful('GET', f'/sync/products?limit=100&offset={off}')
+        prods += r['result']; off += 100
+        if off >= r['paging']['total']: break
+    out = []
+    for i, p in enumerate(prods):
+        if p.get('is_ignored'): continue
+        r = printful('GET', f'/sync/products/{p["id"]}')['result']
+        sp = r['sync_product']
+        out.append({'id': sp['id'], 'external_id': sp['external_id'], 'name': sp['name'], 'variants': [
+            {'sku': v.get('sku'), 'variant_id': v.get('variant_id'), 'name': v.get('name'),
+             'product': (v.get('product') or {}).get('name'), 'product_id': (v.get('product') or {}).get('product_id'),
+             'retail_price': v.get('retail_price'),
+             'files': [{k: f.get(k) for k in ('type', 'url', 'preview_url', 'width', 'height', 'dpi', 'filename', 'position')}
+                       for f in v.get('files') or [] if f.get('type') != 'preview'],
+             'options': v.get('options')} for v in r['sync_variants']]})
+        if i % 50 == 0: print('files', i, len(prods), flush=True)
+        time.sleep(0.55)                                    # Printful: 120 requests a minute
+    json.dump(out, open(f'{OUT}/printful_files.json', 'w'), indent=1)
+    print('printful files: products', len(out))
+
+
 PQ = """query($a: String) { products(first: 8, after: $a) { nodes {
   id handle title status productType vendor tags createdAt updatedAt publishedAt onlineStoreUrl totalInventory tracksInventory
   mediaCount { count } featuredMedia { id }
@@ -175,6 +200,7 @@ def products_paged():
 
 
 if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'pffiles': pf_files(); sys.exit()
     store()
     safe(pf)
     products_paged()

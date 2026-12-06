@@ -2,12 +2,18 @@ name: System audit
 # Read-only dump of the Shopify catalog, orders, shipping and the Printful store (tools/system_audit.py). Nothing is written.
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: 'all = catalog, orders, Printful store · pffiles = every Printful print file'
+        type: choice
+        options: [all, pffiles]
+        default: all
 permissions:
   contents: read
 jobs:
   audit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -17,9 +23,9 @@ jobs:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          MODE: ${{ inputs.mode }}
         run: |
-          pip install -q pillow numpy
-          python tools/system_audit.py
+          if [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
