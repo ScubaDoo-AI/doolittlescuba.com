@@ -45,6 +45,26 @@ def docs(pages):
             print(f'\n===== {n} =====\n{t[:20000]}')
 
 
+RECV = '60000'                                              # PrintKK's maximum; its servers answer slowly
+_SKEW = {}
+
+
+def now_ms():
+    """Our clock corrected to PrintKK's (GET /api/v1/general/time, unsigned), so the timestamp sits inside the window."""
+    if 'd' not in _SKEW:
+        _SKEW['d'] = 0
+        try:
+            t0 = time.time()
+            with urllib.request.urlopen(urllib.request.Request(API + '/api/v1/general/time', headers={
+                    'Api-Key': os.environ.get('PRINTKK_KEY', ''), 'Accept': '*/*'}), timeout=60) as r:
+                d = json.loads(r.read().decode()).get('data') or {}
+            srv = next((int(v) for v in (d.values() if isinstance(d, dict) else [d]) if str(v).isdigit()), None)
+            if srv: _SKEW['d'] = srv - int((t0 + time.time()) / 2 * 1000)
+            print('PrintKK clock offset ms:', _SKEW['d'], flush=True)
+        except Exception as e: print('server time unavailable:', e, flush=True)
+    return str(int(time.time() * 1000) + _SKEW['d'])
+
+
 def ser(v):
     if isinstance(v, list): return '[' + ', '.join(ser(x) for x in v) + ']'
     if isinstance(v, dict): return '{' + ', '.join(f'{k}={ser(x)}' for k, x in v.items()) + '}'
@@ -61,7 +81,7 @@ def sign(method, path, params):
 def call(method, path, params=None, tries=6):
     """Signed request. GET/DELETE: params in the query; POST/PUT: JSON body. → (status, json|text)"""
     for k in range(tries):
-        p = dict(params or {}); p.update(timestamp=str(int(time.time() * 1000)), recvWindow='5000')
+        p = dict(params or {}); p.update(timestamp=now_ms(), recvWindow=RECV)
         p['signature'] = sign(method, path, p)
         h = {'Api-Key': os.environ['PRINTKK_KEY'], 'Accept': '*/*'}
         if method not in ('GET', 'DELETE'): h['Content-Type'] = 'application/json'
@@ -148,7 +168,7 @@ def upload(url, name):
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
     for k in range(6):
-        f = {'fileName': name[:50], 'folderId': '0', 'timestamp': str(int(time.time() * 1000)), 'recvWindow': '5000'}
+        f = {'fileName': name[:50], 'folderId': '0', 'timestamp': now_ms(), 'recvWindow': RECV}
         f['signature'] = sign('POST', path, f)
         b = uuid.uuid4().hex; body = b''
         for kk, vv in f.items():
