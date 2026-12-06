@@ -58,7 +58,7 @@ def sign(method, path, params):
     return hmac.new(os.environ['PRINTKK_SECRET'].encode(), f'{method.upper()}\n{path}\n{s}'.encode(), hashlib.sha256).hexdigest()
 
 
-def call(method, path, params=None, tries=4):
+def call(method, path, params=None, tries=6):
     """Signed request. GET/DELETE: params in the query; POST/PUT: JSON body. → (status, json|text)"""
     for k in range(tries):
         p = dict(params or {}); p.update(timestamp=str(int(time.time() * 1000)), recvWindow='5000')
@@ -75,7 +75,8 @@ def call(method, path, params=None, tries=4):
                 t = r.read().decode() or '{}'; return r.status, json.loads(t)
         except urllib.error.HTTPError as e:
             t = e.read().decode()[:2000]
-            if e.code == 429 and k < tries - 1: time.sleep(5 * (k + 1)); continue
+            if (e.code == 429 or (e.code == 400 and method == 'GET')) and k < tries - 1:   # PrintKK's 400 on reads is intermittent
+                time.sleep(3 * (k + 1)); continue
             return e.code, t
         except urllib.error.URLError as e:
             if k < tries - 1: time.sleep(5); continue
