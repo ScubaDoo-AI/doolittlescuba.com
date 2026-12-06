@@ -17,7 +17,9 @@ jobs:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
-        run: python tools/system_audit.py
+        run: |
+          pip install -q pillow numpy
+          python tools/system_audit.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
