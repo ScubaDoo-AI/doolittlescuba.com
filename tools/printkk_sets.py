@@ -273,7 +273,8 @@ if __name__ == '__main__':
             if src not in got:
                 got[src] = ({e['key']: e for e in gen_sig('printkk-kits/sig', src[4:], '/tmp/kk/' + src)} if src.startswith('sig-')
                             else {(e := gen_swim('printkk-kits/swim', src[5:], '/tmp/kk/' + src))['key']: e})
-            e = dict(got[src][w['key']]); e['name'] = w['name']; man.append(e)
+            e = dict(got[src][w.get('gen', w['key'])]); e['name'] = w['name']; e['key'] = w['key']        # 'gen' + 'fill'/'tags': a variant of a built design
+            e.update({k: w[k] for k in ('fill', 'tags') if k in w}); man.append(e)
         json.dump(man, open('/tmp/kk/manifest.json', 'w')); build('/tmp/kk/manifest.json', lim)
     elif c == 'build':
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('build needs the PrintKK build job (writes to PrintKK)')

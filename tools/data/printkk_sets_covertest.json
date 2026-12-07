@@ -1,0 +1,16 @@
+[
+ {
+  "key": "SIG-DK-BAL-SUN-SHIRT-COVER",
+  "gen": "SIG-DK-BAL-SUN-SHIRT",
+  "src": "sig-BAL",
+  "name": "TEST cover fill - Sun Shirt DS-SIG-BAL Bali Dark",
+  "product": "MSSQ6E",
+  "fill": "cover",
+  "tags": [
+   "DS-SIG-BAL",
+   "sun-shirt",
+   "dark",
+   "cover-test"
+  ]
+ }
+]
