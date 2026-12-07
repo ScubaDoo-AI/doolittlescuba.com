@@ -187,7 +187,7 @@ def gen_swim(kit, n, out, name=''):
 STATE = 'tools/data/printkk_sets.json'
 
 
-def build(manifest, limit=1000, minutes=320, workers=6):
+def build(manifest, limit=1000, minutes=320, workers=12):
     """Designs are built several at a time: PrintKK's API answers slowly and drops about one call in three."""
     import printkk as kk, threading, hashlib
     from concurrent.futures import ThreadPoolExecutor

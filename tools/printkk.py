@@ -210,7 +210,7 @@ def upload_raw(raw, name):
     import uuid
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
-    for k in range(6):
+    for k in range(14):
         f = {'fileName': name[:50], 'folderId': '0', 'timestamp': now_ms(), 'recvWindow': RECV}
         f['signature'] = sign('POST', path, f)
         b = uuid.uuid4().hex; body = b''
@@ -225,12 +225,16 @@ def upload_raw(raw, name):
             print('upload', name, json.dumps(res)[:300], flush=True)
             d = res.get('data') or {}
             if res.get('code') not in (200, None) or not (d.get('imageId') or d.get('id')):
-                if k < 5: time.sleep(5 * (k + 1)); continue
+                if k < 13: time.sleep(min(20, 5 * (k + 1))); continue
                 return None
             return d.get('imageId') or d.get('id')
         except urllib.error.HTTPError as e:
             t = e.read().decode()[:500]; print('upload fail', e.code, t, flush=True)
-            if e.code in (400, 429) and k < 5: time.sleep(5 * (k + 1)); continue
+            if e.code in (400, 429) and k < 13: time.sleep(min(20, 5 * (k + 1))); continue
+            return None
+        except Exception as e:                                   # a hung connection: try again
+            print('upload error', repr(e)[:200], flush=True)
+            if k < 13: time.sleep(10); continue
             return None
 
 
