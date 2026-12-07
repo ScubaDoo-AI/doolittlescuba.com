@@ -262,7 +262,8 @@ def design(code, areas, tags, fill='contain'):
 
 
 BP_VER = os.environ.get('BP_VER', 'v2')   # v3 (6 Dec evening): back turned 180° so it mirrors the front's outline
-BP_BACK = {'v2': 'back-kk', 'v3': 'back-kk3'}[BP_VER]
+BP_BACK = {'v2': 'back-kk', 'v3': 'back-kk3', 'v4': 'back-kk4'}[BP_VER]   # v4 (7 Dec): grouper 05 only, blue gill dot removed
+BP_FRONT = {'v4': 'bp-backs-2026-12-06/ds-bp-{k}-front-kk4.jpg'}.get(BP_VER, 'printkk-art/ds-bp-{k}-front-kk.jpg')
 BP_KK = os.environ.get('BP_STATE', f'tools/data/printkk_bp_covers_{BP_VER}.json')
 BP_BAD = {'nLcZjvndwji'}          # 6 Dec pilot made with fill=cover: art zoomed in. Never use.
 BP_NAMES = {1: 'West Indian Manatee', 2: 'Atlantic Tarpon', 3: 'Great Barracuda', 4: 'Sandbar Shark', 5: 'Goliath Grouper',
@@ -285,7 +286,7 @@ def bpcovers(nums=None):
         if st.get(k, {}).get('design_code'): print(k, 'done already', st[k]['design_code'], flush=True); continue
         code = bp_existing(k)
         if code: finish_bp(st, k, n, None, code); continue
-        f = upload(f'{raw}/printkk-art/ds-bp-{k}-front-kk.jpg', f'ds-bp-{k}-front-kk.jpg', keep=True)
+        f = upload(f'{raw}/' + BP_FRONT.format(k=k), BP_FRONT.format(k=k).split('/')[-1], keep=True)
         b = upload(f'{raw}/bp-backs-2026-12-06/ds-bp-{k}-{BP_BACK}.jpg', f'ds-bp-{k}-back-{BP_VER}-kk.jpg', keep=True)
         if not (f and b): print(k, 'upload failed', flush=True); continue
         body = {'designTags': [f'DS-BP-{k}', f'cover-{BP_VER}'], 'isWhole': g['isWhole'], 'productCode': 'HTWX8R',
