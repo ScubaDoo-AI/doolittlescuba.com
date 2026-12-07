@@ -1,0 +1,40 @@
+{
+ "designs": {
+  "SIG-DK-BAL-SUN-SHIRT": {
+   "design_code": "nLjBHtNVFWm",
+   "name": "Sun Shirt DS-SIG-BAL Bali Dark",
+   "product": "MSSQ6E",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/KfD63rAFpt2lHXQCZj5_.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/KfD63rAFpt2lHXQCZj5_.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/hwVVYTg8kgU1oLz5vZTM.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/iAAKBSgee7XqFDn8D-GS.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/fEx8T4L0TN4PwTfbX6hS.jpeg"
+   ]
+  },
+  "SIG-DK-BAL-LEGGINGS": {
+   "design_code": "nLjFekQkGmm",
+   "name": "Leggings DS-SIG-BAL Bali Dark",
+   "product": "MFXFSW",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/DeVuowayr0CGqJWa-qXM.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/DeVuowayr0CGqJWa-qXM.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/aTBLdwLTIphwPWvwxEqm.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/Wa4Bcfq69jj-CiatTaF_.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/COm0eqwAfbQ7SFfqbrsx.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/nwqi8KATJ4ML0qUh0v2o.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/wLUFnBEq3AwOOmVXhD9f.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/wh3NQGlyL09LrLUk7gqb.jpeg"
+   ]
+  }
+ },
+ "images": {
+  "/tmp/kk/sig-BAL/Dark Set/PrintKK Sun Shirt/DS-KK-SIG-DK_BAL_Bali_SUN-SHIRT_FRONT_6259x8807.png": "2129970725078048770",
+  "/tmp/kk/sig-BAL/Dark Set/PrintKK Sun Shirt/DS-KK-SIG-DK_BAL_Bali_SUN-SHIRT_BACK_6259x8821.png": "2129970732590047233",
+  "/tmp/kk/sig-BAL/Dark Set/PrintKK Sun Shirt/DS-KK-SIG-DK_BAL_Bali_SUN-SHIRT_LEFT-SLEEVE_4348x7677.png": "2129971329540173826",
+  "/tmp/kk/sig-BAL/Dark Set/PrintKK Sun Shirt/DS-KK-SIG-DK_BAL_Bali_SUN-SHIRT_RIGHT-SLEEVE_4348x7677.png": "2129971339103186946",
+  "/tmp/kk/sig-BAL/Dark Set/PrintKK Sun Shirt/DS-KK-SIG-DK_BAL_Bali_SUN-SHIRT_PLACKET_4322x992.png": "2129971928386121730",
+  "/tmp/kk/sig-BAL/Dark Set/PrintKK Leggings/DS-KK-SIG-DK_BAL_Bali_LEGGINGS_LEFT-LEG_4192x7874.png": "2129974858891800577",
+  "/tmp/kk/sig-BAL/Dark Set/PrintKK Leggings/DS-KK-SIG-DK_BAL_Bali_LEGGINGS_RIGHT-LEG_4192x7874.png": "2129974865141313538"
+ }
+}
