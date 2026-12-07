@@ -1695,6 +1695,19 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/x_aUcoNlWpPRH8Haz9An.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/F2ki9HVqCRMsmc1Lmc3D.jpeg"
    ]
+  },
+  "SIG-DK-BAL-SUN-SHIRT-COVER": {
+   "design_code": "nLlEpkQgXtr",
+   "name": "TEST cover fill - Sun Shirt DS-SIG-BAL Bali Dark",
+   "product": "MSSQ6E",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/NCQhKyuoxirTySSQss0x.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/NCQhKyuoxirTySSQss0x.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/LJz1VsWZ_aovjDTZlPSn.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/b2Fi2ze7dXUI7QkQ_min.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/_pHlWonsBwlsOZhmnliA.jpeg"
+   ],
+   "note": "test only: cover fill covers sleeves and neck band but zooms and crops the art"
   }
  },
  "images": {
