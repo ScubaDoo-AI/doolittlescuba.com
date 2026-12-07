@@ -47,7 +47,21 @@
             <a class="ph" href="{{ pick.url }}">{{ pick.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', width: 600, height: 600, alt: pick.title }}</a>
             <figcaption>
               <span class="k"><a href="{{ collections[h].url }}">{{ ls[i] }}</a></span>
-              <span class="n"><a href="{{ pick.url }}">{{ pick.title | split: ' · ' | first | escape }}</a></span>
+              {%- liquid
+                assign nm_a = pick.title | split: ' — ' | first
+                assign nm_r = pick.title | split: ' — ' | last | split: ' · ' | first
+                if pick.title contains ' — '
+                  if nm_a contains 'Certified-ish' or nm_a contains 'Off-World' or nm_a contains '1N73LL1G3NC3' or nm_a contains 'Surface Interval'
+                    assign nm = nm_r
+                  else
+                    assign nm_r = nm_r | remove: 'Signature Series ' | remove: 'Dive Site ' | remove: 'Achievement ' | remove: 'Dark ' | remove: 'Light ' | downcase
+                    assign nm = nm_a | append: ' ' | append: nm_r
+                  endif
+                else
+                  assign nm = pick.title | split: ' · ' | first
+                endif
+              -%}
+              <span class="n"><a href="{{ pick.url }}">{{ nm | escape }}</a></span>
               <span class="p">{% if pick.price_varies %}from {% endif %}{{ pick.price_min | money_without_trailing_zeros }}</span>
             </figcaption>
           </figure>
