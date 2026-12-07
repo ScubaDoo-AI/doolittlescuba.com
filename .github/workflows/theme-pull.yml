@@ -1,0 +1,35 @@
+name: Theme pull
+# Reads files from the live Shopify theme (tools/theme_pull.py) into an artifact. Read-only: nothing is written to Shopify.
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: 'Theme paths, space separated (e.g. templates/product.json)'
+        required: true
+      theme:
+        description: 'Numeric theme id (empty = the live theme)'
+        default: ''
+permissions:
+  contents: read
+jobs:
+  pull:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install pillow numpy scipy
+      - name: Pull
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          FILES: ${{ inputs.files }}
+          THEME: ${{ inputs.theme }}
+        run: |
+          [[ "$FILES" =~ ^[A-Za-z0-9_./\ -]+$ && "$THEME" =~ ^[0-9]*$ ]] || { echo "::error::bad input"; exit 1; }
+          A=(); [ -n "$THEME" ] && A+=(--theme "$THEME")
+          python tools/theme_pull.py "${A[@]}" $FILES
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: theme-pull, path: theme-pull, if-no-files-found: ignore, retention-days: 7 }
