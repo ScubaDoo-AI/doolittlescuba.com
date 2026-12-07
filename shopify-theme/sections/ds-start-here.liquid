@@ -1,0 +1,74 @@
+{%- comment -%}
+  Start here (7 Dec 2026, Eric: "Make these Start here items continually rotate their sides" / "Each time the site
+  opens rotate the products and designs to be shown here"). Replaces the Horizon product list of the start-here collection.
+  One card per line. The server renders the first product of each line; assets/ds-picks.js (the same script as
+  doolittlescuba.com/js/ds-picks.js) then draws a random product per line on every visit and turns each card through
+  its views (back, front, side). Rash guards are found by product type: their collection isn't on the Storefront channel.
+{%- endcomment -%}
+{%- liquid
+  assign hs = 'signature-series|certified-ish|off-world-hunt-club|1n73ll1g3nc3|aquatic-comic|rash-guards|hats|stickers' | split: '|'
+  assign ls = 'Signature Series|Certified-ish|Off-World Hunt Club|1N73LL1G3NC3|Surface Interval|Rash guards|Caps|Stickers' | split: '|'
+  assign ts = 'T-shirt|T-shirt|T-shirt|T-shirt|T-shirt|Rash guard||' | split: '|'
+-%}
+<style>
+  .ds-sh{padding-block:{{ section.settings.padding_top }}px {{ section.settings.padding_bottom }}px}
+  .ds-sh__in{max-width:var(--page-width,1440px);margin-inline:auto;padding-inline:var(--page-margin,40px);box-sizing:border-box}
+  .ds-sh h2{margin:0 0 6px;font-family:var(--font-heading--family)}
+  .ds-sh .lede2{margin:0 0 18px;max-width:62ch;opacity:.75}
+  .ds-sh .pick-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 16px}
+  .ds-sh .pick-grid figure{margin:0;display:flex;flex-direction:column}
+  .ds-sh .pick-grid .ph{display:block;aspect-ratio:1;border-radius:8px;overflow:hidden;background:#0E1B33}
+  .ds-sh .pick-grid .ph img{width:100%;height:100%;object-fit:cover;transition:transform .25s}
+  .ds-sh .pick-grid .ph:hover img{transform:scale(1.04)}
+  .ds-sh .pick-grid figcaption{padding-top:9px;display:grid;gap:2px}
+  .ds-sh .pick-grid .k{font-size:.6875rem;letter-spacing:.08em;text-transform:uppercase;opacity:.7}
+  .ds-sh .pick-grid .k a,.ds-sh .pick-grid .n a{color:inherit;text-decoration:none}
+  .ds-sh .pick-grid .n{font-weight:700;line-height:1.25}
+  .ds-sh .pick-grid .n a:hover,.ds-sh .pick-grid .k a:hover{text-decoration:underline}
+  .ds-sh .pick-grid .p{font-size:.875rem}
+  @media (max-width:900px){.ds-sh .pick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:749px){.ds-sh__in{padding-inline:var(--page-margin,20px)}}
+</style>
+<div class="ds-sh">
+  <div class="ds-sh__in">
+    <h2 class="h2">{{ section.settings.heading | escape }}</h2>
+    {%- if section.settings.text != blank -%}<p class="lede2">{{ section.settings.text | escape }}</p>{%- endif -%}
+    <div class="pick-grid" data-shop="" data-ds-picks='[{"c":"signature-series","l":"Signature Series","u":"/collections/signature-series","t":"T-shirt"},{"c":"certified-ish","l":"Certified-ish","u":"/collections/certified-ish","t":"T-shirt"},{"c":"off-world-hunt-club","l":"Off-World Hunt Club","u":"/collections/off-world-hunt-club","t":"T-shirt"},{"c":"1n73ll1g3nc3","l":"1N73LL1G3NC3","u":"/collections/1n73ll1g3nc3","t":"T-shirt"},{"c":"aquatic-comic","l":"Surface Interval","u":"/collections/aquatic-comic","t":"T-shirt"},{"q":"product_type:&#39;Rash guard&#39;","l":"Rash guards","u":"/collections/rash-guards"},{"c":"hats","l":"Caps","u":"/collections/hats"},{"c":"stickers","l":"Stickers","u":"/collections/stickers"}]'>
+      {%- for h in hs -%}
+        {%- assign i = forloop.index0 -%}
+        {%- assign pick = nil -%}
+        {%- for p in collections[h].products limit: 40 -%}
+          {%- if ts[i] != blank and p.type != ts[i] -%}{%- continue -%}{%- endif -%}
+          {%- if p.handle contains 'custom' or p.handle contains 'make-it-yours' or p.handle contains 'home-port' or p.handle contains 'personali' -%}{%- continue -%}{%- endif -%}
+          {%- assign pick = p -%}{%- break -%}
+        {%- endfor -%}
+        {%- if pick -%}
+          <figure data-buy="{{ pick.handle }}">
+            <a class="ph" href="{{ pick.url }}">{{ pick.featured_image | image_url: width: 600 | image_tag: loading: 'lazy', width: 600, height: 600, alt: pick.title }}</a>
+            <figcaption>
+              <span class="k"><a href="{{ collections[h].url }}">{{ ls[i] }}</a></span>
+              <span class="n"><a href="{{ pick.url }}">{{ pick.title | split: ' · ' | first | escape }}</a></span>
+              <span class="p">{% if pick.price_varies %}from {% endif %}{{ pick.price_min | money_without_trailing_zeros }}</span>
+            </figcaption>
+          </figure>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+<script src="{{ 'ds-picks.js' | asset_url }}" defer></script>
+
+{% schema %}
+{
+  "name": "Start here (rotating)",
+  "tag": "section",
+  "class": "section-ds-start-here",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Start here" },
+    { "type": "text", "id": "text", "label": "Intro text", "default": "One from each line, different every visit." },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 56 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 24 }
+  ],
+  "presets": [ { "name": "Start here (rotating)" } ]
+}
+{% endschema %}

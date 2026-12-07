@@ -13,6 +13,7 @@ Re-running is safe: pages are only built from the home page while it still holds
 Make it yours blocks sit between markers (PICKS, MAKE) and are rewritten from js/catalog.json and the cards on the
 other pages, so prices and photos follow the store. Then tools/site_nav.py and tools/bust.py.
 """
+import hashlib
 import html as H, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -142,6 +143,11 @@ PICKS = [('Signature Series', '/signature/', 'Black Bart tee', 'DS-BBT-T', 'sign
          ('Caps', '/caps/', 'Vuna Reef cap', 'DS-VUN-CD', 'caps/index.html', 'data-slug="cap-dark-vuna-reef"'),
          ('Stickers', '/stickers/', 'Achievement Unlocked set', 'DS-STK-A-SET12', 'stickers/index.html', 'data-buy="DS-STK-A-SET12"')]
 
+# The live draw (js/ds-picks.js, 7 Dec 2026): on every visit one product per line is drawn at random from these shop
+# collections and each card turns through its views. Rash guards are found by product type: their collection isn't on the
+# Storefront channel. The PICKS above are what shows before that, and if the shop can't be reached.
+LIVE = [{"c":"signature-series","l":"Signature Series","u":"/signature/","t":"T-shirt"},{"c":"certified-ish","l":"Certified-ish","u":"/certified-ish/","t":"T-shirt"},{"c":"off-world-hunt-club","l":"Off-World Hunt Club","u":"/off-world/","t":"T-shirt"},{"c":"1n73ll1g3nc3","l":"1N73LL1G3NC3","u":"/1n73ll1g3nc3/","t":"T-shirt"},{"c":"aquatic-comic","l":"Surface Interval","u":"/surface-interval/","t":"T-shirt"},{"q":"product_type:'Rash guard'","l":"Rash guards","u":"/rash-guards/"},{"c":"hats","l":"Caps","u":"/caps/"},{"c":"stickers","l":"Stickers","u":"/stickers/"}]
+
 
 def real_photo(stem):
     """A real photo beats a mockup: img/real/<SKU stem>.webp|.jpg|.png, if one has been dropped in (README "Real photos")."""
@@ -180,8 +186,9 @@ def picks():
                      f'<span class="n"><a href="{href}" data-umami-event="home-pick" data-umami-event-item="{stem}">{H.escape(name)}</a></span>'
                      f'<span class="p">{price(stems)}</span><span class="pill available">Coming soon</span></figcaption></figure>')
     return ('<!-- PICKS:START -->' + CSS + '<section id="start" class="picks" aria-labelledby="start-h"><div class="head"><h2 id="start-h">Start here</h2></div>'
-            '<p class="lede2">One from each line, to get a feel for them. Every collection has more on its page.</p>'
-            f'<div class="pick-grid">{"".join(cards)}</div></section><!-- PICKS:END -->')
+            '<p class="lede2">One from each line, different every visit. Every collection has more on its page.</p>'
+            f'<div class="pick-grid" data-ds-picks="{H.escape(json.dumps(LIVE, separators=(",", ":")))}" data-shop="{SHOP}" data-pill="Coming soon">{"".join(cards)}</div></section>'
+            '<script defer src="/js/ds-picks.js?v=' + hashlib.sha1(open(os.path.join(ROOT, 'js/ds-picks.js'), 'rb').read()).hexdigest()[:8] + '"></script><!-- PICKS:END -->')
 
 
 def make_it():

@@ -30,12 +30,22 @@ cur = AO.shopify('query($id: ID!, $f: [String!]) { theme(id: $id) { name files(f
 have = {n['filename']: (n.get('body') or {}).get('content') for n in cur['files']['nodes']}
 def patched(old, patch):
     """JSON templates: apply shopify-theme/patches/<path> to the theme's live copy instead of replacing it, so edits made in
-    the theme editor survive. Per section: 'add_blocks' (added only if missing), 'set_blocks' (replaced), 'remove_blocks' and 'block_order' (replaced)."""
+    the theme editor survive. Per section: 'add_blocks' (added only if missing), 'set_blocks' (replaced), 'remove_blocks' and 'block_order' (replaced).
+    Template level: 'add_sections' (added only if missing), 'disable_sections' (kept, switched off), and 'order' (these first, in
+    this order; sections not named keep their places after them)."""
     head = ''
     body = old
     if body.lstrip().startswith('/*'):
         end = body.index('*/') + 2; head, body = body[:end], body[end:]
     t = json.loads(body)
+    for sid, sec in patch.get('add_sections', {}).items():
+        t['sections'].setdefault(sid, sec)
+    for sid in patch.get('disable_sections', []):
+        if sid in t['sections']: t['sections'][sid]['disabled'] = True
+    if 'order' in patch:
+        missing = [x for x in patch['order'] if x not in t['sections']]
+        if missing: sys.exit(f'unknown sections {missing}')
+        t['order'] = patch['order'] + [x for x in t['order'] if x not in patch['order']]
     for sid, ch in patch.get('sections', {}).items():
         sec = t['sections'][sid]
         for bid, blk in ch.get('add_blocks', {}).items():
