@@ -1,0 +1,247 @@
+{%- comment -%}
+  Discover something new (Eric, 25 Nov 2026: "should rotate the images displayed but also randomly select different
+  items to offer when it is displayed").
+  Liquid writes a pool of products spread across the main lines (every Nth product of each collection, organic editions,
+  custom/personalized items and fees left out). The browser picks a random set on every visit, never two from the same
+  line while others are left, and each card turns through its photos (front, back, side). "Shuffle" deals a new set.
+  The page HTML is cached by Shopify, so the random pick has to happen in the browser.
+  Dive-site products (Eric, 7 Dec 2026: "You may also like ... on, say, the Thistlegorm should rotate between the
+  associated swimshirts, hats and other items tagged Thistlegorm"): on a product tagged site:<slug> the cards are the
+  other items with that same tag (tees, cap, rash guards, pairs, organic editions), one of each kind per deal while
+  kinds are left. The usual series pool is only added when a site has fewer than 8 other items.
+{%- endcomment -%}
+{%- liquid
+  assign handles = section.settings.collections | split: ','
+  # "You may also like" on product pages (25 Nov 2026): Shopify's own recommendations stay empty on a shop with no
+  # sales history, so with "related" on, the pool comes from the product's own collections (its series and parts),
+  # the product itself left out. Fewer than 8 to choose from: the standard lines are added after them.
+  assign cur_id = 0
+  assign keep_org = false
+  assign site_tag = ''
+  if section.settings.related and product != blank
+    assign cur_id = product.id
+    if product.tags contains 'organic-line'
+      assign keep_org = true
+    endif
+    assign rel = ''
+    assign rel_n = 0
+    for c in product.collections
+      if c.handle == 'all' or c.handle == 'frontpage' or c.handle == 'custom' or c.handle == 'eco' or c.handle contains 'pair-discount'
+        continue
+      endif
+      assign rel = rel | append: c.handle | append: ','
+      assign rel_n = rel_n | plus: c.products_count
+    endfor
+    if rel_n < 8
+      assign rel = rel | append: section.settings.collections
+    endif
+    if rel != ''
+      assign handles = rel | split: ','
+    endif
+    for tg in product.tags
+      assign pre = tg | slice: 0, 5
+      if pre == 'site:'
+        assign site_tag = tg
+        break
+      endif
+    endfor
+  endif
+  assign site_handles = section.settings.site_collections | split: ','
+  assign n_out = 0
+  assign per = section.settings.per_collection
+-%}
+<div class="dsx section-{{ section.id }}" data-dsx data-count="{{ section.settings.count }}" data-mcount="{{ section.settings.count_mobile }}" data-interval="{{ section.settings.interval | times: 1000 }}">
+  <div class="dsx-inner">
+    <div class="dsx-head">
+      <h2 class="dsx-h">{{ section.settings.heading | escape }}</h2>
+      <button type="button" class="dsx-shuffle" data-dsx-shuffle>Shuffle <span aria-hidden="true">&#8635;</span></button>
+    </div>
+    <div class="dsx-grid" data-dsx-grid aria-live="polite"></div>
+  </div>
+  <script type="application/json" data-dsx-pool>[
+    {%- assign first = true -%}
+    {%- for pass in (1..2) -%}
+      {%- liquid
+        if pass == 1
+          if site_tag == ''
+            continue
+          endif
+          assign pass_handles = site_handles
+        else
+          if n_out >= 8
+            break
+          endif
+          assign pass_handles = handles
+        endif
+      -%}
+      {%- for h in pass_handles -%}
+      {%- assign hh = h | strip -%}
+      {%- assign c = collections[hh] -%}
+      {%- if c == blank or c.products_count == 0 -%}{%- continue -%}{%- endif -%}
+      {%- assign step = c.products_count | divided_by: per -%}
+      {%- if step < 1 or pass == 1 -%}{%- assign step = 1 -%}{%- endif -%}
+      {%- paginate c.products by 250 -%}
+      {%- for p in c.products -%}
+        {%- liquid
+          if pass == 1
+            unless p.tags contains site_tag
+              continue
+            endunless
+          elsif site_tag != '' and p.tags contains site_tag
+            continue
+          endif
+          assign m = forloop.index0 | modulo: step
+          if m != 0
+            continue
+          endif
+          if p.id == cur_id
+            continue
+          endif
+          if p.available == false or p.featured_image == blank
+            continue
+          endif
+          if pass == 2 and keep_org == false and p.tags contains 'organic-line'
+            continue
+          endif
+          if p.tags contains 'series-custom' or p.tags contains 'personalized' or p.tags contains 'home-port'
+            continue
+          endif
+          if p.title contains 'digitization'
+            continue
+          endif
+          assign g = hh
+          assign s = 0
+          if pass == 1
+            assign s = 1
+            assign g = 'tee'
+            if p.tags contains 'organic-line'
+              assign g = 'organic'
+            elsif p.tags contains 'rash-guard'
+              assign g = 'rash-guard'
+            elsif p.tags contains 'pair'
+              assign g = 'pair'
+            elsif p.tags contains 'hat' or p.tags contains 'cap'
+              assign g = 'cap'
+            endif
+          endif
+          assign n_out = n_out | plus: 1
+          assign v_front = nil
+          assign v_side = nil
+          assign v_back = nil
+          for im in p.images limit: 16
+            assign a = im.alt | downcase | remove: 'beside'
+            if a contains 'watermark'
+              continue
+            endif
+            if v_front == blank and a contains 'front'
+              assign v_front = im
+            elsif v_back == blank and a contains 'back'
+              assign v_back = im
+            elsif v_side == blank and a contains 'side'
+              assign v_side = im
+            endif
+          endfor
+          if v_front == blank
+            assign v_front = p.featured_image
+          endif
+          if p.title contains 'Certified-ish' and v_back != blank
+            assign v_tmp = v_front
+            assign v_front = v_back
+            assign v_back = v_tmp
+          endif
+        -%}
+        {%- unless first -%},{%- endunless -%}{%- assign first = false -%}
+        {"g":{{ g | json }},"s":{{ s }},"t":{{ p.title | json }},"u":{{ p.url | json }},"p":{{ p.price_min | money | json }},"v":{{ p.price_varies | json }},"i":[{{ v_front | image_url: width: 600 | json }}{% if v_back %},{{ v_back | image_url: width: 600 | json }}{% endif %}{% if v_side and v_side != v_front %},{{ v_side | image_url: width: 600 | json }}{% endif %}]}
+      {%- endfor -%}
+      {%- endpaginate -%}
+      {%- endfor -%}
+    {%- endfor -%}
+  ]</script>
+</div>
+<script>
+(function(){
+  var root=document.currentScript.previousElementSibling; if(!root||!root.matches('[data-dsx]')) return;
+  var pool=[]; try{ pool=JSON.parse(root.querySelector('[data-dsx-pool]').textContent); }catch(e){ return; }
+  /* a product can sit in two of the collections read: keep its first entry. Dive-site matches (s) are dealt first. */
+  var seen={}; pool=pool.filter(function(x){ var k=String(x.u).split('/products/').pop().split('?')[0]; if(seen[k]) return false; seen[k]=1; return true; });
+  var site=pool.filter(function(x){ return x.s; }), rest=pool.filter(function(x){ return !x.s; });
+  var grid=root.querySelector('[data-dsx-grid]'), timers=[], last={};
+  var still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var every=+root.dataset.interval||3500;
+  function n(){ return matchMedia('(max-width:749px)').matches ? (+root.dataset.mcount||4) : (+root.dataset.count||4); }
+  function shuffle(a){ for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)), t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  /* one per group first, so a set spans the lines (on a dive-site product: the kinds — tee, cap, rash guard, pair,
+     organic); avoid what was just shown */
+  function spread(src,k){
+    var fresh=src.filter(function(x){ return !last[x.u]; }); if(fresh.length<k) fresh=src.slice();
+    var byG={}; shuffle(fresh).forEach(function(x){ (byG[x.g]=byG[x.g]||[]).push(x); });
+    var out=[], groups=shuffle(Object.keys(byG));
+    while(out.length<k && groups.some(function(g){ return byG[g].length; })){
+      groups.forEach(function(g){ if(out.length<k && byG[g].length) out.push(byG[g].shift()); });
+    }
+    return out;
+  }
+  function pick(k){
+    if(!site.length) return spread(pool,k);
+    if(site.length>=k) return spread(site,k);
+    return shuffle(site.slice()).concat(spread(rest,k-site.length));
+  }
+  function esc(s){ return String(s).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+  function deal(){
+    timers.forEach(clearInterval); timers=[];
+    var set=pick(n()); last={}; set.forEach(function(x){ last[x.u]=1; });
+    grid.innerHTML=set.map(function(x){
+      var imgs=x.i.map(function(src,k){ return '<img src="'+esc(src)+'" alt="" loading="lazy" width="600" height="600"'+(k?'':' class="on"')+'>'; }).join('');
+      return '<a class="dsx-card" href="'+esc(x.u)+'"><span class="dsx-pic">'+imgs+'</span><span class="dsx-t">'+esc(x.t)+'</span><span class="dsx-p">'+esc(x.p)+(x.v?'+':'')+'</span></a>';
+    }).join('');
+    if(still) return;
+    grid.querySelectorAll('.dsx-pic').forEach(function(pic,k){
+      var im=pic.querySelectorAll('img'); if(im.length<2) return;
+      var i=0;
+      setTimeout(function(){ timers.push(setInterval(function(){ if(pic.matches(':hover')) return; im[i].classList.remove('on'); i=(i+1)%im.length; im[i].classList.add('on'); },every)); }, k*Math.round(every/4));
+    });
+  }
+  root.querySelector('[data-dsx-shuffle]').addEventListener('click',deal);
+  deal();
+})();
+</script>
+<style>
+.dsx{padding-block:{{ section.settings.padding_top }}px {{ section.settings.padding_bottom }}px}
+.dsx-inner{max-width:var(--page-width,1440px);margin-inline:auto;padding-inline:var(--page-margin,40px);box-sizing:border-box}
+.dsx-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:24px}
+.dsx-h{margin:0;font-family:var(--font-heading--family);font-weight:700;font-size:clamp(22px,2.4vw,30px)}
+.dsx-shuffle{appearance:none;border:1px solid rgb(var(--color-foreground-rgb) / .3);background:transparent;color:inherit;font:inherit;font-size:14px;padding:7px 14px;border-radius:999px;cursor:pointer;opacity:.85}
+.dsx-shuffle:hover{opacity:1;border-color:#C8202A}
+.dsx-shuffle:focus-visible,.dsx-card:focus-visible{outline:2px solid #C8202A;outline-offset:3px}
+.dsx-grid{display:grid;grid-template-columns:repeat({{ section.settings.count }},minmax(0,1fr));gap:24px 12px;min-height:200px}
+.dsx-card{display:flex;flex-direction:column;gap:6px;color:inherit;text-decoration:none}
+.dsx-pic{position:relative;display:block;aspect-ratio:1;overflow:hidden;background:rgb(var(--color-foreground-rgb) / .04)}
+.dsx-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .9s ease}
+.dsx-pic img.on{opacity:1}
+.dsx-card:hover .dsx-t{text-decoration:underline}
+.dsx-t{margin-top:6px;font-size:15px;line-height:1.35}
+.dsx-p{font-family:var(--font-subheading--family,inherit);font-size:13px;font-weight:600}
+@media (max-width:749px){.dsx-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.dsx-pic img{transition:none}}
+</style>
+
+{% schema %}
+{
+  "name": "Discover (random)",
+  "tag": "section",
+  "class": "section-ds-discover",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Discover something new" },
+    { "type": "text", "id": "collections", "label": "Collection handles to draw from", "info": "Comma separated", "default": "signature-series,certified-ish,aquatic-comic,hats,jackets,stickers,water-hazard,1n73ll1g3nc3,off-world-hunt-club" },
+    { "type": "checkbox", "id": "related", "label": "On product pages, draw from the product's own series", "default": false },
+    { "type": "text", "id": "site_collections", "label": "Collections searched for the same dive site", "info": "Comma separated. On a product tagged site:<slug>, the cards are the other items carrying that tag.", "default": "signature-series,site-caps,pairs" },
+    { "type": "range", "id": "per_collection", "label": "Products in the pool per collection", "min": 4, "max": 40, "step": 2, "default": 16 },
+    { "type": "range", "id": "count", "label": "Cards shown (desktop)", "min": 2, "max": 8, "step": 1, "default": 4 },
+    { "type": "range", "id": "count_mobile", "label": "Cards shown (mobile)", "min": 2, "max": 6, "step": 2, "default": 4 },
+    { "type": "range", "id": "interval", "label": "Seconds per photo", "min": 2, "max": 8, "step": 0.5, "default": 3.5 },
+    { "type": "range", "id": "padding_top", "label": "Top padding", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 48 },
+    { "type": "range", "id": "padding_bottom", "label": "Bottom padding", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 48 }
+  ],
+  "presets": [ { "name": "Discover (random)" } ]
+}
+{% endschema %}
