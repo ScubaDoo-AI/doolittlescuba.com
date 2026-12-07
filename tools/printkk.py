@@ -202,6 +202,12 @@ def upload(url, name, keep=False):
         name = os.path.splitext(name)[0] + '.jpg'
         print('converted PDF to JPEG', len(raw) // 1024, 'KB', flush=True)
     if not keep: raw, name = shrink(raw, name)
+    return upload_raw(raw, name)
+
+
+def upload_raw(raw, name):
+    """Upload file bytes to PrintKK's image library as they are → imageId."""
+    import uuid
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
     for k in range(6):

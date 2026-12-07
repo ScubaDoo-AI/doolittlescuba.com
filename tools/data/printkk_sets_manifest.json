@@ -1,0 +1,752 @@
+[
+ {
+  "key": "SIG-LT-BAL-SUN-SHIRT",
+  "src": "sig-BAL",
+  "name": "Sun Shirt DS-SIG-BAL Bali Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-BAL-LEGGINGS",
+  "src": "sig-BAL",
+  "name": "Leggings DS-SIG-BAL Bali Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-BAL-BIKER-SHORTS",
+  "src": "sig-BAL",
+  "name": "Biker Shorts DS-SIG-BAL Bali Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-BAL-SUN-SHIRT",
+  "src": "sig-BAL",
+  "name": "Sun Shirt DS-SIG-BAL Bali Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-BAL-LEGGINGS",
+  "src": "sig-BAL",
+  "name": "Leggings DS-SIG-BAL Bali Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-BAL-BIKER-SHORTS",
+  "src": "sig-BAL",
+  "name": "Biker Shorts DS-SIG-BAL Bali Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-BBT-SUN-SHIRT",
+  "src": "sig-BBT",
+  "name": "Sun Shirt DS-SIG-BBT Black Bart Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-BBT-LEGGINGS",
+  "src": "sig-BBT",
+  "name": "Leggings DS-SIG-BBT Black Bart Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-BBT-BIKER-SHORTS",
+  "src": "sig-BBT",
+  "name": "Biker Shorts DS-SIG-BBT Black Bart Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-BBT-SUN-SHIRT",
+  "src": "sig-BBT",
+  "name": "Sun Shirt DS-SIG-BBT Black Bart Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-BBT-LEGGINGS",
+  "src": "sig-BBT",
+  "name": "Leggings DS-SIG-BBT Black Bart Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-BBT-BIKER-SHORTS",
+  "src": "sig-BBT",
+  "name": "Biker Shorts DS-SIG-BBT Black Bart Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-BGR-SUN-SHIRT",
+  "src": "sig-BGR",
+  "name": "Sun Shirt DS-SIG-BGR Blue Grotto Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-BGR-LEGGINGS",
+  "src": "sig-BGR",
+  "name": "Leggings DS-SIG-BGR Blue Grotto Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-BGR-BIKER-SHORTS",
+  "src": "sig-BGR",
+  "name": "Biker Shorts DS-SIG-BGR Blue Grotto Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-BGR-SUN-SHIRT",
+  "src": "sig-BGR",
+  "name": "Sun Shirt DS-SIG-BGR Blue Grotto Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-BGR-LEGGINGS",
+  "src": "sig-BGR",
+  "name": "Leggings DS-SIG-BGR Blue Grotto Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-BGR-BIKER-SHORTS",
+  "src": "sig-BGR",
+  "name": "Biker Shorts DS-SIG-BGR Blue Grotto Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-BSP-SUN-SHIRT",
+  "src": "sig-BSP",
+  "name": "Sun Shirt DS-SIG-BSP Bridge Span 14 Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-BSP-LEGGINGS",
+  "src": "sig-BSP",
+  "name": "Leggings DS-SIG-BSP Bridge Span 14 Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-BSP-BIKER-SHORTS",
+  "src": "sig-BSP",
+  "name": "Biker Shorts DS-SIG-BSP Bridge Span 14 Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-BSP-SUN-SHIRT",
+  "src": "sig-BSP",
+  "name": "Sun Shirt DS-SIG-BSP Bridge Span 14 Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-BSP-LEGGINGS",
+  "src": "sig-BSP",
+  "name": "Leggings DS-SIG-BSP Bridge Span 14 Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-BSP-BIKER-SHORTS",
+  "src": "sig-BSP",
+  "name": "Biker Shorts DS-SIG-BSP Bridge Span 14 Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-BWP-SUN-SHIRT",
+  "src": "sig-BWP",
+  "name": "Sun Shirt DS-SIG-BWP Blue Water Park Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-BWP-LEGGINGS",
+  "src": "sig-BWP",
+  "name": "Leggings DS-SIG-BWP Blue Water Park Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-BWP-BIKER-SHORTS",
+  "src": "sig-BWP",
+  "name": "Biker Shorts DS-SIG-BWP Blue Water Park Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-BWP-SUN-SHIRT",
+  "src": "sig-BWP",
+  "name": "Sun Shirt DS-SIG-BWP Blue Water Park Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-BWP-LEGGINGS",
+  "src": "sig-BWP",
+  "name": "Leggings DS-SIG-BWP Blue Water Park Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-BWP-BIKER-SHORTS",
+  "src": "sig-BWP",
+  "name": "Biker Shorts DS-SIG-BWP Blue Water Park Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-DAM-SUN-SHIRT",
+  "src": "sig-DAM",
+  "name": "Sun Shirt DS-SIG-DAM Dampier Strait Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-DAM-LEGGINGS",
+  "src": "sig-DAM",
+  "name": "Leggings DS-SIG-DAM Dampier Strait Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-DAM-BIKER-SHORTS",
+  "src": "sig-DAM",
+  "name": "Biker Shorts DS-SIG-DAM Dampier Strait Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-DAM-SUN-SHIRT",
+  "src": "sig-DAM",
+  "name": "Sun Shirt DS-SIG-DAM Dampier Strait Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-DAM-LEGGINGS",
+  "src": "sig-DAM",
+  "name": "Leggings DS-SIG-DAM Dampier Strait Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-DAM-BIKER-SHORTS",
+  "src": "sig-DAM",
+  "name": "Biker Shorts DS-SIG-DAM Dampier Strait Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-DLP-SUN-SHIRT",
+  "src": "sig-DLP",
+  "name": "Sun Shirt DS-SIG-DLP Dive Land Park Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-DLP-LEGGINGS",
+  "src": "sig-DLP",
+  "name": "Leggings DS-SIG-DLP Dive Land Park Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-DLP-BIKER-SHORTS",
+  "src": "sig-DLP",
+  "name": "Biker Shorts DS-SIG-DLP Dive Land Park Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-DLP-SUN-SHIRT",
+  "src": "sig-DLP",
+  "name": "Sun Shirt DS-SIG-DLP Dive Land Park Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-DLP-LEGGINGS",
+  "src": "sig-DLP",
+  "name": "Leggings DS-SIG-DLP Dive Land Park Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-DLP-BIKER-SHORTS",
+  "src": "sig-DLP",
+  "name": "Biker Shorts DS-SIG-DLP Dive Land Park Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-NAV-SUN-SHIRT",
+  "src": "sig-NAV",
+  "name": "Sun Shirt DS-SIG-NAV Navy LLCAT Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-NAV-LEGGINGS",
+  "src": "sig-NAV",
+  "name": "Leggings DS-SIG-NAV Navy LLCAT Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-NAV-BIKER-SHORTS",
+  "src": "sig-NAV",
+  "name": "Biker Shorts DS-SIG-NAV Navy LLCAT Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-NAV-SUN-SHIRT",
+  "src": "sig-NAV",
+  "name": "Sun Shirt DS-SIG-NAV Navy LLCAT Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-NAV-LEGGINGS",
+  "src": "sig-NAV",
+  "name": "Leggings DS-SIG-NAV Navy LLCAT Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-NAV-BIKER-SHORTS",
+  "src": "sig-NAV",
+  "name": "Biker Shorts DS-SIG-NAV Navy LLCAT Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-RRF-SUN-SHIRT",
+  "src": "sig-RRF",
+  "name": "Sun Shirt DS-SIG-RRF Rainbow Reef Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-RRF-LEGGINGS",
+  "src": "sig-RRF",
+  "name": "Leggings DS-SIG-RRF Rainbow Reef Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-RRF-BIKER-SHORTS",
+  "src": "sig-RRF",
+  "name": "Biker Shorts DS-SIG-RRF Rainbow Reef Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-RRF-SUN-SHIRT",
+  "src": "sig-RRF",
+  "name": "Sun Shirt DS-SIG-RRF Rainbow Reef Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-RRF-LEGGINGS",
+  "src": "sig-RRF",
+  "name": "Leggings DS-SIG-RRF Rainbow Reef Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-RRF-BIKER-SHORTS",
+  "src": "sig-RRF",
+  "name": "Biker Shorts DS-SIG-RRF Rainbow Reef Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-RRV-SUN-SHIRT",
+  "src": "sig-RRV",
+  "name": "Sun Shirt DS-SIG-RRV Rainbow River Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-RRV-LEGGINGS",
+  "src": "sig-RRV",
+  "name": "Leggings DS-SIG-RRV Rainbow River Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-RRV-BIKER-SHORTS",
+  "src": "sig-RRV",
+  "name": "Biker Shorts DS-SIG-RRV Rainbow River Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-RRV-SUN-SHIRT",
+  "src": "sig-RRV",
+  "name": "Sun Shirt DS-SIG-RRV Rainbow River Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-RRV-LEGGINGS",
+  "src": "sig-RRV",
+  "name": "Leggings DS-SIG-RRV Rainbow River Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-RRV-BIKER-SHORTS",
+  "src": "sig-RRV",
+  "name": "Biker Shorts DS-SIG-RRV Rainbow River Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-SOM-SUN-SHIRT",
+  "src": "sig-SOM",
+  "name": "Sun Shirt DS-SIG-SOM Somosomo Strait Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-SOM-LEGGINGS",
+  "src": "sig-SOM",
+  "name": "Leggings DS-SIG-SOM Somosomo Strait Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-SOM-BIKER-SHORTS",
+  "src": "sig-SOM",
+  "name": "Biker Shorts DS-SIG-SOM Somosomo Strait Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-SOM-SUN-SHIRT",
+  "src": "sig-SOM",
+  "name": "Sun Shirt DS-SIG-SOM Somosomo Strait Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-SOM-LEGGINGS",
+  "src": "sig-SOM",
+  "name": "Leggings DS-SIG-SOM Somosomo Strait Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-SOM-BIKER-SHORTS",
+  "src": "sig-SOM",
+  "name": "Biker Shorts DS-SIG-SOM Somosomo Strait Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-THD-SUN-SHIRT",
+  "src": "sig-THD",
+  "name": "Sun Shirt DS-SIG-THD Thurmond Dam Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-THD-LEGGINGS",
+  "src": "sig-THD",
+  "name": "Leggings DS-SIG-THD Thurmond Dam Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-THD-BIKER-SHORTS",
+  "src": "sig-THD",
+  "name": "Biker Shorts DS-SIG-THD Thurmond Dam Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-THD-SUN-SHIRT",
+  "src": "sig-THD",
+  "name": "Sun Shirt DS-SIG-THD Thurmond Dam Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-THD-LEGGINGS",
+  "src": "sig-THD",
+  "name": "Leggings DS-SIG-THD Thurmond Dam Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-THD-BIKER-SHORTS",
+  "src": "sig-THD",
+  "name": "Biker Shorts DS-SIG-THD Thurmond Dam Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-THI-SUN-SHIRT",
+  "src": "sig-THI",
+  "name": "Sun Shirt DS-SIG-THI Thistlegorm Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-THI-LEGGINGS",
+  "src": "sig-THI",
+  "name": "Leggings DS-SIG-THI Thistlegorm Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-THI-BIKER-SHORTS",
+  "src": "sig-THI",
+  "name": "Biker Shorts DS-SIG-THI Thistlegorm Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-THI-SUN-SHIRT",
+  "src": "sig-THI",
+  "name": "Sun Shirt DS-SIG-THI Thistlegorm Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-THI-LEGGINGS",
+  "src": "sig-THI",
+  "name": "Leggings DS-SIG-THI Thistlegorm Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-THI-BIKER-SHORTS",
+  "src": "sig-THI",
+  "name": "Biker Shorts DS-SIG-THI Thistlegorm Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-LT-VUN-SUN-SHIRT",
+  "src": "sig-VUN",
+  "name": "Sun Shirt DS-SIG-VUN Vuna Reef Light",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-LT-VUN-LEGGINGS",
+  "src": "sig-VUN",
+  "name": "Leggings DS-SIG-VUN Vuna Reef Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-LT-VUN-BIKER-SHORTS",
+  "src": "sig-VUN",
+  "name": "Biker Shorts DS-SIG-VUN Vuna Reef Light",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SIG-DK-VUN-SUN-SHIRT",
+  "src": "sig-VUN",
+  "name": "Sun Shirt DS-SIG-VUN Vuna Reef Dark",
+  "product": "MSSQ6E"
+ },
+ {
+  "key": "SIG-DK-VUN-LEGGINGS",
+  "src": "sig-VUN",
+  "name": "Leggings DS-SIG-VUN Vuna Reef Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG-DK-VUN-BIKER-SHORTS",
+  "src": "sig-VUN",
+  "name": "Biker Shorts DS-SIG-VUN Vuna Reef Dark",
+  "product": "4JREE0"
+ },
+ {
+  "key": "SWIM-01-DRESS",
+  "src": "swim-01",
+  "name": "Swim Dress DS-SWIM-01 Mermaid Treasury",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-02-DRESS",
+  "src": "swim-02",
+  "name": "Swim Dress DS-SWIM-02 Hold Fast",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-03-DRESS",
+  "src": "swim-03",
+  "name": "Swim Dress DS-SWIM-03 Guiding Light",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-04-DRESS",
+  "src": "swim-04",
+  "name": "Swim Dress DS-SWIM-04 Jelly Bloom",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-05-DRESS",
+  "src": "swim-05",
+  "name": "Swim Dress DS-SWIM-05 Pilot Fish",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-06-DRESS",
+  "src": "swim-06",
+  "name": "Swim Dress DS-SWIM-06 Anemone",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-07-DRESS",
+  "src": "swim-07",
+  "name": "Swim Dress DS-SWIM-07 Deco Siren",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-08-DRESS",
+  "src": "swim-08",
+  "name": "Swim Dress DS-SWIM-08 The Loot",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-09-DRESS",
+  "src": "swim-09",
+  "name": "Swim Dress DS-SWIM-09 Moon Phases",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-10-DRESS",
+  "src": "swim-10",
+  "name": "Swim Dress DS-SWIM-10 Coral Garden",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-11-DRESS",
+  "src": "swim-11",
+  "name": "Swim Dress DS-SWIM-11 Hibiscus",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-12-DRESS",
+  "src": "swim-12",
+  "name": "Swim Dress DS-SWIM-12 Plankton",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-13-DRESS",
+  "src": "swim-13",
+  "name": "Swim Dress DS-SWIM-13 Selkie",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-14-DRESS",
+  "src": "swim-14",
+  "name": "Swim Dress DS-SWIM-14 Nile Lotus",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-16-DRESS",
+  "src": "swim-16",
+  "name": "Swim Dress DS-SWIM-16 Nebula Jelly",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-17-DRESS",
+  "src": "swim-17",
+  "name": "Swim Dress DS-SWIM-17 Koi & Peony",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-18-DRESS",
+  "src": "swim-18",
+  "name": "Swim Dress DS-SWIM-18 La Sirena",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-19-DRESS",
+  "src": "swim-19",
+  "name": "Swim Dress DS-SWIM-19 The Reef",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-20-DRESS",
+  "src": "swim-20",
+  "name": "Swim Dress DS-SWIM-20 Aurora",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-21-DRESS",
+  "src": "swim-21",
+  "name": "Swim Dress DS-SWIM-21 Clockwork Reef",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-22-DRESS",
+  "src": "swim-22",
+  "name": "Swim Dress DS-SWIM-22 Got Away",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-23-DRESS",
+  "src": "swim-23",
+  "name": "Swim Dress DS-SWIM-23 The Letter",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-26-DRESS",
+  "src": "swim-26",
+  "name": "Swim Dress DS-SWIM-26 Sea Fan",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-27-DRESS",
+  "src": "swim-27",
+  "name": "Swim Dress DS-SWIM-27 Star Chart",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-28-DRESS",
+  "src": "swim-28",
+  "name": "Swim Dress DS-SWIM-28 Moon Jelly",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-29-DRESS",
+  "src": "swim-29",
+  "name": "Swim Dress DS-SWIM-29 Bait Ball",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-30-DRESS",
+  "src": "swim-30",
+  "name": "Swim Dress DS-SWIM-30 Caustics",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-31-DRESS",
+  "src": "swim-31",
+  "name": "Swim Dress DS-SWIM-31 Seagrass",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-35-DRESS",
+  "src": "swim-35",
+  "name": "Swim Dress DS-SWIM-35 Lemon",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-36-DRESS",
+  "src": "swim-36",
+  "name": "Swim Dress DS-SWIM-36 Pearl",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-38-DRESS",
+  "src": "swim-38",
+  "name": "Swim Dress DS-SWIM-38 Sea Star",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-39-DRESS",
+  "src": "swim-39",
+  "name": "Swim Dress DS-SWIM-39 Flamingo",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-41-DRESS",
+  "src": "swim-41",
+  "name": "Swim Dress DS-SWIM-41 Ink",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-42-DRESS",
+  "src": "swim-42",
+  "name": "Swim Dress DS-SWIM-42 Kelp",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-43-DRESS",
+  "src": "swim-43",
+  "name": "Swim Dress DS-SWIM-43 Sailor Knots",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-44-DRESS",
+  "src": "swim-44",
+  "name": "Swim Dress DS-SWIM-44 Signal Flags",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-45-DRESS",
+  "src": "swim-45",
+  "name": "Swim Dress DS-SWIM-45 Bubbles",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-46-DRESS",
+  "src": "swim-46",
+  "name": "Swim Dress DS-SWIM-46 Sea Glass",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-47-DRESS",
+  "src": "swim-47",
+  "name": "Swim Dress DS-SWIM-47 Batik Bloom",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-48-DRESS",
+  "src": "swim-48",
+  "name": "Swim Dress DS-SWIM-48 Fan",
+  "product": "35SGJT"
+ },
+ {
+  "key": "SWIM-49-DRESS",
+  "src": "swim-49",
+  "name": "Swim Dress DS-SWIM-49 Cleaner Shrimp",
+  "product": "35SGJT"
+ }
+]
