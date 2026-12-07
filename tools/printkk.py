@@ -403,6 +403,7 @@ if __name__ == '__main__':
             if v.get('design_code'):
                 c, d = call('GET', f"/api/v1/design/{v['design_code']}"); out[k] = (d or {}).get('data') if isinstance(d, dict) else None
                 print(k, v['design_code'], c, len((out[k] or {}).get('designImageUrls') or []), flush=True)
+                json.dump(out, open('printkk_catalog.json', 'w'), indent=1)          # saved as it goes: a timeout keeps what is done
         json.dump(out, open('printkk_catalog.json', 'w'), indent=1)
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
