@@ -19,13 +19,32 @@ import numpy as np
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 
-SUN = {'Front': (6259, 8807), 'Back': (6259, 8821), 'Left sleeve': (4348, 7677), 'Right sleeve': (4348, 7677), 'Placket': (4322, 992)}
-LEG = {'Left leg': (4192, 7874), 'Right leg': (4192, 7874)}
-BIK = {'Left front': (4748, 9366), 'Right front': (4748, 9366), 'Left back': (8858, 9779), 'Right back': (8858, 9779),
-       'Front': (5586, 2905), 'Back': (13417, 3318)}
-DRESS = {'Right Cup': (4901, 3857), 'Left Cup': (4901, 3857), 'Front waist': (4901, 1441), 'Front Skirt': (5905, 3480),
-         'Shorts - Front': (5846, 5318), 'Shorts - Back': (5846, 4823), 'Back Left': (834, 590), 'Back Right': (834, 590),
-         'Left straps': (1371, 354), 'Right straps': (1371, 354), 'Back waist': (4901, 1532), 'Back Skirt': (5905, 3488)}
+# PrintKK lays every print area on a square board and puts an uploaded image centred on that board, scaled to fit it
+# ("contain") or to fill it ("cover"). The pattern piece sits somewhere on the board, often off centre, so the file to
+# send is the whole board with the art drawn where the piece is. Measured in the design maker on 7 Dec 2026:
+# board = x 94..957, y 264..1126 (864 units); per area: recommended px (W, H) and the piece's box on the board.
+BOARD = (94, 264, 864)
+SUN = {'Front': ((6259, 8807), (246, 298, 803, 1084)), 'Back': ((6259, 8821), (248, 299, 804, 1084)),
+       'Left sleeve': ((4348, 7677), (520, 332, 956, 1105)), 'Right sleeve': ((4348, 7677), (95, 333, 531, 1105)),
+       'Placket': ((4322, 992), (395, 282, 656, 342))}
+LEG = {'Left leg': ((4192, 7874), (278, 265, 773, 1126)), 'Right leg': ((4192, 7874), (278, 265, 773, 1126))}
+BIK = {'Left front': ((4748, 9366), (474, 479, 761, 1047)), 'Right front': ((4748, 9366), (290, 479, 577, 1047)),
+       'Left back': ((8858, 9779), (94, 487, 632, 1080)), 'Right back': ((8858, 9779), (419, 487, 957, 1080)),
+       'Front': ((5586, 2905), (357, 343, 695, 518)), 'Back': ((13417, 3318), (118, 310, 933, 510))}
+DRESS = {'Right Cup': ((4901, 3857), (270, 270, 733, 633)), 'Left Cup': ((4901, 3857), (318, 270, 781, 633)),
+         'Front waist': ((4901, 1441), (305, 573, 746, 701)), 'Front Skirt': ((5905, 3480), (96, 616, 954, 1121)),
+         'Shorts - Front': ((5846, 5318), (272, 657, 778, 1119)), 'Shorts - Back': ((5846, 4823), (273, 658, 778, 1075)),
+         'Back Left': ((834, 590), (259, 438, 420, 551)), 'Back Right': ((834, 590), (631, 438, 792, 551)),
+         'Left straps': ((1371, 354), (406, 461, 751, 548)), 'Right straps': ((1371, 354), (300, 461, 645, 548)),
+         'Back waist': ((4901, 1532), (317, 572, 733, 701)), 'Back Skirt': ((5905, 3488), (96, 616, 954, 1121))}
+
+
+def piece_box(box, n):
+    """The piece's box on an n x n board image → (x, y, w, h) in px."""
+    k = n / BOARD[2]; x0, y0, x1, y1 = box
+    return (x0 - BOARD[0]) * k, (y0 - BOARD[1]) * k, (x1 - x0 + 1) * k, (y1 - y0 + 1) * k
+
+
 slug = lambda s: s.replace(' - ', '-').replace(' ', '-').upper()
 
 
@@ -64,16 +83,17 @@ def mark_of(block, bg, gap=40, thr=26):
     return block
 
 
-def panel(size, ground, items=()):
-    """Flat ground + items [(crop, src_bg, target width px or None, target height px or None, cx, cy)], recoloured to the ground."""
-    W, H = size; out = Image.new('RGB', (W, H), tuple(int(v) for v in ground))
+def panel(n, ground, box, items=()):
+    """An n x n board in the ground colour + items [(crop, src_bg, width or None, height or None, cx, cy)], recoloured
+    to the ground. Width, height, cx and cy are fractions of the piece (its box on the board)."""
+    out = Image.new('RGB', (n, n), tuple(int(v) for v in ground)); px, py, pw, ph = piece_box(box, n)
     for crop, sbg, tw, th, cx, cy in items:
-        k = (tw / crop.shape[1]) if tw else (th / crop.shape[0])
+        k = min(tw * pw / crop.shape[1] if tw else 9e9, th * ph / crop.shape[0] if th else 9e9)
         im = Image.fromarray(crop.astype(np.uint8))
         im = im.resize((max(1, round(crop.shape[1] * k)), max(1, round(crop.shape[0] * k))), Image.LANCZOS)
         c = np.clip(np.asarray(im, dtype=np.int16) - sbg + ground, 0, 255).astype(np.uint8)
-        x, y = round(cx * W - c.shape[1] / 2), round(cy * H - c.shape[0] / 2)
-        assert x >= 0 and y >= 0 and x + c.shape[1] <= W and y + c.shape[0] <= H, ('art off panel', size, c.shape, x, y)
+        x, y = round(px + cx * pw - c.shape[1] / 2), round(py + cy * ph - c.shape[0] / 2)
+        assert x >= px and y >= py and x + c.shape[1] <= px + pw and y + c.shape[0] <= py + ph, ('art off piece', n, c.shape, x, y)
         out.paste(Image.fromarray(c), (x, y))
     return out
 
@@ -110,30 +130,32 @@ def gen_sig(kit, code, out):
         body, slv = s['FRONT'][1], s['LEFT-SLEEVE'][1]
         _, code, site = s['stem'].split('_', 2); set_name = {'LT': 'Light', 'DK': 'Dark'}[tone]
         hexs = lambda c: '%02x%02x%02x' % tuple(int(v) for v in c)
-        def put(kind, sizes, items_by_area, grounds):
-            areas = {}
-            for a, sz in sizes.items():
-                p = f'{out}/{set_name} Set/PrintKK {kind}/DS-KK-SIG-{tone}_{code}_{site}_{slug(kind)}_{slug(a)}_{sz[0]}x{sz[1]}.png'
-                save(panel(sz, grounds.get(a, body), items_by_area.get(a, ())), p); areas[a] = p; gc.collect()
-            return areas, [a for a in sizes if not items_by_area.get(a)]
+        def put(kind, spec, n, items_by_area, grounds):
+            areas, flat = {}, []
+            for a, (sz, box) in spec.items():
+                items = items_by_area.get(a, ()); m = n if items else 400                # a plain area: a small board, stretched by PrintKK
+                p = f'{out}/{set_name} Set/PrintKK {kind}/DS-KK2-SIG-{tone}_{code}_{site}_{slug(kind)}_{slug(a)}_board{m}.png'
+                save(panel(m, grounds.get(a, body), box, items), p); areas[a] = p; gc.collect()
+                if not items: flat.append(a)
+            return areas, flat
         fb, bb, ls, rs = s['FRONT'], s['BACK'], s['LEFT-SLEEVE'], s['RIGHT-SLEEVE']
-        sun = put('Sun Shirt', SUN, {
-            'Front': [(fb[0], fb[1], round(fb[0].shape[1] * .75), None, .5, fb[2][1])],
-            'Back': [(bb[0], bb[1], round(bb[0].shape[1] * .75), None, .5, bb[2][1])],
-            'Left sleeve': [(ls[0], ls[1], None, round(ls[0].shape[0] * .71), .53, .50)],
-            'Right sleeve': [(rs[0], rs[1], None, round(rs[0].shape[0] * .71), .47, max(rs[2][1], .36))],
+        sun = put('Sun Shirt', SUN, 7500, {                                              # as the rash guard: plate on the chest, block on the upper back
+            'Front': [(fb[0], fb[1], fb[0].shape[1] * .75 / 6259, None, .5, fb[2][1])],
+            'Back': [(bb[0], bb[1], bb[0].shape[1] * .75 / 6259, None, .5, bb[2][1])],
+            'Left sleeve': [(ls[0], ls[1], None, ls[0].shape[0] * .71 / 7677, .53, .50)],
+            'Right sleeve': [(rs[0], rs[1], None, rs[0].shape[0] * .71 / 7677, .47, max(rs[2][1], .36))],
         }, {'Left sleeve': slv, 'Right sleeve': slv, 'Placket': slv})
-        site_art, mk = o['LEFT-SLEEVE'], mark_of(bb[0], bb[1])   # rash guards: plate on the chest, DS block on the upper back
-        leg = put('Leggings', LEG, {
-            'Left leg': [(site_art[0], site_art[1], None, round(LEG['Left leg'][1] * .36), .47, .34)],
-            'Right leg': [(mk, bb[1], round(LEG['Right leg'][0] * .15), None, .53, .86)]}, {})
-        bik = put('Biker Shorts', BIK, {
-            'Right front': [(site_art[0], site_art[1], None, round(BIK['Right front'][1] * .34), .50, .42)],
-            'Left front': [(mk, bb[1], round(BIK['Left front'][0] * .20), None, .63, .76)]}, {})
+        mk, shark = mark_of(bb[0], bb[1]), o['RIGHT-SLEEVE']                             # the other set's shark is drawn for this ground
+        leg = put('Leggings', LEG, 6000, {                                               # DS mark and shark signature on the outer hips, no site text
+            'Left leg': [(mk, bb[1], .16, None, .47, .19)],
+            'Right leg': [(shark[0], shark[1], .24, .10, .50, .19)]}, {})
+        bik = put('Biker Shorts', BIK, 6000, {                                           # on the side pocket panels, below the pocket; no site text
+            'Left back': [(mk, bb[1], .15, None, .15, .78)],
+            'Right back': [(shark[0], shark[1], .22, .12, .85, .78)]}, {})
         for kind, prod, (areas, flat) in (('Sun Shirt', 'MSSQ6E', sun), ('Leggings', 'MFXFSW', leg), ('Biker Shorts', '4JREE0', bik)):
-            res.append({'key': f'SIG-{tone}-{code}-{slug(kind)}', 'product': prod, 'fill': 'contain',
+            res.append({'key': f'SIG2-{tone}-{code}-{slug(kind)}', 'product': prod, 'fill': 'contain',
                         'name': f'{kind} DS-SIG-{code} {site.replace("_", " ")} {set_name}',
-                        'tags': [f'DS-SIG-{code}', slug(kind).lower(), set_name.lower(), 'womens-set'],
+                        'tags': [f'DS-SIG-{code}', slug(kind).lower(), set_name.lower(), 'womens-set', 'v2'],
                         'body': hexs(body), 'sleeve': hexs(slv), 'areas': areas, 'flat': flat})
     return res
 
@@ -165,23 +187,29 @@ def kit_swim(d, kit):
 
 
 def gen_swim(kit, n, out, name=''):
+    """Each area's board, the pattern laid over the piece at the one-piece's motif size (150 dpi art, 300 dpi template)."""
     meta = json.load(open(f'{kit}/ds-swim-{n}.json')); px, py = meta['period']; x0, y0, x1, y1 = meta['mark']
     tile = Image.open(f'{kit}/ds-swim-{n}-tile.jpg').convert('RGB'); patch = Image.open(f'{kit}/ds-swim-{n}-mark.png').convert('RGB')
+    ground = tuple(int(v) for v in np.asarray(tile.resize((8, 8))).reshape(-1, 3).mean(axis=0))
     areas = {}
-    for i, (a, (W, H)) in enumerate(DRESS.items()):
-        w, h = -(-W // 2), -(-H // 2)                                               # the repeat is 150 dpi art; the template is 300
-        if a == 'Front Skirt':                                                      # phase so the patch lands on its own spot in the repeat
-            tx, ty = round(.70 * w - (x1 - x0) / 2), round(.60 * h - (y1 - y0) / 2); ox, oy = (x0 - tx) % px, (y0 - ty) % py
+    for i, (a, ((W, H), box)) in enumerate(DRESS.items()):
+        N = round(BOARD[2] / (box[2] - box[0] + 1) * W / 2)                         # board px at half the template's resolution
+        bx, by, bw, bh = piece_box(box, N); m = round(.04 * max(bw, bh)) + 12
+        rx, ry, rw, rh = max(0, round(bx - m)), max(0, round(by - m)), round(bw + 2 * m), round(bh + 2 * m)
+        rw, rh = min(rw, N - rx), min(rh, N - ry)
+        if a == 'Front Skirt':                                                      # phase so the mark patch lands on its own spot in the repeat
+            tx, ty = round(bx + .70 * bw - (x1 - x0) / 2) - rx, round(by + .60 * bh - (y1 - y0) / 2) - ry; ox, oy = (x0 - tx) % px, (y0 - ty) % py
         else: ox, oy = (i * 611) % px, (i * 947) % py
-        if meta.get('nowrap'): ox, oy = min(ox, px - w), min(oy, py - h)
-        im = Image.new('RGB', (w, h))
-        for yy in range(-oy, h, py):
-            for xx in range(-ox, w, px): im.paste(tile, (xx, yy))
-        if a == 'Front Skirt': im.paste(patch, (tx, ty))
-        p = f'{out}/DS-KK-SWIM-{n}_SWIM-DRESS_{slug(a)}_{w}x{h}.jpg'
-        os.makedirs(out, exist_ok=True); im.save(p, quality=92); areas[a] = p
-    return {'key': f'SWIM-{n}-DRESS', 'product': '35SGJT', 'fill': 'cover', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
-            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set'], 'areas': areas}
+        if meta.get('nowrap'): ox, oy = max(0, min(ox, px - rw)), max(0, min(oy, py - rh))
+        reg = Image.new('RGB', (rw, rh), ground)
+        for yy in range(-oy, rh, py):
+            for xx in range(-ox, rw, px): reg.paste(tile, (xx, yy))
+        if a == 'Front Skirt': reg.paste(patch, (tx, ty))
+        im = Image.new('RGB', (N, N), ground); im.paste(reg, (rx, ry))
+        p = f'{out}/DS-KK2-SWIM-{n}_SWIM-DRESS_{slug(a)}_board{N}.jpg'
+        os.makedirs(out, exist_ok=True); im.save(p, quality=90); areas[a] = p
+    return {'key': f'SWIM2-{n}-DRESS', 'product': '35SGJT', 'fill': 'contain', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
+            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v2'], 'areas': areas}
 
 
 STATE = 'tools/data/printkk_sets.json'
@@ -211,10 +239,7 @@ def build(manifest, limit=1000, minutes=320, workers=12):
         pa = []
         for a, path in m['areas'].items():
             flat = a in m.get('flat', ())
-            if flat:                                                                # a plain ground: send it small and let PrintKK stretch it
-                im = Image.open(path); im = im.resize((max(8, im.size[0] // 10), max(8, im.size[1] // 10)), Image.NEAREST)
-                buf = io.BytesIO(); im.save(buf, 'PNG'); raw = buf.getvalue()
-            else: raw = open(path, 'rb').read()
+            raw = open(path, 'rb').read()
             h = hashlib.md5(raw).hexdigest()
             img = st['images'].get(h) or kk.upload_raw(raw, os.path.basename(path)[-50:])
             if not img: say('upload failed', m['key'], a); return
