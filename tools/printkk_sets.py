@@ -115,7 +115,7 @@ def gen_sig(kit, code, out):
             for a, sz in sizes.items():
                 p = f'{out}/{set_name} Set/PrintKK {kind}/DS-KK-SIG-{tone}_{code}_{site}_{slug(kind)}_{slug(a)}_{sz[0]}x{sz[1]}.png'
                 save(panel(sz, grounds.get(a, body), items_by_area.get(a, ())), p); areas[a] = p; gc.collect()
-            return areas
+            return areas, [a for a in sizes if not items_by_area.get(a)]
         fb, bb, ls, rs = s['FRONT'], s['BACK'], s['LEFT-SLEEVE'], s['RIGHT-SLEEVE']
         sun = put('Sun Shirt', SUN, {
             'Front': [(fb[0], fb[1], round(fb[0].shape[1] * .75), None, .5, fb[2][1])],
@@ -130,11 +130,11 @@ def gen_sig(kit, code, out):
         bik = put('Biker Shorts', BIK, {
             'Right front': [(site_art[0], site_art[1], None, round(BIK['Right front'][1] * .34), .50, .42)],
             'Left front': [(mk, bb[1], round(BIK['Left front'][0] * .20), None, .63, .76)]}, {})
-        for kind, prod, areas in (('Sun Shirt', 'MSSQ6E', sun), ('Leggings', 'MFXFSW', leg), ('Biker Shorts', '4JREE0', bik)):
+        for kind, prod, (areas, flat) in (('Sun Shirt', 'MSSQ6E', sun), ('Leggings', 'MFXFSW', leg), ('Biker Shorts', '4JREE0', bik)):
             res.append({'key': f'SIG-{tone}-{code}-{slug(kind)}', 'product': prod, 'fill': 'contain',
                         'name': f'{kind} DS-SIG-{code} {site.replace("_", " ")} {set_name}',
                         'tags': [f'DS-SIG-{code}', slug(kind).lower(), set_name.lower(), 'womens-set'],
-                        'body': hexs(body), 'sleeve': hexs(slv), 'areas': areas})
+                        'body': hexs(body), 'sleeve': hexs(slv), 'areas': areas, 'flat': flat})
     return res
 
 
@@ -187,49 +187,66 @@ def gen_swim(kit, n, out, name=''):
 STATE = 'tools/data/printkk_sets.json'
 
 
-def build(manifest, limit=1000, minutes=320):
-    import printkk as kk
+def build(manifest, limit=1000, minutes=320, workers=6):
+    """Designs are built several at a time: PrintKK's API answers slowly and drops about one call in three."""
+    import printkk as kk, threading, hashlib
+    from concurrent.futures import ThreadPoolExecutor
     man = json.load(open(manifest)); st = json.load(open(STATE)) if os.path.exists(STATE) else {'designs': {}, 'images': {}}
-    t_end, done, cache = time.time() + minutes * 60, 0, {}
-    todo = [m for m in man if not st['designs'].get(m['key'], {}).get('design_code')]
-    print('to build:', len(todo), 'of', len(man), flush=True)
-    for m in todo[:limit]:
-        if time.time() > t_end: print('time budget reached', flush=True); break
-        if m['product'] not in cache:
-            c, r = kk.call('GET', f"/api/v1/product/{m['product']}")
-            if c != 200: print('product fail', m['product'], c, str(r)[:200], flush=True); continue
-            g = r['data']['productPrintAreas'][0]; cache[m['product']] = (g['isWhole'], {a['printAreaName']: a['printAreaCode'] for a in g['printAreas']})
+    st.setdefault('images', {}); lock = threading.Lock(); t0 = time.time(); t_end = t0 + minutes * 60; cache = {}
+    say = lambda *a: print(f'[{int(time.time() - t0):5d}s]', *a, flush=True)
+    todo = [m for m in man if not st['designs'].get(m['key'], {}).get('design_code')][:limit]
+    say('to build:', len(todo), 'of', len(man))
+    for prod in sorted({m['product'] for m in todo}):
+        c, r = kk.call('GET', f'/api/v1/product/{prod}')
+        if c != 200: say('product fail', prod, c, str(r)[:200]); continue
+        g = r['data']['productPrintAreas'][0]; cache[prod] = (g['isWhole'], {a['printAreaName']: a['printAreaCode'] for a in g['printAreas']})
+
+    def keep():
+        with lock: json.dump(st, open(STATE, 'w'), indent=1)
+
+    def one(m):
+        if time.time() > t_end or m['product'] not in cache: return
         whole, codes = cache[m['product']]
-        if set(m['areas']) != set(codes): print('area mismatch', m['key'], sorted(set(codes) ^ set(m['areas'])), flush=True); continue
-        found = existing(kk, m)                                                    # a timed-out create can still have made the design
-        if not found:
-            pa, ok = [], True
-            for a, path in m['areas'].items():
-                img = st['images'].get(path) or kk.upload_raw(open(path, 'rb').read(), os.path.basename(path)[-50:])
-                if not img: ok = False; break
-                st['images'][path] = img; pa.append({'imageFillingMode': m['fill'], 'imageId': img, 'printAreaCode': codes[a]})
-            json.dump(st, open(STATE, 'w'), indent=1)
-            if not ok: print('upload failed', m['key'], flush=True); continue
-            c, r = kk.call('POST', '/api/v1/design', {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa})
-            task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
-            if isinstance(task, dict): task = task.get('taskId')
-            if task:
-                for i in range(40):
-                    time.sleep(8); c, t = kk.call('GET', f'/api/v1/design/task/{task}')
-                    d = (t.get('data') or {}) if isinstance(t, dict) else {}
-                    if d.get('designCode') or d.get('designTaskStatus') in ('completed', 'failed'): break
-                found = d.get('designCode')
-            for i in range(4):
-                if found: break
-                time.sleep(15); found = existing(kk, m)
-            if not found: print('design not made', m['key'], c, str(r)[:300], flush=True); continue
+        if set(m['areas']) != set(codes): say('area mismatch', m['key'], sorted(set(codes) ^ set(m['areas']))); return
+        pa = []
+        for a, path in m['areas'].items():
+            flat = a in m.get('flat', ())
+            if flat:                                                                # a plain ground: send it small and let PrintKK stretch it
+                im = Image.open(path); im = im.resize((max(8, im.size[0] // 10), max(8, im.size[1] // 10)), Image.NEAREST)
+                buf = io.BytesIO(); im.save(buf, 'PNG'); raw = buf.getvalue()
+            else: raw = open(path, 'rb').read()
+            h = hashlib.md5(raw).hexdigest()
+            img = st['images'].get(h) or kk.upload_raw(raw, os.path.basename(path)[-50:])
+            if not img: say('upload failed', m['key'], a); return
+            with lock: st['images'][h] = img
+            pa.append({'imageFillingMode': 'cover' if flat else m['fill'], 'imageId': img, 'printAreaCode': codes[a]})
+        keep()
+        c, r = kk.call('POST', '/api/v1/design', {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa})
+        task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
+        if isinstance(task, dict): task = task.get('taskId')
+        found = None
+        if task:
+            for i in range(40):
+                time.sleep(8); c, t = kk.call('GET', f'/api/v1/design/task/{task}')
+                d = (t.get('data') or {}) if isinstance(t, dict) else {}
+                if d.get('designCode') or d.get('designTaskStatus') in ('completed', 'failed'): break
+            found = d.get('designCode')
+        for i in range(4):                                                         # a timed-out create can still have made the design
+            if found: break
+            time.sleep(15); found = existing(kk, m)
+        if not found: say('design not made', m['key'], c, str(r)[:300]); return
         c, dd = kk.call('GET', f'/api/v1/design/{found}'); d = (dd.get('data') or {}) if isinstance(dd, dict) else {}
         kk.call('PUT', f'/api/v1/design/{found}', {'designName': m['name'][:100]})
-        st['designs'][m['key']] = {'design_code': found, 'name': m['name'], 'product': m['product'],
-                                   'image': d.get('designMainImageUrl'), 'images': d.get('designImageUrls')}
-        done += 1; print('built', done, m['key'], found, d.get('designMainImageUrl'), flush=True)
-        json.dump(st, open(STATE, 'w'), indent=1)
-    print('designs in state:', sum(1 for v in st['designs'].values() if v.get('design_code')), 'of', len(man), flush=True)
+        with lock:
+            st['designs'][m['key']] = {'design_code': found, 'name': m['name'], 'product': m['product'],
+                                       'image': d.get('designMainImageUrl'), 'images': d.get('designImageUrls')}
+        say('built', m['key'], found, d.get('designMainImageUrl')); keep()
+
+    def safe(m):
+        try: one(m)
+        except Exception as e: say('error', m['key'], repr(e)[:300])
+    with ThreadPoolExecutor(max_workers=workers) as ex: list(ex.map(safe, todo))
+    keep(); say('designs in state:', sum(1 for v in st['designs'].values() if v.get('design_code')), 'of', len(man))
 
 
 def existing(kk, m):
