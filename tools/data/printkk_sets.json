@@ -1708,6 +1708,61 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/_pHlWonsBwlsOZhmnliA.jpeg"
    ],
    "note": "test only: cover fill covers sleeves and neck band but zooms and crops the art"
+  },
+  "SIG2-DK-BAL-LEGGINGS": {
+   "design_code": "nLlQYWlGUku",
+   "name": "Leggings DS-SIG-BAL Bali Dark",
+   "product": "MFXFSW",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/E13HbCtRrTixRy30Purj.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/E13HbCtRrTixRy30Purj.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/1XD9K6OWUJnQpnXzRVkf.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/DO2JFNXx_MBRGQsBada8.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/awIhS2sBBwXhVG3oBHUl.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/c4u2DSzeMTWi7G2yKpWe.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/To_hw3IPFHOBH6l3GlxL.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/C5RAQcVf65yR4PciGfPy.jpeg"
+   ]
+  },
+  "SIG2-DK-BAL-BIKER-SHORTS": {
+   "design_code": "nLlRUzzBBpb",
+   "name": "Biker Shorts DS-SIG-BAL Bali Dark",
+   "product": "4JREE0",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/o7lkFL-YvvuxmlL2Sf1r.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/o7lkFL-YvvuxmlL2Sf1r.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/KOPuea2U7yDEmELnwdcE.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/kqI6OC22feY5_-3vRm_s.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/2Yrc8ZwmJI6bR0NKLr1R.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/hlLyyOUM_efIJmitkBnw.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/rQO5JOWAaSgCEp6O8K_9.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/D-Pz26j7-vcqHxY7gioq.jpeg"
+   ]
+  },
+  "SIG2-DK-BAL-SUN-SHIRT": {
+   "design_code": "nLlSFUDeSbi",
+   "name": "Sun Shirt DS-SIG-BAL Bali Dark",
+   "product": "MSSQ6E",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/uTnW5jf447XafM5gjN3h.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/uTnW5jf447XafM5gjN3h.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/EkElXKFY2DL_GtNNEntj.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/bdNLDnQNZKBJQaqn01GP.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/ol_C1gaRjasozRsID1xv.jpeg"
+   ]
+  },
+  "SWIM2-01-DRESS": {
+   "design_code": "nLlVrlGCoNX",
+   "name": "Swim Dress DS-SWIM-01 Mermaid Treasury",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/8w9EUBkoFcR8HdK_CfEZ.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/8w9EUBkoFcR8HdK_CfEZ.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/wG1lad2ar78cOOacDK8x.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/atCNbfNowwqT6NWBlsyG.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/TC9k7jKhBGJq3p0VlwMT.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/2KwKWGXM0R0zMhpeZkTp.jpeg"
+   ]
   }
  },
  "images": {
@@ -2538,6 +2593,28 @@
   "0d6f97b1268d3dd23d59b365dec87a61": "2130062171395203073",
   "ff309710a42676850c344b409eb19a20": "2130062751618441218",
   "ea220c48c50731ffc791a569a99f82ca": "2130063941689290753",
-  "57caa497868c5e5b466727c673bc2168": "2130067077338374145"
+  "57caa497868c5e5b466727c673bc2168": "2130067077338374145",
+  "21979c138e483da87fe08489ef696469": "2130091507707949058",
+  "88fd5ff27ef173e1e675307ec988c651": "2130091518676054018",
+  "e2963585c14ddc063d9861b8fbbf6878": "2130091530449465346",
+  "5b121e568b57534674e0c784dcf33176": "2130092090925920258",
+  "58e3b66d1577dff11a84e2d30407a2e5": "2130092091030773762",
+  "b2140098bc80812d135bd190cf48e623": "2130092095740981249",
+  "07f37c258ed3312cb380ba030686d1f6": "2130092100845449218",
+  "a53a6f91e8adf5de6fa0d1a117c6f786": "2130092105215913986",
+  "59c4e8dac62badad0b7aec15d871d0b7": "2130092130528538625",
+  "b425be4d91a177eb7527c8171e41baa9": "2130092692984700929",
+  "650f4cd1c55db68d1866c1c73cb4afd1": "2130092698240163841",
+  "7fbbda77cc1388dd413b60d5e8c77f86": "2130093315008372738",
+  "156ff94f655105eca57c60aebb16f39d": "2130093319445946369",
+  "1ff159b33e6d259d8b8991efa94793a9": "2130093897358127106",
+  "0d55b40362a4bebca9573cb857374346": "2130093900629684225",
+  "2ce1a39640a0d0dcfa8ebd5691285cdf": "2130094493762990081",
+  "89d97b132abd9f5cdbc3be0e11097209": "2130094496661254146",
+  "e70f39a0b033a4f894f16811571b7172": "2130094517741826049",
+  "531a55ebb889a1f63819915cfecaee71": "2130094559487733761",
+  "1bc17c8390ce9d87cf8157dabb2b0a1c": "2130095260376899585",
+  "7eb2b72d96a8ed6b01c8cf0731046438": "2130096308080484354",
+  "70be82055726f9de21719d832bdd2db6": "2130097506707714050"
  }
 }
