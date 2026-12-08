@@ -37,7 +37,10 @@ CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
         ('/jackets/', 'Jackets', 'nav-jackets'),
         (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
 SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
+        (SHOP + 'swim-one-piece', 'One-piece swimsuits', 'nav-swim-one-piece'),   # 8 Dec 2026: swim by style
         (SHOP + 'bikinis', 'Bikinis', 'nav-bikinis'),
+        (SHOP + 'swim-trunks', 'Swim trunks', 'nav-swim-trunks'),
+        (SHOP + 'swim-board-shorts', 'Board shorts', 'nav-swim-board-shorts'),
         ('/rash-guards/', 'Rash guards', 'nav-rashguards')]
 HOME = [('/towels/', 'Towels', 'nav-towels'),
         ('/blankets-pillows/', 'Blankets &amp; pillows', 'nav-woven'),   # 8 Dec 2026: its own page

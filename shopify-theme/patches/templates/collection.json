@@ -1,5 +1,5 @@
 {
- "_note": "3 Dec 2026, Eric 11:50: Stickers after Blankets & pillows, before Custom (earlier: Beach towels and Blankets & pillows after Hand towels; Caps & beanies). House Colors after Hand towels (Eric 3 Dec 20:54 \"Add them\"). 4 Dec: House Colors moved under Hand towels (tab = collection hand-towels, chips Water Hazard / House Colors). 4 Dec 10:03: Beach towels renamed Beach blanket towels. 4 Dec 10:24: one Towels tab (collection towels) with chips Hand Towels, Water Hazard, House Colors, Beach Blanket Towels. 4 Dec 10:25: two groups, APPAREL (lines, gear, custom, off topic) and GOODS (Towels, Blankets & pillows, Stickers). 4 Dec 10:39: top row Apparel / Goods / Off topic picks the group; the tab row shows that group (two rows, no dropdown). 8 Dec 2026: Tees (collection pages only), His & hers swim and Bags (under Goods) tabs added, as written to the live theme through the Shopify connector.",
+ "_note": "3 Dec 2026, Eric 11:50: Stickers after Blankets & pillows, before Custom (earlier: Beach towels and Blankets & pillows after Hand towels; Caps & beanies). House Colors after Hand towels (Eric 3 Dec 20:54 \"Add them\"). 4 Dec: House Colors moved under Hand towels (tab = collection hand-towels, chips Water Hazard / House Colors). 4 Dec 10:03: Beach towels renamed Beach blanket towels. 4 Dec 10:24: one Towels tab (collection towels) with chips Hand Towels, Water Hazard, House Colors, Beach Blanket Towels. 4 Dec 10:25: two groups, APPAREL (lines, gear, custom, off topic) and GOODS (Towels, Blankets & pillows, Stickers). 4 Dec 10:39: top row Apparel / Goods / Off topic picks the group; the tab row shows that group (two rows, no dropdown). 8 Dec 2026: Tees (collection pages only), His & hers swim and Bags (under Goods) tabs added, as written to the live theme through the Shopify connector. 8 Dec 2026 later: the swim tab reads Swim, with style chips (one-piece, bikinis and their three cuts, swim trunks, board shorts).",
  "sections": {
   "ds_deck": {
    "add_blocks": {
@@ -28,7 +28,7 @@
      "type": "tab",
      "settings": {
       "collection": "his-and-hers-swim",
-      "label": "His & hers swim"
+      "label": "Swim"
      }
     },
     "t_bags": {
