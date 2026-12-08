@@ -356,13 +356,15 @@ SERIES_CUSTOM = {'signature': ('signature-series', 14, 'designs in this collecti
 
 
 def series_custom_card(line):
-    """The series custom shirt (22 Nov 2026): any design of the series on any light or dark shirt, in the shop."""
+    """Any design, any colour (22 Nov 2026), now in the one shirt editor at /custom/ (Eric, 8 Dec 2026: "all the make it
+    yours shirts combined into a full design and shirt editor"). The card opens the editor on this line's tab."""
     if line['key'] not in SERIES_CUSTOM: return ''
-    h, n, noun = SERIES_CUSTOM[line['key']]; shop = 'https://shop.doolittlescuba.com/products/'
+    h, n, noun = SERIES_CUSTOM[line['key']]
+    tab = {'signature': 'plates', 'certified-ish': 'certs', 'off-world': 'offworld', 'n73': 'n73', 'aquatic': 'si'}[line['key']]
     return (f'''        <div class="card" id="any-colour">
           <h3>Any design, any colour</h3>
-          <p>Pick any of the {n} {noun} and put it on any shirt colour: seventeen light shirts with dark ink, or eighteen dark ones with white ink. The catalog print, your colour; $5 over the catalog shirt.</p>
-          <div class="cta"><a class="btn" href="{shop}{h}-make-it-yours-light-tee" data-umami-event="make-series-custom" data-umami-event-line="{line["key"]}" data-umami-event-tone="light">Light shirt</a><a class="btn ghost" href="{shop}{h}-make-it-yours-dark-tee" data-umami-event="make-series-custom" data-umami-event-line="{line["key"]}" data-umami-event-tone="dark">Dark shirt</a></div>
+          <p>Pick any of the {n} {noun} in the shirt editor and put it on any of the sixteen shirt colours, light or dark; the inks follow the shirt. The catalog print, your colour; $5 over the catalog shirt.</p>
+          <div class="cta"><a class="btn" href="/custom/#tab={tab}" data-umami-event="make-series-custom" data-umami-event-line="{line["key"]}">Open the shirt editor</a></div>
         </div>
 ''')
 
