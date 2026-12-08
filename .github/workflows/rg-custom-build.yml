@@ -27,7 +27,7 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 3
+      max-parallel: 2
       matrix:
         design: ${{ fromJSON(inputs.designs) }}
     steps:
@@ -61,7 +61,18 @@ jobs:
         run: |
           gh release delete "$TAG" --cleanup-tag -y 2>/dev/null || true
           gh release create "$TAG" --latest=false --title "temporary" --notes "Temporary. Deleted by the same run."
-          ls out/*.png | xargs -n 40 gh release upload "$TAG"
+          # GitHub throttles bursts of uploads: small batches, a pause between them, and a patient retry.
+          ls out/*.png > list.txt
+          split -l 20 list.txt chunk_
+          for c in chunk_*; do
+            n=0
+            until xargs -a "$c" gh release upload "$TAG" --clobber; do
+              n=$((n+1)); [ "$n" -lt 8 ] || { echo "::error::uploads kept failing"; exit 1; }
+              sleep $((90*n))
+            done
+            sleep 10
+          done
+          [ "$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$TAG" -q '.assets|length')" = "$(wc -l < list.txt)" ] || { echo "::error::not every file was uploaded"; exit 1; }
           sleep 5
       - name: Printful copies them into its library
         if: inputs.upload == 'yes'
