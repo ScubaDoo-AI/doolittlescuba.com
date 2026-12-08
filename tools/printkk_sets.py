@@ -14,9 +14,9 @@
   gen-swim <kit folder> <NN> <out folder>  panels for one pattern from its kit
   build <manifest.json> [N]                (CI, PRINTKK_WRITE=1) create the designs; state in tools/data/printkk_sets.json
 """
-import os, sys, json, glob, io, time, gc
+import os, sys, json, glob, io, time, gc, math
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 Image.MAX_IMAGE_PIXELS = None
 
 # PrintKK lays every print area on a square board and puts an uploaded image centred on that board, scaled to fit it
@@ -212,20 +212,32 @@ def gen_swim(kit, n, out, name=''):
         rx, ry, rw, rh = max(0, round(bx - m)), max(0, round(by - m)), round(bw + 2 * m), round(bh + 2 * m)
         rw, rh = min(rw, N - rx), min(rh, N - ry)
         if a == 'Front Skirt':                                                      # phase so the mark patch lands on its own spot in the repeat
-            tx = round(bx + .70 * bw - (x1 - x0) / 2) - rx                         # v3 (Eric, 8 Dec): the mark hugs the hem, which curves up toward the side seams
-            fr = min(1, (tx + rx + (x1 - x0) - bx) / bw); hem = float(np.interp(min(fr, 1 - fr), HEM[0], HEM[1]))
-            ty = round(by + hem * bh - .03 * bh - (y1 - y0)) - ry; ox, oy = (x0 - tx) % px, (y0 - ty) % py
+            tx, ty = round(bx + .70 * bw - (x1 - x0) / 2) - rx, round(by + .60 * bh - (y1 - y0) / 2) - ry; ox, oy = (x0 - tx) % px, (y0 - ty) % py
         else: ox, oy = (i * 611) % px, (i * 947) % py
         if meta.get('nowrap'): ox, oy = max(0, min(ox, px - rw)), max(0, min(oy, py - rh))
         reg = Image.new('RGB', (rw, rh), ground)
         for yy in range(-oy, rh, py):
             for xx in range(-ox, rw, px): reg.paste(tile, (xx, yy))
-        if a == 'Front Skirt': reg.paste(patch, (tx, ty))
+        if a == 'Front Skirt':                                                      # v4 (Eric, 8 Dec): the mark sits level along the hem, which curves up toward the side seams
+            under = np.asarray(reg.crop((tx, ty, tx + x1 - x0, ty + y1 - y0)), dtype=np.int16)
+            mk = np.abs(np.asarray(patch, dtype=np.int16) - under).max(axis=2) > 40
+            mk[:, mk.sum(axis=0) < 3] = False; mk[mk.sum(axis=1) < 3] = False
+            rows_, cols_ = np.maximum.accumulate(mk, axis=1) & np.maximum.accumulate(mk[:, ::-1], axis=1)[:, ::-1], np.maximum.accumulate(mk, axis=0) & np.maximum.accumulate(mk[::-1], axis=0)[::-1]
+            al = Image.fromarray(((rows_ | cols_) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+            ys_, xs_ = np.where(np.asarray(al) > 128); mh = ys_.max() - ys_.min() + 1; cx_, cy_ = (xs_.min() + xs_.max()) / 2, (ys_.min() + ys_.max()) / 2
+            fc, e_ = .70, .02; g = lambda f: float(np.interp(min(f, 1 - f), HEM[0], HEM[1])) * bh
+            ang = math.atan2(g(fc + e_) - g(fc - e_), 2 * e_ * bw)                    # the hem's slope at the mark (image y runs down)
+            rgba = patch.convert('RGBA'); rgba.putalpha(al)
+            big = Image.new('RGBA', (3 * (x1 - x0), 3 * (y1 - y0)), (0, 0, 0, 0)); big.paste(rgba, (round(1.5 * (x1 - x0) - cx_), round(1.5 * (y1 - y0) - cy_)))
+            big = big.rotate(-math.degrees(ang), resample=Image.BICUBIC)               # centred on the mark, so it turns about its own middle
+            d_ = .03 * bh + mh / 2; hx, hy = bx + fc * bw, by + g(fc)                    # mark centre: off the hem along its normal
+            mx, my = hx + math.sin(ang) * d_, hy - math.cos(ang) * d_
+            reg.paste(big, (round(mx - big.size[0] / 2) - rx, round(my - big.size[1] / 2) - ry), big)
         im = Image.new('RGB', (N, N), ground); im.paste(reg, (rx, ry))
-        p = f'{out}/DS-KK3-SWIM-{n}_SWIM-DRESS_{slug(a)}_board{N}.jpg'
+        p = f'{out}/DS-KK4-SWIM-{n}_SWIM-DRESS_{slug(a)}_board{N}.jpg'
         os.makedirs(out, exist_ok=True); im.save(p, quality=90); areas[a] = p
-    return {'key': f'SWIM3-{n}-DRESS', 'product': '35SGJT', 'fill': 'contain', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
-            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v3'], 'areas': areas}
+    return {'key': f'SWIM4-{n}-DRESS', 'product': '35SGJT', 'fill': 'contain', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
+            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v4'], 'areas': areas}
 
 
 STATE = 'tools/data/printkk_sets.json'
