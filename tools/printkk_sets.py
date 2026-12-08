@@ -130,11 +130,11 @@ def gen_sig(kit, code, out):
         body, slv = s['FRONT'][1], s['LEFT-SLEEVE'][1]
         _, code, site = s['stem'].split('_', 2); set_name = {'LT': 'Light', 'DK': 'Dark'}[tone]
         hexs = lambda c: '%02x%02x%02x' % tuple(int(v) for v in c)
-        def put(kind, spec, n, items_by_area, grounds):
+        def put(kind, spec, n, items_by_area, grounds, ver='2'):
             areas, flat = {}, []
             for a, (sz, box) in spec.items():
                 items = items_by_area.get(a, ()); m = n if items else 400                # a plain area: a small board, stretched by PrintKK
-                p = f'{out}/{set_name} Set/PrintKK {kind}/DS-KK2-SIG-{tone}_{code}_{site}_{slug(kind)}_{slug(a)}_board{m}.png'
+                p = f'{out}/{set_name} Set/PrintKK {kind}/DS-KK{ver}-SIG-{tone}_{code}_{site}_{slug(kind)}_{slug(a)}_board{m}.png'
                 save(panel(m, grounds.get(a, body), box, items), p); areas[a] = p; gc.collect()
                 if not items: flat.append(a)
             return areas, flat
@@ -146,16 +146,20 @@ def gen_sig(kit, code, out):
             'Right sleeve': [(rs[0], rs[1], None, rs[0].shape[0] * .71 / 7677, .47, max(rs[2][1], .36))],
         }, {'Left sleeve': slv, 'Right sleeve': slv, 'Placket': slv})
         mk, shark = mark_of(bb[0], bb[1]), o['RIGHT-SLEEVE']                             # the other set's shark is drawn for this ground
-        leg = put('Leggings', LEG, 6000, {                                               # DS mark and shark signature on the outer hips, no site text
-            'Left leg': [(mk, bb[1], .16, None, .47, .19)],
-            'Right leg': [(shark[0], shark[1], .24, .10, .50, .19)]}, {})
+        # Leggings v3 (Eric, 8 Dec): shark signature on the left outer hip (the shirt's shark is on the right sleeve);
+        # DS mark about 1 in wide on the right front, about 1 in under the waistband. No site text.
+        # On the Right leg piece the outer side is the centre line and the front is to its right; 1 in is taken as 4.7 % of the piece's width.
+        leg = put('Leggings', LEG, 7500, {
+            'Left leg': [(shark[0], shark[1], .24, .10, .47, .19)],
+            'Right leg': [(mk, bb[1], .047, None, .75, .135)]}, {}, ver='3')
         bik = put('Biker Shorts', BIK, 6000, {                                           # on the side pocket panels, below the pocket; no site text
             'Left back': [(mk, bb[1], .15, None, .15, .78)],
             'Right back': [(shark[0], shark[1], .22, .12, .85, .78)]}, {})
         for kind, prod, (areas, flat) in (('Sun Shirt', 'MSSQ6E', sun), ('Leggings', 'MFXFSW', leg), ('Biker Shorts', '4JREE0', bik)):
-            res.append({'key': f'SIG2-{tone}-{code}-{slug(kind)}', 'product': prod, 'fill': 'contain',
+            v = '3' if kind == 'Leggings' else '2'
+            res.append({'key': f'SIG{v}-{tone}-{code}-{slug(kind)}', 'product': prod, 'fill': 'contain',
                         'name': f'{kind} DS-SIG-{code} {site.replace("_", " ")} {set_name}',
-                        'tags': [f'DS-SIG-{code}', slug(kind).lower(), set_name.lower(), 'womens-set', 'v2'],
+                        'tags': [f'DS-SIG-{code}', slug(kind).lower(), set_name.lower(), 'womens-set', 'v' + v],
                         'body': hexs(body), 'sleeve': hexs(slv), 'areas': areas, 'flat': flat})
     return res
 
