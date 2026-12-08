@@ -8,6 +8,12 @@ on:
       designs:
         description: 'Design codes as a JSON list (default: all 14)'
         default: '["BAL","BBT","BGR","BSP","BWP","DAM","DLP","NAV","RRF","RRV","SOM","THD","THI","VUN"]'
+      sets:
+        description: 'Colour set codes, comma separated (empty = all)'
+        required: false
+      cuts:
+        description: 'Cuts, comma separated (empty = all five)'
+        required: false
       upload:
         description: 'Upload to Shopify Files (no = build and check only)'
         type: choice
@@ -43,9 +49,12 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           D: ${{ matrix.design }}
           UP: ${{ inputs.upload }}
+          SETS: ${{ inputs.sets }}
+          CUTS: ${{ inputs.cuts }}
         run: |
           [[ "$D" =~ ^[A-Z0-9]{3}$ ]] || { echo "::error::bad design"; exit 1; }
-          FLAG=""; [ "$UP" = "yes" ] && FLAG="--upload"
+          [[ "$SETS" =~ ^[A-Z0-9,]*$ && "$CUTS" =~ ^[A-Z,]*$ ]] || { echo "::error::bad sets or cuts"; exit 1; }
+          FLAG=""; [ "$UP" = "yes" ] && FLAG="--upload"; [ -n "$SETS" ] && FLAG="$FLAG --sets $SETS"; [ -n "$CUTS" ] && FLAG="$FLAG --cuts $CUTS"
           python tools/rg_custom_build.py src out --design "$D" --index tools/data/rg_index.json $FLAG
           rm -f out/*.png
       - uses: actions/upload-artifact@v4
