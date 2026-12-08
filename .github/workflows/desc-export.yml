@@ -1,0 +1,23 @@
+# Read-only export of every product description (tools/desc_export.py) as an artifact.
+name: Description export
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Export
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: python tools/desc_export.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desc-export
+          path: desc-export.json
+          retention-days: 30
