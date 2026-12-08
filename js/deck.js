@@ -19,6 +19,14 @@ window.DS=(function(){
   function h(tag,cls,html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
   function esc(t){ return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
   function dark(hex){ var r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16); return (r*299+g*587+b*114)/1000<128; }
+  // Series markers (Eric, 7 Dec 2026, portholes approved): sun = Light, moon = Dark, leaf = Organic, at the top of each
+  // card's tab, the same as the shop's deck cards. Sun or moon on tees and rash guards; the leaf on organic editions.
+  function ser(it){ var l=it.line||'', o=l.indexOf('org-')===0, t='';
+    if(/^(dark|certifiedish-dark|offworld-dark|rg-dark)$/.test(l)) t='d';
+    else if(/^(plates|certifiedish|offworld|rg-light)$/.test(l)) t='l';
+    else if(l==='n73'||l.indexOf('aquatic-')===0||(o&&l!=='org-hats')) t=it.hex&&dark(it.hex)?'d':'l';
+    if(!t&&!o) return '';
+    return '<b class="dk-ser">'+(t==='l'?'<i class="dks dks-l" title="Light series"></i>':t==='d'?'<i class="dks dks-d" title="Dark series"></i>':'')+(o?'<i class="dks dks-o" title="Organic edition"></i>':'')+'</b>'; }
   function flag(us){ return us?'<svg viewBox="0 0 26 18" role="img" aria-label="Diver-down flag, US waters"><rect width="26" height="18" fill="#C8202A"/><path d="M0 0h4.5L26 14.5V18h-4.5L0 3.5z" fill="#fff"/></svg>':'<svg viewBox="0 0 26 18" role="img" aria-label="Alpha flag, international"><path d="M0 0h13v18H0z" fill="#fff" stroke="#8a97a8" stroke-width=".6"/><path d="M13 0h13l-6 9 6 9H13z" fill="#1F4FA3"/></svg>'; }
   var MARK={site:'Site front: dive flag, site name and coordinates',dsmark:'DS mark',stack:'DS stacked lockup',wordmark:'Wordmark',seal:'The seal',tagline:'“Do - A - Little Scuba”',none:'plain'};
 
@@ -89,7 +97,7 @@ window.DS=(function(){
       L.forEach(function(it,i){
         var card=h('div','dk'); card.dataset.line=it.line; card.style.setProperty('--hex',it.hex); card.style.setProperty('--step',step+'px');
         var face=h('button','dk-face'); face.type='button'; face.setAttribute('aria-label',it.name+', '+(it.colour||'').toLowerCase()+'. Pull forward or open');
-        face.innerHTML='<span class="dk-tab'+(dark(it.hex)?' dark':'')+'" style="background:'+it.hex+'"><span class="nm">'+esc(it.name)+'</span>'+(step>=56&&it.code?'<span class="cd">No. '+esc(it.code)+'</span>':'')+'</span>'+spinPic(it,cfg)+'';
+        face.innerHTML='<span class="dk-tab'+(dark(it.hex)?' dark':'')+'" style="background:'+it.hex+'">'+ser(it)+'<span class="nm">'+esc(it.name)+'</span>'+(step>=56&&it.code?'<span class="cd">No. '+esc(it.code)+'</span>':'')+'</span>'+spinPic(it,cfg)+'';
         var tag=h('div','dk-tag','<div class="r"><span class="ln">'+esc(cfg.eyebrow(it))+(it.code?' &middot; No. '+esc(it.code):'')+'</span>'+(it.status?'<span class="pill '+esc(it.statusClass)+'">'+esc(it.status)+'</span>':'')+'</div><p class="t">'+esc(it.name)+'</p><p class="s">'+esc(cfg.sub(it))+'</p><button type="button" class="dk-open"><span class="c"><i></i>'+esc(it.colour)+'</span><span class="g">'+(cfg.openLabel?esc(cfg.openLabel(it)):(it.price||(typeof cfg.price==='function'?cfg.price(it):cfg.price))+' &middot; Open')+'</span></button>');
         face.addEventListener('pointerdown',function(e){ lastPointer=e.pointerType||'mouse'; if(touchLike()&&!state.touch){ state.touch=true; hintText(); } });
         // arrow keys step one card at a time (Eric, 21 Nov 2026: arrow right made the page jump instead); the page itself never scrolls
