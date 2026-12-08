@@ -117,6 +117,9 @@ def kit_sig(site_dir, kit):
     json.dump(meta, open(f'{kit}/sig-{code.lower()}.json', 'w'), indent=1); print(code, 'kit ok', flush=True); return code
 
 
+SHARK_SCALE = 1.0          # leggings: size of the hip shark signature against the v3 size (size trials)
+
+
 def gen_sig(kit, code, out):
     """→ list of {key, product, name, tags, areas:{area: file}} for both sets of one site, built from its kit."""
     meta = json.load(open(f'{kit}/sig-{code.lower()}.json')); S = {}
@@ -154,8 +157,8 @@ def gen_sig(kit, code, out):
         # DS mark about 1 in wide on the right front, about 1 in under the waistband. No site text.
         # On the Right leg piece the outer side is the centre line and the front is to its right; 1 in is taken as 4.7 % of the piece's width.
         leg = put('Leggings', LEG, 7500, {
-            'Left leg': [(shark[0], shark[1], .24, .10, .47, .19)],
-            'Right leg': [(mk, bb[1], .047, None, .75, .135)]}, {}, ver='3')
+            'Left leg': [(shark[0], shark[1], .24 * SHARK_SCALE, .10 * SHARK_SCALE, .47, .19)],
+            'Right leg': [(mk, bb[1], .047, None, .75, .135)]}, {}, ver='3' if SHARK_SCALE == 1 else '3s%d' % round(SHARK_SCALE * 100))
         bik = put('Biker Shorts', BIK, 6000, {                                           # on the side pocket panels, below the pocket; no site text
             'Left back': [(mk, bb[1], .15, None, .15, .78)],
             'Right back': [(shark[0], shark[1], .22, .12, .85, .78)]}, {})
@@ -303,6 +306,9 @@ if __name__ == '__main__':
         todo = [w for w in want if not st['designs'].get(w['key'], {}).get('design_code')][:lim]; man, got = [], {}
         for w in todo:
             src = w['src']
+            if 'shark' in w:                   # a size trial of the leggings' hip signature
+                globals()['SHARK_SCALE'] = w['shark']; src = w['src'] + '@%s' % w['shark']
+                got[src] = {e['key']: e for e in gen_sig('printkk-kits/sig', w['src'][4:], '/tmp/kk/' + src)}; globals()['SHARK_SCALE'] = 1.0
             if src not in got:
                 got[src] = ({e['key']: e for e in gen_sig('printkk-kits/sig', src[4:], '/tmp/kk/' + src)} if src.startswith('sig-')
                             else {(e := gen_swim('printkk-kits/swim', src[5:], '/tmp/kk/' + src))['key']: e})

@@ -1,0 +1,32 @@
+[
+ {
+  "key": "SIG3-DK-BAL-LEGGINGS-S67",
+  "gen": "SIG3-DK-BAL-LEGGINGS",
+  "src": "sig-BAL",
+  "shark": 0.667,
+  "name": "TRIAL shark 2-3 size - Leggings DS-SIG-BAL Bali Dark",
+  "product": "MFXFSW",
+  "tags": [
+   "DS-SIG-BAL",
+   "leggings",
+   "dark",
+   "womens-set",
+   "trial"
+  ]
+ },
+ {
+  "key": "SIG3-DK-BAL-LEGGINGS-S50",
+  "gen": "SIG3-DK-BAL-LEGGINGS",
+  "src": "sig-BAL",
+  "shark": 0.5,
+  "name": "TRIAL shark half size - Leggings DS-SIG-BAL Bali Dark",
+  "product": "MFXFSW",
+  "tags": [
+   "DS-SIG-BAL",
+   "leggings",
+   "dark",
+   "womens-set",
+   "trial"
+  ]
+ }
+]
