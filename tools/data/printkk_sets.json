@@ -3409,6 +3409,21 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/tpVRwdy9G7-MjYtrIb9C.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261207/uQyW8HVYtw0qYcCxpvmJ.jpeg"
    ]
+  },
+  "SIG3-DK-BAL-LEGGINGS": {
+   "design_code": "nLpwfrrfLym",
+   "name": "Leggings DS-SIG-BAL Bali Dark",
+   "product": "MFXFSW",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/kx1t8EB1HxgX-BurH8HI.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/kx1t8EB1HxgX-BurH8HI.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/XRwd1byxuEAfskZVrhCw.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/V3YgO8ZpIN3gj4zuQ63R.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/TaYKl-SGMjUmx3UNyGwD.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/i2OIbkzbPAtRAfIMWXIg.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Aq8-Z9BIjpbOQWg2fhcO.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/yq4Mv23hrho1Zh1wku-u.jpeg"
+   ]
   }
  },
  "images": {
@@ -4983,6 +4998,8 @@
   "60d4eda2b11375e54238c7c2a58888bd": "2130172118426644481",
   "13559df94265500c7da3fc0220f89514": "2130172457653563393",
   "027a8eafc2b7e9e24eaa574250e14350": "2130172703720796162",
-  "443bacfeb1c1f67d7fb6d51231ee2bfc": "2130173047309840385"
+  "443bacfeb1c1f67d7fb6d51231ee2bfc": "2130173047309840385",
+  "01f2c9bb03d7b5e0475b3e3544747c75": "2130286474728501250",
+  "faa50722c705193ddc4f7bcd77abb186": "2130286484543172610"
  }
 }
