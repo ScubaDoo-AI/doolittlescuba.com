@@ -1,0 +1,353 @@
+[
+ {
+  "code": "DS-LC-01",
+  "design": "Live Specimen",
+  "set": "Cargo",
+  "blurb": "A military crate with something looking back through the vent. Do not tap. It taps back.",
+  "printkk": "nLsawaamnnj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-02",
+  "design": "Top Secret",
+  "set": "Official",
+  "blurb": "A redacted dive-trip file. Eyes only, mask on, defogged.",
+  "printkk": "nLsaClbRiMf",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-03",
+  "design": "Sea Cucumber Crate",
+  "set": "Cargo",
+  "blurb": "Doolittle's Extra Fancy sea cucumbers, hand-picked at 60 feet. Not actually cucumbers.",
+  "printkk": "nLsaHEkFGuT",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-04",
+  "design": "Kraken Brand Coconuts",
+  "set": "Cargo",
+  "blurb": "A green produce crate with a coconut that brought its own octopus.",
+  "printkk": "nLsaLiKLJpa",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-05",
+  "design": "Fragile Ego",
+  "set": "Cargo",
+  "blurb": "Fragile. Contents: one diver's ego. Handle like a rental regulator.",
+  "printkk": "nLsaOIDUTTj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-06",
+  "design": "Wet Neoprene",
+  "set": "Official",
+  "blurb": "Hazard placard for the wetsuit you packed damp. Do not open indoors.",
+  "printkk": "nLsaSkVEHWS",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-07",
+  "design": "Heavy: 49.9 LB",
+  "set": "Official",
+  "blurb": "An airline heavy tag reading 49.9 lb. It is always the weights.",
+  "printkk": "nLsaVOljnKD",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-08",
+  "design": "Diver Down",
+  "set": "Dive Gear",
+  "blurb": "The diver-down flag on weathered planks. Keep clear, bag surfacing.",
+  "printkk": "nLsaZvcUTOm",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-09",
+  "design": "Security Scan",
+  "set": "Official",
+  "blurb": "A security scan of the bag: fins, mask, regulator, one undeclared octopus and a rubber duck.",
+  "printkk": "nLsbcXlZkGD",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-10",
+  "design": "Ocean Freight",
+  "set": "Cargo",
+  "blurb": "A shipping container door for a bag that is mostly dive gear.",
+  "printkk": "nLsbgPWYacu",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-11",
+  "design": "Coral Garden",
+  "set": "Reef",
+  "blurb": "A coral reef wrap. Please don't touch the coral (or the bag).",
+  "printkk": "nLsbkJLDWHj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-12",
+  "design": "Brain Coral",
+  "set": "Reef",
+  "blurb": "Brain coral, edge to edge. Because one of us should have one.",
+  "printkk": "nLsboycmzjz",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-13",
+  "design": "Dive Log: Carousel 3",
+  "set": "Official",
+  "blurb": "A dive log page for the dive nobody wants: baggage claim, carousel 3.",
+  "printkk": "nLsbsaGCirj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-14",
+  "design": "Lost Bag Poster",
+  "set": "Official",
+  "blurb": "A lost-bag poster that answers to \"that's mine!\"",
+  "printkk": "nLsbvEQFrnj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-15",
+  "design": "Hyperbaric Laundry",
+  "set": "Dive Gear",
+  "blurb": "Hyperbaric Chamber No. 2, currently treating one sock.",
+  "printkk": "nLsbzlGFQdb",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-16",
+  "design": "Overpacked Gauge",
+  "set": "Dive Gear",
+  "blurb": "A pressure gauge pinned past the red. Overpacked.",
+  "printkk": "nLsbCVyXpJW",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-17",
+  "design": "Treasure Chest",
+  "set": "Cargo",
+  "blurb": "A treasure chest. Salvage rights reserved, finders are not keepers.",
+  "printkk": "nLsbGUSZfFH",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-18",
+  "design": "Do Not Tap the Glass",
+  "set": "Reef",
+  "blurb": "An aquarium wrap. Please do not tap the glass, the fish are on vacation too.",
+  "printkk": "nLsbKPQYRbz",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-19",
+  "design": "It Followed Me Home",
+  "set": "Reef",
+  "blurb": "An octopus climbing out of the zipper. It followed me home.",
+  "printkk": "nLsbOoLfTPz",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-20",
+  "design": "Dive Visas",
+  "set": "Official",
+  "blurb": "A passport page of dive-site visa stamps from the Signature Series sites.",
+  "printkk": "nLsbRYCTkfz",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-21",
+  "design": "Here Be Luggage",
+  "set": "Reef",
+  "blurb": "An old chart where X marks the wetsuit. Here be luggage.",
+  "printkk": "nLsbVWYvZan",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-22",
+  "design": "Nitrox Fill",
+  "set": "Dive Gear",
+  "blurb": "A nitrox cylinder wrap with a contents sticker for the bag.",
+  "printkk": "nLsbZMCzyEK",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-23",
+  "design": "Boarding Pass",
+  "set": "Official",
+  "blurb": "A boarding pass from Dry to Wet. Seat: giant stride.",
+  "printkk": "nLscdwvuPtr",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-24",
+  "design": "Will Bring It Up",
+  "set": "Official",
+  "blurb": "Warning sign: owner is a scuba diver and will bring it up.",
+  "printkk": "nLscgPNCXKC",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-25",
+  "design": "Shark Bite",
+  "set": "Reef",
+  "blurb": "A hard-shell case with a shark bite taken out of it.",
+  "printkk": "nLsckKRThWm",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-26",
+  "design": "Certified-ish: Search and Recovery",
+  "set": "Certified-ish",
+  "blurb": "The Certified-ish Search and Recovery drawing, lost luggage division.",
+  "printkk": "nLsgTKExeXj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-27",
+  "design": "Certified-ish: Drift Diver",
+  "set": "Certified-ish",
+  "blurb": "The Certified-ish Drift Diver drawing, last seen on carousel 3.",
+  "printkk": "nLsgXINXfDi",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-28",
+  "design": "Certified-ish: Nitrox",
+  "set": "Certified-ish",
+  "blurb": "The Certified-ish Nitrox drawing, analyzed at check-in.",
+  "printkk": "nLshbnmsbjz",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-29",
+  "design": "Certified-ish: Tech Diver",
+  "set": "Certified-ish",
+  "blurb": "The Certified-ish Tech Diver drawing. Overweight, obviously.",
+  "printkk": "nLsheTgiPDj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-30",
+  "design": "Certified-ish: Open Water Diver",
+  "set": "Certified-ish",
+  "blurb": "The Certified-ish Open Water Diver drawing. First checked bag.",
+  "printkk": "nLshirFdxAf",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-31",
+  "design": "Certified-ish: Advanced Open Water Diver",
+  "set": "Certified-ish",
+  "blurb": "The Certified-ish Advanced Open Water Diver drawing. Advanced packer.",
+  "printkk": "nLshlSPINrz",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-32",
+  "design": "Certified-ish C-Card",
+  "set": "Certified-ish",
+  "blurb": "A giant Certified-ish C-card issued to the bag. Depth limit: bottom of the pile.",
+  "printkk": "nLshpDcephH",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-33",
+  "design": "Certificate of Certified-ish",
+  "set": "Certified-ish",
+  "blurb": "A framed-style certificate declaring the bag Certified-ish.",
+  "printkk": "nLscOnuGbce",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-34",
+  "design": "Inspection-ish Notice",
+  "set": "Certified-ish",
+  "blurb": "A baggage inspection notice for whoever opens it. The sand stays.",
+  "printkk": "nLscRZKqdJW",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-35",
+  "design": "Red-Eye Specialty Patch",
+  "set": "Certified-ish",
+  "blurb": "An embroidered-look Night Diver patch: Red-Eye Flight Specialty.",
+  "printkk": "nLshtxLMnTj",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-36",
+  "design": "Certified-ish: Deep Diver",
+  "set": "Certified-ish",
+  "blurb": "The Certified-ish Deep Diver drawing on deep blue water. Bottom of the pile.",
+  "printkk": "nLshxchobNa",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-37",
+  "design": "Certified-ish Collage",
+  "set": "Certified-ish",
+  "blurb": "Six Certified-ish drawings on a field notebook with a navy strap.",
+  "printkk": "nLshAFCbfRW",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-38",
+  "design": "Contents: Certified-ish",
+  "set": "Certified-ish",
+  "blurb": "A pine crate stencilled Contents: Certified-ish. This side up-ish.",
+  "printkk": "nLshEgFMfLO",
+  "live": false,
+  "handle": ""
+ },
+ {
+  "code": "DS-LC-39",
+  "design": "Bag ID Field Guide",
+  "set": "Certified-ish",
+  "blurb": "A fish ID field guide for spotting your bag. \"The blue one.\"",
+  "printkk": "nLshHHMUezO",
+  "live": false,
+  "handle": ""
+ }
+]

@@ -138,6 +138,12 @@ def main():
             name = attr(f, 'data-cap').split(' · ')[0]
             add(attr(f, 'data-slug'), f'{name} · {colour}', 'Bag · embroidered', 'Bags', '/bags/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'bag backpack rucksack pack storage luggage']), find_product(attr(f, 'data-buy')))
+    # 8 Dec 2026: the luggage covers (/luggage-covers/)
+    if os.path.exists(f'{SITE}/luggage-covers/index.html'):
+        for f in figures('luggage-covers'):
+            name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
+            add(attr(f, 'data-slug'), name + ' luggage cover', 'Luggage cover · S to XL', 'Luggage covers', '/luggage-covers/', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'luggage cover suitcase bag travel']), None)
     # jackets
     for f in figures('jackets'):
         name, sub = inner(f, 'dz-t') or attr(f, 'data-cap').split(' · ')[0], inner(f, 'dz-s')

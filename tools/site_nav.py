@@ -46,6 +46,7 @@ HOME = [('/towels/', 'Towels', 'nav-towels'),
         ('/blankets-pillows/', 'Blankets &amp; pillows', 'nav-woven'),   # 8 Dec 2026: its own page
         ('/body-pillows/', 'Body pillows', 'nav-body-pillows'),
         ('/bags/', 'Bags', 'nav-bags'),   # 8 Dec 2026: the backpack, more bags to come
+        ('/luggage-covers/', 'Luggage covers', 'nav-luggage'),   # 8 Dec 2026: the DS-LC luggage covers
         ('/stickers/', 'Stickers', 'nav-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),
          ('/#logbook', 'Logbook', 'nav-logbook'),

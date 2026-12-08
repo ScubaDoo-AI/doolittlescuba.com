@@ -26,11 +26,11 @@ SHOP = 'https://shop.doolittlescuba.com'
 # after Surface Interval, where the shop's collection-page deck has it.
 # 4 Dec 2026 (Eric 10:25 "bigger yet apparel and goods"): apparel first (lines, gear, custom, off topic), then goods.
 ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'swim', 'custom', 'towels',
-         'woven', 'body-pillows', 'bags', 'stickers', 'n73', 'off-world']  # 4 Dec 2026 21:20: swim after rash guards, body pillows after blankets & pillows
+         'woven', 'body-pillows', 'bags', 'luggage', 'stickers', 'n73', 'off-world']  # 4 Dec 2026 21:20: swim after rash guards, body pillows after blankets & pillows
 # 4 Dec 2026 (Eric 10:39 "apparel with a drop down, next goods ... then off topic"; two rows, no dropdown): each tile
 # belongs to a group, and the deck's line bar (Apparel / Goods / Off topic) shows one group at a time, as on the shop.
 GROUPS = [('apparel', 'Apparel'), ('goods', 'Goods'), ('offtopic', 'Off topic')]
-GROUP_OF = {'towels': 'goods', 'woven': 'goods', 'body-pillows': 'goods', 'bags': 'goods', 'stickers': 'goods', 'n73': 'offtopic', 'off-world': 'offtopic'}
+GROUP_OF = {'towels': 'goods', 'woven': 'goods', 'body-pillows': 'goods', 'bags': 'goods', 'luggage': 'goods', 'stickers': 'goods', 'n73': 'offtopic', 'off-world': 'offtopic'}
 # 3 Dec 2026 (Eric 11:50/11:52): Hand towels, Beach towels, Blankets & pillows, then Stickers, then Custom, as on the shop.
 STORIES = ['line-plates-h', 'line-cert-h', 'line-aquatic-h', 'line-n73-h', 'line-offworld-h']
 
@@ -127,6 +127,13 @@ NEW['bags'] = cdn_tile('bags', 'backpack · 3 colours', '#122A55', '/bags/',
                        'under-armour-backpack-black-back-6b07a13352822.jpg?v=1795753514',
                        'Bags · the collection', 'Open the bags',
                        'The Doolittle Scuba Under Armour backpack in Black, front (mockup)', 'Bags', 'backpack, $98')
+# 8 Dec 2026 (Eric: the DS-LC handoff, "Own page under Goods"): Luggage covers, after Bags; images on the site, not the CDN
+NEW['luggage'] = ('<figure class="sh" data-line="coll" data-slug="luggage" data-colour="39 designs · S to XL" data-hex="#122A55" data-guide="/luggage-covers/" '
+                  'data-text="Stretch luggage covers for the dive bag that always comes out last: a live specimen crate, a 49.9 lb heavy tag, a security scan with one undeclared octopus." hidden>'
+                  '<button type="button" class="sh-img" data-front="/img/lc/ds-lc-01-cover.webp" data-sleeve="/img/lc/ds-lc-07-front-back.webp" data-back="/img/lc/ds-lc-33-front-back.webp" '
+                  'data-cap="Luggage covers · the collection" aria-label="Open the luggage covers"><img src="/img/lc/ds-lc-01-cover-t.webp" width="600" height="600" '
+                  'loading="lazy" decoding="async" alt="The Live Specimen luggage cover on a suitcase (mockup)"></button><figcaption><span class="dz-row"><span class="dz-t">Luggage covers</span></span>'
+                  '<span class="dz-s">39 designs, S to XL · <a href="/luggage-covers/">the page</a></span></figcaption></figure>')
 for _k in ('beach-towels', 'woven'):  # their image files carry no ?v=, so the width is the first query part
     NEW[_k] = NEW[_k].replace('.jpg&width=600', '.jpg?width=600')
 NEW['beach-towels'] = NEW['beach-towels'].replace('">the page</a>', '">the shop</a>')  # still on the shop only (woven has /blankets-pillows/ since 8 Dec 2026)
