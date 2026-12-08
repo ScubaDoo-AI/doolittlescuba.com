@@ -1,0 +1,46 @@
+name: Custom swim shirt files · Printful library proof
+# One-off proof (8 Dec 2026): two built files are public for a few minutes in a release, Printful copies them into its
+# file library, the release is deleted, then a DRAFT order naming the dead URLs is created and deleted again.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  proof:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+      TAG: rgc-proof
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install -q pillow numpy scipy scikit-image
+      - name: Sources and build (Bali in the Chambray set, kids cut)
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.tag_name=="rg-custom-sources") | .assets[] | select(.name=="rg_custom_sources.zip") | .id][0]')
+          gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$id" > src.zip
+          mkdir src && unzip -q -j src.zip -d src
+          python tools/rg_custom_build.py src out --design BAL --sets BBT --cuts KID --index tools/data/rg_index.json
+          ls -la out; md5sum out/*.png
+      - name: Public for a few minutes
+        run: |
+          gh release delete "$TAG" --cleanup-tag -y 2>/dev/null || true
+          gh release create "$TAG" --latest=false --title "temporary" --notes "Temporary. Deleted by the same run." out/DS-RGC-LT_BBTxBAL_KID_FRONT.png out/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png
+          sleep 5
+      - name: Printful copies them
+        run: |
+          B="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
+          python tools/rg_printful_proof.py add "$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png" "$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png"
+      - name: Remove the public copies
+        if: always()
+        run: |
+          gh release delete "$TAG" --cleanup-tag -y || true
+          sleep 20
+          curl -sS -o /dev/null -L -w "public URL now answers %{http_code}\n" "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/DS-RGC-LT_BBTxBAL_KID_FRONT.png"
+      - name: Draft order from the dead URLs, then delete it
+        run: |
+          B="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
+          python tools/rg_printful_proof.py order 10459 "front=$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png" "sleeve_left=$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png"
