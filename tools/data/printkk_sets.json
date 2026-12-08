@@ -3874,6 +3874,19 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/C1di_sDKU8UA85oyKnw0.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/x5ZsXrP49JdEgYqC9Yyn.jpeg"
    ]
+  },
+  "SWIM3-01-DRESS": {
+   "design_code": "nLqhgXQswEe",
+   "name": "Swim Dress DS-SWIM-01 Mermaid Treasury",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/ixIO7jBdS4Z1bisE3z2T.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/ixIO7jBdS4Z1bisE3z2T.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/3E9W_7Yavi9MpbqMhNSA.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/INDMyw-rLqAOSdq02V2E.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/KS2sCAKGs4bNtCkk1tWL.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/7hktogJX3A-CUcCQ4K2S.jpeg"
+   ]
   }
  },
  "images": {
@@ -5506,6 +5519,7 @@
   "19ffa076e3f7865b17bdd3b8cde58cfb": "2130305099942309890",
   "86b1c11b4470b9cc2be8179cdc1a422a": "2130305342884786178",
   "022cdb0b3c1c78126f8dfc68daa39017": "2130305951746732033",
-  "44cb8851fd40fcd75e5ae29e43d52661": "2130306109863604225"
+  "44cb8851fd40fcd75e5ae29e43d52661": "2130306109863604225",
+  "7056b5aaaa369c345c1e0f6a63574497": "2130325062384070658"
  }
 }
