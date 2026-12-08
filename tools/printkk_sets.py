@@ -135,6 +135,10 @@ def gen_sig(kit, code, out):
             for a, (sz, box) in spec.items():
                 items = items_by_area.get(a, ()); m = n if items else 400                # a plain area: a small board, stretched by PrintKK
                 p = f'{out}/{set_name} Set/PrintKK {kind}/DS-KK{ver}-SIG-{tone}_{code}_{site}_{slug(kind)}_{slug(a)}_board{m}.png'
+                if os.environ.get('KK_ONLY') and kind not in os.environ['KK_ONLY']:      # regenerate one garment only
+                    areas[a] = p
+                    if not items: flat.append(a)
+                    continue
                 save(panel(m, grounds.get(a, body), box, items), p); areas[a] = p; gc.collect()
                 if not items: flat.append(a)
             return areas, flat
