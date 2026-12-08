@@ -30,6 +30,7 @@ def surcharge():
 # profile id → (label, base for 1 item, extra per additional item). Tees + jackets: tools/ship_apparel.py (one profile).
 PROFILES = {
     'gid://shopify/DeliveryProfile/109185663162': ('Custom tees', 4.95, 2.20),
+    'gid://shopify/DeliveryProfile/109743898810': ('Custom swim shirts', 4.69, 2.00),   # made 8 Dec 2026, Shop location, same rates as FRG42
     'gid://shopify/DeliveryProfile/109135036602': ('Printful caps FRG1096', 4.69, 2.00),
     'gid://shopify/DeliveryProfile/109146308794': ('Printful hats FRG96', 4.69, 2.00),
     'gid://shopify/DeliveryProfile/109169574074': ('Printful rash guards / beanie FRG42', 4.69, 2.00),

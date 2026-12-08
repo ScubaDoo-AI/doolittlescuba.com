@@ -1,4 +1,4 @@
-# 8 Dec 2026 · Custom swim shirts: print files built ahead (branch `custom-swim-shirts`, still HELD for Eric's review)
+# 8 Dec 2026 · Custom swim shirts: print files built ahead, then live
 
 Eric: "Instead of holding the order can you build the print files ahead of time for this currently fixed number of designs?" Then: "Built ahead."
 
@@ -24,11 +24,16 @@ Eric: "Instead of holding the order can you build the print files ahead of time 
 - After the runs the only release on the repo is the draft `rg-custom-sources`. The masters were never public; the recoloured
   print files were, for a few minutes per design.
 
-## Still before it can go live (all need Eric's go)
-1. Merge the branch to `main`.
-2. Shopify product to Active and published.
-3. Shipping profile with Printful's rash guard rates for its 39 variants.
-4. One real test order, start to finish. No custom pairing has been printed yet; a sample is the only proof of colour on fabric.
+## Live, 8 Dec (Eric: "go 1,2 and 3")
+1. Branch merged to `main`; /custom/swim-shirts/ is on the site, with the third card on the custom shirts and hats pages.
+2. Shopify product **Active**, published to Online Store and the headless storefront only (not Shop, Facebook & Instagram, TikTok, Google).
+3. Shipping profile **Custom swim shirts (made to order, Printful rates)** (109743898810), Shop location, US only: 39 variants at
+   1 lb each, Standard $4.69 + $2.00 per extra shirt, plus the $0.40 holiday surcharge ($5.09, $7.09, ... 12 or more $27.09).
+   Added to `tools/ship_units.py` so the surcharge comes off with the others after 17 Jan 2027.
+   A custom swim shirt and a catalog rash guard in one cart pay two first-item rates (two profiles); Printful bills one parcel.
+
+## Not done
+- No real test order yet (step 4, not approved). No custom pairing has been printed; a sample is the only proof of colour on fabric.
 
 ## Left over
 - `rg_custom_sources.zip` in `_printful_upload` on Eric's PC (needs his delete permission to remove).
