@@ -13,7 +13,8 @@
      back there is charged one jacket, not 16 "items".
 2. Every Express rate in a US zone, in every profile, is deleted (Eric: "remove express shipping").
 
-  python tools/ship_apparel.py dry | apply      → ship-apparel-report.json
+  python tools/ship_apparel.py dry | apply | check | auto      → ship-apparel-report.json
+  check = report only, with rep['drift']; auto = daily, rewrite only what drifted (see tools/ship_units.py)
 """
 import json, sys, time, os
 sys.path.insert(0, os.path.dirname(__file__))
@@ -95,7 +96,7 @@ def set_weights(items, w, mode, rep):
     for it in items:
         todo = [v['id'] for v in it['variants']['nodes'] if (v['inventoryItem']['measurement']['weight'] or {}).get('value') != w]
         rep['weights'] = rep.get('weights', 0) + len(todo)
-        if todo and mode == 'apply':
+        if todo and mode in ('apply', 'auto'):
             e = retry(gql, '''mutation($p:ID!,$v:[ProductVariantsBulkInput!]!){ productVariantsBulkUpdate(productId:$p, variants:$v){ userErrors{ message } } }''',
                       {'p': it['product']['id'], 'v': [{'id': x, 'inventoryItem': {'measurement': {'weight': {'unit': 'POUNDS', 'value': w}}}} for x in todo]})['productVariantsBulkUpdate']['userErrors']
             if e: rep.setdefault('errors', []).append({'product': it['product']['title'], 'e': e})
@@ -108,7 +109,9 @@ def update(pid, body, rep, what):
 
 
 def main(mode):
-    rep = {'mode': mode, 'surcharge': SC}
+    rep = {'mode': mode, 'surcharge': SC, 'drift': []}
+    W = mode in ('apply', 'auto')
+    live = lambda ms: sorted(f"{float(m['rateProvider']['price']['amount']):.2f}" for m in ms if (m.get('rateProvider') or {}).get('price'))
     # --- 1. merge tees + jackets into FRG1
     tee_items, jkt_items = [], []
     for pid in MOVE_TEES: tee_items += profile(pid)[1]
@@ -116,28 +119,36 @@ def main(mode):
     _, frg1_items = profile(TEES)
     move = [v['id'] for it in tee_items + jkt_items for v in it['variants']['nodes']]
     rep['move_variants'] = len(move)
-    if mode == 'apply':
+    if move: rep['drift'].append({'variants_outside_FRG1': len(move)})
+    if W:
         for i in range(0, len(move), 250):
             update(TEES, {'variantsToAssociate': move[i:i + 250]}, rep, f'move {i}')
     rep['jackets'] = {}; set_weights(jkt_items, W_JKT, mode, rep['jackets'])
     rep['tees'] = {}; set_weights(tee_items + frg1_items, W_TEE, mode, rep['tees'])
+    for k in ('jackets', 'tees'):
+        if rep[k].get('weights'): rep['drift'].append({k + '_weights_wrong': rep[k]['weights']})
     p, _ = profile(TEES, items=False)
     plan = bands(); rep['bands'] = len(plan)
     rep['sample'] = {'1 tee': price(1, 0), '3 tees': price(3, 0), '1 jacket': price(0, 1), 'tee + jacket': price(1, 1),
                      '2 tees + jacket': price(2, 1), '2 jackets': price(0, 2)}
     for g, z in us_zones(p):
-        std = [m['id'] for m in z['methodDefinitions']['nodes'] if m['name'] in STANDARD]
+        sm = [m for m in z['methodDefinitions']['nodes'] if m['name'] in STANDARD]; std = [m['id'] for m in sm]
         rep['frg1_replace'] = len(std)
-        if mode == 'apply' and std:
+        lv, want = live(sm), sorted(x[0] for x in plan); same = lv == want
+        if not same: rep['drift'].append({'profile': 'FRG1 tees + jackets', 'bands_live': len(lv), 'bands_want': len(want),
+                                         'wrong': sorted(set(lv) - set(want), key=float)[:20]})
+        if (mode == 'apply' or (mode == 'auto' and not same)) and std:
             update(TEES, {'methodDefinitionsToDelete': std, 'locationGroupsToUpdate': [{'id': g['locationGroup']['id'], 'zonesToUpdate': [{'id': z['zone']['id'],
                    'methodDefinitionsToCreate': [{'name': 'US Flat Rate', 'active': True, 'rateDefinition': {'price': {'amount': pr, 'currencyCode': 'USD'}},
                                                   'weightConditionsToCreate': c} for pr, c in plan]}]}]}, rep, 'frg1 bands')
     for pid in JACKETS:
         p, _ = profile(pid, items=False)
         for g, z in us_zones(p):
-            std = [m['id'] for m in z['methodDefinitions']['nodes'] if m['name'] in STANDARD]
+            sm = [m for m in z['methodDefinitions']['nodes'] if m['name'] in STANDARD]; std = [m['id'] for m in sm]
             rep.setdefault('jacket_profiles_flat', []).append({'profile': p['name'], 'replace': len(std)})
-            if mode == 'apply' and std:
+            same = live(sm) == [f'{JKT + SC:.2f}']
+            if not same: rep['drift'].append({'profile': p['name'], 'live': live(sm), 'want': [f'{JKT + SC:.2f}']})
+            if (mode == 'apply' or (mode == 'auto' and not same)) and std:
                 update(pid, {'methodDefinitionsToDelete': std, 'locationGroupsToUpdate': [{'id': g['locationGroup']['id'], 'zonesToUpdate': [{'id': z['zone']['id'],
                        'methodDefinitionsToCreate': [{'name': 'US Flat Rate', 'active': True, 'rateDefinition': {'price': {'amount': f'{JKT + SC:.2f}', 'currencyCode': 'USD'}}}]}]}]},
                        rep, 'jacket flat')
@@ -149,7 +160,8 @@ def main(mode):
             ex = [m for m in z['methodDefinitions']['nodes'] if 'express' in m['name'].lower()]
             for m in ex: rep['express'].append({'profile': p['name'], 'zone': z['zone']['name'], 'name': m['name'],
                                                  'price': (m.get('rateProvider') or {}).get('price', {}).get('amount')})
-            if ex and mode == 'apply':
+            if ex: rep['drift'].append({'profile': p['name'], 'express': [m['name'] for m in ex]})
+            if ex and W:
                 update(pr['id'], {'methodDefinitionsToDelete': [m['id'] for m in ex]}, rep, f'express {p["name"]}')
     json.dump(rep, open('ship-apparel-report.json', 'w'), indent=1)
     print(json.dumps(rep, indent=1)[:6000])

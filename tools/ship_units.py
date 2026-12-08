@@ -15,6 +15,8 @@ which is what Shopify already adds up.
 
   python tools/ship_units.py dry     # report only
   python tools/ship_units.py apply   # write weights, then rates
+  python tools/ship_units.py check   # report only; lists every profile whose live rates differ from the plan ('drift')
+  python tools/ship_units.py auto    # daily: rewrite only the profiles that drifted (a Printful sync can reset a rate)
 Report: ship-units-report.json
 """
 import json, sys, time, datetime
@@ -87,7 +89,7 @@ def main(mode):
             todo = [v['id'] for v in it['variants']['nodes']
                     if not (v['inventoryItem']['measurement']['weight'] or {}).get('value') == 1]
             r['variants'] += len(it['variants']['nodes'])
-            if todo and mode == 'apply':
+            if todo and mode in ('apply', 'auto'):
                 d = retry(gql, '''mutation($p:ID!,$v:[ProductVariantsBulkInput!]!){ productVariantsBulkUpdate(productId:$p, variants:$v){
                     userErrors{ field message } } }''', {'p': it['product']['id'],
                     'v': [{'id': x, 'inventoryItem': {'measurement': {'weight': {'unit': 'POUNDS', 'value': 1}}}} for x in todo]})
@@ -106,7 +108,12 @@ def main(mode):
                 plan = bands(base + sc, extra)
                 r['zones'].append({'zone': z['zone']['name'], 'method': m['name'], 'base': base, 'surcharge': sc, 'extra': extra,
                                    'replace': len(std), 'prices': [x[0] for x in plan]})
-                if mode != 'apply': continue
+                live = sorted(f"{float(x['rateProvider']['price']['amount']):.2f}" for x in std if (x.get('rateProvider') or {}).get('price'))
+                want = sorted(x[0] for x in plan)
+                if live != want:
+                    r.setdefault('drift', []).append({'zone': z['zone']['name'], 'live': sorted(live, key=float), 'want': sorted(want, key=float)})
+                if mode == 'auto' and live == want: continue
+                if mode not in ('apply', 'auto'): continue
                 d = retry(gql, '''mutation($id:ID!,$p:DeliveryProfileInput!){ deliveryProfileUpdate(id:$id, profile:$p){ userErrors{ field message } } }''',
                           {'id': pid, 'p': {'methodDefinitionsToDelete': [x['id'] for x in std], 'locationGroupsToUpdate': [{'id': g['locationGroup']['id'],
                            'zonesToUpdate': [{'id': z['zone']['id'], 'methodDefinitionsToCreate': [
@@ -115,10 +122,11 @@ def main(mode):
                 errs = d['deliveryProfileUpdate']['userErrors']
                 if errs: r.setdefault('errors', []).append({'zone': z['zone']['name'], 'errors': errs})
         print(json.dumps({k: v for k, v in r.items() if k != 'zones'}), [(x.get('zone'), x.get('prices', x.get('skipped'))[:3]) for x in r['zones']])
+        if r['weights_set']: r.setdefault('drift', []).append({'weights_not_1lb': r['weights_set']})
         report.append(r)
     json.dump(report, open('ship-units-report.json', 'w'), indent=1)
     bad = [x for x in report if x.get('errors')]
-    print('mode', mode, '| profiles', len(report), '| with errors', len(bad))
+    print('mode', mode, '| profiles', len(report), '| with errors', len(bad), '| drifted', len([x for x in report if x.get('drift')]))
     if bad: sys.exit(1)
 
 

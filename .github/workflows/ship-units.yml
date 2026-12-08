@@ -1,13 +1,22 @@
 # US shipping per item for the Printful profiles: tools/ship_apparel.py (tees + jackets in one parcel, no Express),
-# then tools/ship_units.py (the other Printful lines). By hand only: dry first, then apply.
-# Run apply again on or after 18 Jan 2027 to take Printful's $0.40 holiday surcharge back off.
+# tools/ship_units.py (the other lines, the custom tees and custom swim shirts), tools/ship_credits.py (the two
+# "ships free with woven" credits), then tools/ship_drift.py (one GitHub issue when live rates differ from the plan).
+# Daily (06:17 New York in winter) in mode SCHEDULED_MODE below:
+#   check = read only, report drift in an issue          auto = also rewrite whatever drifted
+# A Printful sync can write its own flat rate back into a band (8 Dec 2026: every 3-item band). By hand: dry | check | auto | apply.
+# The $0.40 holiday surcharge ends 17 Jan 2027; in auto the first run after that takes it off rates and credits.
 name: Shipping per item
 on:
+  schedule:
+    - cron: '17 11 * * *'
   workflow_dispatch:
     inputs:
-      mode: { description: 'dry | apply', default: 'dry' }
+      mode: { description: 'dry | check | auto | apply', default: 'check' }
+env:
+  SCHEDULED_MODE: check
 permissions:
   contents: read
+  issues: write
 concurrency: ship-units
 jobs:
   run:
@@ -21,9 +30,16 @@ jobs:
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode || env.SCHEDULED_MODE }}
         run: |
-          python tools/ship_apparel.py "${{ inputs.mode }}"
-          python tools/ship_units.py "${{ inputs.mode }}"
+          [[ "$MODE" =~ ^(dry|check|auto|apply)$ ]] || { echo "::error::bad mode"; exit 1; }
+          rc=0
+          python tools/ship_apparel.py "$MODE" || rc=1
+          python tools/ship_units.py "$MODE" || rc=1
+          python tools/ship_credits.py "$MODE" || rc=1
+          python tools/ship_drift.py "$MODE"
+          exit $rc
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -31,4 +47,5 @@ jobs:
           path: |
             ship-units-report.json
             ship-apparel-report.json
+            ship-credits-report.json
           retention-days: 90
