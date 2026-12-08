@@ -52,8 +52,8 @@ def upload_file(AO, path, label):
     """One print file to Shopify Files as a generic FILE (not IMAGE: Shopify resizes images above 20 megapixels, and these
     are up to 90). The stored file is downloaded again and must be byte-identical."""
     import time, urllib.request
-    name = os.path.basename(path); want = hashlib.md5(open(path, 'rb').read()).hexdigest()
-    st = AO.shopify(AO.STAGE_M, {'input': [{'filename': name, 'mimeType': 'image/png', 'httpMethod': 'POST', 'resource': 'FILE',
+    name = os.path.basename(path) + '.bin'; want = hashlib.md5(open(path, 'rb').read()).hexdigest()   # .bin: Shopify's CDN sends *.png to its image service, which does not serve generic files
+    st = AO.shopify(AO.STAGE_M, {'input': [{'filename': name, 'mimeType': 'application/octet-stream', 'httpMethod': 'POST', 'resource': 'FILE',
                                            'fileSize': str(os.path.getsize(path))}]})['stagedUploadsCreate']
     if st['userErrors']: raise SystemExit(f'stagedUploadsCreate: {st["userErrors"]}')
     t = st['stagedTargets'][0]; body, ctype = AO.multipart([(x['name'], x['value']) for x in t['parameters']], path)
@@ -95,9 +95,9 @@ def main():
     for k, p in files.items():      # every source must be the very file Printful prints
         if k[0] in designs and k[2] in cuts and k in want and hashlib.md5(open(p, 'rb').read()).hexdigest() != want[k]:
             raise SystemExit(f'{os.path.basename(p)}: not the file Printful has (md5 differs)')
-    upload = None
+    upload = None; AO_ = None; a_ = a; checked = []
     if '--upload' in a:
-        sys.path.insert(0, os.path.join(ROOT, 'tools')); import aquatic_order as AO; upload = lambda q, label: upload_file(AO, q, label)
+        sys.path.insert(0, os.path.join(ROOT, 'tools')); import aquatic_order as AO; AO_ = AO; upload = lambda q, label: upload_file(AO, q, label)
     for d in designs:
         man, n = [], 0
         for tn in ('LT', 'DK'):
@@ -116,6 +116,13 @@ def main():
                         if o: e.update(back_id=o['files']['back']['id'], right_id=o['files']['sleeve_right']['id'], product_id=o['product_id'], variants=o['variants'])
                         if upload:
                             e['url'] = upload(q, f'Custom swim shirt print file · {s} x {d} · {cut} · {part}'); os.remove(q)
+                        if upload and '--printful-check' in a_ and not checked:
+                            r = AO_.printful('POST', '/v2/files', {'role': 'printfile', 'url': e['url'], 'filename': name, 'visible': False})
+                            print('printful /v2/files ->', json.dumps(r)[:900], flush=True); checked.append(1)
+                            import time
+                            for _ in range(10):
+                                time.sleep(6); g = AO_.printful('GET', f"/v2/files/{r['data']['id']}"); print('   status', json.dumps(g)[:600], flush=True)
+                                if g['data'].get('status') not in ('waiting', 'pending', None): break
                         man.append(e)
         json.dump(man, open(os.path.join(out, f'manifest_{d}.json'), 'w'), indent=0)
         print(d, n, 'files', flush=True)

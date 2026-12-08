@@ -14,6 +14,9 @@ on:
       cuts:
         description: 'Cuts, comma separated (empty = all five)'
         required: false
+      printful_check:
+        description: 'yes = also hand the first stored file to Printful (POST /v2/files) to prove it accepts the URL'
+        default: 'no'
       upload:
         description: 'Upload to Shopify Files (no = build and check only)'
         type: choice
@@ -47,6 +50,8 @@ jobs:
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          PFCHECK: ${{ inputs.printful_check }}
           D: ${{ matrix.design }}
           UP: ${{ inputs.upload }}
           SETS: ${{ inputs.sets }}
@@ -54,7 +59,7 @@ jobs:
         run: |
           [[ "$D" =~ ^[A-Z0-9]{3}$ ]] || { echo "::error::bad design"; exit 1; }
           [[ "$SETS" =~ ^[A-Z0-9,]*$ && "$CUTS" =~ ^[A-Z,]*$ ]] || { echo "::error::bad sets or cuts"; exit 1; }
-          FLAG=""; [ "$UP" = "yes" ] && FLAG="--upload"; [ -n "$SETS" ] && FLAG="$FLAG --sets $SETS"; [ -n "$CUTS" ] && FLAG="$FLAG --cuts $CUTS"
+          FLAG=""; [ "$UP" = "yes" ] && FLAG="--upload"; [ -n "$SETS" ] && FLAG="$FLAG --sets $SETS"; [ -n "$CUTS" ] && FLAG="$FLAG --cuts $CUTS"; [ "$PFCHECK" = "yes" ] && FLAG="$FLAG --printful-check"
           python tools/rg_custom_build.py src out --design "$D" --index tools/data/rg_index.json $FLAG
           rm -f out/*.png
       - uses: actions/upload-artifact@v4
