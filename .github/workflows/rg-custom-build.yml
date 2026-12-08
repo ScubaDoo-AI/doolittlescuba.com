@@ -1,0 +1,52 @@
+name: Custom swim shirt print files
+# Builds the print files for every colour set x design x cut ahead of time (tools/rg_custom_build.py) and stores them in
+# Shopify Files. The sources are Eric's originals, kept out of this public repo: one zip attached to the DRAFT release
+# "rg-custom-sources" (drafts are visible only to people who can push). Each source is checked against Printful's md5.
+on:
+  workflow_dispatch:
+    inputs:
+      designs:
+        description: 'Design codes as a JSON list (default: all 14)'
+        default: '["BAL","BBT","BGR","BSP","BWP","DAM","DLP","NAV","RRF","RRV","SOM","THD","THI","VUN"]'
+      upload:
+        description: 'Upload to Shopify Files (no = build and check only)'
+        type: choice
+        options: ['no', 'yes']
+        default: 'no'
+permissions:
+  contents: write   # to read the draft release; nothing in the repo is written
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 4
+      matrix:
+        design: ${{ fromJSON(inputs.designs) }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install -q pillow numpy
+      - name: Sources (draft release asset)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.tag_name=="rg-custom-sources") | .assets[] | select(.name=="rg_custom_sources.zip") | .id][0]')
+          [ -n "$id" ] && [ "$id" != "null" ] || { echo "::error::draft release rg-custom-sources with rg_custom_sources.zip not found"; exit 1; }
+          gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$id" > src.zip
+          mkdir src && unzip -q -j src.zip -d src && ls src | wc -l
+      - name: Build
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          D: ${{ matrix.design }}
+          UP: ${{ inputs.upload }}
+        run: |
+          [[ "$D" =~ ^[A-Z0-9]{3}$ ]] || { echo "::error::bad design"; exit 1; }
+          FLAG=""; [ "$UP" = "yes" ] && FLAG="--upload"
+          python tools/rg_custom_build.py src out --design "$D" --index tools/data/rg_index.json $FLAG
+          rm -f out/*.png
+      - uses: actions/upload-artifact@v4
+        with: { name: 'rg-custom-manifest-${{ matrix.design }}', path: out/manifest_*.json, retention-days: 30 }
