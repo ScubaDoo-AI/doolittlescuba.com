@@ -127,6 +127,35 @@ def recipient(o):
     return r if r.get('address1') and r.get('country_code') else None
 
 
+_RG = {}
+def swim_item(l):
+    """A Make it yours swim shirt as a Printful order item: four all-over placements, each a file already in Printful's
+    library. Front and left sleeve are the pairing's own (built ahead, tools/data/rg_custom_files.json); back and right
+    sleeve are the colour set's own rash guard files (tools/data/rg_index.json). Raises ValueError → the order is held."""
+    if not _RG:
+        d = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
+        _RG['code'] = {k: v['code'] for k, v in json.load(open(os.path.join(d, 'rg_palettes.json'), encoding='utf-8'))['sets'].items()}
+        _RG['own'] = {(o['code'], o['tone'], o['cut']): o for o in json.load(open(os.path.join(d, 'rg_index.json'), encoding='utf-8'))}
+        p = os.path.join(d, 'rg_custom_files.json'); _RG['files'] = json.load(open(p, encoding='utf-8'))['files'] if os.path.isfile(p) else {}
+    q = dict(x.split('=', 1) for x in (l['design'] or '').split('&') if '=' in x)
+    if q.get('kind') != 'swim': raise ValueError('no design on the line (bought without the custom page?)')
+    s, d, tone, cut = _RG['code'].get(q.get('set')), _RG['code'].get(q.get('design')), q.get('tone'), (q.get('cut') or '').upper()
+    if not s or not d or tone not in ('light', 'dark'): raise ValueError(f'the choices on the line are not readable ({l["design"]})')
+    if cut != l['cut']: raise ValueError(f'the cut chosen ({cut}) is not the cut bought ({l["cut"]})')
+    own = _RG['own'].get((s, 'L' if tone == 'light' else 'D', cut))
+    if not own or l['size'] not in own['variants']: raise ValueError(f'no {cut} size {l["size"]} at Printful for this colour set')
+    if s == d: front, left = own['files']['default']['id'], own['files']['sleeve_left']['id']      # the pairing we already sell
+    else:
+        f = _RG['files'].get(f'{s}x{d}|{"LT" if tone == "light" else "DK"}|{cut}')
+        if not f: raise ValueError(f'print files for {s} x {d} {tone} {cut} are not in the library list')
+        front, left = f
+    ids = {'front': front, 'back': own['files']['back']['id'], 'sleeve_left': left, 'sleeve_right': own['files']['sleeve_right']['id']}
+    return {'source': 'catalog', 'catalog_variant_id': own['variants'][l['size']], 'quantity': l['qty'], 'external_id': l['line_id'],
+            'name': f'Make it yours swim shirt · {q["design"]} on {q["set"]} ({tone}) · {cut} {l["size"]}', 'retail_price': f'{float(l["price"]):.2f}',
+            'product_options': [{'name': 'stitch_color', 'value': 'white'}],
+            'placements': [{'placement': k, 'technique': 'cut-sew', 'layers': [{'type': 'file', 'id': v}]} for k, v in ids.items()]}
+
+
 def handle(o, dry):
     ext = 'MY' + re.sub(r'\D', '', o['name'])
     L = custom_lines(o)
@@ -139,7 +168,7 @@ def handle(o, dry):
     if not dry and (pf_get(f'/v2/orders/@{ext}') or pf_get(f'/v2/orders/@{ext[2:]}')):
         return dict(rep, status='exists', reason='already at Printful')
     to = recipient(o)
-    plans, holds = [], []
+    plans, holds, swim = [], [], []
     for i, l in enumerate(L):
         if l['kind'] == 'ac':
             d = AO.BY_CODE[l['code']]
@@ -166,9 +195,12 @@ def handle(o, dry):
             except T.Hold as h:
                 holds.append(f'{l["name"]}: {h}'); rep['lines'].append(dict(size=l['size'], qty=l['qty'], hold=str(h)))
             continue
-        if l['kind'] == 'swim':   # an all-over print file for a new colour set + design pairing is laid out by hand (Design), then ordered at Printful
-            h = 'custom swim shirt: print file needed (' + (l['design'] or 'no design on the line') + ')'
-            holds.append(f'{l["name"]}: {h}'); rep['lines'].append(dict(size=l['size'], qty=l['qty'], hold=h, mockup=l['mockup']))
+        if l['kind'] == 'swim':   # the print files were built ahead and sit in Printful's library (tools/rg_custom_build.py); the order names them by id
+            try:
+                swim.append((swim_item(l), dict(size=l['size'], qty=l['qty'], summary='custom swim shirt · ' + l['design'], mockup=l['mockup'])))
+            except ValueError as h:
+                h = f'custom swim shirt: {h}'
+                holds.append(f'{l["name"]}: {h}'); rep['lines'].append(dict(size=l['size'], qty=l['qty'], hold=h, mockup=l['mockup']))
             continue
         if l['kind'] == 'cap':
             if not l['design']: holds.append(f'{l["name"]}: no design on the line (bought without the custom page?)'); continue
@@ -247,6 +279,7 @@ def handle(o, dry):
                       'placements': [{'placement': k, 'technique': 'dtg',
                                       'layers': [{'type': 'file', 'url': u, 'position': {'top': 0, 'left': 0, 'width': AREA[k][0], 'height': AREA[k][1]}}]}
                                      for k, u in urls.items()]})
+    for it, line in swim: items.append(it); rep['lines'].append(line)
     order = {'external_id': ext, 'shipping': 'STANDARD', 'recipient': to, 'order_items': items,
              'customization': {'packing_slip': {'store_name': 'Doolittle Scuba', 'custom_order_id': o['name']}}}
     if dry: return dict(rep, status='dry-run', printful=order)
