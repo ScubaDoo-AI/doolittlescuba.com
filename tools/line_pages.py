@@ -488,7 +488,7 @@ def page(line, sh, dz, home_src):
     <section id="more" aria-labelledby="more-h">
       <div class="head">
         <h2 id="more-h">The other collections</h2>
-        <p>Five lines, one artist. Each has a page of its own.</p>
+        <p>Five shirt lines, each on a page of its own.</p>
       </div>
       <div class="more">{more_tiles(line)}</div>
     </section>

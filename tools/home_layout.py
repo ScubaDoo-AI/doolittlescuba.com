@@ -139,7 +139,7 @@ PICKS = [('Signature Series', '/signature/', 'Black Bart tee', 'DS-BBT-T', 'sign
          ('Off-World Hunt Club', '/off-world/', 'Cloaked tee', 'DS-OW01-T', 'off-world/index.html', 'data-buy="DS-OW01-T"'),
          ('1N73LL1G3NC3', '/1n73ll1g3nc3/', 'Trust But Test tee', 'DS-N09-T', '1n73ll1g3nc3/index.html', 'data-buy="DS-N09-T"'),
          ('Surface Interval', '/surface-interval/', 'Current tee', 'DS-ACS02-TD', 'surface-interval/index.html', 'data-buy="DS-ACS02-TD"'),
-         ('Rash guards', '/rash-guards/', 'Thistlegorm rash guard', 'DS-THI-RGMLS-D', None, ('thistlegorm', 'dark')),
+         ('Rash guards', '/rash-guards/', 'Thistlegorm rash guard · men’s long sleeve', 'DS-THI-RGMLS-D', None, ('thistlegorm', 'dark')),
          ('Caps', '/caps/', 'Vuna Reef cap', 'DS-VUN-CD', 'caps/index.html', 'data-slug="cap-dark-vuna-reef"'),
          ('Stickers', '/stickers/', 'Achievement Unlocked set', 'DS-STK-A-SET12', 'stickers/index.html', 'data-buy="DS-STK-A-SET12"')]
 

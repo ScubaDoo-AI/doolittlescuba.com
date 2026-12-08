@@ -12,14 +12,14 @@ visitors who dismissed the previous one.
 import html, pathlib, re, sys
 
 STATUS = {
-    "id": "2026-12-03-house-colors",
+    "id": "2026-12-08-final-checks",
     "label": "Shop status",
     "state": "Final checks",
-    "updated": "Updated 3 Dec 2026",
-    "message": ("Nearly open: the samples are in and the first have passed, including the new Do A Little Scuba visor, "
-                "the Water Hazard hand towels and the Hyper Maze beach blanket towel. New beside Water Hazard: House Colors, twelve hand towels in "
-                "navy, white and red. We're on the last checks now; until the "
-                "doors open, items stay “Coming soon”."),
+    "updated": "Updated 8 Dec 2026",
+    "message": ("Almost open. Most samples have passed, and the last ones, the body pillow covers among them, are on their "
+                "way for a final look. New since the last update: Signature Series rash guards for every site in five cuts, "
+                "the body pillows, and separate pages for custom shirts and custom caps. Until the doors open, items stay "
+                "“Coming soon”."),
     "link_text": "Get word when it opens",
     "link_href": "mailto:shop@doolittlescuba.com?subject=Tell%20me%20when%20the%20shop%20opens",
 }
