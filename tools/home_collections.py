@@ -146,7 +146,7 @@ NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-b
 
 
 # tiles rebuilt from NEW even when the page already has them, and tiles taken off the deck
-REPLACE = {'towels', 'beach-towels', 'swim', 'body-pillows'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
+REPLACE = {'towels', 'beach-towels', 'swim', 'body-pillows', 'luggage'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
 DROP = {'house-colors', 'beach-towels'}  # beach-towels: 4 Dec 10:24, under the one Towels tile  # 4 Dec 2026: under the Hand towels tile
 
 
