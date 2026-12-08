@@ -30,7 +30,8 @@ Eric: "Instead of holding the order can you build the print files ahead of time 
 3. Shipping profile **Custom swim shirts (made to order, Printful rates)** (109743898810), Shop location, US only: 39 variants at
    1 lb each, Standard $4.69 + $2.00 per extra shirt, plus the $0.40 holiday surcharge ($5.09, $7.09, ... 12 or more $27.09).
    Added to `tools/ship_units.py` so the surcharge comes off with the others after 17 Jan 2027.
-   A custom swim shirt and a catalog rash guard in one cart pay two first-item rates (two profiles); Printful bills one parcel.
+   A custom swim shirt and a catalog rash guard in one cart pay two first-item rates (two profiles). That is correct: the custom
+   shirt goes to Printful as its own order (Custom orders job), the catalog one through Printful's sync, so two parcels are billed.
 
 ## Not done
 - No real test order yet (step 4, not approved). No custom pairing has been printed; a sample is the only proof of colour on fabric.
