@@ -47,6 +47,7 @@ import series_custom as SC
 MY_RE = re.compile(r'^DS-MY([AB])-T-(S|M|L|XL|2XL|3XL)$')
 CAP_RE = re.compile(r'^DS-MY([AB])-C-(SM|LXL)$')
 DIGI_RE = re.compile(r'^DS-DIGI-(\d)$')
+SWIM_RE = re.compile(r'^DS-MYR-(MLS|WLS|MSS|YTH|KID)-([0-9A-Z]+)$')   # Make it yours swim shirt (/custom/swim-shirts/, 7 Dec 2026): always held, see handle()
 AREA = {'front': (12, 16), 'back': (12, 16), 'sleeve_left': (4, 3.5), 'sleeve_right': (4, 3.5)}   # inches; sleeves are Printful printfile 130, 4.00 wide x 3.50 tall (fix 17 Nov 2026)
 
 ORDERS_Q = '''query($q: String!, $a: String) { orders(first: 50, after: $a, query: $q, sortKey: CREATED_AT, reverse: true) {
@@ -105,6 +106,11 @@ def custom_lines(o):
             L.append(dict(kind='ser', ser=sc.group(1), tone=sc.group(2), size=sc.group(3), qty=li['quantity'],
                           design=attrs.get('_design', ''), colour=attrs.get('_colour', ''), mockup='',
                           price=li['originalUnitPriceSet']['shopMoney']['amount'], line_id=li['id'].rsplit('/', 1)[-1], name=li['name'])); continue
+        sw = SWIM_RE.match(li['sku'] or '')
+        if sw:
+            L.append(dict(kind='swim', cut=sw.group(1), size=sw.group(2), qty=li['quantity'], design=attrs.get('_design', ''),
+                          mockup=attrs.get('Mockup', ''), price=li['originalUnitPriceSet']['shopMoney']['amount'],
+                          line_id=li['id'].rsplit('/', 1)[-1], name=li['name'])); continue
         m = MY_RE.match(li['sku'] or '')
         if not m: continue
         L.append(dict(kind='myt', tier=m.group(1), size=m.group(2), qty=li['quantity'], design=attrs.get('_design', ''),
@@ -160,6 +166,10 @@ def handle(o, dry):
             except T.Hold as h:
                 holds.append(f'{l["name"]}: {h}'); rep['lines'].append(dict(size=l['size'], qty=l['qty'], hold=str(h)))
             continue
+        if l['kind'] == 'swim':   # an all-over print file for a new colour set + design pairing is laid out by hand (Design), then ordered at Printful
+            h = 'custom swim shirt: print file needed (' + (l['design'] or 'no design on the line') + ')'
+            holds.append(f'{l["name"]}: {h}'); rep['lines'].append(dict(size=l['size'], qty=l['qty'], hold=h, mockup=l['mockup']))
+            continue
         if l['kind'] == 'cap':
             if not l['design']: holds.append(f'{l["name"]}: no design on the line (bought without the custom page?)'); continue
             try:
@@ -203,7 +213,7 @@ def handle(o, dry):
     rep['fee_refund'] = round(max(0.0, rep['fee_paid'] - rep['fee_due']), 2)   # e.g. the same design added to the cart twice
     if not to: holds.append('no shipping address on the order (or the app can\'t see it: protected customer data)')
     if holds:
-        kind = 'logo' if any('logo' in h for h in holds) else 'name' if any(('missing name' in h or 'name problem' in h) for h in holds) else \
+        kind = 'swim' if any('custom swim shirt' in h for h in holds) else 'logo' if any('logo' in h for h in holds) else 'name' if any(('missing name' in h or 'name problem' in h) for h in holds) else \
                'fee' if any('digitization fee' in h for h in holds) else 'cap-text' if any('to stitch' in h for h in holds) else 'home-port' if any('Home Port' in h for h in holds) else \
                'no-address' if any('shipping address' in h for h in holds) else 'no-design' if any('no design' in h for h in holds) else 'other'
         return dict(rep, status='held', reason='; '.join(holds), reason_kind=kind)

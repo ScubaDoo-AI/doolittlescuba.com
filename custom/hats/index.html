@@ -199,6 +199,7 @@ main [hidden]{display:none!important}   /* rows, swatches, sizes: shirt-only or 
 .more:hover{border-color:var(--ink)}
 #back-pick{color:var(--text)}
 @media (max-width:480px){.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.tabs button:nth-child(odd){border-left:0}.tabs button:nth-child(n+3){border-top:1px solid var(--rule)}.kind a{padding:10px 12px}}
+.kind{grid-template-columns:repeat(3,minmax(0,1fr))}@media (max-width:640px){.kind{grid-template-columns:minmax(0,1fr)}}
 </style>
 <link rel="stylesheet" href="/css/nav.css?v=7fadb4c1">
 <!-- WIDE:START --><style>@media (min-width:1800px){html{zoom:1.15;--ds-z:1.15}}@media (min-width:2100px){html{zoom:1.3;--ds-z:1.3}}@media (min-width:2400px){html{zoom:1.5;--ds-z:1.5}}@media (min-width:3000px){html{zoom:1.75;--ds-z:1.75}}@media (min-width:3600px){html{zoom:2.0;--ds-z:2.0}}</style><!-- WIDE:END -->
@@ -253,7 +254,7 @@ b.querySelector('.ds-status__x').addEventListener('click',function(){b.hidden=tr
 
 
 <main class="wrap">
-  <nav class="kind" aria-label="Shirts or hats"><a href="/custom/" data-umami-event="custom-kind" data-umami-event-kind="shirts"><b>Custom shirts</b><span>Comfort Colors tee · from $47</span></a><a href="/custom/hats/" aria-current="page" data-umami-event="custom-kind" data-umami-event-kind="hats"><b>Custom hats</b><span>Flexfit fitted cap · from $40</span></a></nav>
+  <nav class="kind" aria-label="Shirts, hats or swim shirts"><a href="/custom/" data-umami-event="custom-kind" data-umami-event-kind="shirts"><b>Custom shirts</b><span>Comfort Colors tee · from $47</span></a><a href="/custom/hats/" aria-current="page" data-umami-event="custom-kind" data-umami-event-kind="hats"><b>Custom hats</b><span>Flexfit fitted cap · from $40</span></a><a href="/custom/swim-shirts/" data-umami-event="custom-kind" data-umami-event-kind="swim-shirts"><b>Custom swim shirts</b><span>Rash guard, five cuts · from $44</span></a></nav>
   <div class="builder">
     <section class="stage" aria-label="Cap preview">
       <div class="stage-top">
