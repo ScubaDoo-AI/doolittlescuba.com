@@ -44,11 +44,11 @@ def tile(slug, colour, hexc, guide, text, img, cap, label, alt, title, sub, link
 
 
 NEW = {
-    'pairs': tile('pairs', '28 pairs · $69', '#122A55', f'{SHOP}/collections/pairs',
-                  'A site cap with the Signature Series tee of the same site, light or dark, for $69 the pair.',
+    'pairs': tile('pairs', '56 pairs · from $72', '#122A55', f'{SHOP}/collections/pairs',
+                  'A site cap with the Signature Series tee of the same site, light or dark, regular or organic: $72 the pair, $77 in organic cotton.',
                   '/img/pairs/tile-black-bart-dark', 'Cap &amp; tee pairs · the collection', 'Open the cap and tee pairs',
                   'The Black Bart pair: the dark tee with the site flag on the chest beside the navy Black Bart cap (Printful mockups)',
-                  'Cap &amp; tee pairs', '14 sites, light or dark tee, $69', f'<a href="{SHOP}/collections/pairs">the shop</a>'),
+                  'Cap &amp; tee pairs', '14 sites, light or dark tee, regular or organic, from $72', f'<a href="{SHOP}/collections/pairs">the shop</a>'),
     'caps': tile('caps', '14 sites · brand caps · beanie', '#7A7C7E', '/caps/',
                  'A cap for every site: the site across the front, the DS mark on the side, the tagline on the back.',
                  '/img/hats/pf/cap-dark-black-bart-front'.replace('-front', ''), 'Caps &amp; beanies · the collection', 'Open the caps',
