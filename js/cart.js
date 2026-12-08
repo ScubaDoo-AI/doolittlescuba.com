@@ -139,6 +139,7 @@
             return '<div class="dsc-opt" role="group" aria-label="'+esc(p.o[i])+'"><b>'+esc(p.o[i])+'</b>'+vals.map(function(val){
               var ok=vs.some(function(v){ return v[1][i]===val&&v[3]&&open.every(function(j){ return j===i||sel[j]==null||v[1][j]===sel[j]; }); });
               return '<button type="button" data-i="'+i+'" data-val="'+esc(val)+'" aria-pressed="'+(sel[i]===val)+'"'+(ok?'':' disabled')+'>'+esc(val)+'</button>'; }).join('')+'</div>'; }).join('')
+          +(/rash-guard/.test(p.h)?'<div class="dsc-msg dsc-fit">Fitted to sit close. If you don\'t want it tight, size up.</div>':'')   /* Eric 8 Dec 2026 */
           +'<div class="dsc-go"><span class="dsc-price">'+(chosen?money(chosen[2]):lo===hi?money(lo):money(lo)+'–'+money(hi))+'</span>'
           +'<button type="button" class="btn dsc-add"'+(chosen&&chosen[3]?'':' disabled')+'>'+(chosen&&!chosen[3]?'Sold out':'Add to cart')+'</button></div><div class="dsc-msg" aria-live="polite">'+(chosen?'':'Choose '+open.filter(function(i){ return sel[i]==null; }).map(function(i){ return p.o[i].toLowerCase(); }).join(' and ')+'.')+'</div>';
         box.querySelectorAll('.dsc-opt button').forEach(function(b){ b.addEventListener('click',function(){ var i=+b.getAttribute('data-i'); sel[i]=sel[i]===b.getAttribute('data-val')?null:b.getAttribute('data-val'); draw(); }); });
