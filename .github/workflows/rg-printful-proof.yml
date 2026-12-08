@@ -7,6 +7,9 @@ on:
       mode:
         description: 'full, or order (only the draft order test; the files are already in the library)'
         default: 'full'
+      ids:
+        description: 'order mode: front and left sleeve as Printful file ids, e.g. 1137366577,1137366639 (empty = by URL)'
+        required: false
 permissions:
   contents: write
 jobs:
@@ -48,6 +51,9 @@ jobs:
           sleep 20
           curl -sS -o /dev/null -L -w "public URL now answers %{http_code}\n" "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/DS-RGC-LT_BBTxBAL_KID_FRONT.png"
       - name: Draft order from the dead URLs, then delete it
+        env:
+          IDS: ${{ inputs.ids }}
         run: |
           B="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
-          python tools/rg_printful_proof.py order 10459 "front=$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png" "sleeve_left=$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png" "back=id:1121574320" "sleeve_right=id:1121574330"
+          if [[ "$IDS" =~ ^[0-9]+,[0-9]+$ ]]; then F="id:${IDS%,*}"; L="id:${IDS#*,}"; else F="$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png"; L="$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png"; fi
+          python tools/rg_printful_proof.py order 10459 "front=$F" "sleeve_left=$L" "back=id:1121574320" "sleeve_right=id:1121574330"

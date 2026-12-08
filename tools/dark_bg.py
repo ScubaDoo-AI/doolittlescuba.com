@@ -28,6 +28,8 @@ Modes (run in Actions, .github/workflows/dark-bg.yml; the Shopify app credential
         the original in place (fileUpdate originalSource): same file, same products, same position, same alt text.
         Every original is saved under backups/ first (the run's artifact). previews/ holds before|after pairs and
         report.json the outcome of every image.
+Fringe fix (8 Dec 2026): run --remask tools/dark_bg_towel_mask.png --only <handles> re-cuts the hanging-towel front
+      mockups with one fixed outline (the first cut-out left a white band round the towel) and places them again.
 Undo: put originals from a run's backup artifact in tools/dark_bg_restore/ (file names are the MediaImage ids) and run
       mode restore; it fileUpdates each one back in place.
 """
@@ -205,6 +207,19 @@ def transform(im, tags):
 
 
 # ---------- store ----------
+REMASK = {}
+
+
+def remask(im, url):
+    """A converted mockup whose first cut-out was loose (a white fringe round the product): re-cut it with a fixed
+    outline and place it again. For mockups that all share one template (the 16 x 24 in hanging towel, front view).
+    → (new RGB or None, method)"""
+    m = REMASK['mask']
+    if not os.path.basename(url.split('?')[0]).startswith(REMASK['prefix']) or im.size != m.size: return None, 'remask-skip'
+    cut = im.convert('RGBA'); cut.putalpha(m.filter(ImageFilter.GaussianBlur(1.0)))
+    return place(cut, *im.size), 'remask'
+
+
 def AO():
     import importlib.util as u
     s = u.spec_from_file_location('aquatic_order', os.path.join(HERE, 'aquatic_order.py')); m = u.module_from_spec(s); s.loader.exec_module(m)
@@ -302,7 +317,7 @@ def run(ao, rows, apply, out):
         try:
             raw = fetch(row['url'])
             im = Image.open(io.BytesIO(raw)); im.load()
-            new, how = transform(im, row['tags'])
+            new, how = remask(im, row['url']) if REMASK else transform(im, row['tags'])
             rec['method'] = how
             if new is None: continue
             nid = row['id'].rsplit('/', 1)[-1]
@@ -331,7 +346,10 @@ def main():
     ap.add_argument('--apply', action='store_true'); ap.add_argument('--offset', type=int, default=0)
     ap.add_argument('--limit', type=int, default=0); ap.add_argument('--shard', default='0/1')
     ap.add_argument('--only', default='', help='comma-separated product handles'); ap.add_argument('--out', default='dark-bg-out')
+    ap.add_argument('--remask', default='', help='run: re-cut already converted mockups with this outline (L PNG, the image size)')
+    ap.add_argument('--prefix', default='golf-towel-16x24-front', help='remask: only files whose name starts with this')
     a = ap.parse_args()
+    if a.remask: REMASK.update(mask=Image.open(a.remask).convert('L'), prefix=a.prefix)
     ao = AO()
     if a.mode == 'restore':
         mimes = {'.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp'}

@@ -309,7 +309,14 @@
   function show(s,on){ var n=$(s); if(n) n.style.display=on?'':'none'; }
   function setVal(s,v){ var n=$(s); if(n) n.value=v; }
   function lock(s,on,why){ var n=$(s); if(n){ n.disabled=on; n.title=on?why:''; } }
+  function lockSeries(){
+    if(S.product==='cap') return; var R=seriesRoute();
+    if(R){ if(!S.lk) S.lk={chest:S.chest,sleeve:S.sleeve,spos:S.spos,upper:S.upper,text:S.text,tpos:S.tpos};
+      S.chest=R.ser==='OW'?'dsmark':'none'; S.sleeve=R.ser==='N73'?'dsmark':'none'; S.spos='right'; S.upper='none'; S.text=''; }
+    else if(S.lk){ var k; for(k in S.lk) S[k]=S.lk[k]; S.lk=null; }
+  }
   function render(keepNames){
+    lockSeries();
     ensureMark();
     /* Eric, 4 Dec 2026: nothing prints centre chest except 1N73LL1G3NC3 (its art is drawn full front on its own). Chest prints are left chest;
        an old link asking for a centre print or a Certified-ish front opens on the left-chest site block. */
@@ -323,10 +330,10 @@
     $('#sw-name').textContent=nameOf(c)+(cap?' cap':'');
     if(!cap){ var kd=kindOf(), bdd=S.back!=='none'&&byId[S.back], sch=scheme(), slots=kd==='si'?nameSlots(bdd):0;
       var hide=function(s,on){ var n=$(s); if(n) n.hidden=on; };
-      hide('#st-chest',kd==='si'||kd==='n73'); hide('#st-sleeve',kd==='si'); hide('#st-upper',kd==='si'); hide('#st-text',kd==='si'); hide('#st-logo',kd==='si');
+      var rt=!!seriesRoute(); hide('#st-chest',kd==='si'||kd==='n73'||rt); hide('#st-sleeve',kd==='si'||rt); hide('#st-upper',kd==='si'||rt); hide('#st-text',kd==='si'||rt); hide('#st-logo',kd==='si'||rt);
       hide('#st-names',!slots); hide('#n2-f',slots<2);
       var i1=$('#n1'), i2=$('#n2'); if(i1){ i1.maxLength=slots>1?10:12; if(!keepNames){ i1.value=S.n1; i2.value=S.n2; } }
-      var inote=$('#ink-note'); if(inote) inote.textContent=nameOf(c)+' prints in '+(kd==='n73'?(sch==='A'?'its light art':'its dark art'):(kd==='sig'||kd==='cert')?(sch==='A'?'black ink':'white ink'):SCH[sch].label)+'. The inks are set by the shirt colour.';
+      var inote=$('#ink-note'); if(inote) inote.textContent=rt?nameOf(c)+' prints the '+SERN[seriesRoute().ser]+' design exactly as the catalog shirt has it, in its '+(sch==='A'?'light-shirt':'dark-shirt')+' inks, placed as shown.':nameOf(c)+' prints in '+(kd==='n73'?(sch==='A'?'its light art':'its dark art'):(kd==='sig'||kd==='cert')?(sch==='A'?'black ink':'white ink'):SCH[sch].label)+'. The inks are set by the shirt colour.';
     }
     $$('.sw').forEach(function(b){ var col=D.colours.filter(function(x){return x.slug===b.getAttribute('data-colour')})[0]; b.hidden=cap?!col.cap:(!!col.cap&&!col.tee); });
     $$('.sw').forEach(function(b){ var on=b.getAttribute('data-colour')===S.colour; b.classList.toggle('on',on); b.setAttribute('aria-pressed',on); });
@@ -412,10 +419,26 @@
   /* ---------- the price ---------- */
   /* Catalog tee $42 ($45 in 2XL and 3XL), catalog site cap $35 (Flexfit 6277). Personalization, either product: +$5 for your design and colour, +$6 when a line of your own or your logo goes on it. */
   var PRICE={base:42,big:45,bigFrom:['2XL','3XL'],cap:35,tierA:5,tierB:6};
+  /* One editor for every Make it yours tee (Eric, 8 Dec 2026: "all the make it yours shirts combined into a full design and
+     shirt editor"). Off-World Hunt Club, 1N73LL1G3NC3 and Surface Interval · Boat Banter designs go to the cart as the series
+     custom tee (SKU DS-CU-<SER>-<L|D>-<size>, tools/series_custom.py in the custom-orders job): the catalog print, same
+     placements and inks as the catalog shirt (light shirts the light-line inks, dark and red shirts the white inks), on the
+     chosen colour. Their extra placements are locked while one of them is picked. Series price + $5, +$3 in 2XL and 3XL. */
+  var SERV={OW:{p:43,L:[51117318996154,51117319028922,51117319061690,51117319094458,51117319127226,51117319159994],D:[51117319192762,51117319225530,51117319258298,51117319291066,51117319323834,51117319356602]},
+    N73:{p:41,L:[51117329023162,51117329055930,51117329088698,51117329121466,51117329154234,51117329187002],D:[51117329252538,51117329285306,51117329318074,51117329350842,51117329383610,51117329416378]},
+    SIB:{p:43,L:[51117330333882,51117330366650,51117330399418,51117330432186,51117330464954,51117330497722],D:[51117330563258,51117330596026,51117330628794,51117330661562,51117330694330,51117330727098]}};
+  var SERN={OW:'Off-World Hunt Club',N73:'1N73LL1G3NC3',SIB:'Surface Interval · Boat Banter'};
+  var SURCHARGE_SER=5;
+  function seriesRoute(){
+    if(S.product==='cap'||S.back==='none') return null; var d=byId[S.back]; if(!d) return null; var k=kindOf();
+    var ser=k==='ow'?'OW':k==='n73'?'N73':(k==='si'&&/^Boat Banter/.test(d.g||''))?'SIB':null; if(!ser) return null;
+    var slug=ser==='SIB'?'ac-'+d.code.toLowerCase()+'-'+d.name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''):d.slug;
+    return {ser:ser,tone:scheme()==='A'?'L':'D',slug:slug,name:d.name};
+  }
   function hasLogo(){ return !!S.logo && (S.product==='cap' ? (S.cf==='logo'||S.cb==='logo') : (S.chest==='logo'||S.sleeve==='logo'||S.upper==='logo')); }
   function hasLine(){ if(S.product!=='cap'&&kindOf()==='si') return nameSlots(byId[S.back])>0; return !!S.text.trim() && (S.product==='cap' ? (S.cf==='line'||S.cb==='line') : !!S.tpos); }
   /* Until the print files and the order job follow the three ink schemes (Design, 4 Dec 2026), only what today's job prints as shown goes to the cart. */
-  function requestOnly(){ if(S.product==='cap') return ''; var k=kindOf(); return k==='si'?'Surface Interval in your colour':k==='n73'?'1N73LL1G3NC3 in your colour':k==='ow'?'Off-World Hunt Club in the new inks':scheme()==='C'?'the Red shirt':''; }
+  function requestOnly(){ if(S.product==='cap'||seriesRoute()) return ''; var k=kindOf(); return k==='si'?'Surface Interval in your colour':k==='n73'?'1N73LL1G3NC3 in your colour':k==='ow'?'Off-World Hunt Club in the new inks':scheme()==='C'?'the Red shirt':''; }
   function personal(){ return hasLogo()||hasLine(); }
   /* Embroidery digitization (Eric, 14 Nov): the embroiderer's fee ($6.50 first new file, $2.95 each further one) + $0.50, ONCE per design.
      Only "Your line" makes a new stitch file on a cap: every other element reuses a catalog file. Shopify "Embroidery digitization" DS-DIGI-n. */
@@ -444,6 +467,8 @@
   }
   function backTooLong(){ return S.product==='cap'&&S.cb==='line'&&S.text.trim().length>20; }
   function price(){
+    var R=seriesRoute(); if(R){ var e=SERV[R.ser].p, rn=0, rt=0; D.sizes.forEach(function(z){ var q=S.qty[z]||0; rn+=q; rt+=q*(PRICE.bigFrom.indexOf(z)>-1?e+3:e); });
+      return {each:e,big:e+3,add:SURCHARGE_SER,n:rn,total:rt,cap:false,fee:0,newp:0,why:'the '+SERN[R.ser]+' print as it comes, on your colour: the $'+(e-SURCHARGE_SER)+' tee + $'+SURCHARGE_SER}; }
     var cap=S.product==='cap', add=personal()?PRICE.tierB:PRICE.tierA, base=cap?PRICE.cap:PRICE.base, each=base+add, big=PRICE.big+add, n=0, total=0;
     var newp=newPlacements(), fee=cap&&!hasLogo()?digiFee(newp):0;
     if(cap){ n=S.capqty||0; total=n*each+(n?fee:0); }
@@ -497,6 +522,14 @@
     f.method='POST'; f.action=SHOP+'/cart/add'+(window.DS_SRC_UTM?'?'+window.DS_SRC_UTM:''); f.style.display='none';
     var add=function(k,v){ var e=document.createElement('input'); e.type='hidden'; e.name=k; e.value=v; f.appendChild(e); };
     var desc=lines().filter(function(l){ return !/^(Sizes|Price|Mockup link|Embroidery digitization):/.test(l); }).join(' · ');
+    var R=seriesRoute();
+    if(R){
+      D.sizes.forEach(function(z,zi){ var q=S.qty[z]||0; if(!q) return;
+        add('items['+i+'][id]',SERV[R.ser][R.tone][zi]); add('items['+i+'][quantity]',q);
+        add('items['+i+'][properties][Design]',R.name); add('items['+i+'][properties][Shirt colour]',nameOf(colour()));
+        add('items['+i+'][properties][Mockup]',link());
+        add('items['+i+'][properties][_design]',R.slug); add('items['+i+'][properties][_colour]',S.colour); i++; });
+    } else
     if(cap){
       ['SM','LXL'].forEach(function(z){ var q=S.capq[z]||0; if(!q) return;
         add('items['+i+'][id]',MYC[tier][z]); add('items['+i+'][quantity]',q);

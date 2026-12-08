@@ -1,0 +1,28 @@
+# Rash guard fit note (tools/fit_note.py). Dispatch only.
+name: Rash guard fit note
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'dry | apply', default: 'dry' }
+permissions:
+  contents: read
+concurrency: fit-note
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          [[ "$MODE" =~ ^(dry|apply)$ ]] || { echo "::error::bad mode"; exit 1; }
+          python tools/fit_note.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: fit-note, path: fit-note-report.json, retention-days: 90 }

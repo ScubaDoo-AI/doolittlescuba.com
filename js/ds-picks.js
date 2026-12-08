@@ -63,13 +63,14 @@
   }
 
   // "Certified-ish — Night Diver tee" -> "Night Diver tee"; "Black Bart — Signature Series tee" -> "Black Bart tee";
-  // "Vuna Reef — Signature Series rash guard · Youth long sleeve" -> "Vuna Reef rash guard";
+  // "Vuna Reef — Signature Series rash guard · Youth long sleeve" -> "Vuna Reef rash guard · youth long sleeve" (the cut sets the price);
   // "Vuna Reef — Dive Site organic cap" -> "Vuna Reef organic cap"; "Lost & Found — Achievement Sticker" -> "Lost & Found sticker".
   function shortName(t) {
     var parts = t.split(' — ');
     if (parts.length < 2) return t.split(' · ')[0];
     var a = parts[0], rest = parts.slice(1).join(' — ').split(' · ')[0], m;
-    if (/^Signature Series\b/.test(rest)) return a + ' ' + rest.replace(/^Signature Series\s*/, '').replace(/^(Dark|Light)\s+/i, '');
+    var cut = t.split(' · ')[1];
+    if (/^Signature Series\b/.test(rest)) return a + ' ' + rest.replace(/^Signature Series\s*/, '').replace(/^(Dark|Light)\s+/i, '') + (cut && /rash guard/i.test(rest) ? ' · ' + cut.charAt(0).toLowerCase() + cut.slice(1) : '');
     if (/^(Certified-ish|Off-World|1N73LL1G3NC3|Surface Interval)/.test(a)) return rest;
     if ((m = rest.match(/(organic )?(dad hat|cap|visor|beanie|sticker pack|sticker|tee)$/i))) return a + ' ' + m[0].toLowerCase();
     return a;
