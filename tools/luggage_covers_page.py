@@ -5,7 +5,7 @@
 39 stretch luggage covers (DS-LC-01 … 39), printed to order by PrintKK ("Thickened Luggage Cover", sizes S M L XL), in
 five sets: Cargo, Official, Dive Gear, Reef, Certified-ish. The front is the joke; the back is the brand back in the
 front's colours ("If found, it is probably on its way to a dive."). The list is tools/luggage_covers.json (code, design,
-set, blurb, PrintKK design code, live, handle, price). Images: img/lc/ds-lc-NN-front-back.webp (front beside back, from
+set, blurb, PrintKK design code, live, handle, price S/M, price_big L/XL; Eric 8 Dec 2026: $32 and $36). Images: img/lc/ds-lc-NN-front-back.webp (front beside back, from
 the handoff's 1200 x 1800 faces) and img/lc/ds-lc-NN-cover.webp (PrintKK's mockup on a suitcase; only DS-LC-01's is used, as the hero: the handoff's mockups mix suitcase fronts with
 PrintKK's handle, zipper and size-chart shots).
 
@@ -31,7 +31,7 @@ SETS = [('cargo', 'Cargo', 'Crates, containers and treasure: what the bag is pre
 
 def price(c):
     p = c.get('price')
-    return ('$' + str(p).rstrip('0').rstrip('.')) if p else ''
+    return ('From $' + str(p).rstrip('0').rstrip('.')) if p else ''
 
 
 def card(c):
@@ -90,7 +90,7 @@ def main_block():
     shop = (f'<p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/luggage-covers" data-umami-event="lc-shop-collection">Shop the luggage covers</a></p>'
             if live else '')
     hero = '/img/lc/ds-lc-01-cover.webp'
-    price_line = f' {pr} each.' if pr else ''
+    price_line = ' $32 in S and M, $36 in L and XL.' if pr else ''
     return f'''<main>
   <div class="deep hero-band"><div class="wrap">
     <div class="hero">
@@ -129,6 +129,7 @@ def main_block():
         <dt>Print</dt><dd>Front and back, edge to edge</dd>
         <dt>Cover</dt><dd>Thick stretch fabric that slips over the case, with openings for the handles and wheels</dd>
         <dt>Made</dt><dd>Made to order</dd>
+        <dt>Price</dt><dd>$32 in S and M, $36 in L and XL</dd>
       </dl>
     </section>
 

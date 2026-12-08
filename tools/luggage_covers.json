@@ -6,7 +6,9 @@
   "blurb": "A military crate with something looking back through the vent. Do not tap. It taps back.",
   "printkk": "nLsawaamnnj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-02",
@@ -15,7 +17,9 @@
   "blurb": "A redacted dive-trip file. Eyes only, mask on, defogged.",
   "printkk": "nLsaClbRiMf",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-03",
@@ -24,7 +28,9 @@
   "blurb": "Doolittle's Extra Fancy sea cucumbers, hand-picked at 60 feet. Not actually cucumbers.",
   "printkk": "nLsaHEkFGuT",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-04",
@@ -33,7 +39,9 @@
   "blurb": "A green produce crate with a coconut that brought its own octopus.",
   "printkk": "nLsaLiKLJpa",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-05",
@@ -42,7 +50,9 @@
   "blurb": "Fragile. Contents: one diver's ego. Handle like a rental regulator.",
   "printkk": "nLsaOIDUTTj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-06",
@@ -51,7 +61,9 @@
   "blurb": "Hazard placard for the wetsuit you packed damp. Do not open indoors.",
   "printkk": "nLsaSkVEHWS",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-07",
@@ -60,7 +72,9 @@
   "blurb": "An airline heavy tag reading 49.9 lb. It is always the weights.",
   "printkk": "nLsaVOljnKD",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-08",
@@ -69,7 +83,9 @@
   "blurb": "The diver-down flag on weathered planks. Keep clear, bag surfacing.",
   "printkk": "nLsaZvcUTOm",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-09",
@@ -78,7 +94,9 @@
   "blurb": "A security scan of the bag: fins, mask, regulator, one undeclared octopus and a rubber duck.",
   "printkk": "nLsbcXlZkGD",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-10",
@@ -87,7 +105,9 @@
   "blurb": "A shipping container door for a bag that is mostly dive gear.",
   "printkk": "nLsbgPWYacu",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-11",
@@ -96,7 +116,9 @@
   "blurb": "A coral reef wrap. Please don't touch the coral (or the bag).",
   "printkk": "nLsbkJLDWHj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-12",
@@ -105,7 +127,9 @@
   "blurb": "Brain coral, edge to edge. Because one of us should have one.",
   "printkk": "nLsboycmzjz",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-13",
@@ -114,7 +138,9 @@
   "blurb": "A dive log page for the dive nobody wants: baggage claim, carousel 3.",
   "printkk": "nLsbsaGCirj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-14",
@@ -123,7 +149,9 @@
   "blurb": "A lost-bag poster that answers to \"that's mine!\"",
   "printkk": "nLsbvEQFrnj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-15",
@@ -132,7 +160,9 @@
   "blurb": "Hyperbaric Chamber No. 2, currently treating one sock.",
   "printkk": "nLsbzlGFQdb",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-16",
@@ -141,7 +171,9 @@
   "blurb": "A pressure gauge pinned past the red. Overpacked.",
   "printkk": "nLsbCVyXpJW",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-17",
@@ -150,7 +182,9 @@
   "blurb": "A treasure chest. Salvage rights reserved, finders are not keepers.",
   "printkk": "nLsbGUSZfFH",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-18",
@@ -159,7 +193,9 @@
   "blurb": "An aquarium wrap. Please do not tap the glass, the fish are on vacation too.",
   "printkk": "nLsbKPQYRbz",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-19",
@@ -168,7 +204,9 @@
   "blurb": "An octopus climbing out of the zipper. It followed me home.",
   "printkk": "nLsbOoLfTPz",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-20",
@@ -177,7 +215,9 @@
   "blurb": "A passport page of dive-site visa stamps from the Signature Series sites.",
   "printkk": "nLsbRYCTkfz",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-21",
@@ -186,7 +226,9 @@
   "blurb": "An old chart where X marks the wetsuit. Here be luggage.",
   "printkk": "nLsbVWYvZan",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-22",
@@ -195,7 +237,9 @@
   "blurb": "A nitrox cylinder wrap with a contents sticker for the bag.",
   "printkk": "nLsbZMCzyEK",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-23",
@@ -204,7 +248,9 @@
   "blurb": "A boarding pass from Dry to Wet. Seat: giant stride.",
   "printkk": "nLscdwvuPtr",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-24",
@@ -213,7 +259,9 @@
   "blurb": "Warning sign: owner is a scuba diver and will bring it up.",
   "printkk": "nLscgPNCXKC",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-25",
@@ -222,7 +270,9 @@
   "blurb": "A hard-shell case with a shark bite taken out of it.",
   "printkk": "nLsckKRThWm",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-26",
@@ -231,7 +281,9 @@
   "blurb": "The Certified-ish Search and Recovery drawing, lost luggage division.",
   "printkk": "nLsgTKExeXj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-27",
@@ -240,7 +292,9 @@
   "blurb": "The Certified-ish Drift Diver drawing, last seen on carousel 3.",
   "printkk": "nLsgXINXfDi",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-28",
@@ -249,7 +303,9 @@
   "blurb": "The Certified-ish Nitrox drawing, analyzed at check-in.",
   "printkk": "nLshbnmsbjz",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-29",
@@ -258,7 +314,9 @@
   "blurb": "The Certified-ish Tech Diver drawing. Overweight, obviously.",
   "printkk": "nLsheTgiPDj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-30",
@@ -267,7 +325,9 @@
   "blurb": "The Certified-ish Open Water Diver drawing. First checked bag.",
   "printkk": "nLshirFdxAf",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-31",
@@ -276,7 +336,9 @@
   "blurb": "The Certified-ish Advanced Open Water Diver drawing. Advanced packer.",
   "printkk": "nLshlSPINrz",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-32",
@@ -285,7 +347,9 @@
   "blurb": "A giant Certified-ish C-card issued to the bag. Depth limit: bottom of the pile.",
   "printkk": "nLshpDcephH",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-33",
@@ -294,7 +358,9 @@
   "blurb": "A framed-style certificate declaring the bag Certified-ish.",
   "printkk": "nLscOnuGbce",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-34",
@@ -303,7 +369,9 @@
   "blurb": "A baggage inspection notice for whoever opens it. The sand stays.",
   "printkk": "nLscRZKqdJW",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-35",
@@ -312,7 +380,9 @@
   "blurb": "An embroidered-look Night Diver patch: Red-Eye Flight Specialty.",
   "printkk": "nLshtxLMnTj",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-36",
@@ -321,7 +391,9 @@
   "blurb": "The Certified-ish Deep Diver drawing on deep blue water. Bottom of the pile.",
   "printkk": "nLshxchobNa",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-37",
@@ -330,7 +402,9 @@
   "blurb": "Six Certified-ish drawings on a field notebook with a navy strap.",
   "printkk": "nLshAFCbfRW",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-38",
@@ -339,7 +413,9 @@
   "blurb": "A pine crate stencilled Contents: Certified-ish. This side up-ish.",
   "printkk": "nLshEgFMfLO",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  },
  {
   "code": "DS-LC-39",
@@ -348,6 +424,8 @@
   "blurb": "A fish ID field guide for spotting your bag. \"The blue one.\"",
   "printkk": "nLshHHMUezO",
   "live": false,
-  "handle": ""
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  }
 ]
