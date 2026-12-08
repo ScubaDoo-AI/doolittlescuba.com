@@ -54,9 +54,10 @@ def ver(rel):
 def data():
     shirts = open(os.path.join(ROOT, 'custom', 'index.html'), encoding='utf-8').read()
     plates = {p['slug']: p for p in json.loads(re.search(r'id="custom-data">(.*?)</script>', shirts, re.S).group(1))['plates']}
+    pal = json.load(open(os.path.join(ROOT, 'tools', 'data', 'rg_palettes.json'), encoding='utf-8'))['sets']   # the print files' own colours
     sets = []
     for e in json.load(open(os.path.join(ROOT, 'tools', 'rashguards.json'), encoding='utf-8'))['items']:
-        sets.append(dict(site=e['site'], tone=e['tone'], name=e['colour'].replace('-', ' ').capitalize(), hex=e['hex'], sleeve=e['sleeve'],
+        sets.append(dict(site=e['site'], tone=e['tone'], name=e['colour'].replace('-', ' ').capitalize(), hex=pal[e['site']][e['tone']]['body'], sleeve=pal[e['site']][e['tone']]['sleeve'], ink=pal[e['site']][e['tone']]['ink'],
                          media={k: v['media'][:2] for k, v in e['styles'].items()}, handles={k: v['handle'] for k, v in e['styles'].items()}))
     cuts, n = [], 0
     for k, name, sizes, base, ups, word in CUTS:

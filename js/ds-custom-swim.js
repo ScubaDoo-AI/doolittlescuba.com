@@ -40,7 +40,7 @@
   }
   function draw(){
     var svg=$('#shirt'), c=cur(), p=PL[S.design], sh=shapeOf(), back=S.view==='back', short=S.cut==='mss';
-    var ink=S.tone==='light'?NAVY:c.sleeve;      /* light sets print the plate in navy; dark sets in the pastel of the sleeves */
+    var ink=c.ink;      /* the set's own chest ink, read from the print files: an accent colour on Light sets, the pastel on Dark sets */
     while(svg.firstChild) svg.removeChild(svg.firstChild);
     var defs=el('defs',{},svg);
     el('path',{d:sh.l,fill:c.sleeve},svg); el('path',{d:sh.r,fill:c.sleeve},svg); el('path',{d:sh.body,fill:c.hex},svg);
