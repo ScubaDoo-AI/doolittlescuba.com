@@ -1,0 +1,170 @@
+[
+ {
+  "key": "SIG4-LT-BAL-LEGGINGS",
+  "src": "sig-BAL",
+  "name": "Leggings DS-SIG-BAL Bali Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-BAL-LEGGINGS",
+  "src": "sig-BAL",
+  "name": "Leggings DS-SIG-BAL Bali Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-BBT-LEGGINGS",
+  "src": "sig-BBT",
+  "name": "Leggings DS-SIG-BBT Black Bart Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-BBT-LEGGINGS",
+  "src": "sig-BBT",
+  "name": "Leggings DS-SIG-BBT Black Bart Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-BGR-LEGGINGS",
+  "src": "sig-BGR",
+  "name": "Leggings DS-SIG-BGR Blue Grotto Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-BGR-LEGGINGS",
+  "src": "sig-BGR",
+  "name": "Leggings DS-SIG-BGR Blue Grotto Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-BSP-LEGGINGS",
+  "src": "sig-BSP",
+  "name": "Leggings DS-SIG-BSP Bridge Span 14 Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-BSP-LEGGINGS",
+  "src": "sig-BSP",
+  "name": "Leggings DS-SIG-BSP Bridge Span 14 Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-BWP-LEGGINGS",
+  "src": "sig-BWP",
+  "name": "Leggings DS-SIG-BWP Blue Water Park Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-BWP-LEGGINGS",
+  "src": "sig-BWP",
+  "name": "Leggings DS-SIG-BWP Blue Water Park Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-DAM-LEGGINGS",
+  "src": "sig-DAM",
+  "name": "Leggings DS-SIG-DAM Dampier Strait Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-DAM-LEGGINGS",
+  "src": "sig-DAM",
+  "name": "Leggings DS-SIG-DAM Dampier Strait Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-DLP-LEGGINGS",
+  "src": "sig-DLP",
+  "name": "Leggings DS-SIG-DLP Dive Land Park Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-DLP-LEGGINGS",
+  "src": "sig-DLP",
+  "name": "Leggings DS-SIG-DLP Dive Land Park Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-NAV-LEGGINGS",
+  "src": "sig-NAV",
+  "name": "Leggings DS-SIG-NAV Navy LLCAT Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-NAV-LEGGINGS",
+  "src": "sig-NAV",
+  "name": "Leggings DS-SIG-NAV Navy LLCAT Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-RRF-LEGGINGS",
+  "src": "sig-RRF",
+  "name": "Leggings DS-SIG-RRF Rainbow Reef Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-RRF-LEGGINGS",
+  "src": "sig-RRF",
+  "name": "Leggings DS-SIG-RRF Rainbow Reef Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-RRV-LEGGINGS",
+  "src": "sig-RRV",
+  "name": "Leggings DS-SIG-RRV Rainbow River Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-RRV-LEGGINGS",
+  "src": "sig-RRV",
+  "name": "Leggings DS-SIG-RRV Rainbow River Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-SOM-LEGGINGS",
+  "src": "sig-SOM",
+  "name": "Leggings DS-SIG-SOM Somosomo Strait Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-SOM-LEGGINGS",
+  "src": "sig-SOM",
+  "name": "Leggings DS-SIG-SOM Somosomo Strait Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-THD-LEGGINGS",
+  "src": "sig-THD",
+  "name": "Leggings DS-SIG-THD Thurmond Dam Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-THD-LEGGINGS",
+  "src": "sig-THD",
+  "name": "Leggings DS-SIG-THD Thurmond Dam Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-THI-LEGGINGS",
+  "src": "sig-THI",
+  "name": "Leggings DS-SIG-THI Thistlegorm Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-THI-LEGGINGS",
+  "src": "sig-THI",
+  "name": "Leggings DS-SIG-THI Thistlegorm Dark",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-LT-VUN-LEGGINGS",
+  "src": "sig-VUN",
+  "name": "Leggings DS-SIG-VUN Vuna Reef Light",
+  "product": "MFXFSW"
+ },
+ {
+  "key": "SIG4-DK-VUN-LEGGINGS",
+  "src": "sig-VUN",
+  "name": "Leggings DS-SIG-VUN Vuna Reef Dark",
+  "product": "MFXFSW"
+ }
+]

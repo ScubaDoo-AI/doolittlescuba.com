@@ -157,13 +157,13 @@ def gen_sig(kit, code, out):
         # DS mark about 1 in wide on the right front, about 1 in under the waistband. No site text.
         # On the Right leg piece the outer side is the centre line and the front is to its right; 1 in is taken as 4.7 % of the piece's width.
         leg = put('Leggings', LEG, 7500, {
-            'Left leg': [(shark[0], shark[1], .24 * SHARK_SCALE, .10 * SHARK_SCALE, .47, .19)],
-            'Right leg': [(mk, bb[1], .047, None, .75, .135)]}, {}, ver='3' if SHARK_SCALE == 1 else '3s%d' % round(SHARK_SCALE * 100))
+            'Left leg': [(shark[0], shark[1], .16 * SHARK_SCALE, .0667 * SHARK_SCALE, .47, .19)],   # v4: 2/3 of the v3 size (Eric, 8 Dec)
+            'Right leg': [(mk, bb[1], .047, None, .75, .135)]}, {}, ver='4' if SHARK_SCALE == 1 else '4s%d' % round(SHARK_SCALE * 100))
         bik = put('Biker Shorts', BIK, 6000, {                                           # on the side pocket panels, below the pocket; no site text
             'Left back': [(mk, bb[1], .15, None, .15, .78)],
             'Right back': [(shark[0], shark[1], .22, .12, .85, .78)]}, {})
         for kind, prod, (areas, flat) in (('Sun Shirt', 'MSSQ6E', sun), ('Leggings', 'MFXFSW', leg), ('Biker Shorts', '4JREE0', bik)):
-            v = '3' if kind == 'Leggings' else '2'
+            v = '4' if kind == 'Leggings' else '2'
             res.append({'key': f'SIG{v}-{tone}-{code}-{slug(kind)}', 'product': prod, 'fill': 'contain',
                         'name': f'{kind} DS-SIG-{code} {site.replace("_", " ")} {set_name}',
                         'tags': [f'DS-SIG-{code}', slug(kind).lower(), set_name.lower(), 'womens-set', 'v' + v],
