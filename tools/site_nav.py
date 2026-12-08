@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""The site menu, in one place (26 Nov 2026: 13 links cut to five: Shop, Dive sites, Custom, Our story, Cart).
+"""The site menu, in one place (26 Nov 2026: 13 links cut to five: Shop, Dive sites, Make it yours (was Custom until 8 Dec), Our story, Cart).
 
 Shop and Our story open a drop-down (<details>, so it works without JavaScript):
-  Shop       the shop's Main menu, item for item (3 Dec 2026):
-             By collection: Signature, Certified-ish, Off-World Hunt Club, 1N73LL1G3NC3, Surface Interval, Organic, Everything
-             Apparel gear:  Rash guards, His & hers swim (4 Dec), Caps & beanies, Cap & tee pairs, Jackets
-             Goods:         Towels, Blankets & pillows, Body pillows, Stickers (4 Dec 2026)
+  Shop       the shop's Main menu, group for group (8 Dec 2026: by product type, four columns; on the shop the same
+             groups are top-level items, here they stay under Shop so the header keeps its five links and the count):
+             Tees:          All tees, Signature Series, Certified-ish, Surface Interval; Off topic: 1N73LL1G3NC3, Off-World Hunt Club
+             Caps & layers: Caps & beanies, Jackets, Cap & tee pairs
+             Swim:          His & hers sets, Bikinis, Rash guards
+             Boat & home:   Towels, Blankets & pillows, Body pillows, Stickers
+             Organic and Everything left the menu (8 Dec 2026); /organic/ stays reachable from the home deck.
   Our story  About us, Logbook, Workshop, Contact
 
 The inner links keep their old Umami event names (nav-collections, nav-hats, ...) so the numbers carry on.
@@ -20,23 +23,25 @@ import glob, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# 3 Dec 2026: the shop's Main menu, item for item (Shopify admin > Navigation > Main menu)
-COLLECTIONS = [('/signature/', 'Signature Series', 'nav-signature'),
-               ('/certified-ish/', 'Certified-ish', 'nav-certified-ish'),
-               ('/off-world/', 'Off-World Hunt Club', 'nav-off-world'),
-               ('/1n73ll1g3nc3/', '1N73LL1G3NC3', 'nav-n73'),
-               ('/surface-interval/', 'Surface Interval', 'nav-surface-interval'),
-               ('/organic/', 'Organic', 'nav-organic'),
-               ('/#lines', 'Everything', 'nav-collections')]
-GEAR = [('/rash-guards/', 'Rash guards', 'nav-rashguards'),
-        ('/swim/', 'His &amp; hers swim', 'nav-swim'),   # 4 Dec 2026
-        ('/caps/', 'Caps &amp; beanies', 'nav-hats'),
-        ('https://shop.doolittlescuba.com/collections/pairs', 'Cap &amp; tee pairs', 'nav-pairs'),
-        ('/jackets/', 'Jackets', 'nav-jackets')]
-# 4 Dec 2026: apparel and goods, as on the shop
-GOODS = [('/towels/', 'Towels', 'nav-towels'),
-        ('https://shop.doolittlescuba.com/collections/woven-home', 'Blankets &amp; pillows', 'nav-woven'),
-        ('/body-pillows/', 'Body pillows', 'nav-body-pillows'),   # 4 Dec 2026
+# 8 Dec 2026: the shop's Main menu by product type (Shopify admin > Navigation > Main menu). A (None, label, '') entry
+# is a sub-heading inside a column.
+SHOP = 'https://shop.doolittlescuba.com/collections/'
+TEES = [(SHOP + 'tees', 'All tees', 'nav-tees'),
+        ('/signature/', 'Signature Series', 'nav-signature'),
+        ('/certified-ish/', 'Certified-ish', 'nav-certified-ish'),
+        ('/surface-interval/', 'Surface Interval', 'nav-surface-interval'),
+        (None, 'Off topic', ''),
+        ('/1n73ll1g3nc3/', '1N73LL1G3NC3', 'nav-n73'),
+        ('/off-world/', 'Off-World Hunt Club', 'nav-off-world')]
+CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
+        ('/jackets/', 'Jackets', 'nav-jackets'),
+        (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
+SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
+        (SHOP + 'bikinis', 'Bikinis', 'nav-bikinis'),
+        ('/rash-guards/', 'Rash guards', 'nav-rashguards')]
+HOME = [('/towels/', 'Towels', 'nav-towels'),
+        (SHOP + 'woven-home', 'Blankets &amp; pillows', 'nav-woven'),
+        ('/body-pillows/', 'Body pillows', 'nav-body-pillows'),
         ('/stickers/', 'Stickers', 'nav-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),
          ('/#logbook', 'Logbook', 'nav-logbook'),
@@ -61,10 +66,11 @@ def _a(href, label, ev, cur):
 
 
 def _dd(name, ev, cols, cur, cls=''):
-    hit = any(h == cur for _, links in cols for h, _, _ in links)
+    hit = any(h == cur for _, links in cols for h, _, _ in links if h)
     body = ''.join((f'<div class="dd-col"><p class="dd-h">{head}</p>' if head else '<div class="dd-col">')
-                   + ''.join(_a(*l, cur) for l in links) + '</div>' for head, links in cols)
-    two = {2: ' dd-two', 3: ' dd-three'}.get(len(cols), '')
+                   + ''.join(_a(*l, cur) if l[0] else f'<p class="dd-h dd-h2">{l[1]}</p>' for l in links)
+                   + '</div>' for head, links in cols)
+    two = {2: ' dd-two', 3: ' dd-three', 4: ' dd-four'}.get(len(cols), '')
     return (f'<details class="dd{cls}"><summary{" class=\"cur\"" if hit else ""} data-umami-event="{ev}">{name}</summary>'
             f'<div class="dd-panel{two}">{body}</div></details>')
 
@@ -72,9 +78,9 @@ def _dd(name, ev, cols, cur, cls=''):
 def html(cur=''):
     """The menu for the page at path `cur` (e.g. '/signature/'; site guides pass '/#map')."""
     return ('<nav aria-label="Site">'
-            + _dd(SHOP_LABEL, 'nav-shop', [('By collection', COLLECTIONS), ('Apparel gear', GEAR), ('Goods', GOODS)], cur)
+            + _dd(SHOP_LABEL, 'nav-shop', [('Tees', TEES), ('Caps &amp; layers', CAPS), ('Swim', SWIM), ('Boat &amp; home', HOME)], cur)
             + _a('/#map', 'Dive sites', 'nav-map', cur)
-            + _a('/custom/', 'Custom', 'nav-custom', cur)
+            + _a('/custom/', 'Make it yours', 'nav-custom', cur)
             + _dd('Our story', 'nav-story', [('', STORY)], cur, ' dd-r')
             + f'<a href="{CART}" data-umami-event="nav-cart">Cart</a></nav>')
 
