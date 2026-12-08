@@ -32,7 +32,7 @@ def order(variant, pairs):
                           'state_code': 'GA', 'country_code': 'US', 'zip': '30350'},
             'order_items': [{'source': 'catalog', 'catalog_variant_id': int(variant), 'quantity': 1, 'name': 'Custom swim shirt file proof (draft, to be deleted)',
                              'product_options': [{'name': 'stitch_color', 'value': 'white'}],
-                             'placements': [{'placement': k, 'technique': 'cut-sew', 'layers': [{'type': 'file', 'url': u}]} for k, u in pairs]}]}
+                             'placements': [{'placement': k, 'technique': 'cut-sew', 'layers': [({'type': 'file', 'id': int(u[3:])} if u.startswith('id:') else {'type': 'file', 'url': u})]} for k, u in pairs]}]}
     code, r = AO.http('POST', 'https://api.printful.com/v2/orders', {'Authorization': 'Bearer ' + os.environ['PRINTFUL_TOKEN'], 'X-PF-Store-Id': AO.PF_STORE, 'Content-Type': 'application/json'}, body)
     print('create order ->', code, json.dumps(r)[:1500], flush=True)
     if code >= 300: return False

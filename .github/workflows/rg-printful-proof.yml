@@ -50,4 +50,4 @@ jobs:
       - name: Draft order from the dead URLs, then delete it
         run: |
           B="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
-          python tools/rg_printful_proof.py order 10459 "front=$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png" "sleeve_left=$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png"
+          python tools/rg_printful_proof.py order 10459 "front=$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png" "sleeve_left=$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png" "back=id:1121574320" "sleeve_right=id:1121574330"
