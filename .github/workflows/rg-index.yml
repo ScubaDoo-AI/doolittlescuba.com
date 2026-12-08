@@ -1,0 +1,19 @@
+name: Rash guard index
+# Read-only: the Signature Series rash guards as Printful has them (print file ids, hashes, variant ids) → artifact.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+        run: python tools/rg_index.py rg_index.json
+      - uses: actions/upload-artifact@v4
+        with: { name: rg-index, path: rg_index.json, retention-days: 30 }
