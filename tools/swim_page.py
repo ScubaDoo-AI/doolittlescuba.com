@@ -43,7 +43,7 @@ def card(s, key, garment, price, top, sizes):
     thumb = f'{CDN}{p["img"]["front"]}&width=600'
     url = f'{SHOP}/products/{p["handle"]}'
     cid = f'{slug(name)}-{key}'
-    return (f'<figure class="sh sw" id="d-{cid}" data-kind="swim" data-line="swim" data-slug="{cid}" data-code="SWIM-{s["n"]}" data-set="{s["n"]}" data-price="{price}">'
+    return (f'<figure class="sh sw" id="d-{cid}" data-kind="swim" data-line="swim" data-slug="{cid}" data-code="SWIM-{s["n"]}" data-set="{s["n"]}" data-style="{key}" data-price="{price}">'
             f'<button type="button" class="sh-img" data-front="{front}" data-back="{back}" '
             f'data-cap="{E(name)} — {garment.lower()} · {E(s["pair"])} · from {price}" data-umami-event="swim-open" data-umami-event-swim="{s["n"]}-{key}">'
             f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(name)} {garment.lower()}, {who.lower()} half of the {E(s["pair"])} pair: front mockup"></button>'
@@ -74,6 +74,24 @@ STYLE = '''<style>
 .sw-specs{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;max-width:72ch}
 .sw-specs dt{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .sw-specs dd{margin:0}
+/* 8 Dec 2026 (Eric: swim by style): the style row narrows every pair to one cut; ?style=tr opens that way */
+.sw-styles{display:flex;flex-wrap:wrap;gap:8px 10px;margin:14px 0 0;padding:0;list-style:none;max-width:960px}
+.sw-styles a{display:inline-block;padding:7px 14px;border:1px solid var(--rule);border-radius:999px;font-size:var(--s-1);text-decoration:none;color:var(--ink);font-weight:600}
+.sw-styles a:hover{border-color:#C8202A;color:#C8202A}
+.sw-styles a[aria-current="true"]{background:#C8202A;border-color:#C8202A;color:#fff}
+#pairs[data-style="op"] .sw:not([data-style="op"]),#pairs[data-style="hw"] .sw:not([data-style="hw"]),#pairs[data-style="st"] .sw:not([data-style="st"]),
+#pairs[data-style="bd"] .sw:not([data-style="bd"]),#pairs[data-style="tr"] .sw:not([data-style="tr"]),#pairs[data-style="bs"] .sw:not([data-style="bs"]),
+#pairs[data-style="bikini"] .sw:not([data-style="hw"]):not([data-style="st"]):not([data-style="bd"]){display:none}
+#pairs[data-style] .sw-pair{margin-top:0}
+#pairs[data-style] .sw-pair > p,#pairs[data-style] .sw-index{display:none}
+#pairs[data-style] .sw-pair h3{font-size:var(--s1);margin-top:22px}
+/* one cut: a single grid of every pair's piece, not 41 one-card rows */
+#pairs[data-style="op"],#pairs[data-style="hw"],#pairs[data-style="st"],#pairs[data-style="bd"],#pairs[data-style="tr"],#pairs[data-style="bs"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 20px}
+#pairs[data-style="op"] > *,#pairs[data-style="hw"] > *,#pairs[data-style="st"] > *,#pairs[data-style="bd"] > *,#pairs[data-style="tr"] > *,#pairs[data-style="bs"] > *{grid-column:1/-1}
+#pairs[data-style="op"] .sw-pair,#pairs[data-style="hw"] .sw-pair,#pairs[data-style="st"] .sw-pair,#pairs[data-style="bd"] .sw-pair,#pairs[data-style="tr"] .sw-pair,#pairs[data-style="bs"] .sw-pair,#pairs[data-style="op"] .sw-grid,#pairs[data-style="hw"] .sw-grid,#pairs[data-style="st"] .sw-grid,#pairs[data-style="bd"] .sw-grid,#pairs[data-style="tr"] .sw-grid,#pairs[data-style="bs"] .sw-grid{display:contents}
+#pairs[data-style="op"] .sw-pair h3,#pairs[data-style="hw"] .sw-pair h3,#pairs[data-style="st"] .sw-pair h3,#pairs[data-style="bd"] .sw-pair h3,#pairs[data-style="tr"] .sw-pair h3,#pairs[data-style="bs"] .sw-pair h3{display:none}
+@media (max-width:900px){#pairs[data-style="op"],#pairs[data-style="hw"],#pairs[data-style="st"],#pairs[data-style="bd"],#pairs[data-style="tr"],#pairs[data-style="bs"]{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){#pairs[data-style="op"],#pairs[data-style="hw"],#pairs[data-style="st"],#pairs[data-style="bd"],#pairs[data-style="tr"],#pairs[data-style="bs"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
 .sw-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:960px}
 @media (max-width:760px){.sw-three{grid-template-columns:1fr}}
 .sw-three h3{font-size:var(--s1);margin:0 0 8px}
@@ -118,6 +136,7 @@ def main_block():
         <h2 id="pairs-h">The pairs</h2>
         <p>Each pair is six pieces: her pattern on a one-piece and on high-waisted, string and bandeau bikini sets, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
       </div>
+      <ul class="sw-styles" aria-label="Shop by style"><li><a href="/swim/#pairs" data-style="" data-umami-event="swim-style" data-umami-event-style="all">All pairs</a></li><li><a href="/swim/?style=op#pairs" data-style="op" data-umami-event="swim-style" data-umami-event-style="op">One-piece swimsuits</a></li><li><a href="/swim/?style=bikini#pairs" data-style="bikini" data-umami-event="swim-style" data-umami-event-style="bikini">Bikinis</a></li><li><a href="/swim/?style=hw#pairs" data-style="hw" data-umami-event="swim-style" data-umami-event-style="hw">High-waisted</a></li><li><a href="/swim/?style=st#pairs" data-style="st" data-umami-event="swim-style" data-umami-event-style="st">String</a></li><li><a href="/swim/?style=bd#pairs" data-style="bd" data-umami-event="swim-style" data-umami-event-style="bd">Bandeau</a></li><li><a href="/swim/?style=tr#pairs" data-style="tr" data-umami-event="swim-style" data-umami-event-style="tr">Swim trunks</a></li><li><a href="/swim/?style=bs#pairs" data-style="bs" data-umami-event="swim-style" data-umami-event-style="bs">Board shorts</a></li></ul>
       <ul class="sw-index" aria-label="Jump to a pair">{index}</ul>
 {pairs}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/his-and-hers-swim" data-umami-event="swim-shop-collection">Shop all {n} pairs</a></p>
@@ -210,6 +229,15 @@ DESC = ('Swim pairs for two: a one-piece or bikini for her and swim trunks or bo
         'patterns from pirates and mermaids to the wreck and the reef. 41 pairs, printed edge to edge and made to order, from $49.')
 
 
+SWIM_JS = r'''<script>DS.lightbox();
+(function(){var sec=document.getElementById('pairs'),links=document.querySelectorAll('.sw-styles a');
+function set(k){if(k)sec.setAttribute('data-style',k);else sec.removeAttribute('data-style');
+for(var i=0;i<links.length;i++){if(links[i].getAttribute('data-style')===k)links[i].setAttribute('aria-current','true');else links[i].removeAttribute('aria-current');}}
+var ok={op:1,bikini:1,hw:1,st:1,bd:1,tr:1,bs:1},q=(/[?&]style=([a-z]+)/.exec(location.search)||[])[1]||'';set(ok[q]?q:'');
+for(var i=0;i<links.length;i++)links[i].addEventListener('click',function(e){e.preventDefault();var k=this.getAttribute('data-style');set(k);
+try{history.replaceState(null,'',k?'/swim/?style='+k:'/swim/');}catch(x){}});})();</script>'''
+
+
 def build():
     src = open(f'{ROOT}/stickers/index.html', encoding='utf-8').read()
     head, rest = src.split('<main>', 1)
@@ -226,7 +254,7 @@ def build():
                   '"url": "https://doolittlescuba.com/swim/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     assert '.sw-pair' in head, 'page style not placed'
-    tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
+    tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", lambda m: SWIM_JS, tail)
     os.makedirs(f'{ROOT}/swim', exist_ok=True)
     open(f'{ROOT}/swim/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
     print('swim/index.html:', len(SETS), 'pairs,', len(SETS) * len(KINDS), 'pieces')
