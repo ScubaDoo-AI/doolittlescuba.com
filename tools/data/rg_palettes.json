@@ -1,0 +1,215 @@
+{
+ "note": "Exact print colours of the 28 rash guard colour sets, read from the MLS print files on 7 Dec 2026 (each front is exactly 2 colours, each left sleeve exactly 4: sleeve, text, and the flag). Light: pastel body, accent ink on the chest, deep sleeves with pastel text. Dark: deep body, pastel ink, pastel sleeves with deep text. Flag colours are never changed: white #FFFFFF, alpha blue #005EB8, diver-down red #DA291C.",
+ "sets": {
+  "bali": {
+   "code": "BAL",
+   "light": {
+    "body": "#D8906E",
+    "ink": "#0F3B4A",
+    "sleeve": "#5E2401",
+    "text": "#D8906E"
+   },
+   "dark": {
+    "body": "#5E2401",
+    "ink": "#D8906E",
+    "sleeve": "#D8906E",
+    "text": "#5E2401"
+   }
+  },
+  "black-bart": {
+   "code": "BBT",
+   "light": {
+    "body": "#A9BED8",
+    "ink": "#4E2A10",
+    "sleeve": "#314967",
+    "text": "#A9BED8"
+   },
+   "dark": {
+    "body": "#314967",
+    "ink": "#A9BED8",
+    "sleeve": "#A9BED8",
+    "text": "#314967"
+   }
+  },
+  "blue-grotto": {
+   "code": "BGR",
+   "light": {
+    "body": "#9FD8DC",
+    "ink": "#6A2C10",
+    "sleeve": "#035257",
+    "text": "#9FD8DC"
+   },
+   "dark": {
+    "body": "#035257",
+    "ink": "#9FD8DC",
+    "sleeve": "#9FD8DC",
+    "text": "#035257"
+   }
+  },
+  "bridge-span-14": {
+   "code": "BSP",
+   "light": {
+    "body": "#86AADB",
+    "ink": "#3A1E0C",
+    "sleeve": "#0C3C75",
+    "text": "#86AADB"
+   },
+   "dark": {
+    "body": "#0C3C75",
+    "ink": "#86AADB",
+    "sleeve": "#86AADB",
+    "text": "#0C3C75"
+   }
+  },
+  "blue-water-park": {
+   "code": "BWP",
+   "light": {
+    "body": "#BCE3D4",
+    "ink": "#5A1A26",
+    "sleeve": "#1F5242",
+    "text": "#BCE3D4"
+   },
+   "dark": {
+    "body": "#1F5242",
+    "ink": "#BCE3D4",
+    "sleeve": "#BCE3D4",
+    "text": "#1F5242"
+   }
+  },
+  "dampier-strait": {
+   "code": "DAM",
+   "light": {
+    "body": "#F1E0A0",
+    "ink": "#2B2766",
+    "sleeve": "#554702",
+    "text": "#F1E0A0"
+   },
+   "dark": {
+    "body": "#554702",
+    "ink": "#F1E0A0",
+    "sleeve": "#F1E0A0",
+    "text": "#554702"
+   }
+  },
+  "dive-land-park": {
+   "code": "DLP",
+   "light": {
+    "body": "#CFE7D8",
+    "ink": "#4A1C3E",
+    "sleeve": "#2F503D",
+    "text": "#CFE7D8"
+   },
+   "dark": {
+    "body": "#2F503D",
+    "ink": "#CFE7D8",
+    "sleeve": "#CFE7D8",
+    "text": "#2F503D"
+   }
+  },
+  "navy-llcat": {
+   "code": "NAV",
+   "light": {
+    "body": "#E2DF84",
+    "ink": "#14284B",
+    "sleeve": "#4D4A01",
+    "text": "#E2DF84"
+   },
+   "dark": {
+    "body": "#4D4A01",
+    "ink": "#E2DF84",
+    "sleeve": "#E2DF84",
+    "text": "#4D4A01"
+   }
+  },
+  "rainbow-reef": {
+   "code": "RRF",
+   "light": {
+    "body": "#D8BCE2",
+    "ink": "#34431A",
+    "sleeve": "#593964",
+    "text": "#D8BCE2"
+   },
+   "dark": {
+    "body": "#593964",
+    "ink": "#D8BCE2",
+    "sleeve": "#D8BCE2",
+    "text": "#593964"
+   }
+  },
+  "rainbow-river": {
+   "code": "RRV",
+   "light": {
+    "body": "#BCD2C6",
+    "ink": "#6B2A12",
+    "sleeve": "#2D503F",
+    "text": "#BCD2C6"
+   },
+   "dark": {
+    "body": "#2D503F",
+    "ink": "#BCD2C6",
+    "sleeve": "#BCD2C6",
+    "text": "#2D503F"
+   }
+  },
+  "somosomo-strait": {
+   "code": "SOM",
+   "light": {
+    "body": "#EE8A84",
+    "ink": "#0F3B2A",
+    "sleeve": "#770212",
+    "text": "#EE8A84"
+   },
+   "dark": {
+    "body": "#770212",
+    "ink": "#EE8A84",
+    "sleeve": "#EE8A84",
+    "text": "#770212"
+   }
+  },
+  "thurmond-dam": {
+   "code": "THD",
+   "light": {
+    "body": "#E6D8BC",
+    "ink": "#1F3A5F",
+    "sleeve": "#554523",
+    "text": "#E6D8BC"
+   },
+   "dark": {
+    "body": "#554523",
+    "ink": "#E6D8BC",
+    "sleeve": "#E6D8BC",
+    "text": "#554523"
+   }
+  },
+  "thistlegorm": {
+   "code": "THI",
+   "light": {
+    "body": "#E98AA4",
+    "ink": "#0E3B3C",
+    "sleeve": "#740136",
+    "text": "#E98AA4"
+   },
+   "dark": {
+    "body": "#740136",
+    "ink": "#E98AA4",
+    "sleeve": "#E98AA4",
+    "text": "#740136"
+   }
+  },
+  "vuna-reef": {
+   "code": "VUN",
+   "light": {
+    "body": "#F3CAD0",
+    "ink": "#1E4A3A",
+    "sleeve": "#653941",
+    "text": "#F3CAD0"
+   },
+   "dark": {
+    "body": "#653941",
+    "ink": "#F3CAD0",
+    "sleeve": "#F3CAD0",
+    "text": "#653941"
+   }
+  }
+ }
+}
