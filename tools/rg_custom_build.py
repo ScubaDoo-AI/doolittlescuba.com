@@ -48,6 +48,37 @@ def swap(path, src_pal, dst_pal, part):
     return Image.fromarray(out, 'RGB'), im.info.get('dpi')
 
 
+def upload_file(AO, path, label):
+    """One print file to Shopify Files as a generic FILE (not IMAGE: Shopify resizes images above 20 megapixels, and these
+    are up to 90). The stored file is downloaded again and must be byte-identical."""
+    import time, urllib.request
+    name = os.path.basename(path) + '.bin'; want = hashlib.md5(open(path, 'rb').read()).hexdigest()   # .bin: Shopify's CDN sends *.png to its image service, which does not serve generic files
+    st = AO.shopify(AO.STAGE_M, {'input': [{'filename': name, 'mimeType': 'application/octet-stream', 'httpMethod': 'POST', 'resource': 'FILE',
+                                           'fileSize': str(os.path.getsize(path))}]})['stagedUploadsCreate']
+    if st['userErrors']: raise SystemExit(f'stagedUploadsCreate: {st["userErrors"]}')
+    t = st['stagedTargets'][0]; body, ctype = AO.multipart([(x['name'], x['value']) for x in t['parameters']], path)
+    code, r = AO.http('POST', t['url'], {'Content-Type': ctype}, raw=body)
+    if code not in (200, 201, 204): raise SystemExit(f'staged upload {name}: {code} {r}')
+    fc = AO.shopify(AO.FILE_M, {'files': [{'originalSource': t['resourceUrl'], 'contentType': 'FILE', 'filename': name, 'alt': label}]})['fileCreate']
+    if fc['userErrors']: raise SystemExit(f'fileCreate {name}: {fc["userErrors"]}')
+    fid = fc['files'][0]['id']
+    for _ in range(60):
+        n = AO.shopify('query($ids: [ID!]!) { nodes(ids: $ids) { ... on GenericFile { id fileStatus url } ... on MediaImage { id fileStatus } } }', {'ids': [fid]})['nodes'][0]
+        if n and n['fileStatus'] == 'READY' and n.get('url'): break
+        if n and n['fileStatus'] == 'FAILED': raise SystemExit(f'Shopify could not process {name}')
+        time.sleep(2)
+    else: raise SystemExit(f'{name}: not READY as a generic file after 2 minutes')
+    got = None
+    for i in range(12):          # the CDN can take some seconds to serve a new file
+        try:
+            got = hashlib.md5(urllib.request.urlopen(urllib.request.Request(n['url'], headers={'User-Agent': 'doolittlescuba-tools/1.0'}), timeout=300).read()).hexdigest(); break
+        except Exception as e:
+            err = e; time.sleep(5 + 3 * i)
+    if got is None: raise SystemExit(f'{name}: stored, but could not be read back ({err})')
+    if got != want: raise SystemExit(f'{name}: the stored file differs from the one built (md5)')
+    return n['url']
+
+
 def main():
     a = sys.argv[1:]
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
@@ -64,9 +95,9 @@ def main():
     for k, p in files.items():      # every source must be the very file Printful prints
         if k[0] in designs and k[2] in cuts and k in want and hashlib.md5(open(p, 'rb').read()).hexdigest() != want[k]:
             raise SystemExit(f'{os.path.basename(p)}: not the file Printful has (md5 differs)')
-    upload = None
+    upload = None; AO_ = None; a_ = a; checked = []
     if '--upload' in a:
-        sys.path.insert(0, os.path.join(ROOT, 'tools')); import aquatic_order as AO; upload = AO.upload
+        sys.path.insert(0, os.path.join(ROOT, 'tools')); import aquatic_order as AO; AO_ = AO; upload = lambda q, label: upload_file(AO, q, label)
     for d in designs:
         man, n = [], 0
         for tn in ('LT', 'DK'):
@@ -84,7 +115,14 @@ def main():
                         o = own.get((s, 'L' if tn == 'LT' else 'D', cut))
                         if o: e.update(back_id=o['files']['back']['id'], right_id=o['files']['sleeve_right']['id'], product_id=o['product_id'], variants=o['variants'])
                         if upload:
-                            e['url'] = upload([q], f'Custom swim shirt print file · {s} x {d} · {cut} · {part}')[0]; os.remove(q)
+                            e['url'] = upload(q, f'Custom swim shirt print file · {s} x {d} · {cut} · {part}'); os.remove(q)
+                        if upload and '--printful-check' in a_ and not checked:
+                            r = AO_.printful('POST', '/v2/files', {'role': 'printfile', 'url': e['url'], 'filename': name, 'visible': False})
+                            print('printful /v2/files ->', json.dumps(r)[:900], flush=True); checked.append(1)
+                            import time
+                            for _ in range(10):
+                                time.sleep(6); g = AO_.printful('GET', f"/v2/files/{r['data']['id']}"); print('   status', json.dumps(g)[:600], flush=True)
+                                if g['data'].get('status') not in ('waiting', 'pending', None): break
                         man.append(e)
         json.dump(man, open(os.path.join(out, f'manifest_{d}.json'), 'w'), indent=0)
         print(d, n, 'files', flush=True)

@@ -1,6 +1,6 @@
 name: Custom swim shirt print files
 # Builds the print files for every colour set x design x cut ahead of time (tools/rg_custom_build.py) and stores them in
-# Shopify Files. The sources are Eric's originals, kept out of this public repo: one zip attached to the DRAFT release
+# Printful's file library (tools/rg_printful_register.py): public for a few minutes in a temporary release, then removed. The sources are Eric's originals, kept out of this public repo: one zip attached to the DRAFT release
 # "rg-custom-sources" (drafts are visible only to people who can push). Each source is checked against Printful's md5.
 on:
   workflow_dispatch:
@@ -8,8 +8,14 @@ on:
       designs:
         description: 'Design codes as a JSON list (default: all 14)'
         default: '["BAL","BBT","BGR","BSP","BWP","DAM","DLP","NAV","RRF","RRV","SOM","THD","THI","VUN"]'
+      sets:
+        description: 'Colour set codes, comma separated (empty = all)'
+        required: false
+      cuts:
+        description: 'Cuts, comma separated (empty = all five)'
+        required: false
       upload:
-        description: 'Upload to Shopify Files (no = build and check only)'
+        description: 'yes = store in the Printful library (no = build and check only)'
         type: choice
         options: ['no', 'yes']
         default: 'no'
@@ -21,14 +27,14 @@ jobs:
     timeout-minutes: 120
     strategy:
       fail-fast: false
-      max-parallel: 4
+      max-parallel: 3
       matrix:
         design: ${{ fromJSON(inputs.designs) }}
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
-      - run: pip install -q pillow numpy
+      - run: pip install -q pillow numpy scipy scikit-image
       - name: Sources (draft release asset)
         env:
           GH_TOKEN: ${{ github.token }}
@@ -39,14 +45,42 @@ jobs:
           mkdir src && unzip -q -j src.zip -d src && ls src | wc -l
       - name: Build
         env:
-          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
-          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           D: ${{ matrix.design }}
-          UP: ${{ inputs.upload }}
+          SETS: ${{ inputs.sets }}
+          CUTS: ${{ inputs.cuts }}
         run: |
-          [[ "$D" =~ ^[A-Z0-9]{3}$ ]] || { echo "::error::bad design"; exit 1; }
-          FLAG=""; [ "$UP" = "yes" ] && FLAG="--upload"
+          [[ "$D" =~ ^[A-Z0-9]{3}$ && "$SETS" =~ ^[A-Z0-9,]*$ && "$CUTS" =~ ^[A-Z,]*$ ]] || { echo "::error::bad design, sets or cuts"; exit 1; }
+          FLAG=""; [ -n "$SETS" ] && FLAG="$FLAG --sets $SETS"; [ -n "$CUTS" ] && FLAG="$FLAG --cuts $CUTS"
           python tools/rg_custom_build.py src out --design "$D" --index tools/data/rg_index.json $FLAG
-          rm -f out/*.png
+          ls out/*.png | wc -l; du -sh out
+      - name: Public for a few minutes (temporary release)
+        if: inputs.upload == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: rgc-tmp-${{ matrix.design }}
+        run: |
+          gh release delete "$TAG" --cleanup-tag -y 2>/dev/null || true
+          gh release create "$TAG" --latest=false --title "temporary" --notes "Temporary. Deleted by the same run."
+          ls out/*.png | xargs -n 40 gh release upload "$TAG"
+          sleep 5
+      - name: Printful copies them into its library
+        if: inputs.upload == 'yes'
+        env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          TAG: rgc-tmp-${{ matrix.design }}
+        run: python tools/rg_printful_register.py out "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
+      - name: Remove the public copies
+        if: always() && inputs.upload == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: rgc-tmp-${{ matrix.design }}
+        run: |
+          gh release delete "$TAG" --cleanup-tag -y || gh release delete "$TAG" --cleanup-tag -y
+          sleep 15
+          f=$(ls out/*.png | head -1 | xargs basename)
+          code=$(curl -sS -o /dev/null -L -w "%{http_code}" "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/$f"); echo "public URL now answers $code"
+          [ "$code" = "404" ] || { echo "::error::the temporary release is still reachable"; exit 1; }
+      - run: rm -f out/*.png
+        if: always()
       - uses: actions/upload-artifact@v4
         with: { name: 'rg-custom-manifest-${{ matrix.design }}', path: out/manifest_*.json, retention-days: 30 }
