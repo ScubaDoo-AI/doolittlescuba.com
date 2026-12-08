@@ -16,7 +16,7 @@
 """
 import os, sys, json, glob, io, time, gc, math
 import numpy as np
-from PIL import Image, ImageFilter
+from PIL import Image, ImageFilter, ImageDraw
 Image.MAX_IMAGE_PIXELS = None
 
 # PrintKK lays every print area on a square board and puts an uploaded image centred on that board, scaled to fit it
@@ -220,10 +220,14 @@ def gen_swim(kit, n, out, name=''):
             for xx in range(-ox, rw, px): reg.paste(tile, (xx, yy))
         if a == 'Front Skirt':                                                      # v4 (Eric, 8 Dec): the mark sits level along the hem, which curves up toward the side seams
             under = np.asarray(reg.crop((tx, ty, tx + x1 - x0, ty + y1 - y0)), dtype=np.int16)
-            mk = np.abs(np.asarray(patch, dtype=np.int16) - under).max(axis=2) > 40
-            mk[:, mk.sum(axis=0) < 3] = False; mk[mk.sum(axis=1) < 3] = False
+            df = np.asarray(Image.fromarray(np.abs(np.asarray(patch, dtype=np.int16) - under).max(axis=2).astype(np.uint8)).filter(ImageFilter.GaussianBlur(2)))
+            mk = df > 14; mk[:, mk.sum(axis=0) < 6] = False; mk[mk.sum(axis=1) < 6] = False
             rows_, cols_ = np.maximum.accumulate(mk, axis=1) & np.maximum.accumulate(mk[:, ::-1], axis=1)[:, ::-1], np.maximum.accumulate(mk, axis=0) & np.maximum.accumulate(mk[::-1], axis=0)[::-1]
-            al = Image.fromarray(((rows_ | cols_) * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(1.2))
+            hull = rows_ | cols_; yy_, xx_ = np.where(hull); al = Image.fromarray((hull * 255).astype(np.uint8))
+            if hull.sum() > .8 * (yy_.max() - yy_.min() + 1) * (xx_.max() - xx_.min() + 1):   # a badge behind the mark: cut it as a clean rounded square
+                al = Image.new('L', al.size, 0); w_ = min(xx_.max() - xx_.min(), yy_.max() - yy_.min())
+                ImageDraw.Draw(al).rounded_rectangle((int(xx_.min()) + 4, int(yy_.min()) + 4, int(xx_.max()) - 4, int(yy_.max()) - 4), radius=round(.115 * w_), fill=255)
+            al = al.filter(ImageFilter.GaussianBlur(1.2))
             ys_, xs_ = np.where(np.asarray(al) > 128); mh = ys_.max() - ys_.min() + 1; cx_, cy_ = (xs_.min() + xs_.max()) / 2, (ys_.min() + ys_.max()) / 2
             fc, e_ = .70, .02; g = lambda f: float(np.interp(min(f, 1 - f), HEM[0], HEM[1])) * bh
             ang = math.atan2(g(fc + e_) - g(fc - e_), 2 * e_ * bw)                    # the hem's slope at the mark (image y runs down)
@@ -234,10 +238,10 @@ def gen_swim(kit, n, out, name=''):
             mx, my = hx + math.sin(ang) * d_, hy - math.cos(ang) * d_
             reg.paste(big, (round(mx - big.size[0] / 2) - rx, round(my - big.size[1] / 2) - ry), big)
         im = Image.new('RGB', (N, N), ground); im.paste(reg, (rx, ry))
-        p = f'{out}/DS-KK4-SWIM-{n}_SWIM-DRESS_{slug(a)}_board{N}.jpg'
+        p = f'{out}/DS-KK5-SWIM-{n}_SWIM-DRESS_{slug(a)}_board{N}.jpg'
         os.makedirs(out, exist_ok=True); im.save(p, quality=90); areas[a] = p
-    return {'key': f'SWIM4-{n}-DRESS', 'product': '35SGJT', 'fill': 'contain', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
-            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v4'], 'areas': areas}
+    return {'key': f'SWIM5-{n}-DRESS', 'product': '35SGJT', 'fill': 'contain', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
+            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v5'], 'areas': areas}
 
 
 STATE = 'tools/data/printkk_sets.json'
