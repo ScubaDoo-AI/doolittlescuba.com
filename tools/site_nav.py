@@ -7,7 +7,7 @@ Shop and Our story open a drop-down (<details>, so it works without JavaScript):
              Tees:          All tees, Signature Series, Certified-ish, Surface Interval; Off topic: 1N73LL1G3NC3, Off-World Hunt Club
              Caps & layers: Caps & beanies, Jackets, Cap & tee pairs
              Swim:          His & hers sets, Bikinis, Rash guards
-             Boat & home:   Towels, Blankets & pillows, Body pillows, Stickers
+             Boat & home:   Towels, Blankets & pillows, Body pillows, Bags (8 Dec), Stickers
              Organic and Everything left the menu (8 Dec 2026); /organic/ stays reachable from the home deck.
   Our story  About us, Logbook, Workshop, Contact
 
@@ -42,6 +42,7 @@ SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
 HOME = [('/towels/', 'Towels', 'nav-towels'),
         ('/blankets-pillows/', 'Blankets &amp; pillows', 'nav-woven'),   # 8 Dec 2026: its own page
         ('/body-pillows/', 'Body pillows', 'nav-body-pillows'),
+        ('/bags/', 'Bags', 'nav-bags'),   # 8 Dec 2026: the backpack, more bags to come
         ('/stickers/', 'Stickers', 'nav-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),
          ('/#logbook', 'Logbook', 'nav-logbook'),

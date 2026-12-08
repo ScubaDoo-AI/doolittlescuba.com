@@ -131,6 +131,13 @@ def main():
             design = attr(f, 'data-cap').split(' woven ')[0]
             add(attr(f, 'data-slug'), f'{design} woven {piece.lower()}', 'Woven · ' + piece, 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket pillow throw home']), find_product(attr(f, 'data-buy')))
+    # 8 Dec 2026: the bags (/bags/), one card per colour
+    if os.path.exists(f'{SITE}/bags/index.html'):
+        for f in figures('bags'):
+            colour, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
+            name = attr(f, 'data-cap').split(' · ')[0]
+            add(attr(f, 'data-slug'), f'{name} · {colour}', 'Bag · embroidered', 'Bags', '/bags/', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'bag backpack rucksack pack storage luggage']), find_product(attr(f, 'data-buy')))
     # jackets
     for f in figures('jackets'):
         name, sub = inner(f, 'dz-t') or attr(f, 'data-cap').split(' · ')[0], inner(f, 'dz-s')

@@ -1,0 +1,56 @@
+[
+ {
+  "handle": "doolittle-scuba-embroidered-under-armour-backpack",
+  "stem": "H-doolittle-scuba-embroidered-under-armour-backpack",
+  "option": "Color",
+  "title": "Under Armour backpack",
+  "code": "BAG-01",
+  "price": 98.0,
+  "hook": "Laptop, logbook and a change of clothes for after: a proper Under Armour pack with the DS mark stitched on, for the dive trip and the commute in between.",
+  "what": "The Doolittle Scuba mark, embroidered on the front of an Under Armour® backpack, with \"DOOLITTLE SCUBA\" and the \"Do-A-Little Scuba\" tagline stitched below it in white and red thread. Big enough for a laptop, a logbook and a dry towel after the boat ride home.",
+  "specs": [
+   "93% polyester, 7% nylon",
+   "Highly water-resistant and stain-resistant UA Storm fabric",
+   "Dimensions: H 20.1″ (51.1 cm), W 12.6″ (32 cm), D 6.6″ (16.8 cm)",
+   "Capacity: 7.24 gal. (27.4 l)",
+   "LEVELED™ strap system for an even weight distribution",
+   "Soft-lined laptop pocket that fits a 16″ laptop",
+   "Side water bottle pocket that fits a 32 oz. bottle",
+   "Secure zip front pockets",
+   "Embroidered to order",
+   "Blank product sourced from Cambodia"
+  ],
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1B1B1D",
+    "img": {
+     "front": "under-armour-backpack-black-front-6b07a133544ab.jpg?v=1795753854",
+     "back": "under-armour-backpack-black-back-6b07a13352822.jpg?v=1795753514",
+     "right-front": "under-armour-backpack-black-right-front-6b07a13354522.jpg?v=1795753795",
+     "left-front": "under-armour-backpack-black-left-front-6b07a13354593.jpg?v=1795753391"
+    }
+   },
+   {
+    "name": "Midnight Navy",
+    "hex": "#1D2540",
+    "img": {
+     "back": "under-armour-backpack-midnight-navy-back-6b07a133545ea.jpg?v=1795753854",
+     "front": "under-armour-backpack-midnight-navy-front-6b07a133545c6.jpg?v=1795753514",
+     "right-front": "under-armour-backpack-midnight-navy-right-front-6b07a1335460c.jpg?v=1795753798",
+     "left-front": "under-armour-backpack-midnight-navy-left-front-6b07a13354634.jpg?v=1795753391"
+    }
+   },
+   {
+    "name": "Castlerock",
+    "hex": "#5E6064",
+    "img": {
+     "back": "under-armour-backpack-castlerock-back-6b07a13354681.jpg?v=1795753854",
+     "front": "under-armour-backpack-castlerock-front-6b07a1335465e.jpg?v=1795753515",
+     "right-front": "under-armour-backpack-castlerock-right-front-6b07a133546a0.jpg?v=1795753795",
+     "left-front": "under-armour-backpack-castlerock-left-front-6b07a133546c6.jpg?v=1795753391"
+    }
+   }
+  ]
+ }
+]
