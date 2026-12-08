@@ -20,7 +20,7 @@ for r in todo:
                  f'Check the mockup and files: {r["dashboard"]}',
                  f'Then confirm in Printful, or Actions → Custom orders → mode **confirm**, printful_id **{r["printful_id"]}**.']
     else:
-        why = {'swim': 'a custom swim shirt (Make it yours, /custom/swim-shirts/): the all-over print file for this colour set, design and cut has to be laid out by hand, then ordered at Printful. The choices are on the order line in Shopify (Your design, Mockup). Any custom tee or cap in the same order waits with it',
+        why = {'swim': 'a custom swim shirt (Make it yours, /custom/swim-shirts/): it could not be turned into a Printful order on its own. The print files for every pairing are built ahead and stored in Printful's library, so a hold means the choices on the line could not be read, the cut or size does not match, or that pairing's files are missing from tools/data/rg_custom_files.json (the exact reason is in the Custom orders run log). The choices are on the order line in Shopify (Your design, Mockup). Any custom tee or cap in the same order waits with it',
                'logo': 'wholesale / dive shop logo order: quote by quantity (DS mark on the sleeve, no shark signature)', 'home-port': 'a Home Port cap whose port name or coordinates could not be stitched as given (fix the line, then run Custom orders for this order)',
                'error': 'Printful refused the draft or a file failed (the error is in the Custom orders run log); the next run tries again',
                'no-address': 'no shipping address visible to the app', 'no-design': 'a Make it yours line without a design',

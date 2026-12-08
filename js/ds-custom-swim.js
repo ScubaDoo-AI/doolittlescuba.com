@@ -3,8 +3,8 @@
    The 28 colour sets are the rash guard line's own (14 colours, each Light or Dark); the designs are the 14 Signature
    Series site plates; the cuts are the line's five. Data: id="swim-data" (tools/custom_swim.py).
    Add to cart posts the Make it yours swim shirt (SKU DS-MYR-<cut>-<size>) with the choices in the line property
-   _design. The order job (tools/custom_order.py) holds these orders: the all-over print file for a new pairing is laid
-   out by hand before anything goes to Printful. */
+   _design. The order job (tools/custom_order.py) turns the line into a Printful draft from print files built ahead
+   for every pairing (tools/data/rg_custom_files.json); it holds the order only if that cannot be done. */
 (function(){
   var D=JSON.parse(document.getElementById('swim-data').textContent);
   var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};

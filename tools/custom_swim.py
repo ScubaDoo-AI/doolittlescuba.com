@@ -107,7 +107,7 @@ INTRO = '''<div class="deep intro-band">
       <p><b>Colour set</b>: 14 colours, Light (pastel body, deeper sleeves) or Dark (the other way round). The two colours of a set always go together.</p>
       <p><b>Design</b>: one of the 14 Signature Series site plates across the chest, with the site&rsquo;s coordinates, name and flag on the sleeves and the Doolittle Scuba lockup on the back.</p>
       <p><b>Cut</b>: men&rsquo;s long sleeve, women&rsquo;s long sleeve, men&rsquo;s short sleeve, youth or kids.</p>
-      <p><b>Made for you</b>: we lay out the print for your pairing by hand before it goes to press, so allow a few extra days.</p>
+      <p><b>Made for you</b>: each one is printed all over and sewn to order in the pairing you choose.</p>
     </div>
   </div>
 </div>
@@ -158,7 +158,7 @@ MAIN = '''<main class="wrap">
         <p class="same" id="same" hidden><span></span><a href="#" data-umami-event="custom-swim-catalog">open it in the shop &rarr;</a></p>
         <details><summary class="lbl" style="cursor:pointer">What goes on the order</summary><pre class="summary" id="summary"></pre></details>
         <div class="req"><div class="go"><button class="btn" type="button" id="buy-now" data-umami-event="custom-swim-buy">Add to cart</button><p class="status" role="status" aria-live="polite" id="form-status"></p></div></div>
-        <p class="fine">Custom swim shirts are made for one buyer, so they can&rsquo;t be returned for a change of mind; if we get it wrong, we remake it. We lay out each pairing by hand, so allow a few extra days before it ships. Size charts are on each rash guard&rsquo;s page in the shop. Questions first? <a href="mailto:shop@doolittlescuba.com?subject=Custom%20swim%20shirt" data-umami-event="contact" data-umami-event-via="email">shop@doolittlescuba.com</a>. Artwork &copy; 2026 Doolittle Scuba L.L.C.</p>
+        <p class="fine">Custom swim shirts are made for one buyer, so they can&rsquo;t be returned for a change of mind; if we get it wrong, we remake it. Each one is printed and sewn to order. Size charts are on each rash guard&rsquo;s page in the shop. Questions first? <a href="mailto:shop@doolittlescuba.com?subject=Custom%20swim%20shirt" data-umami-event="contact" data-umami-event-via="email">shop@doolittlescuba.com</a>. Artwork &copy; 2026 Doolittle Scuba L.L.C.</p>
       </div>
     </section>
   </div>
