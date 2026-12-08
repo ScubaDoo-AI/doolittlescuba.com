@@ -40,7 +40,7 @@ SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
         (SHOP + 'bikinis', 'Bikinis', 'nav-bikinis'),
         ('/rash-guards/', 'Rash guards', 'nav-rashguards')]
 HOME = [('/towels/', 'Towels', 'nav-towels'),
-        (SHOP + 'woven-home', 'Blankets &amp; pillows', 'nav-woven'),
+        ('/blankets-pillows/', 'Blankets &amp; pillows', 'nav-woven'),   # 8 Dec 2026: its own page
         ('/body-pillows/', 'Body pillows', 'nav-body-pillows'),
         ('/stickers/', 'Stickers', 'nav-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),

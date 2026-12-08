@@ -1,0 +1,986 @@
+[
+ {
+  "design": "ds-02",
+  "name": "Breton Stripe",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-breton-stripe-woven-blanket-ds-blk-02",
+  "stem": "H-doolittle-scuba-breton-stripe-woven-blanket-ds-blk-02",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Sailor stripes, with our seal where the anchor usually goes.",
+  "what": "Navy and white stripes run the full length of the blanket, and the Doolittle Scuba seal sits in the middle inside a red-ringed medallion.",
+  "img": [
+   "ds-woven-02-blanket-50x60.jpg?v=1796226514",
+   "ds-woven-02-blanket-art.jpg?v=1796226514",
+   "ds-woven-02-blanket-37x52.jpg?v=1796226514",
+   "ds-woven-02-blanket-60x80.jpg?v=1796226514"
+  ],
+  "alt": [
+   "Breton Stripe woven blanket, woven preview at 50 x 60 in",
+   "Breton Stripe woven blanket, design art",
+   "Breton Stripe woven blanket, woven preview at 37 x 52 in",
+   "Breton Stripe woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-02",
+  "name": "Breton Stripe",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-breton-stripe-woven-pillow-ds-pil-02a",
+  "stem": "WovenPillow_17x18-20261130182033592",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "The stripes take a break for the octopus.",
+  "what": "Navy and white sailor stripes, with a clean white band across the middle carrying the DS octopus mark.",
+  "img": [
+   "ds-woven-02-pillow-a-woven.jpg?v=1796226516",
+   "ds-woven-02-pillow-a-art.jpg?v=1796226514"
+  ],
+  "alt": [
+   "Breton Stripe woven pillow A, woven preview",
+   "Breton Stripe woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-02",
+  "name": "Breton Stripe",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-breton-stripe-woven-pillow-ds-pil-02b",
+  "stem": "WovenPillow_17x18-20261130182143448",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "All stripes, one porthole.",
+  "what": "Navy and white sailor stripes edge to edge, with the DS octopus mark in a navy roundel.",
+  "img": [
+   "ds-woven-02-pillow-b-woven.jpg?v=1796226514",
+   "ds-woven-02-pillow-b-art.jpg?v=1796226514"
+  ],
+  "alt": [
+   "Breton Stripe woven pillow B, woven preview",
+   "Breton Stripe woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-02",
+  "name": "Breton Stripe",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-breton-stripe-woven-set-blanket-2-pillows-ds-set-02",
+  "stem": "H-doolittle-scuba-breton-stripe-woven-set-blanket-2-pillows-ds-set-02",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "Sailor stripes for the whole sofa.",
+  "what": "The 50 × 60 in Breton Stripe blanket with both of its pillows: the striped one with the DS octopus mark on a white band, and the one with the mark in a navy roundel.",
+  "img": [
+   "ds-woven-02-set.jpg?v=1796226514"
+  ],
+  "alt": [
+   "Breton Stripe woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-03",
+  "name": "Seal Classic",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-seal-classic-woven-blanket-ds-blk-03",
+  "stem": "H-doolittle-scuba-seal-classic-woven-blanket-ds-blk-03",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "The seal, framed like it earned it.",
+  "what": "A white field inside a navy and red pinstripe frame, with the Doolittle Scuba seal over the “Do a little scuba” tagline.",
+  "img": [
+   "ds-woven-03-blanket-50x60.jpg?v=1796226514",
+   "ds-woven-03-blanket-art.jpg?v=1796226514",
+   "ds-woven-03-blanket-37x52.jpg?v=1796226514",
+   "ds-woven-03-blanket-60x80.jpg?v=1796226514"
+  ],
+  "alt": [
+   "Seal Classic woven blanket, woven preview at 50 x 60 in",
+   "Seal Classic woven blanket, design art",
+   "Seal Classic woven blanket, woven preview at 37 x 52 in",
+   "Seal Classic woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-03",
+  "name": "Seal Classic",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-seal-classic-woven-pillow-ds-pil-03a",
+  "stem": "WovenPillow_17x18-20261130182234655",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "One octopus, properly framed.",
+  "what": "The DS octopus mark on white, inside the same navy and red pinstripe frame as the blanket.",
+  "img": [
+   "ds-woven-03-pillow-a-woven.jpg?v=1796226514",
+   "ds-woven-03-pillow-a-art.jpg?v=1796226514"
+  ],
+  "alt": [
+   "Seal Classic woven pillow A, woven preview",
+   "Seal Classic woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-03",
+  "name": "Seal Classic",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-seal-classic-woven-pillow-ds-pil-03b",
+  "stem": "WovenPillow_17x18-20261130182321969",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "The tagline, with instructions included.“Do a little” arches over “Scuba”, with the DS octopus mark in the centre and the pinstripe frame around it.",
+  "what": "Woven pillow: 17 × 18 in tapestry fabric (58% cotton, 42% polyester), the same design on front and back.",
+  "img": [
+   "ds-woven-03-pillow-b-woven.jpg?v=1796226515",
+   "ds-woven-03-pillow-b-art.jpg?v=1796226515"
+  ],
+  "alt": [
+   "Seal Classic woven pillow B, woven preview",
+   "Seal Classic woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-03",
+  "name": "Seal Classic",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-seal-classic-woven-set-blanket-2-pillows-ds-set-03",
+  "stem": "H-doolittle-scuba-seal-classic-woven-set-blanket-2-pillows-ds-set-03",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "The seal, the mark and the tagline, all in one frame.",
+  "what": "The 50 × 60 in Seal Classic blanket with both of its pillows: the framed DS octopus mark, and the arched “Do a little scuba”.",
+  "img": [
+   "ds-woven-03-set.jpg?v=1796226515"
+  ],
+  "alt": [
+   "Seal Classic woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-06",
+  "name": "Diver Down",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-diver-down-woven-blanket-ds-blk-06",
+  "stem": "H-doolittle-scuba-diver-down-woven-blanket-ds-blk-06",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Diver down, or diver on the couch.",
+  "what": "The flag doesn’t say which.",
+  "img": [
+   "ds-woven-06-blanket-50x60.jpg?v=1796226515",
+   "ds-woven-06-blanket-art.jpg?v=1796226515",
+   "ds-woven-06-blanket-37x52.jpg?v=1796226515",
+   "ds-woven-06-blanket-60x80.jpg?v=1796226515"
+  ],
+  "alt": [
+   "Diver Down woven blanket, woven preview at 50 x 60 in",
+   "Diver Down woven blanket, design art",
+   "Diver Down woven blanket, woven preview at 37 x 52 in",
+   "Diver Down woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-06",
+  "name": "Diver Down",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-diver-down-woven-pillow-ds-pil-06a",
+  "stem": "WovenPillow_17x18-20261130182357980",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Flag up, octopus up.",
+  "what": "The diver-down flag in red and white, with the DS octopus mark in the top-right corner.",
+  "img": [
+   "ds-woven-06-pillow-a-woven.jpg?v=1796226515",
+   "ds-woven-06-pillow-a-art.jpg?v=1796226515"
+  ],
+  "alt": [
+   "Diver Down woven pillow A, woven preview",
+   "Diver Down woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-06",
+  "name": "Diver Down",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-diver-down-woven-pillow-ds-pil-06b",
+  "stem": "WovenPillow_17x18-2026113018260874",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Same flag, octopus gone deeper.",
+  "what": "The diver-down flag in red and white, with the DS octopus mark in the lower-left corner.",
+  "img": [
+   "ds-woven-06-pillow-b-woven.jpg?v=1796226515",
+   "ds-woven-06-pillow-b-art.jpg?v=1796226515"
+  ],
+  "alt": [
+   "Diver Down woven pillow B, woven preview",
+   "Diver Down woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-06",
+  "name": "Diver Down",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-diver-down-woven-set-blanket-2-pillows-ds-set-06",
+  "stem": "H-doolittle-scuba-diver-down-woven-set-blanket-2-pillows-ds-set-06",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "Fly the flag from the sofa.",
+  "what": "The 50 × 60 in Diver Down blanket with both of its pillows, one with the DS octopus mark top-right and one with it lower-left.",
+  "img": [
+   "ds-woven-06-set.jpg?v=1796226515"
+  ],
+  "alt": [
+   "Diver Down woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-09",
+  "name": "Tartan",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-tartan-woven-blanket-ds-blk-09",
+  "stem": "H-doolittle-scuba-tartan-woven-blanket-ds-blk-09",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "A house tartan for people who would rather be underwater.",
+  "what": "Navy, red and white tartan surrounds a white panel with the DS octopus mark, the Doolittle Scuba wordmark and the tagline.",
+  "img": [
+   "ds-woven-09-blanket-50x60.jpg?v=1796226597",
+   "ds-woven-09-blanket-art.jpg?v=1796226597",
+   "ds-woven-09-blanket-37x52.jpg?v=1796226597",
+   "ds-woven-09-blanket-60x80.jpg?v=1796226597"
+  ],
+  "alt": [
+   "Tartan woven blanket, woven preview at 50 x 60 in",
+   "Tartan woven blanket, design art",
+   "Tartan woven blanket, woven preview at 37 x 52 in",
+   "Tartan woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-09",
+  "name": "Tartan",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-tartan-woven-pillow-ds-pil-09a",
+  "stem": "WovenPillow_17x18-20261130182446121",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "The octopus gets the diamond seat.",
+  "what": "Navy, red and white tartan with a white diamond in the centre carrying the DS octopus mark.",
+  "img": [
+   "ds-woven-09-pillow-a-woven.jpg?v=1796226598",
+   "ds-woven-09-pillow-a-art.jpg?v=1796226598"
+  ],
+  "alt": [
+   "Tartan woven pillow A, woven preview",
+   "Tartan woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-09",
+  "name": "Tartan",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-tartan-woven-pillow-ds-pil-09b",
+  "stem": "WovenPillow_17x18-20261130182522517",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Mostly plaid, a little octopus.",
+  "what": "Navy, red and white tartan edge to edge, with the DS octopus mark in a navy roundel.",
+  "img": [
+   "ds-woven-09-pillow-b-woven.jpg?v=1796226597",
+   "ds-woven-09-pillow-b-art.jpg?v=1796226597"
+  ],
+  "alt": [
+   "Tartan woven pillow B, woven preview",
+   "Tartan woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-09",
+  "name": "Tartan",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-tartan-woven-set-blanket-2-pillows-ds-set-09",
+  "stem": "H-doolittle-scuba-tartan-woven-set-blanket-2-pillows-ds-set-09",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "The full house tartan.",
+  "what": "The 50 × 60 in Tartan blanket with both of its pillows: the white diamond with the DS octopus mark, and the roundel on plaid.",
+  "img": [
+   "ds-woven-09-set.jpg?v=1796226598"
+  ],
+  "alt": [
+   "Tartan woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-11",
+  "name": "Life Ring",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-life-ring-woven-blanket-ds-blk-11",
+  "stem": "H-doolittle-scuba-life-ring-woven-blanket-ds-blk-11",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Thrown to you, not at you.",
+  "what": "A red and white ring buoy on navy frames the DS octopus mark, with the “Do a little scuba” tagline above and the Doolittle Scuba name below.",
+  "img": [
+   "ds-woven-11-blanket-50x60.jpg?v=1796226598",
+   "ds-woven-11-blanket-art.jpg?v=1796226598",
+   "ds-woven-11-blanket-37x52.jpg?v=1796226598",
+   "ds-woven-11-blanket-60x80.jpg?v=1796226598"
+  ],
+  "alt": [
+   "Life Ring woven blanket, woven preview at 50 x 60 in",
+   "Life Ring woven blanket, design art",
+   "Life Ring woven blanket, woven preview at 37 x 52 in",
+   "Life Ring woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-11",
+  "name": "Life Ring",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-life-ring-woven-pillow-ds-pil-11a",
+  "stem": "WovenPillow_17x18-20261130182647255",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "One ring, one octopus, safely inside.",
+  "what": "A single red and white ring buoy on navy, with the DS octopus mark in the middle.",
+  "img": [
+   "ds-woven-11-pillow-a-woven.jpg?v=1796226598",
+   "ds-woven-11-pillow-a-art.jpg?v=1796226598"
+  ],
+  "alt": [
+   "Life Ring woven pillow A, woven preview",
+   "Life Ring woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-11",
+  "name": "Life Ring",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-life-ring-woven-pillow-ds-pil-11b",
+  "stem": "WovenPillow_17x18-20261130182732842",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Enough ring buoys for the whole boat.",
+  "what": "Small red and white ring buoys repeat across navy as an all-over pattern.",
+  "img": [
+   "ds-woven-11-pillow-b-woven.jpg?v=1796226598",
+   "ds-woven-11-pillow-b-art.jpg?v=1796226598"
+  ],
+  "alt": [
+   "Life Ring woven pillow B, woven preview",
+   "Life Ring woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-11",
+  "name": "Life Ring",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-life-ring-woven-set-blanket-2-pillows-ds-set-11",
+  "stem": "H-doolittle-scuba-life-ring-woven-set-blanket-2-pillows-ds-set-11",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "Everything you need to be rescued from a long day.",
+  "what": "The 50 × 60 in Life Ring blanket with both of its pillows: the single ring buoy with the DS octopus mark, and the all-over ring-buoy pattern.",
+  "img": [
+   "ds-woven-11-set.jpg?v=1796226598"
+  ],
+  "alt": [
+   "Life Ring woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-12",
+  "name": "Compass Rose",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-compass-rose-woven-blanket-ds-blk-12",
+  "stem": "H-doolittle-scuba-compass-rose-woven-blanket-ds-blk-12",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Every heading leads back to the octopus.",
+  "what": "An eight-point compass rose in red and white on navy, with the DS octopus mark at its centre and the Doolittle Scuba name below.",
+  "img": [
+   "ds-woven-12-blanket-50x60.jpg?v=1796226598",
+   "ds-woven-12-blanket-art.jpg?v=1796226598",
+   "ds-woven-12-blanket-37x52.jpg?v=1796226598",
+   "ds-woven-12-blanket-60x80.jpg?v=1796226598"
+  ],
+  "alt": [
+   "Compass Rose woven blanket, woven preview at 50 x 60 in",
+   "Compass Rose woven blanket, design art",
+   "Compass Rose woven blanket, woven preview at 37 x 52 in",
+   "Compass Rose woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-12",
+  "name": "Compass Rose",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-compass-rose-woven-pillow-ds-pil-12a",
+  "stem": "WovenPillow_17x18-20261130182810544",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "North, south, east, west, octopus.",
+  "what": "The eight-point rose on navy with the DS octopus mark at its centre.",
+  "img": [
+   "ds-woven-12-pillow-a-woven.jpg?v=1796226599",
+   "ds-woven-12-pillow-a-art.jpg?v=1796226599"
+  ],
+  "alt": [
+   "Compass Rose woven pillow A, woven preview",
+   "Compass Rose woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-12",
+  "name": "Compass Rose",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-compass-rose-woven-pillow-ds-pil-12b",
+  "stem": "WovenPillow_17x18-20261130182855400",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Just the dial and the star.",
+  "what": "A fine white compass dial on navy with a small red and white star at its centre.",
+  "img": [
+   "ds-woven-12-pillow-b-woven.jpg?v=1796226598",
+   "ds-woven-12-pillow-b-art.jpg?v=1796226599"
+  ],
+  "alt": [
+   "Compass Rose woven pillow B, woven preview",
+   "Compass Rose woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-12",
+  "name": "Compass Rose",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-compass-rose-woven-set-blanket-2-pillows-ds-set-12",
+  "stem": "H-doolittle-scuba-compass-rose-woven-set-blanket-2-pillows-ds-set-12",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "A full set of bearings for the living room.",
+  "what": "The 50 × 60 in Compass Rose blanket with both of its pillows: the rose with the DS octopus mark, and the dial and star.",
+  "img": [
+   "ds-woven-12-set.jpg?v=1796226599"
+  ],
+  "alt": [
+   "Compass Rose woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-13",
+  "name": "Bubbles",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-bubbles-woven-blanket-ds-blk-13",
+  "stem": "H-doolittle-scuba-bubbles-woven-blanket-ds-blk-13",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Proof that something down there is breathing.",
+  "what": "Deep navy with white bubbles rising from the bottom edge toward the DS octopus mark and the Doolittle Scuba name.",
+  "img": [
+   "ds-woven-13-blanket-50x60.jpg?v=1796226599",
+   "ds-woven-13-blanket-art.jpg?v=1796226599",
+   "ds-woven-13-blanket-37x52.jpg?v=1796226599",
+   "ds-woven-13-blanket-60x80.jpg?v=1796226599"
+  ],
+  "alt": [
+   "Bubbles woven blanket, woven preview at 50 x 60 in",
+   "Bubbles woven blanket, design art",
+   "Bubbles woven blanket, woven preview at 37 x 52 in",
+   "Bubbles woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-13",
+  "name": "Bubbles",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-bubbles-woven-pillow-ds-pil-13a",
+  "stem": "WovenPillow_17x18-2026113018294845",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "The octopus, exhaling.",
+  "what": "The DS octopus mark and the Doolittle Scuba name on deep navy, over a row of rising bubbles.",
+  "img": [
+   "ds-woven-13-pillow-a-woven.jpg?v=1796226600",
+   "ds-woven-13-pillow-a-art.jpg?v=1796226600"
+  ],
+  "alt": [
+   "Bubbles woven pillow A, woven preview",
+   "Bubbles woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-13",
+  "name": "Bubbles",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-bubbles-woven-pillow-ds-pil-13b",
+  "stem": "WovenPillow_17x18-20261130183031952",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Nothing but bubbles.",
+  "what": "White bubbles of every size scattered across deep navy, with no mark and no lettering.",
+  "img": [
+   "ds-woven-13-pillow-b-woven.jpg?v=1796226600",
+   "ds-woven-13-pillow-b-art.jpg?v=1796226600"
+  ],
+  "alt": [
+   "Bubbles woven pillow B, woven preview",
+   "Bubbles woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-13",
+  "name": "Bubbles",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-bubbles-woven-set-blanket-2-pillows-ds-set-13",
+  "stem": "H-doolittle-scuba-bubbles-woven-set-blanket-2-pillows-ds-set-13",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "A safety stop for the sofa.",
+  "what": "The 50 × 60 in Bubbles blanket with both of its pillows: the DS octopus mark over bubbles, and the all-bubbles one.",
+  "img": [
+   "ds-woven-13-set.jpg?v=1796226600"
+  ],
+  "alt": [
+   "Bubbles woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-14",
+  "name": "Waves",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-waves-woven-blanket-ds-blk-14",
+  "stem": "H-doolittle-scuba-waves-woven-blanket-ds-blk-14",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Three sets of swell and one very calm octopus.",
+  "what": "Layered red, white and navy waves roll across the middle, with the “Do a little scuba” tagline and the DS octopus mark above them and the Doolittle Scuba name below.",
+  "img": [
+   "ds-woven-14-blanket-50x60.jpg?v=1796226600",
+   "ds-woven-14-blanket-art.jpg?v=1796226600",
+   "ds-woven-14-blanket-37x52.jpg?v=1796226600",
+   "ds-woven-14-blanket-60x80.jpg?v=1796226600"
+  ],
+  "alt": [
+   "Waves woven blanket, woven preview at 50 x 60 in",
+   "Waves woven blanket, design art",
+   "Waves woven blanket, woven preview at 37 x 52 in",
+   "Waves woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-14",
+  "name": "Waves",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-waves-woven-pillow-ds-pil-14a",
+  "stem": "WovenPillow_17x18-20261130183114703",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Octopus on the surface.",
+  "what": "The DS octopus mark on white, above layered red, white and navy waves.",
+  "img": [
+   "ds-woven-14-pillow-a-woven.jpg?v=1796226600",
+   "ds-woven-14-pillow-a-art.jpg?v=1796226600"
+  ],
+  "alt": [
+   "Waves woven pillow A, woven preview",
+   "Waves woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-14",
+  "name": "Waves",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-waves-woven-pillow-ds-pil-14b",
+  "stem": "WovenPillow_17x18-20261130183157478",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "The swell, top to bottom.",
+  "what": "Bands of red, white and navy waves fill the whole pillow, with no mark and no lettering.",
+  "img": [
+   "ds-woven-14-pillow-b-woven.jpg?v=1796226600",
+   "ds-woven-14-pillow-b-art.jpg?v=1796226600"
+  ],
+  "alt": [
+   "Waves woven pillow B, woven preview",
+   "Waves woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-14",
+  "name": "Waves",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-waves-woven-set-blanket-2-pillows-ds-set-14",
+  "stem": "H-doolittle-scuba-waves-woven-set-blanket-2-pillows-ds-set-14",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "A full day of swell, no seasickness.",
+  "what": "The 50 × 60 in Waves blanket with both of its pillows: the DS octopus mark over waves, and the all-over wave bands.",
+  "img": [
+   "ds-woven-14-set.jpg?v=1796226600"
+  ],
+  "alt": [
+   "Waves woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-15",
+  "name": "Checker Border",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-checker-border-woven-blanket-ds-blk-15",
+  "stem": "H-doolittle-scuba-checker-border-woven-blanket-ds-blk-15",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "A finish line you can nap under.",
+  "what": "A navy and white checker border and a thin red rule frame the DS octopus mark, the Doolittle Scuba wordmark and the tagline on white.",
+  "img": [
+   "ds-woven-15-blanket-50x60.jpg?v=1796226601",
+   "ds-woven-15-blanket-art.jpg?v=1796226601",
+   "ds-woven-15-blanket-37x52.jpg?v=1796226600",
+   "ds-woven-15-blanket-60x80.jpg?v=1796226601"
+  ],
+  "alt": [
+   "Checker Border woven blanket, woven preview at 50 x 60 in",
+   "Checker Border woven blanket, design art",
+   "Checker Border woven blanket, woven preview at 37 x 52 in",
+   "Checker Border woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-15",
+  "name": "Checker Border",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-checker-border-woven-pillow-ds-pil-15a",
+  "stem": "WovenPillow_17x18-20261130183239604",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Big octopus, checkers top and bottom.",
+  "what": "Navy and white checker strips above and below a white band with a large DS octopus mark.",
+  "img": [
+   "ds-woven-15-pillow-a-woven.jpg?v=1796226601",
+   "ds-woven-15-pillow-a-art.jpg?v=1796226601"
+  ],
+  "alt": [
+   "Checker Border woven pillow A, woven preview",
+   "Checker Border woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-15",
+  "name": "Checker Border",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-checker-border-woven-pillow-ds-pil-15b",
+  "stem": "WovenPillow_17x18-20261130183320887",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "A full board, one square taken.",
+  "what": "A navy and white checkerboard edge to edge, with the DS octopus mark in a red-framed white square.",
+  "img": [
+   "ds-woven-15-pillow-b-woven.jpg?v=1796226601",
+   "ds-woven-15-pillow-b-art.jpg?v=1796226601"
+  ],
+  "alt": [
+   "Checker Border woven pillow B, woven preview",
+   "Checker Border woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-15",
+  "name": "Checker Border",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-checker-border-woven-set-blanket-2-pillows-ds-set-15",
+  "stem": "H-doolittle-scuba-checker-border-woven-set-blanket-2-pillows-ds-set-15",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "Checkers all round.",
+  "what": "The 50 × 60 in Checker Border blanket with both of its pillows: the big DS octopus mark between checker strips, and the full checkerboard.",
+  "img": [
+   "ds-woven-15-set.jpg?v=1796226601"
+  ],
+  "alt": [
+   "Checker Border woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-21",
+  "name": "Stamp",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-stamp-woven-blanket-ds-blk-21",
+  "stem": "H-doolittle-scuba-stamp-woven-blanket-ds-blk-21",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Postage paid.",
+  "what": "Destination: the sofa.",
+  "img": [
+   "ds-woven-21-blanket-50x60.jpg?v=1796226602",
+   "ds-woven-21-blanket-art.jpg?v=1796226602",
+   "ds-woven-21-blanket-37x52.jpg?v=1796226601",
+   "ds-woven-21-blanket-60x80.jpg?v=1796226602"
+  ],
+  "alt": [
+   "Stamp woven blanket, woven preview at 50 x 60 in",
+   "Stamp woven blanket, design art",
+   "Stamp woven blanket, woven preview at 37 x 52 in",
+   "Stamp woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-21",
+  "name": "Stamp",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-stamp-woven-pillow-ds-pil-21a",
+  "stem": "WovenPillow_17x18-2026113018340406",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "First class, one octopus.",
+  "what": "A perforated stamp on red with the DS octopus mark and the Doolittle Scuba name inside it.",
+  "img": [
+   "ds-woven-21-pillow-a-woven.jpg?v=1796226602",
+   "ds-woven-21-pillow-a-art.jpg?v=1796226602"
+  ],
+  "alt": [
+   "Stamp woven pillow A, woven preview",
+   "Stamp woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-21",
+  "name": "Stamp",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-stamp-woven-pillow-ds-pil-21b",
+  "stem": "WovenPillow_17x18-20261130183446119",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Cancelled, in the good way.",
+  "what": "A red postmark on white with the DS octopus mark in the ring and navy cancellation waves beside it.",
+  "img": [
+   "ds-woven-21-pillow-b-woven.jpg?v=1796226602",
+   "ds-woven-21-pillow-b-art.jpg?v=1796226602"
+  ],
+  "alt": [
+   "Stamp woven pillow B, woven preview",
+   "Stamp woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-21",
+  "name": "Stamp",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-stamp-woven-set-blanket-2-pillows-ds-set-21",
+  "stem": "H-doolittle-scuba-stamp-woven-set-blanket-2-pillows-ds-set-21",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "Stamped, postmarked and delivered.",
+  "what": "The 50 × 60 in Stamp blanket with both of its pillows: the stamp with the DS octopus mark, and the postmark.",
+  "img": [
+   "ds-woven-21-set.jpg?v=1796226602"
+  ],
+  "alt": [
+   "Stamp woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-22",
+  "name": "Racing Stripes",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-racing-stripes-woven-blanket-ds-blk-22",
+  "stem": "H-doolittle-scuba-racing-stripes-woven-blanket-ds-blk-22",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Goes faster than the other blankets.",
+  "what": "Twin red stripes run down a navy field, through a roundel with the DS octopus mark, with the Doolittle Scuba name below.",
+  "img": [
+   "ds-woven-22-blanket-50x60.jpg?v=1796226602",
+   "ds-woven-22-blanket-art.jpg?v=1796226602",
+   "ds-woven-22-blanket-37x52.jpg?v=1796226602",
+   "ds-woven-22-blanket-60x80.jpg?v=1796226602"
+  ],
+  "alt": [
+   "Racing Stripes woven blanket, woven preview at 50 x 60 in",
+   "Racing Stripes woven blanket, design art",
+   "Racing Stripes woven blanket, woven preview at 37 x 52 in",
+   "Racing Stripes woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-22",
+  "name": "Racing Stripes",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-racing-stripes-woven-pillow-ds-pil-22a",
+  "stem": "WovenPillow_17x18-20261130183525380",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Stripes, with a number plate.",
+  "what": "Twin red stripes on navy, with the DS octopus mark in a roundel over them.",
+  "img": [
+   "ds-woven-22-pillow-a-woven.jpg?v=1796226602",
+   "ds-woven-22-pillow-a-art.jpg?v=1796226602"
+  ],
+  "alt": [
+   "Racing Stripes woven pillow A, woven preview",
+   "Racing Stripes woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-22",
+  "name": "Racing Stripes",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-racing-stripes-woven-pillow-ds-pil-22b",
+  "stem": "WovenPillow_17x18-20261130183607421",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Stripes only.",
+  "what": "Stripped for speed.",
+  "img": [
+   "ds-woven-22-pillow-b-woven.jpg?v=1796226602",
+   "ds-woven-22-pillow-b-art.jpg?v=1796226602"
+  ],
+  "alt": [
+   "Racing Stripes woven pillow B, woven preview",
+   "Racing Stripes woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-22",
+  "name": "Racing Stripes",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-racing-stripes-woven-set-blanket-2-pillows-ds-set-22",
+  "stem": "H-doolittle-scuba-racing-stripes-woven-set-blanket-2-pillows-ds-set-22",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "The whole team in matching livery.",
+  "what": "The 50 × 60 in Racing Stripes blanket with both of its pillows: the stripes with the roundel, and the stripes alone.",
+  "img": [
+   "ds-woven-22-set.jpg?v=1796226603"
+  ],
+  "alt": [
+   "Racing Stripes woven set: blanket with pillows A and B"
+  ]
+ },
+ {
+  "design": "ds-24",
+  "name": "Argyle",
+  "kind": "blanket",
+  "ab": "",
+  "handle": "doolittle-scuba-argyle-woven-blanket-ds-blk-24",
+  "stem": "H-doolittle-scuba-argyle-woven-blanket-ds-blk-24",
+  "min": 64.99,
+  "max": 119.99,
+  "hook": "Argyle, with an octopus where the monogram would go.",
+  "what": "Navy and red argyle with fine white lines, and a navy medallion in the centre carrying the DS octopus mark.",
+  "img": [
+   "ds-woven-24-blanket-50x60.jpg?v=1796226603",
+   "ds-woven-24-blanket-art.jpg?v=1796226603",
+   "ds-woven-24-blanket-37x52.jpg?v=1796226603",
+   "ds-woven-24-blanket-60x80.jpg?v=1796226603"
+  ],
+  "alt": [
+   "Argyle woven blanket, woven preview at 50 x 60 in",
+   "Argyle woven blanket, design art",
+   "Argyle woven blanket, woven preview at 37 x 52 in",
+   "Argyle woven blanket, woven preview at 60 x 80 in"
+  ]
+ },
+ {
+  "design": "ds-24",
+  "name": "Argyle",
+  "kind": "pillow",
+  "ab": "a",
+  "handle": "doolittle-scuba-argyle-woven-pillow-ds-pil-24a",
+  "stem": "WovenPillow_17x18-20261130183650988",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "The medallion one.",
+  "what": "Navy and red argyle with the DS octopus mark in a navy medallion.",
+  "img": [
+   "ds-woven-24-pillow-a-woven.jpg?v=1796226603",
+   "ds-woven-24-pillow-a-art.jpg?v=1796226603"
+  ],
+  "alt": [
+   "Argyle woven pillow A, woven preview",
+   "Argyle woven pillow A, design art"
+  ]
+ },
+ {
+  "design": "ds-24",
+  "name": "Argyle",
+  "kind": "pillow",
+  "ab": "b",
+  "handle": "doolittle-scuba-argyle-woven-pillow-ds-pil-24b",
+  "stem": "WovenPillow_17x18-20261130183735613",
+  "min": 44.99,
+  "max": 44.99,
+  "hook": "Argyle, uninterrupted.",
+  "what": "Navy and red argyle with fine white lines, edge to edge, with no mark and no lettering.",
+  "img": [
+   "ds-woven-24-pillow-b-woven.jpg?v=1796226603",
+   "ds-woven-24-pillow-b-art.jpg?v=1796226603"
+  ],
+  "alt": [
+   "Argyle woven pillow B, woven preview",
+   "Argyle woven pillow B, design art"
+  ]
+ },
+ {
+  "design": "ds-24",
+  "name": "Argyle",
+  "kind": "set",
+  "ab": "",
+  "handle": "doolittle-scuba-argyle-woven-set-blanket-2-pillows-ds-set-24",
+  "stem": "H-doolittle-scuba-argyle-woven-set-blanket-2-pillows-ds-set-24",
+  "min": 179.0,
+  "max": 179.0,
+  "hook": "Dressed up, top to bottom.",
+  "what": "The 50 × 60 in Argyle blanket with both of its pillows: the medallion with the DS octopus mark, and the plain argyle.",
+  "img": [
+   "ds-woven-24-set.jpg?v=1796226603"
+  ],
+  "alt": [
+   "Argyle woven set: blanket with pillows A and B"
+  ]
+ }
+]

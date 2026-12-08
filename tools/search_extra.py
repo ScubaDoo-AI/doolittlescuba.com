@@ -124,6 +124,13 @@ def main():
             name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
             add(attr(f, 'data-slug'), name + ' body pillow', 'Body pillow · 20 × 54 in', 'Body pillows', '/body-pillows/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'body pillow']), None)
+    # 8 Dec 2026: the woven blankets and pillows (/blankets-pillows/)
+    if os.path.exists(f'{SITE}/blankets-pillows/index.html'):
+        for f in figures('blankets-pillows'):
+            piece, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
+            design = attr(f, 'data-cap').split(' woven ')[0]
+            add(attr(f, 'data-slug'), f'{design} woven {piece.lower()}', 'Woven · ' + piece, 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket pillow throw home']), find_product(attr(f, 'data-buy')))
     # jackets
     for f in figures('jackets'):
         name, sub = inner(f, 'dz-t') or attr(f, 'data-cap').split(' · ')[0], inner(f, 'dz-s')

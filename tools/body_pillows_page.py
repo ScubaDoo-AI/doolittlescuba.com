@@ -130,7 +130,7 @@ def main_block():
         <div class="card">
           <h3>Blankets and pillows</h3>
           <p>Woven blankets and throw pillows in twelve house designs.</p>
-          <a class="btn ghost" href="{SHOP}/collections/woven-home" data-umami-event="make-woven">See them in the shop</a>
+          <a class="btn ghost" href="/blankets-pillows/" data-umami-event="make-woven">See the blankets and pillows</a>
         </div>
         <div class="card">
           <h3>Towels</h3>

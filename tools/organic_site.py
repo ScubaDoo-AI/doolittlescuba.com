@@ -57,6 +57,21 @@ def change(p):
     return (f'<span class="dz-s" style="font-size:.8em;font-weight:700;color:#c8102e">Colour changes: {H.escape(a)} &rarr; {H.escape(b)}</span>')
 
 
+def pair_attr(p):
+    """Organic cap & tee pairs (8 Dec 2026 audit: the 28 organic pairs had no button on the site): a Signature Series
+    organic tee points at its site's organic pair, light or dark, as the regular tee cards do with data-pair.
+    tools/catalog_map.py turns the link into data-buy-pair."""
+    m = re.match(r'(DS-[A-Z0-9]+)-T(D?)O$', p['key'])
+    if not m or p['line'] != 'signature' or p['kind'] != 'tee':
+        return ''
+    try:
+        cat = json.load(open(f'{SITE}/js/catalog.json'))
+    except Exception:
+        return ''
+    e = cat.get(m.group(1) + ('-POD' if m.group(2) else '-POL'))
+    return f' data-pair="https://shop.doolittlescuba.com/products/{e["h"]}"' if e else ''
+
+
 def card(p):
     line = {'beanie': 'org-hats', 'caps': 'org-hats'}.get(p['line'], 'org-' + p['line'])
     if p['kind'] == 'beanie':
@@ -70,7 +85,7 @@ def card(p):
     if p.get('personalized'): tag += ' · with your names'
     t = lambda u: u.replace('.webp', '-t.webp')
     alt = f'{name}, organic edition, {colour} {"cap" if p["kind"] == "cap" else "beanie" if p["kind"] == "beanie" else "tee"}: mockup re-dyed from the regular shirt'
-    return (f'<figure class="sh" data-line="{line}" data-slug="{slug}" data-code="{p["key"]}" data-colour="{H.escape(colour)}" data-hex="{hexc}" '
+    return (f'<figure class="sh" data-line="{line}" data-slug="{slug}"{pair_attr(p)} data-code="{p["key"]}" data-colour="{H.escape(colour)}" data-hex="{hexc}" '
             f'data-price="{H.escape(price(p))}" data-kind="{p["kind"]}" data-custom="none" data-text="{H.escape(BLANK[p["kind"]])}">'
             f'<button type="button" class="sh-img" data-front="{imgs[0]}" data-back="{imgs[1] if len(imgs) > 1 else imgs[0]}" '
             f'data-cap="{H.escape(name)} · organic · {H.escape(colour)}" data-umami-event="organic-open" data-umami-event-key="{p["key"]}" '

@@ -101,7 +101,7 @@ NEW.update({
                              'beach-towel-white-36x72-product-details-6b074bb07718f.jpg?v=1795753370',
                              'Beach blanket towels · the collection', 'Open the beach blanket towels',
                              'The Hyper Maze beach blanket towel (Printful mockup)', 'Beach blanket towels', '36 × 72 in, soft, $59'),
-    'woven': cdn_tile('woven', 'woven · 12 designs', '#0E1B33', f'{SHOP}/collections/woven-home',
+    'woven': cdn_tile('woven', 'woven · 12 designs', '#0E1B33', '/blankets-pillows/',
                       'Woven blankets and pillows in twelve house designs, from Argyle to Diver Down, or the set of all three.',
                       'ds-woven-24-blanket-50x60.jpg', 'ds-woven-24-pillow-a-woven.jpg', 'ds-woven-24-set.jpg',
                       'Blankets &amp; pillows · the collection', 'Open the blankets and pillows',
@@ -120,8 +120,9 @@ NEW.update({
                              'Body pillows · the collection', 'Open the body pillows',
                              'The West Indian Manatee body pillow, front above back (preview)', 'Body pillows', '20 × 54 in, two-sided'),
 })
-for _k in ('beach-towels', 'woven'):  # these two live on the shop, not on a site page
-    NEW[_k] = NEW[_k].replace('">the page</a>', '">the shop</a>').replace('.jpg&width=600', '.jpg?width=600')
+for _k in ('beach-towels', 'woven'):  # their image files carry no ?v=, so the width is the first query part
+    NEW[_k] = NEW[_k].replace('.jpg&width=600', '.jpg?width=600')
+NEW['beach-towels'] = NEW['beach-towels'].replace('">the page</a>', '">the shop</a>')  # still on the shop only (woven has /blankets-pillows/ since 8 Dec 2026)
 # House Colors had its own tile 3 Dec; 4 Dec ("House Colors hand towels should be under the towels tab") it is part of
 # the Hand towels tile.
 # the cap images are named -front / -left / -back, not the tile's '' / -side / -back
