@@ -3424,6 +3424,36 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Aq8-Z9BIjpbOQWg2fhcO.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/yq4Mv23hrho1Zh1wku-u.jpeg"
    ]
+  },
+  "SIG3-DK-BAL-LEGGINGS-S50": {
+   "design_code": "nLpzUMZKJgu",
+   "name": "TRIAL shark half size - Leggings DS-SIG-BAL Bali Dark",
+   "product": "MFXFSW",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/gPqCWrTiBEG04_PFAGRR.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/gPqCWrTiBEG04_PFAGRR.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/253d-AHNX6juBhqMGKKD.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/-uWzDnOua2vcm0n-Vnky.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/4gdNUFyqZ99canuPc4j-.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/jBU3pLv7Kpy7dAdG3jLs.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/YcWR169uAExm5020pxQP.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/QJhMV5OmS8dZzhO7lqJk.jpeg"
+   ]
+  },
+  "SIG3-DK-BAL-LEGGINGS-S67": {
+   "design_code": "nLpBvDxdmhr",
+   "name": "TRIAL shark 2-3 size - Leggings DS-SIG-BAL Bali Dark",
+   "product": "MFXFSW",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/MqcppXJjzdD54dUplY8q.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/MqcppXJjzdD54dUplY8q.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/UGhM8iHHAQXGe-8bAu8a.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/eW5bOksIIsnT9VjGNoJR.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/vifJrkVo0DaiCxIT4R_x.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/RQ_VyHjxjILEKe5QnO_d.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/5k26mRE5aXPla2mbbygR.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/A9J8-n9DgjFx80m_cj1i.jpeg"
+   ]
   }
  },
  "images": {
@@ -5000,6 +5030,8 @@
   "027a8eafc2b7e9e24eaa574250e14350": "2130172703720796162",
   "443bacfeb1c1f67d7fb6d51231ee2bfc": "2130173047309840385",
   "01f2c9bb03d7b5e0475b3e3544747c75": "2130286474728501250",
-  "faa50722c705193ddc4f7bcd77abb186": "2130286484543172610"
+  "faa50722c705193ddc4f7bcd77abb186": "2130286484543172610",
+  "be5f2fd77367d1e6d8c5370504d4e0d6": "2130290865174982658",
+  "d3b9794d6603f0b7ccedda10d09ac336": "2130290868966584322"
  }
 }
