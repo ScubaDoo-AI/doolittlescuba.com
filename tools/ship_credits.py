@@ -26,14 +26,14 @@ def main(mode):
         try:
             d = gql(Q, {'id': nid})['automaticDiscountNode']['automaticDiscount']
             r['status'] = d['status']; r['live'] = f"{float(d['customerGets']['value']['effect']['amount']['amount']):.2f}"
-        except Exception as e:
-            r['error'] = f'could not read the discount: {e}'[:300]; rep.append(r); continue
+        except BaseException as e:   # gql() exits on an access error: the order-bot app has no discount scopes (8 Dec 2026)
+            r['skipped'] = f'could not read the discount: {e}'[:200]; rep.append(r); continue
         if r['live'] != want and r['status'] == 'ACTIVE':
             r['drift'] = True
             if mode in ('apply', 'auto'):
                 try:
                     e = gql(M, {'id': nid, 'd': {'customerGets': {'value': {'discountOnQuantity': {'quantity': '1', 'effect': {'amount': want}}}}}})['discountAutomaticBxgyUpdate']['userErrors']
-                except Exception as x: e = str(x)[:300]
+                except BaseException as x: e = str(x)[:300]
                 if e: r['error'] = e
                 else: r['set'] = want
         rep.append(r)

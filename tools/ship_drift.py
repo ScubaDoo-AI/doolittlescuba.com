@@ -29,6 +29,7 @@ else:
     for r in c:
         if r.get('drift'): lines.append(f'- Credit "{r["credit"]}": ${r["live"]} (should be ${r["want"]})')
         if r.get('error'): errors.append(f'credit "{r["credit"]}": {r["error"]}')
+    if any(r.get('skipped') for r in c): print('credits not checked: the app has no discount access')
 fixed = mode in ('auto', 'apply')
 print('\n'.join(lines) or 'no drift'); print('\n'.join(errors))
 if not os.environ.get('GH_TOKEN') or mode == 'dry': sys.exit(0)

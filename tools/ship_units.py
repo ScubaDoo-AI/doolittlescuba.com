@@ -96,6 +96,7 @@ def main(mode):
                 errs = d['productVariantsBulkUpdate']['userErrors']
                 if errs: r.setdefault('errors', []).append({'product': it['product']['title'], 'errors': errs}); continue
             r['weights_set'] += len(todo)
+            if todo: r.setdefault('weights_products', []).append(f"{it['product']['title']} ({len(todo)})")
         # 2. US standard rate → item bands
         for g in p['profileLocationGroups']:
             for z in g['locationGroupZones']['nodes']:
@@ -122,7 +123,7 @@ def main(mode):
                 errs = d['deliveryProfileUpdate']['userErrors']
                 if errs: r.setdefault('errors', []).append({'zone': z['zone']['name'], 'errors': errs})
         print(json.dumps({k: v for k, v in r.items() if k != 'zones'}), [(x.get('zone'), x.get('prices', x.get('skipped'))[:3]) for x in r['zones']])
-        if r['weights_set']: r.setdefault('drift', []).append({'weights_not_1lb': r['weights_set']})
+        if r['weights_set']: r.setdefault('drift', []).append({'weights_not_1lb': r['weights_set'], 'products': len(r.get('weights_products', [])), 'first': r.get('weights_products', [])[:8]})
         report.append(r)
     json.dump(report, open('ship-units-report.json', 'w'), indent=1)
     bad = [x for x in report if x.get('errors')]

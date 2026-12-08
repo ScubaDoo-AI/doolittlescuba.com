@@ -56,7 +56,9 @@ def profile(pid, items=True):
         variants(first:100){ nodes{ id inventoryItem{ measurement{ weight{ value } } } } } } } } }'''
     its, a, p = [], None, None
     while True:
-        d = retry(gql, q, {'id': pid, 'a': a})['deliveryProfile']; p = p or d
+        d = retry(gql, q, {'id': pid, 'a': a})['deliveryProfile']
+        if d is None: return {'name': pid + ' (gone)', 'profileLocationGroups': []}, []   # an emptied profile Printful or Shopify removed
+        p = p or d
         its += d['profileItems']['nodes']
         if not items or not d['profileItems']['pageInfo']['hasNextPage']: break
         a = d['profileItems']['pageInfo']['endCursor']
