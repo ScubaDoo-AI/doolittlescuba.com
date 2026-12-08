@@ -68,7 +68,13 @@ def upload_file(AO, path, label):
         if n and n['fileStatus'] == 'FAILED': raise SystemExit(f'Shopify could not process {name}')
         time.sleep(2)
     else: raise SystemExit(f'{name}: not READY as a generic file after 2 minutes')
-    got = hashlib.md5(urllib.request.urlopen(urllib.request.Request(n['url'], headers={'User-Agent': 'doolittlescuba-tools/1.0'}), timeout=300).read()).hexdigest()
+    got = None
+    for i in range(12):          # the CDN can take some seconds to serve a new file
+        try:
+            got = hashlib.md5(urllib.request.urlopen(urllib.request.Request(n['url'], headers={'User-Agent': 'doolittlescuba-tools/1.0'}), timeout=300).read()).hexdigest(); break
+        except Exception as e:
+            err = e; time.sleep(5 + 3 * i)
+    if got is None: raise SystemExit(f'{name}: stored, but could not be read back ({err})')
     if got != want: raise SystemExit(f'{name}: the stored file differs from the one built (md5)')
     return n['url']
 
