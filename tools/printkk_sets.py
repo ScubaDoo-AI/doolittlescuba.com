@@ -197,6 +197,9 @@ def kit_swim(d, kit):
     json.dump(meta, open(f'{kit}/ds-swim-{n}.json', 'w')); print(meta, flush=True); return meta
 
 
+HEM = ([0, .045, .14, .19, .335, .5], [.69, .75, .85, .89, .966, 1.0])   # front skirt hem: x from a side seam -> y, as fractions of the piece box (design maker outline)
+
+
 def gen_swim(kit, n, out, name=''):
     """Each area's board, the pattern laid over the piece at the one-piece's motif size (150 dpi art, 300 dpi template)."""
     meta = json.load(open(f'{kit}/ds-swim-{n}.json')); px, py = meta['period']; x0, y0, x1, y1 = meta['mark']
@@ -209,7 +212,9 @@ def gen_swim(kit, n, out, name=''):
         rx, ry, rw, rh = max(0, round(bx - m)), max(0, round(by - m)), round(bw + 2 * m), round(bh + 2 * m)
         rw, rh = min(rw, N - rx), min(rh, N - ry)
         if a == 'Front Skirt':                                                      # phase so the mark patch lands on its own spot in the repeat
-            tx, ty = round(bx + .70 * bw - (x1 - x0) / 2) - rx, round(by + .60 * bh - (y1 - y0) / 2) - ry; ox, oy = (x0 - tx) % px, (y0 - ty) % py
+            tx = round(bx + .70 * bw - (x1 - x0) / 2) - rx                         # v3 (Eric, 8 Dec): the mark hugs the hem, which curves up toward the side seams
+            fr = min(1, (tx + rx + (x1 - x0) - bx) / bw); hem = float(np.interp(min(fr, 1 - fr), HEM[0], HEM[1]))
+            ty = round(by + hem * bh - .03 * bh - (y1 - y0)) - ry; ox, oy = (x0 - tx) % px, (y0 - ty) % py
         else: ox, oy = (i * 611) % px, (i * 947) % py
         if meta.get('nowrap'): ox, oy = max(0, min(ox, px - rw)), max(0, min(oy, py - rh))
         reg = Image.new('RGB', (rw, rh), ground)
@@ -217,10 +222,10 @@ def gen_swim(kit, n, out, name=''):
             for xx in range(-ox, rw, px): reg.paste(tile, (xx, yy))
         if a == 'Front Skirt': reg.paste(patch, (tx, ty))
         im = Image.new('RGB', (N, N), ground); im.paste(reg, (rx, ry))
-        p = f'{out}/DS-KK2-SWIM-{n}_SWIM-DRESS_{slug(a)}_board{N}.jpg'
+        p = f'{out}/DS-KK3-SWIM-{n}_SWIM-DRESS_{slug(a)}_board{N}.jpg'
         os.makedirs(out, exist_ok=True); im.save(p, quality=90); areas[a] = p
-    return {'key': f'SWIM2-{n}-DRESS', 'product': '35SGJT', 'fill': 'contain', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
-            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v2'], 'areas': areas}
+    return {'key': f'SWIM3-{n}-DRESS', 'product': '35SGJT', 'fill': 'contain', 'name': f'Swim Dress DS-SWIM-{n} {name}'.strip(),
+            'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v3'], 'areas': areas}
 
 
 STATE = 'tools/data/printkk_sets.json'
