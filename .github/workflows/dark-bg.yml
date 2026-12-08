@@ -7,7 +7,7 @@ on:
     inputs:
       mode:
         type: choice
-        options: [inventory, dry, apply, restore]
+        options: [inventory, dry, apply, restore, towel-remask-dry, towel-remask-apply]
         default: dry
       only:
         description: 'Product handles, comma-separated (blank = all products)'
@@ -50,6 +50,8 @@ jobs:
             dry)       python tools/dark_bg.py run "${A[@]}" ;;
             apply)     python tools/dark_bg.py run --apply "${A[@]}" ;;
             restore)   python tools/dark_bg.py restore ;;
+            towel-remask-dry)   [ -n "$ONLY" ] || { echo "::error::towel remask needs handles"; exit 1; }; python tools/dark_bg.py run --remask tools/dark_bg_towel_mask.png "${A[@]}" ;;
+            towel-remask-apply) [ -n "$ONLY" ] || { echo "::error::towel remask needs handles"; exit 1; }; python tools/dark_bg.py run --apply --remask tools/dark_bg_towel_mask.png "${A[@]}" ;;
           esac
       - uses: actions/upload-artifact@v4
         if: always()
