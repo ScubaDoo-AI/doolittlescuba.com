@@ -38,10 +38,18 @@ def order(variant, pairs):
     if code >= 300: return False
     oid = r['data']['id']
     try:
-        time.sleep(8)
-        o = AO.printful('GET', f'/v2/orders/{oid}')['data']; print('order status', o.get('status'), flush=True)
-        it = AO.printful('GET', f'/v2/orders/{oid}/order-items')['data']
-        print('items ->', json.dumps(it)[:3000], flush=True)
+        for i in range(15):
+            time.sleep(8)
+            o = AO.printful('GET', f'/v2/orders/{oid}')['data']
+            it = AO.printful('GET', f'/v2/orders/{oid}/order-items')['data']
+            pl = it[0].get('placements') or []
+            print(f'  t+{8 * (i + 1)}s order {o.get("status")} costs {o["costs"].get("calculation_status")} total {o["costs"].get("total")} placements {len(pl)}', flush=True)
+            if pl and o['costs'].get('calculation_status') != 'calculating': break
+        print('items ->', json.dumps(it)[:3500], flush=True)
+        code, r = AO.http('GET', f'https://api.printful.com/orders/@{body["external_id"]}', {'Authorization': 'Bearer ' + os.environ['PRINTFUL_TOKEN'], 'X-PF-Store-Id': AO.PF_STORE})
+        try:
+            for x in r['result']['items']: print('v1 view files ->', json.dumps([{k: f.get(k) for k in ('id', 'type', 'hash', 'filename', 'status', 'width', 'height')} for f in x.get('files', [])]), flush=True)
+        except Exception as e: print('v1 view failed', code, str(r)[:300], e, flush=True)
     finally:
         code, r = AO.http('DELETE', f'https://api.printful.com/v2/orders/{oid}', {'Authorization': 'Bearer ' + os.environ['PRINTFUL_TOKEN'], 'X-PF-Store-Id': AO.PF_STORE})
         print('delete draft ->', code, str(r)[:200], flush=True)
