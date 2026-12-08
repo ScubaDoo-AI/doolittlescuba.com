@@ -3923,6 +3923,58 @@
    "images": [
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Cqhsb9sM27hUFKrTrPoC.jpeg"
    ]
+  },
+  "SWIM4-11-DRESS": {
+   "design_code": "nLqraKgBRfj",
+   "name": "Swim Dress DS-SWIM-11 Hibiscus",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Ivzuo2zIL1zCAXE8iIJP.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Ivzuo2zIL1zCAXE8iIJP.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/y9eFzq-AXJ3ZmH-rDLsC.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/6KO7vLV1uMUk2UBTu93z.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/thetoeqnVqboJa7wgF1x.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Bpslm65VB1IYaJlhiwVl.jpeg"
+   ]
+  },
+  "SWIM4-16-DRESS": {
+   "design_code": "nLqqtlIxjzz",
+   "name": "Swim Dress DS-SWIM-16 Nebula Jelly",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/wG6YPArZCf4r0SaC-bUU.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/wG6YPArZCf4r0SaC-bUU.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/gEZ5uM13Jy529JY6k2DH.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/LhvgiDpn1XONHUXV_nU2.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/rxlFicLvmg_vxZVhglBJ.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/TJBC5P3MeJWT8Xz3b2j1.jpeg"
+   ]
+  },
+  "SWIM4-13-DRESS": {
+   "design_code": "nLqqZBzjEWC",
+   "name": "Swim Dress DS-SWIM-13 Selkie",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Ty7OcgX6tJbGZ8Syyz3m.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/Ty7OcgX6tJbGZ8Syyz3m.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/-_vutSIs-MpnPHaMaYEa.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/-P1jFX2vhqL3SWVFVewB.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/JtpEe35JsggQb8H7Wqbf.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/aSoHzeny5scDlnzAeWFB.jpeg"
+   ]
+  },
+  "SWIM4-14-DRESS": {
+   "design_code": "nLqqTSUxgxX",
+   "name": "Swim Dress DS-SWIM-14 Nile Lotus",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/WwN4AY2E0nMZ9xU6XIE8.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/WwN4AY2E0nMZ9xU6XIE8.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/TffnBNYHGc77eMivuCdH.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/NeUtwjFDcOr2HZUorQOR.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/SpMwHD-4RF15M-G9nMID.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/n1csYERtTFI41tm1bQfV.jpeg"
+   ]
   }
  },
  "images": {
@@ -5556,6 +5608,10 @@
   "86b1c11b4470b9cc2be8179cdc1a422a": "2130305342884786178",
   "022cdb0b3c1c78126f8dfc68daa39017": "2130305951746732033",
   "44cb8851fd40fcd75e5ae29e43d52661": "2130306109863604225",
-  "7056b5aaaa369c345c1e0f6a63574497": "2130325062384070658"
+  "7056b5aaaa369c345c1e0f6a63574497": "2130325062384070658",
+  "52bf5422016c1a820eb6f19a3226929c": "2130334495633813506",
+  "1fb4cc774f310b8cd48eb06adaba1917": "2130334495780564994",
+  "1ba223d54f91e7bf434fe258fad8aeb4": "2130334496220966913",
+  "692cf49502dfa49bb562b75cc055b3b1": "2130335082353979394"
  }
 }
