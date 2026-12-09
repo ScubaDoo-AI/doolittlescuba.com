@@ -8,13 +8,12 @@ A held product carries the tag `hold:coming-soon`. That one tag drives every gua
 Groups (active products only):
   swim       His & Hers swim (product type CUT-SEW)                 samples due 15-23 Dec
   woven      woven blankets, pillows and sets                         Breton and Diver Down sets to judge
-  towels     hand towels: House Colors and Water Hazard set 2         Life Ring (#1015) is the first sample
-  kids       Kids and Youth rash guards                               no sample yet
+  (towels and kids rash guards were held, then passed by Eric at 11:45: see PASSED)
   beach      beach blanket towels except Hyper Maze                   only Hyper Maze approved (3 Dec)
   stickers   achievement stickers                                     Eric 9 Dec: "on hold stickers"
 
   python tools/launch_hold.py dry|apply [group ...]        add the tag (all groups by default)
-  python tools/launch_hold.py release <handle> [...]       take the tag off products once their sample passes
+  python tools/launch_hold.py release <group|handle> [...] take the tag off once a sample passes
 Writes launch-hold-report.json.
 """
 import json, sys, time
@@ -25,10 +24,12 @@ TAG = 'hold:coming-soon'
 GROUPS = {
     'swim': ("product_type:'CUT-SEW'", lambda p: True),
     'woven': ("product_type:'Woven Blanket' OR product_type:'Woven Pillow' OR product_type:'Woven Set'", lambda p: True),
-    'towels': ("product_type:'Hand Towel'", lambda p: 'house-colors' in p['tags'] or 'water-hazard-set-2' in p['tags']),
-    'kids': ("product_type:'Rash guard'", lambda p: '· Kids' in p['title'] or '· Youth' in p['title']),
     'beach': ("product_type:SUBLIMATION tag:beach-towel", lambda p: p['handle'] != 'hyper-maze-beach-towel'),
     'stickers': ("product_type:Sticker", lambda p: True),
+}
+PASSED = {   # held at first, passed by Eric 9 Dec 11:45 ("these pass: hand towels and kids rash guards")
+    'towels': ("product_type:'Hand Towel'", lambda p: 'house-colors' in p['tags'] or 'water-hazard-set-2' in p['tags']),
+    'kids': ("product_type:'Rash guard'", lambda p: '· Kids' in p['title'] or '· Youth' in p['title']),
 }
 Q = 'query($q:String!,$a:String){ products(first:100, after:$a, query:$q){ nodes{ id handle title tags } pageInfo{ hasNextPage endCursor } } }'
 M_ADD = 'mutation($id:ID!,$t:[String!]!){ tagsAdd(id:$id, tags:$t){ userErrors{ message } } }'
@@ -58,7 +59,11 @@ mode = sys.argv[1] if len(sys.argv) > 1 else 'dry'
 args = sys.argv[2:]
 rep = dict(mode=mode, groups={}, errors=[])
 if mode == 'release':
-    for h in args:
+    hs = []
+    for h in args:   # a group name releases the whole group; anything else is a product handle
+        if h in GROUPS or h in PASSED: hs += [p['handle'] for p in find(f'status:active tag:\'{TAG}\' ({(GROUPS.get(h) or PASSED[h])[0]})') if (GROUPS.get(h) or PASSED[h])[1](p)]
+        else: hs.append(h)
+    for h in hs:
         ps = find(f'handle:{h}')
         p = next((x for x in ps if x['handle'] == h), None)
         if not p: rep['errors'].append([h, 'not found']); continue
