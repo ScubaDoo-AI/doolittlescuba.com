@@ -36,6 +36,7 @@ Q = '''query($q:String!,$a:String){ orders(first:50, after:$a, query:$q, sortKey
  pageInfo{hasNextPage endCursor}
  nodes{ id name createdAt cancelledAt tags displayFinancialStatus displayFulfillmentStatus
   risk{ recommendation assessments{ riskLevel facts{ description sentiment } } }
+  lineItems(first:50){ nodes{ product{ tags } } }
   fulfillmentOrders(first:20){ nodes{ id status requestStatus
    assignedLocation{ name }
    fulfillmentHolds{ reason } } } } } }'''
@@ -112,6 +113,10 @@ def gate(o):
         age = datetime.datetime.now(datetime.timezone.utc) - datetime.datetime.fromisoformat(o['createdAt'].replace('Z', '+00:00'))
         if age < GRACE: return dict(rep, action='waiting for the fraud analysis')
         lv = rep['risk'] = 'medium'; rep['steps'].append('no fraud analysis after 60 min: treated as medium')
+
+    # launch hold (tools/launch_hold.py): an item still marked Coming soon is never sent on its own; a person decides
+    if lv == 'low' and any('hold:coming-soon' in ((li.get('product') or {}).get('tags') or []) for li in o['lineItems']['nodes']):
+        lv = rep['risk'] = 'medium'; rep['steps'].append('contains a Coming soon item (hold:coming-soon): held for review')
 
     if lv == 'high':
         rep['action'] = 'cancel'

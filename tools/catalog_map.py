@@ -26,8 +26,9 @@ PAGES = ['index.html', 'signature/index.html', 'certified-ish/index.html', 'off-
          'surface-interval/index.html', 'organic/index.html', 'stickers/index.html', 'towels/index.html', 'rash-guards/index.html']
 SUFFIX = {'plates': ['T'], 'dark': ['TD'], 'certifiedish': ['T'], 'certifiedish-dark': ['TD'], 'offworld': ['T'],
           'offworld-dark': ['TD'], 'n73': ['T'], 'aquatic-boat-banter': ['TD', 'T']}
+HOLD = 'hold:coming-soon'   # launch hold (tools/launch_hold.py): shown, not sold; the card keeps "Coming soon"
 JACKET = {'champion-packable-anorak': 'the-mark-champion-packable-anorak', 'basic-windbreaker': 'the-mark-basic-windbreaker'}
-Q = '''query($a:String){ products(first:100, after:$a){ nodes{ handle title options{ name }
+Q = '''query($a:String){ products(first:100, after:$a){ nodes{ handle title tags options{ name }
   variants(first:100){ nodes{ id sku availableForSale price{ amount } selectedOptions{ name value } } } }
   pageInfo{ hasNextPage endCursor } } }'''
 
@@ -60,7 +61,7 @@ def build(products):
         names = [o['name'] for o in p['options']]
         cat[st] = {'h': p['handle'], 't': p['title'], 'o': [] if names == ['Title'] else names,
                    'v': [[num(v['id']), [] if names == ['Title'] else [o['value'] for o in v['selectedOptions']],
-                          float(v['price']['amount']), 1 if v['availableForSale'] else 0] for v in vs]}
+                          float(v['price']['amount']), 1 if v['availableForSale'] and HOLD not in p.get('tags', []) else 0] for v in vs]}
         by_h[p['handle']] = st
         for v in vs: by_sku[v['sku']] = st
     cat['_h'] = by_h

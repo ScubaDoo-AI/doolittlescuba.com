@@ -1,0 +1,32 @@
+# Launch holds (tools/launch_hold.py). Dispatch only.
+name: Launch hold
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'dry | apply | release', default: 'dry' }
+      args: { description: 'groups (dry/apply, blank = all) or product handles (release)', default: '' }
+permissions:
+  contents: read
+concurrency: launch-hold
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          MODE: ${{ inputs.mode }}
+          ARGS: ${{ inputs.args }}
+        run: |
+          [[ "$MODE" =~ ^(dry|apply|release)$ ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$ARGS" =~ ^[a-z0-9\ -]*$ ]] || { echo "::error::bad args"; exit 1; }
+          python tools/launch_hold.py "$MODE" $ARGS | tee out.txt
+          { echo '```'; cat out.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: launch-hold, path: launch-hold-report.json, retention-days: 90 }
