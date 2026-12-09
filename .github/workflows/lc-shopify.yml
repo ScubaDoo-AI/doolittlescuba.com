@@ -1,0 +1,25 @@
+# Finish the PrintKK-published luggage cover drafts in Shopify (tools/lc_shopify.py). By hand only.
+name: Luggage covers (Shopify)
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'dry | apply', default: 'dry' }
+permissions:
+  contents: read
+concurrency: lc-shopify
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: python tools/lc_shopify.py "${{ inputs.mode }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: lc-shopify, path: lc-report.json, retention-days: 30 }
