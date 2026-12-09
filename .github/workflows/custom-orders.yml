@@ -40,7 +40,7 @@ jobs:
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
-          FRAUD_GATE: report
+          FRAUD_GATE: apply
           MODE: ${{ inputs.mode || 'run' }}
         if: ${{ (inputs.mode || 'run') == 'run' || inputs.mode == 'dry' }}
         continue-on-error: true   # a gate error shows red but does not stop the custom orders below

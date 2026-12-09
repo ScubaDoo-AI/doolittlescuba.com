@@ -103,6 +103,7 @@ def pending(fo):   # not yet sent to a supplier and not finished
 def gate(o):
     rep = dict(order=o['name'], risk=None, action='none', steps=[])
     if o.get('cancelledAt') or 'fraud:cancelled' in o['tags']: return dict(rep, action='cancelled already')
+    if 'fraud:released' in o['tags']: return dict(rep, action='released already')   # cleared (by the gate or by hand)
     if o['displayFinancialStatus'] not in ('PAID', 'PARTIALLY_PAID', 'PARTIALLY_REFUNDED'):
         return dict(rep, action=f'waiting: payment {o["displayFinancialStatus"].lower()}')
     lv = level(o); rep['risk'] = lv
@@ -140,7 +141,6 @@ def gate(o):
         return rep
 
     # low risk
-    if 'fraud:released' in o['tags']: return dict(rep, action='released already')
     rep['action'] = 'send to supplier'
     for f in fos(o):
         if pending(f) and service(f):
