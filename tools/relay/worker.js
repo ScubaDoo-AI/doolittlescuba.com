@@ -4,7 +4,7 @@
 // so this Cloudflare Worker (free tier) sits between them:
 //   Shopify webhook "orders/paid"  →  POST https://<worker>.workers.dev/shopify
 //   → verify X-Shopify-Hmac-Sha256 with the webhook's signing secret
-//   → if the order has a custom line (a _design property, a name property, or a custom SKU)
+//   → every paid order (9 Dec 2026: the fraud gate needs them all; before that only orders with a custom line)
 //   → POST GitHub workflow_dispatch for custom-orders.yml (mode=run, that order only)
 // The 15-minute schedule in GitHub stays as the backup.
 //
@@ -51,7 +51,9 @@ export default {
     let order;
     try { order = JSON.parse(body); } catch { return new Response('bad json', { status: 400 }); }
     const num = String(order.order_number || order.name || '').replace('#', '');
-    if (!isCustom(order)) { console.log('no custom lines', num); return new Response('no custom lines', { status: 200 }); }
+    // 9 Dec 2026: every paid order is dispatched, not only custom ones: the fraud gate (tools/fraud_gate.py, first step
+    // of the job) sends low-risk orders to Printful, which no longer imports orders on its own. isCustom() is kept for the log.
+    console.log(isCustom(order) ? 'custom order' : 'standard order', num);
 
     const gh = await fetch(`https://api.github.com/repos/${env.GITHUB_REPO}/actions/workflows/${env.WORKFLOW}/dispatches`, {
       method: 'POST',

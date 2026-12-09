@@ -215,7 +215,7 @@ GitHub runs the 15-minute schedule only every 4–7 hours on this public repo, s
 
 **How it works.** Shopify can't call GitHub directly (its webhooks carry no auth header; Flow's "Send HTTP request" is Grow-plan and up), so a tiny relay sits between them:
 
-Shopify webhook **Order payment** (`orders/paid`) → `https://doolittle-relay.jdoolittle212.workers.dev/shopify` (Cloudflare Worker, free tier) → the Worker checks the `X-Shopify-Hmac-Sha256` signature, ignores orders with no custom line (no `_design`/name property, no DS-MY*/DS-AC*/DS-DIGI/DS-HMP SKU), and calls GitHub `workflow_dispatch` on `custom-orders.yml` with `mode=run` and that order number. It stores nothing.
+Shopify webhook **Order payment** (`orders/paid`) → `https://doolittle-relay.jdoolittle212.workers.dev/shopify` (Cloudflare Worker, free tier) → the Worker checks the `X-Shopify-Hmac-Sha256` signature, since 9 Dec 2026 dispatches every paid order (the fraud gate, `tools/fraud_gate.py`, runs first in the job and sends low-risk orders to Printful), and calls GitHub `workflow_dispatch` on `custom-orders.yml` with `mode=run` and that order number. It stores nothing.
 
 | Piece | Where |
 |---|---|
