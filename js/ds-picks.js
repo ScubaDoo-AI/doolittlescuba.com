@@ -14,6 +14,7 @@
   var TOKEN = 'b048eedb23178c86ccff32db1f44d1f8', API = 'https://shop.doolittlescuba.com/api/2026-10/graphql.json';
   var TURN = 3200, STAGGER = 450, FADE = 600, CACHE = 'ds-picks-pool-v2', TTL = 6 * 3600 * 1000;
   var SKIP = /make-it-yours|custom|personali[sz]ed|home-port/;   // the made-to-order pieces have their own spot (Make it yours)
+  var LAUNCHED = true;   // 9 Dec 2026: the pill shows only on lines held as Coming soon (tag hold:coming-soon)
   var grid = document.querySelector('[data-ds-picks]');
   if (!grid) return;
   var slots; try { slots = JSON.parse(grid.getAttribute('data-ds-picks')); } catch (e) { return; }
@@ -57,7 +58,7 @@
   function draw(lists) {
     var picks = slots.map(function (s, i) { var l = lists[i] || []; return l.length ? l[Math.floor(Math.random() * l.length)] : null; });
     var q = 'query{' + picks.map(function (h, i) {
-      return h ? 'p' + i + ':product(handle:' + JSON.stringify(h) + '){handle title productType priceRange{minVariantPrice{amount} maxVariantPrice{amount}} images(first:8){nodes{url altText}}}' : '';
+      return h ? 'p' + i + ':product(handle:' + JSON.stringify(h) + '){handle title productType tags priceRange{minVariantPrice{amount} maxVariantPrice{amount}} images(first:8){nodes{url altText}}}' : '';
     }).join(' ') + '}';
     return gql(q).then(function (d) { return slots.map(function (s, i) { return d['p' + i] || null; }); });
   }
@@ -95,7 +96,7 @@
     return '<figure data-buy="' + esc(p.handle) + '"><a class="ph" href="' + esc(href) + '" data-umami-event="home-pick" data-umami-event-item="' + esc(p.handle) + '">' + imgs + '</a>'
       + '<figcaption><span class="k"><a href="' + esc(s.u) + '" data-umami-event="home-pick-line">' + esc(s.l) + '</a></span>'
       + '<span class="n"><a href="' + esc(href) + '" data-umami-event="home-pick" data-umami-event-item="' + esc(p.handle) + '">' + esc(name) + '</a></span>'
-      + '<span class="p">' + money(p) + '</span>' + (pill ? '<span class="pill available">' + esc(pill) + '</span>' : '') + '</figcaption></figure>';
+      + '<span class="p">' + money(p) + '</span>' + (pill && (!LAUNCHED || (p.tags || []).indexOf('hold:coming-soon') >= 0) ? '<span class="pill available">' + esc(pill) + '</span>' : '') + '</figcaption></figure>';
   }
 
   // Turning. One timer for the row; each card steps on its own offset.

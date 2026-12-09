@@ -8,7 +8,7 @@
    with ?cart=preview (remembered in this browser; ?cart=off ends it). */
 (function(){
   'use strict';
-  var LIVE = false;
+  var LIVE = true;   // 9 Dec 2026: the shop is open
   var TOKEN = 'b048eedb23178c86ccff32db1f44d1f8', API = 'https://shop.doolittlescuba.com/api/2026-10/graphql.json';
   function ls(k,v){ try{ if(v===undefined) return localStorage.getItem(k); if(v===null) localStorage.removeItem(k); else localStorage.setItem(k,v); }catch(e){ return null; } }
   var qp = (location.search.match(/[?&]cart=(preview|off)/)||[])[1];

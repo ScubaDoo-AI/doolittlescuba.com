@@ -184,7 +184,7 @@ def picks():
                      f'<img src="{H.escape(img)}" width="600" height="600" loading="lazy" decoding="async" alt="{H.escape(name)}"></a>'
                      f'<figcaption><span class="k"><a href="{coll}" data-umami-event="home-pick-line">{H.escape(label)}</a></span>'
                      f'<span class="n"><a href="{href}" data-umami-event="home-pick" data-umami-event-item="{stem}">{H.escape(name)}</a></span>'
-                     f'<span class="p">{price(stems)}</span><span class="pill available">Coming soon</span></figcaption></figure>')
+                     f'<span class="p">{price(stems)}</span>' + ('<span class="pill available">Coming soon</span>' if 'sticker' in coll else '') + '</figcaption></figure>')
     return ('<!-- PICKS:START -->' + CSS + '<section id="start" class="picks" aria-labelledby="start-h"><div class="head"><h2 id="start-h">Start here</h2></div>'
             '<p class="lede2">One from each line, different every visit. Every collection has more on its page.</p>'
             f'<div class="pick-grid" data-ds-picks="{H.escape(json.dumps(LIVE, separators=(",", ":")))}" data-shop="{SHOP}" data-pill="Coming soon">{"".join(cards)}</div></section>'
