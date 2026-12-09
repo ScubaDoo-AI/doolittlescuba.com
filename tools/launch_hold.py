@@ -8,8 +8,7 @@ A held product carries the tag `hold:coming-soon`. That one tag drives every gua
 Groups (active products only):
   swim       His & Hers swim (product type CUT-SEW)                 samples due 15-23 Dec
   woven      woven blankets, pillows and sets                         Breton and Diver Down sets to judge
-  (towels and kids rash guards were held, then passed by Eric at 11:45: see PASSED)
-  beach      beach blanket towels except Hyper Maze                   only Hyper Maze approved (3 Dec)
+  (towels, kids rash guards and the 12 beach towels were held, then passed by Eric at 11:45: see PASSED)
   stickers   achievement stickers                                     Eric 9 Dec: "on hold stickers"
 
   python tools/launch_hold.py dry|apply [group ...]        add the tag (all groups by default)
@@ -24,12 +23,12 @@ TAG = 'hold:coming-soon'
 GROUPS = {
     'swim': ("product_type:'CUT-SEW'", lambda p: True),
     'woven': ("product_type:'Woven Blanket' OR product_type:'Woven Pillow' OR product_type:'Woven Set'", lambda p: True),
-    'beach': ("product_type:SUBLIMATION tag:beach-towel", lambda p: p['handle'] != 'hyper-maze-beach-towel'),
     'stickers': ("product_type:Sticker", lambda p: True),
 }
 PASSED = {   # held at first, passed by Eric 9 Dec 11:45 ("these pass: hand towels and kids rash guards")
     'towels': ("product_type:'Hand Towel'", lambda p: 'house-colors' in p['tags'] or 'water-hazard-set-2' in p['tags']),
     'kids': ("product_type:'Rash guard'", lambda p: '· Kids' in p['title'] or '· Youth' in p['title']),
+    'beach': ("product_type:SUBLIMATION tag:beach-towel", lambda p: p['handle'] != 'hyper-maze-beach-towel'),   # 11:48 "these 12 all pass"
 }
 Q = 'query($q:String!,$a:String){ products(first:100, after:$a, query:$q){ nodes{ id handle title tags } pageInfo{ hasNextPage endCursor } } }'
 M_ADD = 'mutation($id:ID!,$t:[String!]!){ tagsAdd(id:$id, tags:$t){ userErrors{ message } } }'
