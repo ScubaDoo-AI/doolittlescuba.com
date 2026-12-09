@@ -17,7 +17,7 @@ STATUS = {
     "state": "Open",
     "updated": "Updated 9 Dec 2026",
     "message": ("The shop is open. Tees, caps, rash guards, towels and more are ready to order here on the site, with checkout "
-                "through our Shopify store. The His & Hers swim pairs, the woven blankets and pillows, and the achievement stickers "
+                "through our Shopify store. The His & Hers swim pairs, the woven blankets and pillows, and the sticker packs "
                 "are still being sampled and stay \u201cComing soon\u201d for now."),
     "link_text": "Get word when they land",
     "link_href": "mailto:shop@doolittlescuba.com?subject=Tell%20me%20when%20the%20Coming%20soon%20items%20land",
