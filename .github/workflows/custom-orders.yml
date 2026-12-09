@@ -43,7 +43,9 @@ jobs:
           FRAUD_GATE: report
           MODE: ${{ inputs.mode || 'run' }}
         if: ${{ (inputs.mode || 'run') == 'run' || inputs.mode == 'dry' }}
+        continue-on-error: true   # a gate error shows red but does not stop the custom orders below
         run: |
+          set -o pipefail
           F=""; [ "$FRAUD_GATE" = "apply" ] && [ "$MODE" = "run" ] && F="--apply"
           python tools/fraud_gate.py --days 3 $F | tee fraud.log
           { echo '## Fraud gate'; echo; echo '```'; cat fraud.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"

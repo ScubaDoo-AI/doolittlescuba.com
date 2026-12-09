@@ -37,7 +37,7 @@ Q = '''query($q:String!,$a:String){ orders(first:50, after:$a, query:$q, sortKey
  nodes{ id name createdAt cancelledAt tags displayFinancialStatus displayFulfillmentStatus
   risk{ recommendation assessments{ riskLevel facts{ description sentiment } } }
   fulfillmentOrders(first:20){ nodes{ id status requestStatus
-   assignedLocation{ name location{ fulfillmentService{ serviceName } } }
+   assignedLocation{ name }
    fulfillmentHolds{ reason } } } } } }'''
 M_CANCEL = '''mutation($id:ID!,$note:String){ orderCancel(orderId:$id, reason:FRAUD, restock:true, notifyCustomer:true,
  refundMethod:{originalPaymentMethodsRefund:true}, staffNote:$note){ job{ id } orderCancelUserErrors{ field message code } } }'''
@@ -88,9 +88,12 @@ def fos(o):
     return o['fulfillmentOrders']['nodes']
 
 
-def service(fo):
-    loc = (fo.get('assignedLocation') or {}).get('location') or {}
-    return (loc.get('fulfillmentService') or {}).get('serviceName')
+MERCHANT = {'shop location'}   # our own location (custom lines, fees): never sent as a fulfillment request
+
+
+def service(fo):   # the supplier's location name (Printful, Gooten, PrintKK ...) or None for our own location
+    name = ((fo.get('assignedLocation') or {}).get('name') or '').strip()
+    return None if not name or name.lower() in MERCHANT else name
 
 
 def pending(fo):   # not yet sent to a supplier and not finished
@@ -113,7 +116,7 @@ def gate(o):
         rep['action'] = 'cancel'
         rep['steps'].append('orderCancel: ' + run(M_CANCEL, {'id': o['id'], 'note': 'Fraud gate: Shopify rated this order high risk.'}, 'orderCancel'))
         retag(o, 'fraud:cancelled')
-        rep['gooten'] = any(service(f) and 'gooten' in service(f).lower() for f in fos(o))
+        rep['gooten'] = any('gooten' in (service(f) or '').lower() for f in fos(o))
         return rep
 
     if lv == 'medium':
