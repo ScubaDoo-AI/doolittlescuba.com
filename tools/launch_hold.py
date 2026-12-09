@@ -23,7 +23,7 @@ TAG = 'hold:coming-soon'
 GROUPS = {
     'swim': ("product_type:'CUT-SEW'", lambda p: True),
     'woven': ("product_type:'Woven Blanket' OR product_type:'Woven Pillow' OR product_type:'Woven Set'", lambda p: True),
-    'stickers': ("product_type:Sticker", lambda p: True),
+    'stickers': ("product_type:Sticker", lambda p: 'sticker-pack' in p['tags']),   # packs only: the achievement stickers sell (Eric 11:54)
 }
 PASSED = {   # held at first, passed by Eric 9 Dec 11:45 ("these pass: hand towels and kids rash guards")
     'towels': ("product_type:'Hand Towel'", lambda p: 'house-colors' in p['tags'] or 'water-hazard-set-2' in p['tags']),
