@@ -138,6 +138,12 @@ def main():
             name = attr(f, 'data-cap').split(' · ')[0]
             add(attr(f, 'data-slug'), f'{name} · {colour}', 'Bag · embroidered', 'Bags', '/bags/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'bag backpack rucksack pack storage luggage']), find_product(attr(f, 'data-buy')))
+    # 9 Dec 2026: the polos (/polos/)
+    if os.path.exists(f'{SITE}/polos/index.html'):
+        for f in figures('polos'):
+            name = inner(f, 'dz-t')
+            add(attr(f, 'data-slug'), "Under Armour women's tech polo · " + name, 'Polo · S to 2XL', 'Polos', '/polos/', attr(f, 'src'),
+                ' '.join([inner(f, 'dz-s'), attr(f, 'alt'), attr(f, 'data-cap'), 'polo shirt embroidered DS mark under armour womens golf']), None)
     # 8 Dec 2026: the luggage covers (/luggage-covers/)
     if os.path.exists(f'{SITE}/luggage-covers/index.html'):
         for f in figures('luggage-covers'):

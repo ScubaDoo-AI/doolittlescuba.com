@@ -1,0 +1,67 @@
+[
+ {
+  "handle": "the-mark-under-armour-womens-tech-polo",
+  "stem": "H-the-mark-under-armour-womens-tech-polo",
+  "option": "Color",
+  "title": "Under Armour women's tech polo",
+  "code": "POLO-01",
+  "price": 85.0,
+  "hook": "A polo that can do a boat day and a client lunch in the same afternoon: Under Armour's women's tech polo, with the DS mark stitched small on the left chest and nothing else.",
+  "what": "The Doolittle Scuba mark, embroidered about 1¼ in wide on the left chest: white D and red S on the dark colours, navy D and red S on White. Lightweight, moisture-wicking performance knit with a women's fit. S to 2XL.",
+  "specs": [
+   "Under Armour 1370431 women's tech polo",
+   "Lightweight, moisture-wicking performance knit",
+   "Women's fit, sizes S to 2XL",
+   "DS mark embroidered on the left chest, about 1¼ in wide",
+   "Black, Navy, Forest Green, Grey or White",
+   "Embroidered to order"
+  ],
+  "colours": [
+   {
+    "name": "Black",
+    "hex": "#1B1B1D",
+    "img": {
+     "front": "womens-under-armour-tech-polo-black-front-6b117c6057b01.jpg?v=1796308706",
+     "back": "womens-under-armour-tech-polo-black-back-6b117c6059a38.jpg?v=1796308706",
+     "right-front": "womens-under-armour-tech-polo-black-left-6b117c605997e.jpg?v=1796308706"
+    }
+   },
+   {
+    "name": "Navy",
+    "hex": "#1F2A43",
+    "img": {
+     "front": "womens-under-armour-tech-polo-navy-front-6b117c6059a8a.jpg?v=1796308706",
+     "back": "womens-under-armour-tech-polo-navy-back-6b117c6059b52.jpg?v=1796308706",
+     "right-front": "womens-under-armour-tech-polo-navy-left-6b117c6059aee.jpg?v=1796308706"
+    }
+   },
+   {
+    "name": "Forest Green",
+    "hex": "#24453A",
+    "img": {
+     "front": "womens-under-armour-tech-polo-forest-green-front-6b117c6059bc2.jpg?v=1796308706",
+     "back": "womens-under-armour-tech-polo-forest-green-back-6b117c6059cca.jpg?v=1796308706",
+     "right-front": "womens-under-armour-tech-polo-forest-green-left-6b117c6059c48.jpg?v=1796308706"
+    }
+   },
+   {
+    "name": "Grey",
+    "hex": "#8A8D90",
+    "img": {
+     "front": "womens-under-armour-tech-polo-grey-front-6b117c6059d4b.jpg?v=1796308706",
+     "back": "womens-under-armour-tech-polo-grey-back-6b117c6059e8b.jpg?v=1796308706",
+     "right-front": "womens-under-armour-tech-polo-grey-left-6b117c6059dea.jpg?v=1796308706"
+    }
+   },
+   {
+    "name": "White",
+    "hex": "#F4F4F2",
+    "img": {
+     "front": "womens-under-armour-tech-polo-white-front-6b117c6059f2c.jpg?v=1796308706",
+     "back": "womens-under-armour-tech-polo-white-back-6b117c605a0b2.jpg?v=1796308707",
+     "right-front": "womens-under-armour-tech-polo-white-left-6b117c6059ff1.jpg?v=1796308706"
+    }
+   }
+  ]
+ }
+]
