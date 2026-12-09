@@ -25,7 +25,7 @@ SHOP = 'https://shop.doolittlescuba.com'
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
 # 4 Dec 2026 (Eric 10:25 "bigger yet apparel and goods"): apparel first (lines, gear, custom, off topic), then goods.
-ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'jackets', 'rash-guards', 'swim', 'custom', 'towels',
+ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'rash-guards', 'swim', 'custom', 'towels',
          'woven', 'body-pillows', 'bags', 'luggage', 'stickers', 'n73', 'off-world']  # 4 Dec 2026 21:20: swim after rash guards, body pillows after blankets & pillows
 # 4 Dec 2026 (Eric 10:39 "apparel with a drop down, next goods ... then off topic"; two rows, no dropdown): each tile
 # belongs to a group, and the deck's line bar (Apparel / Goods / Off topic) shows one group at a time, as on the shop.
@@ -147,7 +147,7 @@ NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-b
 
 # tiles rebuilt from NEW even when the page already has them, and tiles taken off the deck
 REPLACE = {'towels', 'beach-towels', 'swim', 'body-pillows', 'luggage'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
-DROP = {'house-colors', 'beach-towels'}  # beach-towels: 4 Dec 10:24, under the one Towels tile  # 4 Dec 2026: under the Hand towels tile
+DROP = {'house-colors', 'beach-towels', 'jackets'}  # jackets: 9 Dec 2026, both retired (anorak sample failed), off the site until one passes  # beach-towels: 4 Dec 10:24, under the one Towels tile  # 4 Dec 2026: under the Hand towels tile
 
 
 def main():

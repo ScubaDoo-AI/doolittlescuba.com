@@ -34,7 +34,7 @@ TEES = [(SHOP + 'tees', 'All tees', 'nav-tees'),
         ('/1n73ll1g3nc3/', '1N73LL1G3NC3', 'nav-n73'),
         ('/off-world/', 'Off-World Hunt Club', 'nav-off-world')]
 CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
-        ('/jackets/', 'Jackets', 'nav-jackets'),
+        # ('/jackets/', 'Jackets', 'nav-jackets'),   # 9 Dec 2026: jackets retired, off the site until one passes
         (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
 SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
         ('/swim/?style=op', 'One-piece swimsuits', 'nav-swim-one-piece'),   # 8 Dec 2026: swim by style
