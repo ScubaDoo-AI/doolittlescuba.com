@@ -127,7 +127,14 @@ def main_block():
       </div>
 {sets}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/woven-home" data-umami-event="woven-shop-collection">Shop the blankets and pillows</a></p>
-      <p class="dz-note">Woven previews are made from our weave files, not photographs; woven colour reads slightly softer than it does on screen. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
+      <figure class="wv-real" style="margin:34px 0 0">
+        <figcaption><strong>The real thing.</strong> Our Diver Down set sample, photographed at home. Woven colour comes out a shade darker than the previews: the red weaves as a deep burgundy.</figcaption>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:12px">
+          <img src="/img/woven/real/diver-down-woven-set-sample-photo.jpg" width="1222" height="1850" loading="lazy" decoding="async" alt="The Diver Down woven blanket and both pillows on a bed: deep burgundy with a cream diagonal stripe and the DS octopus mark" style="width:100%;height:auto;border-radius:8px">
+          <img src="/img/woven/real/diver-down-woven-blanket-weave-detail.jpg" width="1200" height="640" loading="lazy" decoding="async" alt="Close-up of the woven Doolittle Scuba wordmark and Do a little scuba tagline on the Diver Down blanket" style="width:100%;height:auto;border-radius:8px;align-self:start">
+        </div>
+      </figure>
+      <p class="dz-note">Woven previews are made from our weave files, not photographs; real woven colour comes out a shade darker than it looks on screen. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
 
     <section id="woven-specs" aria-labelledby="specs-h">

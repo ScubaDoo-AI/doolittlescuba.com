@@ -1,0 +1,28 @@
+# Woven descriptions (tools/woven_desc.py). Dispatch only.
+name: Woven descriptions
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'dry | apply', default: 'dry' }
+permissions:
+  contents: read
+concurrency: woven-desc
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          [[ "$MODE" =~ ^(dry|apply)$ ]] || { echo "::error::bad mode"; exit 1; }
+          python tools/woven_desc.py "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: woven-desc, path: woven-desc-report.json, retention-days: 90 }
