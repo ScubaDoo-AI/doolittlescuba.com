@@ -36,6 +36,13 @@ for p in items:
     if p['productType'] in ('Woven Blanket', 'Woven Set') and 'woven in the USA' not in h:
         for o, n in SUBS_BLANKET:
             if o in h and n not in h: h = h.replace(o, n, 1)
+    if 'made in the USA' not in h:   # pillow law tag (Eric 9 Dec 18:07): cover made in the US, 1.65 lb all-new fill
+        if p['productType'] == 'Woven Pillow':
+            h = h.replace('the same design on front and back.</li>', 'the same design on front and back. Cover made in the USA.</li>', 1)
+            h = h.replace('Poly-filled and sewn closed.', 'Filled with 1.65 lb of all-new poly fill and sewn closed.', 1)
+        elif p['productType'] == 'Woven Set':
+            h = h.replace('the same design on front and back, poly-filled and sewn closed.',
+                          'the same design on front and back, covers made in the USA, each filled with 1.65 lb of all-new poly fill and sewn closed.', 1)
     if h == h0: rep['unchanged'].append(p['title']); continue
     if mode != 'apply': rep['updated'].append(p['title']); continue
     err = None
