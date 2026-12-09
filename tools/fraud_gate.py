@@ -149,6 +149,10 @@ def gate(o):
     return rep
 
 
+if not A.apply:   # show what this app may do, so a missing permission is visible in the report
+    sc = sorted(x['handle'] for x in gql('{ currentAppInstallation{ accessScopes{ handle } } }')['currentAppInstallation']['accessScopes'])
+    need = ['read_third_party_fulfillment_orders', 'write_third_party_fulfillment_orders', 'write_merchant_managed_fulfillment_orders', 'write_orders']
+    print('app scopes needed and missing:', [n for n in need if n not in sc] or 'none')
 reps = [dict(gate(o), applied=A.apply) for o in orders()]
 json.dump(reps, open('fraud_gate.json', 'w'), indent=1)
 for r in reps:
