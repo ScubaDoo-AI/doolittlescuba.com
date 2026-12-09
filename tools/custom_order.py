@@ -52,7 +52,7 @@ AREA = {'front': (12, 16), 'back': (12, 16), 'sleeve_left': (4, 3.5), 'sleeve_ri
 
 ORDERS_Q = '''query($q: String!, $a: String) { orders(first: 50, after: $a, query: $q, sortKey: CREATED_AT, reverse: true) {
   pageInfo { hasNextPage endCursor }
-  nodes { id name createdAt displayFinancialStatus cancelledAt email
+  nodes { id name createdAt displayFinancialStatus cancelledAt email tags
     shippingAddress { name company address1 address2 city provinceCode countryCodeV2 zip phone }
     lineItems(first: 50) { nodes { id sku quantity name originalUnitPriceSet { shopMoney { amount } } customAttributes { key value } } } } } }'''
 
@@ -163,6 +163,8 @@ def handle(o, dry):
     if not L: return None
     rep = dict(order=o['name'], external_id=ext, lines=[], created=o['createdAt'])
     if o.get('cancelledAt'): return dict(rep, status='skipped', reason='order cancelled')
+    if {'fraud:review', 'fraud:cancelled'} & set(o.get('tags') or []):   # tools/fraud_gate.py (9 Dec 2026)
+        return dict(rep, status='waiting', reason='held by the fraud gate')
     if o['displayFinancialStatus'] not in ('PAID', 'PARTIALLY_REFUNDED'):
         return dict(rep, status='waiting', reason=f'payment {o["displayFinancialStatus"].lower()}')
     if not dry and (pf_get(f'/v2/orders/@{ext}') or pf_get(f'/v2/orders/@{ext[2:]}')):

@@ -35,6 +35,23 @@ jobs:
       - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
       - run: pip install pillow numpy scipy scikit-image
+      - name: Fraud gate
+        # tools/fraud_gate.py: cancel high risk, hold medium, send low risk to Printful. FRAUD_GATE=apply makes it act.
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          FRAUD_GATE: report
+          MODE: ${{ inputs.mode || 'run' }}
+        if: ${{ (inputs.mode || 'run') == 'run' || inputs.mode == 'dry' }}
+        run: |
+          F=""; [ "$FRAUD_GATE" = "apply" ] && [ "$MODE" = "run" ] && F="--apply"
+          python tools/fraud_gate.py --days 3 $F | tee fraud.log
+          { echo '## Fraud gate'; echo; echo '```'; cat fraud.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Fraud gate issues
+        if: ${{ (inputs.mode || 'run') == 'run' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/fraud_gate_issues.py fraud_gate.json
       - name: Custom orders
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
