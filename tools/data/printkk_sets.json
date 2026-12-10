@@ -4508,6 +4508,19 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/ZcOfeknk0c1q8QeNuEGI.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261208/i72DT7eo3OYFG5TKVBcz.jpeg"
    ]
+  },
+  "SWIM3-01-COV": {
+   "design_code": "nLDqWMOOYRG",
+   "name": "Coverup DS-SWIM-01 Mermaid Treasury",
+   "product": "VCKPQ1",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/WzkDY6wz4o7H0yf-1Y4J.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/WzkDY6wz4o7H0yf-1Y4J.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/OAiU4JLO7iXyWXh2_NTA.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/ol7CVr363QHDVbUxXpRb.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/vhJ33UWVOExqoFlmoKWa.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/z8z5eAkk3wvz-fRBQORJ.jpeg"
+   ]
   }
  },
  "images": {
@@ -6186,6 +6199,16 @@
   "00c9fbf992bf93f41ca5605a0e874f1e": "2130358396539564033",
   "040046b2480889f0c4ff69fddd9c6a4e": "2130358467763040257",
   "19c77fb5beed8929cdad60801508cb49": "2130359530427756545",
-  "9f488e673febefc5e49731acdd7a50fc": "2130363661246771202"
+  "9f488e673febefc5e49731acdd7a50fc": "2130363661246771202",
+  "fb572a6556a580d45a2ed4857ae2c735": "2131027480973332482",
+  "3eee5026483063c32f425522d11d33f7": "2131027481313116161",
+  "342e2552e5d8b840a3467bae6e0997d0": "2131027487784882177",
+  "b1fc6fdfc14d3b8b4d08426cc42d837b": "2131028088862199810",
+  "bbd1c7535d11004013d1c9d765108f9b": "2131028674575826945",
+  "edc49b030480956c83576d30a7d0c36b": "2131028680674344961",
+  "9ab3c0f953f28f0722bf1cb31460ac53": "2131029294615547905",
+  "46d32d506f5ceaf0446f276d19f83841": "2131035039402786817",
+  "b53eb08f218871be2bea9d35e2301784": "2131035046038175745",
+  "326b6362b4e1b184251f18f316869ee3": "2131035647895633921"
  }
 }
