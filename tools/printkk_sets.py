@@ -263,6 +263,14 @@ def gen_swim3(n, out, pick=None):
 STATE = 'tools/data/printkk_sets.json'
 
 
+def gen_ops(n, out):
+    """Ruffle one-piece built by piece, ruffle and body as separate designs (tools/printkk_op_split.py): one design per picked direction."""
+    import printkk_op_split as G
+    res = G.build('printkk-kits', n, out); slug = lambda v: v.lower().replace(' ', '-')
+    return {f'SWIM3-{n}-OPS-{L}': {'key': f'SWIM3-{n}-OPS-{L}', 'product': '19CGMB', 'fill': 'contain', 'name': f'Ruffle One-Piece DS-SWIM-{n} {G.VARIANT[L]}',
+                                   'tags': [f'DS-SWIM-{n}', 'ruffle-one-piece', slug(G.VARIANT[L]), 'womens-set', 'op-split'], 'areas': a} for L, a in res.items()}
+
+
 def build(manifest, limit=1000, minutes=320, workers=12):
     """Designs are built several at a time: PrintKK's API answers slowly and drops about one call in three."""
     import printkk as kk, threading, hashlib
@@ -347,6 +355,8 @@ if __name__ == '__main__':
             if 'shark' in w:                   # a size trial of the leggings' hip signature
                 globals()['SHARK_SCALE'] = w['shark']; src = w['src'] + '@%s' % w['shark']
                 got[src] = {e['key']: e for e in gen_sig('printkk-kits/sig', w['src'][4:], '/tmp/kk/' + src)}; globals()['SHARK_SCALE'] = 1.0
+            if src not in got and src.startswith('ops-'):          # ruffle one-piece by piece, Eric's picks of 10 Dec 2026
+                got[src] = gen_ops(src[4:6], '/tmp/kk/' + src)
             if src not in got and src.startswith('swim3-'):       # ruffle one-piece, long sleeve two piece, coverup (tools/printkk_swim3.py)
                 got[src] = gen_swim3(src[6:8], '/tmp/kk/' + src.replace('@', '_'), src[9:] or None)
             if src not in got:
