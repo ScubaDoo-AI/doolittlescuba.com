@@ -255,7 +255,7 @@ def gen_swim3(n, out, pick=None):
     files = json.load(open(f'{out}/proof/swim3-{n}.json'))['files']; res = {}
     for kind, prod, k in (('Ruffle One-Piece', '19CGMB', 'OP'), ('Long Sleeve Two Piece', 'WJMRN', 'TWO'), ('Coverup', 'VCKPQ1', 'COV')):
         res[f'SWIM3-{n}-{k}'] = {'key': f'SWIM3-{n}-{k}', 'product': prod, 'fill': 'contain', 'name': f'{kind} DS-SWIM-{n}',
-                                 'tags': [f'DS-SWIM-{n}', slug(kind).lower(), 'womens-set', 'swim3'],
+                                 'tags': [f'DS-SWIM-{n}', {'OP': 'ruffle-one-piece', 'TWO': 'ls-two-piece', 'COV': 'coverup'}[k], 'womens-set', 'swim3'],      # PrintKK: a tag is at most 20 characters
                                  'areas': {a.split('|')[1]: p for a, p in files.items() if a.startswith(kind + '|')}}
     return res
 
@@ -275,15 +275,16 @@ def build(manifest, limit=1000, minutes=320, workers=12):
     for prod in sorted({m['product'] for m in todo}):
         c, r = kk.call('GET', f'/api/v1/product/{prod}')
         if c != 200: say('product fail', prod, c, str(r)[:200]); continue
-        g = r['data']['productPrintAreas'][0]; cache[prod] = (g['isWhole'], {a['printAreaName']: a['printAreaCode'] for a in g['printAreas']})
+        cache[prod] = [(g['isWhole'], {a['printAreaName']: a['printAreaCode'] for a in g['printAreas']}) for g in r['data']['productPrintAreas']]   # every print-area group (19CGMB: per-piece and whole 'Surface')
 
     def keep():
         with lock: json.dump(st, open(STATE, 'w'), indent=1)
 
     def one(m):
         if time.time() > t_end or m['product'] not in cache: return
-        whole, codes = cache[m['product']]
-        if set(m['areas']) != set(codes): say('area mismatch', m['key'], sorted(set(codes) ^ set(m['areas']))); return
+        grp = next((g for g in cache[m['product']] if set(g[1]) == set(m['areas'])), None)           # the group whose areas are exactly this design's
+        if not grp: say('area mismatch', m['key'], sorted(m['areas']), [sorted(g[1]) for g in cache[m['product']]]); return
+        whole, codes = grp
         pa = []
         for a, path in m['areas'].items():
             flat = a in m.get('flat', ())
