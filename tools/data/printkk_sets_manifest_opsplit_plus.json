@@ -1,0 +1,464 @@
+[
+ {
+  "key": "SWIM3-17-OPS-B",
+  "src": "ops-17",
+  "name": "Ruffle One-Piece DS-SWIM-17 Koi & Peony (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-17-OPS-G",
+  "src": "ops-17",
+  "name": "Ruffle One-Piece DS-SWIM-17 Koi & Peony (Ghost Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-01-OPS-D",
+  "src": "ops-01",
+  "name": "Ruffle One-Piece DS-SWIM-01 Mermaid Treasury (Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-02-OPS-C",
+  "src": "ops-02",
+  "name": "Ruffle One-Piece DS-SWIM-02 Hold Fast (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-03-OPS-B",
+  "src": "ops-03",
+  "name": "Ruffle One-Piece DS-SWIM-03 Guiding Light (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-04-OPS-B",
+  "src": "ops-04",
+  "name": "Ruffle One-Piece DS-SWIM-04 Jelly Bloom (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-05-OPS-F",
+  "src": "ops-05",
+  "name": "Ruffle One-Piece DS-SWIM-05 Pilot Fish (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-06-OPS-F",
+  "src": "ops-06",
+  "name": "Ruffle One-Piece DS-SWIM-06 Anemone (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-07-OPS-C",
+  "src": "ops-07",
+  "name": "Ruffle One-Piece DS-SWIM-07 Deco Siren (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-08-OPS-B",
+  "src": "ops-08",
+  "name": "Ruffle One-Piece DS-SWIM-08 The Loot (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-09-OPS-H",
+  "src": "ops-09",
+  "name": "Ruffle One-Piece DS-SWIM-09 Moon Phases (Solid Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-10-OPS-A",
+  "src": "ops-10",
+  "name": "Ruffle One-Piece DS-SWIM-10 Coral Garden (All-Over)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-11-OPS-F",
+  "src": "ops-11",
+  "name": "Ruffle One-Piece DS-SWIM-11 Hibiscus (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-12-OPS-D",
+  "src": "ops-12",
+  "name": "Ruffle One-Piece DS-SWIM-12 Plankton (Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-13-OPS-C",
+  "src": "ops-13",
+  "name": "Ruffle One-Piece DS-SWIM-13 Selkie (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-14-OPS-B",
+  "src": "ops-14",
+  "name": "Ruffle One-Piece DS-SWIM-14 Nile Lotus (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-14-OPS-F",
+  "src": "ops-14",
+  "name": "Ruffle One-Piece DS-SWIM-14 Nile Lotus (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-16-OPS-B",
+  "src": "ops-16",
+  "name": "Ruffle One-Piece DS-SWIM-16 Nebula Jelly (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-16-OPS-H",
+  "src": "ops-16",
+  "name": "Ruffle One-Piece DS-SWIM-16 Nebula Jelly (Solid Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-18-OPS-B",
+  "src": "ops-18",
+  "name": "Ruffle One-Piece DS-SWIM-18 La Sirena (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-18-OPS-C",
+  "src": "ops-18",
+  "name": "Ruffle One-Piece DS-SWIM-18 La Sirena (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-18-OPS-E",
+  "src": "ops-18",
+  "name": "Ruffle One-Piece DS-SWIM-18 La Sirena (His-Print Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-19-OPS-C",
+  "src": "ops-19",
+  "name": "Ruffle One-Piece DS-SWIM-19 The Reef (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-19-OPS-G",
+  "src": "ops-19",
+  "name": "Ruffle One-Piece DS-SWIM-19 The Reef (Ghost Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-20-OPS-C",
+  "src": "ops-20",
+  "name": "Ruffle One-Piece DS-SWIM-20 Aurora (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-20-OPS-G",
+  "src": "ops-20",
+  "name": "Ruffle One-Piece DS-SWIM-20 Aurora (Ghost Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-21-OPS-F",
+  "src": "ops-21",
+  "name": "Ruffle One-Piece DS-SWIM-21 Clockwork Reef (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-22-OPS-C",
+  "src": "ops-22",
+  "name": "Ruffle One-Piece DS-SWIM-22 Got Away (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-22-OPS-F",
+  "src": "ops-22",
+  "name": "Ruffle One-Piece DS-SWIM-22 Got Away (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-23-OPS-C",
+  "src": "ops-23",
+  "name": "Ruffle One-Piece DS-SWIM-23 The Letter (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-23-OPS-F",
+  "src": "ops-23",
+  "name": "Ruffle One-Piece DS-SWIM-23 The Letter (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-26-OPS-D",
+  "src": "ops-26",
+  "name": "Ruffle One-Piece DS-SWIM-26 Sea Fan (Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-26-OPS-F",
+  "src": "ops-26",
+  "name": "Ruffle One-Piece DS-SWIM-26 Sea Fan (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-27-OPS-B",
+  "src": "ops-27",
+  "name": "Ruffle One-Piece DS-SWIM-27 Star Chart (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-27-OPS-F",
+  "src": "ops-27",
+  "name": "Ruffle One-Piece DS-SWIM-27 Star Chart (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-28-OPS-C",
+  "src": "ops-28",
+  "name": "Ruffle One-Piece DS-SWIM-28 Moon Jelly (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-28-OPS-F",
+  "src": "ops-28",
+  "name": "Ruffle One-Piece DS-SWIM-28 Moon Jelly (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-29-OPS-E",
+  "src": "ops-29",
+  "name": "Ruffle One-Piece DS-SWIM-29 Bait Ball (His-Print Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-29-OPS-F",
+  "src": "ops-29",
+  "name": "Ruffle One-Piece DS-SWIM-29 Bait Ball (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-30-OPS-C",
+  "src": "ops-30",
+  "name": "Ruffle One-Piece DS-SWIM-30 Caustics (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-31-OPS-C",
+  "src": "ops-31",
+  "name": "Ruffle One-Piece DS-SWIM-31 Seagrass (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-31-OPS-F",
+  "src": "ops-31",
+  "name": "Ruffle One-Piece DS-SWIM-31 Seagrass (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-35-OPS-C",
+  "src": "ops-35",
+  "name": "Ruffle One-Piece DS-SWIM-35 Lemon (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-35-OPS-F",
+  "src": "ops-35",
+  "name": "Ruffle One-Piece DS-SWIM-35 Lemon (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-35-OPS-G",
+  "src": "ops-35",
+  "name": "Ruffle One-Piece DS-SWIM-35 Lemon (Ghost Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-36-OPS-B",
+  "src": "ops-36",
+  "name": "Ruffle One-Piece DS-SWIM-36 Pearl (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-36-OPS-C",
+  "src": "ops-36",
+  "name": "Ruffle One-Piece DS-SWIM-36 Pearl (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-36-OPS-H",
+  "src": "ops-36",
+  "name": "Ruffle One-Piece DS-SWIM-36 Pearl (Solid Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-38-OPS-C",
+  "src": "ops-38",
+  "name": "Ruffle One-Piece DS-SWIM-38 Sea Star (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-38-OPS-F",
+  "src": "ops-38",
+  "name": "Ruffle One-Piece DS-SWIM-38 Sea Star (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-38-OPS-H",
+  "src": "ops-38",
+  "name": "Ruffle One-Piece DS-SWIM-38 Sea Star (Solid Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-39-OPS-C",
+  "src": "ops-39",
+  "name": "Ruffle One-Piece DS-SWIM-39 Flamingo (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-39-OPS-F",
+  "src": "ops-39",
+  "name": "Ruffle One-Piece DS-SWIM-39 Flamingo (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-39-OPS-H",
+  "src": "ops-39",
+  "name": "Ruffle One-Piece DS-SWIM-39 Flamingo (Solid Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-41-OPS-C",
+  "src": "ops-41",
+  "name": "Ruffle One-Piece DS-SWIM-41 Ink (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-41-OPS-E",
+  "src": "ops-41",
+  "name": "Ruffle One-Piece DS-SWIM-41 Ink (His-Print Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-41-OPS-F",
+  "src": "ops-41",
+  "name": "Ruffle One-Piece DS-SWIM-41 Ink (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-42-OPS-C",
+  "src": "ops-42",
+  "name": "Ruffle One-Piece DS-SWIM-42 Kelp (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-42-OPS-F",
+  "src": "ops-42",
+  "name": "Ruffle One-Piece DS-SWIM-42 Kelp (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-43-OPS-B",
+  "src": "ops-43",
+  "name": "Ruffle One-Piece DS-SWIM-43 Sailor Knots (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-43-OPS-C",
+  "src": "ops-43",
+  "name": "Ruffle One-Piece DS-SWIM-43 Sailor Knots (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-43-OPS-F",
+  "src": "ops-43",
+  "name": "Ruffle One-Piece DS-SWIM-43 Sailor Knots (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-44-OPS-B",
+  "src": "ops-44",
+  "name": "Ruffle One-Piece DS-SWIM-44 Signal Flags (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-44-OPS-G",
+  "src": "ops-44",
+  "name": "Ruffle One-Piece DS-SWIM-44 Signal Flags (Ghost Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-44-OPS-H",
+  "src": "ops-44",
+  "name": "Ruffle One-Piece DS-SWIM-44 Signal Flags (Solid Body)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-45-OPS-B",
+  "src": "ops-45",
+  "name": "Ruffle One-Piece DS-SWIM-45 Bubbles (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-45-OPS-C",
+  "src": "ops-45",
+  "name": "Ruffle One-Piece DS-SWIM-45 Bubbles (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-46-OPS-B",
+  "src": "ops-46",
+  "name": "Ruffle One-Piece DS-SWIM-46 Sea Glass (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-46-OPS-C",
+  "src": "ops-46",
+  "name": "Ruffle One-Piece DS-SWIM-46 Sea Glass (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-47-OPS-B",
+  "src": "ops-47",
+  "name": "Ruffle One-Piece DS-SWIM-47 Batik Bloom (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-47-OPS-F",
+  "src": "ops-47",
+  "name": "Ruffle One-Piece DS-SWIM-47 Batik Bloom (His Ghost Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-48-OPS-B",
+  "src": "ops-48",
+  "name": "Ruffle One-Piece DS-SWIM-48 Fan (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-49-OPS-B",
+  "src": "ops-49",
+  "name": "Ruffle One-Piece DS-SWIM-49 Cleaner Shrimp (Pinstripe Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-49-OPS-C",
+  "src": "ops-49",
+  "name": "Ruffle One-Piece DS-SWIM-49 Cleaner Shrimp (Accent Ruffle)",
+  "product": "19CGMB"
+ },
+ {
+  "key": "SWIM3-02-COV",
+  "src": "swim3-02",
+  "name": "Coverup DS-SWIM-02 Hold Fast",
+  "product": "VCKPQ1"
+ },
+ {
+  "key": "SWIM3-27-TWO",
+  "src": "swim3-27",
+  "name": "Long Sleeve Two Piece DS-SWIM-27 Star Chart",
+  "product": "WJMRN"
+ },
+ {
+  "key": "SWIM3-48-COV",
+  "src": "swim3-48",
+  "name": "Coverup DS-SWIM-48 Fan",
+  "product": "VCKPQ1"
+ }
+]
