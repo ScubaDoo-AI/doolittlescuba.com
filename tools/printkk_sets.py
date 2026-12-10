@@ -244,6 +244,22 @@ def gen_swim(kit, n, out, name=''):
             'tags': [f'DS-SWIM-{n}', 'swim-dress', 'womens-set', 'v5'], 'areas': areas}
 
 
+def gen_swim3(n, out, pick=None):
+    """The PrintKK swim trio for one His & Hers set (9 Dec 2026): 19CGMB ruffle one-piece, WJMRN long sleeve two piece,
+    VCKPQ1 coverup. pick: build the coverup in another direction than the set's own (set 29 is offered both ways)."""
+    import shutil, printkk_swim3 as S3
+    os.makedirs(out, exist_ok=True); shutil.copy(f'printkk-kits/swim-his/ds-swim-{n}-his.jpg', f'{out}/DS-SWIM-{n}_TR_back.jpg')
+    if pick: os.environ['COVER_PICK'] = pick
+    try: S3.run('printkk-kits/swim', n, out, out + '/proof')
+    finally: os.environ.pop('COVER_PICK', None)
+    files = json.load(open(f'{out}/proof/swim3-{n}.json'))['files']; res = {}
+    for kind, prod, k in (('Ruffle One-Piece', '19CGMB', 'OP'), ('Long Sleeve Two Piece', 'WJMRN', 'TWO'), ('Coverup', 'VCKPQ1', 'COV')):
+        res[f'SWIM3-{n}-{k}'] = {'key': f'SWIM3-{n}-{k}', 'product': prod, 'fill': 'contain', 'name': f'{kind} DS-SWIM-{n}',
+                                 'tags': [f'DS-SWIM-{n}', slug(kind).lower(), 'womens-set', 'swim3'],
+                                 'areas': {a.split('|')[1]: p for a, p in files.items() if a.startswith(kind + '|')}}
+    return res
+
+
 STATE = 'tools/data/printkk_sets.json'
 
 
@@ -330,6 +346,8 @@ if __name__ == '__main__':
             if 'shark' in w:                   # a size trial of the leggings' hip signature
                 globals()['SHARK_SCALE'] = w['shark']; src = w['src'] + '@%s' % w['shark']
                 got[src] = {e['key']: e for e in gen_sig('printkk-kits/sig', w['src'][4:], '/tmp/kk/' + src)}; globals()['SHARK_SCALE'] = 1.0
+            if src not in got and src.startswith('swim3-'):       # ruffle one-piece, long sleeve two piece, coverup (tools/printkk_swim3.py)
+                got[src] = gen_swim3(src[6:8], '/tmp/kk/' + src.replace('@', '_'), src[9:] or None)
             if src not in got:
                 got[src] = ({e['key']: e for e in gen_sig('printkk-kits/sig', src[4:], '/tmp/kk/' + src)} if src.startswith('sig-')
                             else {(e := gen_swim('printkk-kits/swim', src[5:], '/tmp/kk/' + src))['key']: e})
