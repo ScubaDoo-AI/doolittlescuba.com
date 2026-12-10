@@ -4521,6 +4521,35 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/vhJ33UWVOExqoFlmoKWa.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/z8z5eAkk3wvz-fRBQORJ.jpeg"
    ]
+  },
+  "SWIM3-01-TWO": {
+   "design_code": "nLDBCBsHzLP",
+   "name": "Long Sleeve Two Piece DS-SWIM-01 Mermaid Treasury",
+   "product": "WJMRN",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/e3wHiWYv-9GH2EIZ7HlG.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/e3wHiWYv-9GH2EIZ7HlG.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/Xbjf7QBtWJtx49am9j-A.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/gIASk-0vwEtD962RcMLJ.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/iI2VLHuOCMSx7f8gAVPM.jpeg"
+   ]
+  },
+  "SWIM3-01-OP": {
+   "design_code": "nLDDPaheNpb",
+   "name": "Ruffle One-Piece DS-SWIM-01 Mermaid Treasury",
+   "product": "19CGMB",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/qMMXM2WtyJY3e-waACWG.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/qMMXM2WtyJY3e-waACWG.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/mkXPilBSKA8crqTilerI.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/Kw60C2p4ZIJZuQ-cVvxI.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/yiy0vebvBwDpBEXRp5ky.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/GpclW_Pr6Om4Tf59Tq9d.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/2L_GfSoBEcLBJXuQINfv.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/s9WNG_wcXZko1-h6iNQV.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/qB1tawnG-kSIKBe2Blaf.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261210/gzd8DlVW4DuWXMEAKklK.jpeg"
+   ]
   }
  },
  "images": {
@@ -6209,6 +6238,7 @@
   "9ab3c0f953f28f0722bf1cb31460ac53": "2131029294615547905",
   "46d32d506f5ceaf0446f276d19f83841": "2131035039402786817",
   "b53eb08f218871be2bea9d35e2301784": "2131035046038175745",
-  "326b6362b4e1b184251f18f316869ee3": "2131035647895633921"
+  "326b6362b4e1b184251f18f316869ee3": "2131035647895633921",
+  "2860c112fba284089ce8e9d336fe2c01": "2131042204549042177"
  }
 }
