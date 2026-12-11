@@ -20,3 +20,9 @@ Eric, 11 Dec 08:00: "Add these masks and balaclavas to the shop and website as c
 - Samples: order #2131133400076255234 (6 mesh masks, 3 balaclavas) placed 10 Dec.
 - Balaclavas 10 and 14 are not built (art failed). Balaclava drafts 05, 08, 15 exist in PrintKK but are left out.
 - The shop products are not linked to PrintKK yet; link or republish from PrintKK before release.
+
+## 11 Dec, later: repaired art for five masks
+Eric 08:58: "yes plus blind pirate, remove older versions." The listing previews for DS-MASK-09, 10, 13, 14 and 15
+(`img/masks/ds-mask-NN-front-back.webp` and `-t.webp`) are rebuilt from the repaired print boards: side smears and
+studio backdrop gone, Cyclops mark now navy, Old Man mark moved onto the shirt. Same file names, so the old images are
+replaced; `tools/bust.py` restamped the references.
