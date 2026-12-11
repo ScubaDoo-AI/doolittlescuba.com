@@ -19,7 +19,8 @@
   "letter": "D",
   "variant": "Ghost Ruffle",
   "title": "Mermaid Treasury Ruffle One-Piece Swimsuit · Ghost Ruffle",
-  "handle": "mermaid-treasury-ruffle-one-piece-swimsuit-ghost-ruffle"
+  "handle": "mermaid-treasury-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "shopify": "10529107181754"
  },
  {
   "key": "SWIM3-01-TWO",
@@ -34,7 +35,8 @@
   ],
   "kind": "ls2",
   "title": "Mermaid Treasury Long Sleeve Two-Piece Swimsuit",
-  "handle": "mermaid-treasury-long-sleeve-two-piece-swimsuit"
+  "handle": "mermaid-treasury-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529107116218"
  },
  {
   "key": "SWIM3-01-COV",
@@ -50,7 +52,8 @@
   ],
   "kind": "cov",
   "title": "Mermaid Treasury Swim Coverup",
-  "handle": "mermaid-treasury-swim-coverup"
+  "handle": "mermaid-treasury-swim-coverup",
+  "shopify": "10529107083450"
  },
  {
   "key": "SWIM3-02-OPS-C",
@@ -72,7 +75,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Hold Fast Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "hold-fast-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "hold-fast-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529114292410"
  },
  {
   "key": "SWIM3-02-TWO",
@@ -87,7 +91,8 @@
   ],
   "kind": "ls2",
   "title": "Hold Fast Long Sleeve Two-Piece Swimsuit",
-  "handle": "hold-fast-long-sleeve-two-piece-swimsuit"
+  "handle": "hold-fast-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529114128570"
  },
  {
   "key": "SWIM3-02-COV",
@@ -103,7 +108,8 @@
   ],
   "kind": "cov",
   "title": "Hold Fast Swim Coverup",
-  "handle": "hold-fast-swim-coverup"
+  "handle": "hold-fast-swim-coverup",
+  "shopify": "10529114194106"
  },
  {
   "key": "SWIM3-03-OPS-B",
@@ -125,7 +131,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Guiding Light Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "guiding-light-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "guiding-light-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529114357946"
  },
  {
   "key": "SWIM3-03-TWO",
@@ -140,7 +147,8 @@
   ],
   "kind": "ls2",
   "title": "Guiding Light Long Sleeve Two-Piece Swimsuit",
-  "handle": "guiding-light-long-sleeve-two-piece-swimsuit"
+  "handle": "guiding-light-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529114259642"
  },
  {
   "key": "SWIM3-03-COV",
@@ -156,7 +164,8 @@
   ],
   "kind": "cov",
   "title": "Guiding Light Swim Coverup",
-  "handle": "guiding-light-swim-coverup"
+  "handle": "guiding-light-swim-coverup",
+  "shopify": "10529114489018"
  },
  {
   "key": "SWIM3-04-OPS-B",
@@ -178,7 +187,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Jelly Bloom Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "jelly-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "jelly-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529114685626"
  },
  {
   "key": "SWIM3-04-TWO",
@@ -193,7 +203,8 @@
   ],
   "kind": "ls2",
   "title": "Jelly Bloom Long Sleeve Two-Piece Swimsuit",
-  "handle": "jelly-bloom-long-sleeve-two-piece-swimsuit"
+  "handle": "jelly-bloom-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529114554554"
  },
  {
   "key": "SWIM3-04-COV",
@@ -209,7 +220,8 @@
   ],
   "kind": "cov",
   "title": "Jelly Bloom Swim Coverup",
-  "handle": "jelly-bloom-swim-coverup"
+  "handle": "jelly-bloom-swim-coverup",
+  "shopify": "10529114620090"
  },
  {
   "key": "SWIM3-05-OPS-F",
@@ -231,7 +243,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Pilot Fish Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "pilot-fish-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "pilot-fish-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529114718394"
  },
  {
   "key": "SWIM3-05-TWO",
@@ -246,7 +259,8 @@
   ],
   "kind": "ls2",
   "title": "Pilot Fish Long Sleeve Two-Piece Swimsuit",
-  "handle": "pilot-fish-long-sleeve-two-piece-swimsuit"
+  "handle": "pilot-fish-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529114783930"
  },
  {
   "key": "SWIM3-05-COV",
@@ -262,7 +276,8 @@
   ],
   "kind": "cov",
   "title": "Pilot Fish Swim Coverup",
-  "handle": "pilot-fish-swim-coverup"
+  "handle": "pilot-fish-swim-coverup",
+  "shopify": "10529114849466"
  },
  {
   "key": "SWIM3-06-OPS-F",
@@ -284,7 +299,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Anemone Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "anemone-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "anemone-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529115111610"
  },
  {
   "key": "SWIM3-06-TWO",
@@ -299,7 +315,8 @@
   ],
   "kind": "ls2",
   "title": "Anemone Long Sleeve Two-Piece Swimsuit",
-  "handle": "anemone-long-sleeve-two-piece-swimsuit"
+  "handle": "anemone-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529114947770"
  },
  {
   "key": "SWIM3-06-COV",
@@ -315,7 +332,8 @@
   ],
   "kind": "cov",
   "title": "Anemone Swim Coverup",
-  "handle": "anemone-swim-coverup"
+  "handle": "anemone-swim-coverup",
+  "shopify": "10529115013306"
  },
  {
   "key": "SWIM3-07-OPS-C",
@@ -337,7 +355,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Deco Siren Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "deco-siren-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "deco-siren-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529115177146"
  },
  {
   "key": "SWIM3-07-TWO",
@@ -352,7 +371,8 @@
   ],
   "kind": "ls2",
   "title": "Deco Siren Long Sleeve Two-Piece Swimsuit",
-  "handle": "deco-siren-long-sleeve-two-piece-swimsuit"
+  "handle": "deco-siren-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529115242682"
  },
  {
   "key": "SWIM3-07-COV",
@@ -368,7 +388,8 @@
   ],
   "kind": "cov",
   "title": "Deco Siren Swim Coverup",
-  "handle": "deco-siren-swim-coverup"
+  "handle": "deco-siren-swim-coverup",
+  "shopify": "10529115373754"
  },
  {
   "key": "SWIM3-08-OPS-B",
@@ -390,7 +411,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "The Loot Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "the-loot-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "the-loot-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529115472058"
  },
  {
   "key": "SWIM3-08-TWO",
@@ -405,7 +427,8 @@
   ],
   "kind": "ls2",
   "title": "The Loot Long Sleeve Two-Piece Swimsuit",
-  "handle": "the-loot-long-sleeve-two-piece-swimsuit"
+  "handle": "the-loot-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529115406522"
  },
  {
   "key": "SWIM3-08-COV",
@@ -421,7 +444,8 @@
   ],
   "kind": "cov",
   "title": "The Loot Swim Coverup",
-  "handle": "the-loot-swim-coverup"
+  "handle": "the-loot-swim-coverup",
+  "shopify": "10529115570362"
  },
  {
   "key": "SWIM3-09-OPS-H",
@@ -443,7 +467,8 @@
   "letter": "H",
   "variant": "Solid Body",
   "title": "Moon Phases Ruffle One-Piece Swimsuit · Solid Body",
-  "handle": "moon-phases-ruffle-one-piece-swimsuit-solid-body"
+  "handle": "moon-phases-ruffle-one-piece-swimsuit-solid-body",
+  "shopify": "10529115635898"
  },
  {
   "key": "SWIM3-09-TWO",
@@ -458,7 +483,8 @@
   ],
   "kind": "ls2",
   "title": "Moon Phases Long Sleeve Two-Piece Swimsuit",
-  "handle": "moon-phases-long-sleeve-two-piece-swimsuit"
+  "handle": "moon-phases-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529115701434"
  },
  {
   "key": "SWIM3-09-COV",
@@ -474,7 +500,8 @@
   ],
   "kind": "cov",
   "title": "Moon Phases Swim Coverup",
-  "handle": "moon-phases-swim-coverup"
+  "handle": "moon-phases-swim-coverup",
+  "shopify": "10529115766970"
  },
  {
   "key": "SWIM3-10-OPS-A",
@@ -496,7 +523,8 @@
   "letter": "A",
   "variant": "All-Over",
   "title": "Coral Garden Ruffle One-Piece Swimsuit · All-Over",
-  "handle": "coral-garden-ruffle-one-piece-swimsuit-all-over"
+  "handle": "coral-garden-ruffle-one-piece-swimsuit-all-over",
+  "shopify": "10529115996346"
  },
  {
   "key": "SWIM3-10-TWO",
@@ -511,7 +539,8 @@
   ],
   "kind": "ls2",
   "title": "Coral Garden Long Sleeve Two-Piece Swimsuit",
-  "handle": "coral-garden-long-sleeve-two-piece-swimsuit"
+  "handle": "coral-garden-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529115930810"
  },
  {
   "key": "SWIM3-10-COV",
@@ -527,7 +556,8 @@
   ],
   "kind": "cov",
   "title": "Coral Garden Swim Coverup",
-  "handle": "coral-garden-swim-coverup"
+  "handle": "coral-garden-swim-coverup",
+  "shopify": "10529116029114"
  },
  {
   "key": "SWIM3-11-OPS-F",
@@ -549,7 +579,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Hibiscus Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "hibiscus-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "hibiscus-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529116160186"
  },
  {
   "key": "SWIM3-11-TWO",
@@ -564,7 +595,8 @@
   ],
   "kind": "ls2",
   "title": "Hibiscus Long Sleeve Two-Piece Swimsuit",
-  "handle": "hibiscus-long-sleeve-two-piece-swimsuit"
+  "handle": "hibiscus-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529116127418"
  },
  {
   "key": "SWIM3-11-COV",
@@ -580,7 +612,8 @@
   ],
   "kind": "cov",
   "title": "Hibiscus Swim Coverup",
-  "handle": "hibiscus-swim-coverup"
+  "handle": "hibiscus-swim-coverup",
+  "shopify": "10529116291258"
  },
  {
   "key": "SWIM3-12-OPS-D",
@@ -602,7 +635,8 @@
   "letter": "D",
   "variant": "Ghost Ruffle",
   "title": "Plankton Ruffle One-Piece Swimsuit · Ghost Ruffle",
-  "handle": "plankton-ruffle-one-piece-swimsuit-ghost-ruffle"
+  "handle": "plankton-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "shopify": "10529116422330"
  },
  {
   "key": "SWIM3-12-TWO",
@@ -617,7 +651,8 @@
   ],
   "kind": "ls2",
   "title": "Plankton Long Sleeve Two-Piece Swimsuit",
-  "handle": "plankton-long-sleeve-two-piece-swimsuit"
+  "handle": "plankton-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529116389562"
  },
  {
   "key": "SWIM3-12-COV",
@@ -633,7 +668,8 @@
   ],
   "kind": "cov",
   "title": "Plankton Swim Coverup",
-  "handle": "plankton-swim-coverup"
+  "handle": "plankton-swim-coverup",
+  "shopify": "10529116487866"
  },
  {
   "key": "SWIM3-13-OPS-C",
@@ -655,7 +691,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Selkie Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "selkie-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "selkie-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529116553402"
  },
  {
   "key": "SWIM3-13-TWO",
@@ -670,7 +707,8 @@
   ],
   "kind": "ls2",
   "title": "Selkie Long Sleeve Two-Piece Swimsuit",
-  "handle": "selkie-long-sleeve-two-piece-swimsuit"
+  "handle": "selkie-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529116651706"
  },
  {
   "key": "SWIM3-13-COV",
@@ -686,7 +724,8 @@
   ],
   "kind": "cov",
   "title": "Selkie Swim Coverup",
-  "handle": "selkie-swim-coverup"
+  "handle": "selkie-swim-coverup",
+  "shopify": "10529116684474"
  },
  {
   "key": "SWIM3-14-OPS-B",
@@ -708,7 +747,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Nile Lotus Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "nile-lotus-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "nile-lotus-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529116750010"
  },
  {
   "key": "SWIM3-14-OPS-F",
@@ -730,7 +770,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Nile Lotus Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "nile-lotus-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "nile-lotus-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529116848314"
  },
  {
   "key": "SWIM3-14-TWO",
@@ -745,7 +786,8 @@
   ],
   "kind": "ls2",
   "title": "Nile Lotus Long Sleeve Two-Piece Swimsuit",
-  "handle": "nile-lotus-long-sleeve-two-piece-swimsuit"
+  "handle": "nile-lotus-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529116815546"
  },
  {
   "key": "SWIM3-14-COV",
@@ -761,7 +803,8 @@
   ],
   "kind": "cov",
   "title": "Nile Lotus Swim Coverup",
-  "handle": "nile-lotus-swim-coverup"
+  "handle": "nile-lotus-swim-coverup",
+  "shopify": "10529116881082"
  },
  {
   "key": "SWIM3-16-OPS-B",
@@ -783,7 +826,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Nebula Jelly Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529116979386"
  },
  {
   "key": "SWIM3-16-OPS-H",
@@ -805,7 +849,8 @@
   "letter": "H",
   "variant": "Solid Body",
   "title": "Nebula Jelly Ruffle One-Piece Swimsuit · Solid Body",
-  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-solid-body"
+  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-solid-body",
+  "shopify": "10529117077690"
  },
  {
   "key": "SWIM3-16-TWO",
@@ -820,7 +865,8 @@
   ],
   "kind": "ls2",
   "title": "Nebula Jelly Long Sleeve Two-Piece Swimsuit",
-  "handle": "nebula-jelly-long-sleeve-two-piece-swimsuit"
+  "handle": "nebula-jelly-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529117044922"
  },
  {
   "key": "SWIM3-16-COV",
@@ -836,7 +882,8 @@
   ],
   "kind": "cov",
   "title": "Nebula Jelly Swim Coverup",
-  "handle": "nebula-jelly-swim-coverup"
+  "handle": "nebula-jelly-swim-coverup",
+  "shopify": "10529117175994"
  },
  {
   "key": "SWIM3-17-OPS-B",
@@ -850,7 +897,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Koi & Peony Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "koi-peony-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "koi-peony-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529132216506"
  },
  {
   "key": "SWIM3-17-OPS-G",
@@ -864,7 +912,8 @@
   "letter": "G",
   "variant": "Ghost Body",
   "title": "Koi & Peony Ruffle One-Piece Swimsuit · Ghost Body",
-  "handle": "koi-peony-ruffle-one-piece-swimsuit-ghost-body"
+  "handle": "koi-peony-ruffle-one-piece-swimsuit-ghost-body",
+  "shopify": "10529144373434"
  },
  {
   "key": "SWIM3-17-TWO",
@@ -879,7 +928,8 @@
   ],
   "kind": "ls2",
   "title": "Koi & Peony Long Sleeve Two-Piece Swimsuit",
-  "handle": "koi-peony-long-sleeve-two-piece-swimsuit"
+  "handle": "koi-peony-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529117307066"
  },
  {
   "key": "SWIM3-17-COV",
@@ -895,7 +945,8 @@
   ],
   "kind": "cov",
   "title": "Koi & Peony Swim Coverup",
-  "handle": "koi-peony-swim-coverup"
+  "handle": "koi-peony-swim-coverup",
+  "shopify": "10529117438138"
  },
  {
   "key": "SWIM3-18-OPS-B",
@@ -917,7 +968,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "La Sirena Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "la-sirena-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529117667514"
  },
  {
   "key": "SWIM3-18-OPS-C",
@@ -939,7 +991,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "La Sirena Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "la-sirena-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529117831354"
  },
  {
   "key": "SWIM3-18-OPS-E",
@@ -961,7 +1014,8 @@
   "letter": "E",
   "variant": "His-Print Ruffle",
   "title": "La Sirena Ruffle One-Piece Swimsuit · His-Print Ruffle",
-  "handle": "la-sirena-ruffle-one-piece-swimsuit-his-print-ruffle"
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "shopify": "10529117929658"
  },
  {
   "key": "SWIM3-18-TWO",
@@ -976,7 +1030,8 @@
   ],
   "kind": "ls2",
   "title": "La Sirena Long Sleeve Two-Piece Swimsuit",
-  "handle": "la-sirena-long-sleeve-two-piece-swimsuit"
+  "handle": "la-sirena-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529118027962"
  },
  {
   "key": "SWIM3-18-COV",
@@ -992,7 +1047,8 @@
   ],
   "kind": "cov",
   "title": "La Sirena Swim Coverup",
-  "handle": "la-sirena-swim-coverup"
+  "handle": "la-sirena-swim-coverup",
+  "shopify": "10529118159034"
  },
  {
   "key": "SWIM3-19-OPS-C",
@@ -1014,7 +1070,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "The Reef Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "the-reef-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "the-reef-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529118257338"
  },
  {
   "key": "SWIM3-19-OPS-G",
@@ -1036,7 +1093,8 @@
   "letter": "G",
   "variant": "Ghost Body",
   "title": "The Reef Ruffle One-Piece Swimsuit · Ghost Body",
-  "handle": "the-reef-ruffle-one-piece-swimsuit-ghost-body"
+  "handle": "the-reef-ruffle-one-piece-swimsuit-ghost-body",
+  "shopify": "10529118322874"
  },
  {
   "key": "SWIM3-19-TWO",
@@ -1051,7 +1109,8 @@
   ],
   "kind": "ls2",
   "title": "The Reef Long Sleeve Two-Piece Swimsuit",
-  "handle": "the-reef-long-sleeve-two-piece-swimsuit"
+  "handle": "the-reef-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529118355642"
  },
  {
   "key": "SWIM3-19-COV",
@@ -1067,7 +1126,8 @@
   ],
   "kind": "cov",
   "title": "The Reef Swim Coverup",
-  "handle": "the-reef-swim-coverup"
+  "handle": "the-reef-swim-coverup",
+  "shopify": "10529118585018"
  },
  {
   "key": "SWIM3-20-OPS-C",
@@ -1089,7 +1149,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Aurora Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "aurora-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "aurora-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529118847162"
  },
  {
   "key": "SWIM3-20-OPS-G",
@@ -1111,7 +1172,8 @@
   "letter": "G",
   "variant": "Ghost Body",
   "title": "Aurora Ruffle One-Piece Swimsuit · Ghost Body",
-  "handle": "aurora-ruffle-one-piece-swimsuit-ghost-body"
+  "handle": "aurora-ruffle-one-piece-swimsuit-ghost-body",
+  "shopify": "10529118945466"
  },
  {
   "key": "SWIM3-20-TWO",
@@ -1126,7 +1188,8 @@
   ],
   "kind": "ls2",
   "title": "Aurora Long Sleeve Two-Piece Swimsuit",
-  "handle": "aurora-long-sleeve-two-piece-swimsuit"
+  "handle": "aurora-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529118912698"
  },
  {
   "key": "SWIM3-20-COV",
@@ -1142,7 +1205,8 @@
   ],
   "kind": "cov",
   "title": "Aurora Swim Coverup",
-  "handle": "aurora-swim-coverup"
+  "handle": "aurora-swim-coverup",
+  "shopify": "10529119273146"
  },
  {
   "key": "SWIM3-21-OPS-F",
@@ -1164,7 +1228,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Clockwork Reef Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "clockwork-reef-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "clockwork-reef-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529119600826"
  },
  {
   "key": "SWIM3-21-TWO",
@@ -1179,7 +1244,8 @@
   ],
   "kind": "ls2",
   "title": "Clockwork Reef Long Sleeve Two-Piece Swimsuit",
-  "handle": "clockwork-reef-long-sleeve-two-piece-swimsuit"
+  "handle": "clockwork-reef-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529119436986"
  },
  {
   "key": "SWIM3-21-COV",
@@ -1195,7 +1261,8 @@
   ],
   "kind": "cov",
   "title": "Clockwork Reef Swim Coverup",
-  "handle": "clockwork-reef-swim-coverup"
+  "handle": "clockwork-reef-swim-coverup",
+  "shopify": "10529119895738"
  },
  {
   "key": "SWIM3-22-OPS-C",
@@ -1217,7 +1284,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Got Away Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "got-away-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "got-away-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529120157882"
  },
  {
   "key": "SWIM3-22-OPS-F",
@@ -1239,7 +1307,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Got Away Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "got-away-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "got-away-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529120452794"
  },
  {
   "key": "SWIM3-22-TWO",
@@ -1254,7 +1323,8 @@
   ],
   "kind": "ls2",
   "title": "Got Away Long Sleeve Two-Piece Swimsuit",
-  "handle": "got-away-long-sleeve-two-piece-swimsuit"
+  "handle": "got-away-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529120387258"
  },
  {
   "key": "SWIM3-22-COV",
@@ -1270,7 +1340,8 @@
   ],
   "kind": "cov",
   "title": "Got Away Swim Coverup",
-  "handle": "got-away-swim-coverup"
+  "handle": "got-away-swim-coverup",
+  "shopify": "10529120714938"
  },
  {
   "key": "SWIM3-23-OPS-C",
@@ -1292,7 +1363,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "The Letter Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "the-letter-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "the-letter-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529120747706"
  },
  {
   "key": "SWIM3-23-OPS-F",
@@ -1314,7 +1386,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "The Letter Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "the-letter-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "the-letter-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529120911546"
  },
  {
   "key": "SWIM3-23-TWO",
@@ -1329,7 +1402,8 @@
   ],
   "kind": "ls2",
   "title": "The Letter Long Sleeve Two-Piece Swimsuit",
-  "handle": "the-letter-long-sleeve-two-piece-swimsuit"
+  "handle": "the-letter-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529121042618"
  },
  {
   "key": "SWIM3-23-COV",
@@ -1345,7 +1419,8 @@
   ],
   "kind": "cov",
   "title": "The Letter Swim Coverup",
-  "handle": "the-letter-swim-coverup"
+  "handle": "the-letter-swim-coverup",
+  "shopify": "10529121108154"
  },
  {
   "key": "SWIM3-26-OPS-D",
@@ -1367,7 +1442,8 @@
   "letter": "D",
   "variant": "Ghost Ruffle",
   "title": "Sea Fan Ruffle One-Piece Swimsuit · Ghost Ruffle",
-  "handle": "sea-fan-ruffle-one-piece-swimsuit-ghost-ruffle"
+  "handle": "sea-fan-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "shopify": "10529121370298"
  },
  {
   "key": "SWIM3-26-OPS-F",
@@ -1389,7 +1465,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Sea Fan Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "sea-fan-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "sea-fan-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529121501370"
  },
  {
   "key": "SWIM3-26-TWO",
@@ -1404,7 +1481,8 @@
   ],
   "kind": "ls2",
   "title": "Sea Fan Long Sleeve Two-Piece Swimsuit",
-  "handle": "sea-fan-long-sleeve-two-piece-swimsuit"
+  "handle": "sea-fan-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529121534138"
  },
  {
   "key": "SWIM3-26-COV",
@@ -1420,7 +1498,8 @@
   ],
   "kind": "cov",
   "title": "Sea Fan Swim Coverup",
-  "handle": "sea-fan-swim-coverup"
+  "handle": "sea-fan-swim-coverup",
+  "shopify": "10529121796282"
  },
  {
   "key": "SWIM3-27-OPS-B",
@@ -1442,7 +1521,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Star Chart Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "star-chart-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "star-chart-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529122025658"
  },
  {
   "key": "SWIM3-27-OPS-F",
@@ -1464,7 +1544,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Star Chart Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "star-chart-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "star-chart-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529122123962"
  },
  {
   "key": "SWIM3-27-TWO",
@@ -1479,7 +1560,8 @@
   ],
   "kind": "ls2",
   "title": "Star Chart Long Sleeve Two-Piece Swimsuit",
-  "handle": "star-chart-long-sleeve-two-piece-swimsuit"
+  "handle": "star-chart-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529122287802"
  },
  {
   "key": "SWIM3-27-COV",
@@ -1495,7 +1577,8 @@
   ],
   "kind": "cov",
   "title": "Star Chart Swim Coverup",
-  "handle": "star-chart-swim-coverup"
+  "handle": "star-chart-swim-coverup",
+  "shopify": "10529122582714"
  },
  {
   "key": "SWIM3-28-OPS-C",
@@ -1517,7 +1600,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Moon Jelly Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "moon-jelly-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "moon-jelly-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529122844858"
  },
  {
   "key": "SWIM3-28-OPS-F",
@@ -1539,7 +1623,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Moon Jelly Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "moon-jelly-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "moon-jelly-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529122910394"
  },
  {
   "key": "SWIM3-28-TWO",
@@ -1554,7 +1639,8 @@
   ],
   "kind": "ls2",
   "title": "Moon Jelly Long Sleeve Two-Piece Swimsuit",
-  "handle": "moon-jelly-long-sleeve-two-piece-swimsuit"
+  "handle": "moon-jelly-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529123074234"
  },
  {
   "key": "SWIM3-28-COV",
@@ -1570,7 +1656,8 @@
   ],
   "kind": "cov",
   "title": "Moon Jelly Swim Coverup",
-  "handle": "moon-jelly-swim-coverup"
+  "handle": "moon-jelly-swim-coverup",
+  "shopify": "10529123336378"
  },
  {
   "key": "SWIM3-29-OPS-E",
@@ -1592,7 +1679,8 @@
   "letter": "E",
   "variant": "His-Print Ruffle",
   "title": "Bait Ball Ruffle One-Piece Swimsuit · His-Print Ruffle",
-  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-print-ruffle"
+  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "shopify": "10529123369146"
  },
  {
   "key": "SWIM3-29-OPS-F",
@@ -1614,7 +1702,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Bait Ball Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529123434682"
  },
  {
   "key": "SWIM3-29-TWO",
@@ -1629,7 +1718,8 @@
   ],
   "kind": "ls2",
   "title": "Bait Ball Long Sleeve Two-Piece Swimsuit",
-  "handle": "bait-ball-long-sleeve-two-piece-swimsuit"
+  "handle": "bait-ball-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529123598522"
  },
  {
   "key": "SWIM3-29-COV",
@@ -1645,7 +1735,8 @@
   ],
   "kind": "cov",
   "title": "Bait Ball Swim Coverup",
-  "handle": "bait-ball-swim-coverup"
+  "handle": "bait-ball-swim-coverup",
+  "shopify": "10529123664058"
  },
  {
   "key": "SWIM3-29-COV6",
@@ -1662,7 +1753,8 @@
   "kind": "cov",
   "his": true,
   "title": "Hammerhead School Swim Coverup",
-  "handle": "hammerhead-school-swim-coverup"
+  "handle": "hammerhead-school-swim-coverup",
+  "shopify": "10529123860666"
  },
  {
   "key": "SWIM3-30-OPS-C",
@@ -1684,7 +1776,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Caustics Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "caustics-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "caustics-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529124090042"
  },
  {
   "key": "SWIM3-30-TWO",
@@ -1699,7 +1792,8 @@
   ],
   "kind": "ls2",
   "title": "Caustics Long Sleeve Two-Piece Swimsuit",
-  "handle": "caustics-long-sleeve-two-piece-swimsuit"
+  "handle": "caustics-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529123958970"
  },
  {
   "key": "SWIM3-30-COV",
@@ -1715,7 +1809,8 @@
   ],
   "kind": "cov",
   "title": "Caustics Swim Coverup",
-  "handle": "caustics-swim-coverup"
+  "handle": "caustics-swim-coverup",
+  "shopify": "10529124221114"
  },
  {
   "key": "SWIM3-31-OPS-C",
@@ -1737,7 +1832,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Seagrass Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "seagrass-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "seagrass-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529124548794"
  },
  {
   "key": "SWIM3-31-OPS-F",
@@ -1759,7 +1855,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Seagrass Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "seagrass-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "seagrass-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529124745402"
  },
  {
   "key": "SWIM3-31-TWO",
@@ -1774,7 +1871,8 @@
   ],
   "kind": "ls2",
   "title": "Seagrass Long Sleeve Two-Piece Swimsuit",
-  "handle": "seagrass-long-sleeve-two-piece-swimsuit"
+  "handle": "seagrass-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529124614330"
  },
  {
   "key": "SWIM3-31-COV",
@@ -1790,7 +1888,8 @@
   ],
   "kind": "cov",
   "title": "Seagrass Swim Coverup",
-  "handle": "seagrass-swim-coverup"
+  "handle": "seagrass-swim-coverup",
+  "shopify": "10529125040314"
  },
  {
   "key": "SWIM3-35-OPS-C",
@@ -1812,7 +1911,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Lemon Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "lemon-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "lemon-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529125236922"
  },
  {
   "key": "SWIM3-35-OPS-F",
@@ -1834,7 +1934,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Lemon Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "lemon-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "lemon-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529125269690"
  },
  {
   "key": "SWIM3-35-OPS-G",
@@ -1856,7 +1957,8 @@
   "letter": "G",
   "variant": "Ghost Body",
   "title": "Lemon Ruffle One-Piece Swimsuit · Ghost Body",
-  "handle": "lemon-ruffle-one-piece-swimsuit-ghost-body"
+  "handle": "lemon-ruffle-one-piece-swimsuit-ghost-body",
+  "shopify": "10529125531834"
  },
  {
   "key": "SWIM3-35-TWO",
@@ -1871,7 +1973,8 @@
   ],
   "kind": "ls2",
   "title": "Lemon Long Sleeve Two-Piece Swimsuit",
-  "handle": "lemon-long-sleeve-two-piece-swimsuit"
+  "handle": "lemon-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529125597370"
  },
  {
   "key": "SWIM3-35-COV",
@@ -1887,7 +1990,8 @@
   ],
   "kind": "cov",
   "title": "Lemon Swim Coverup",
-  "handle": "lemon-swim-coverup"
+  "handle": "lemon-swim-coverup",
+  "shopify": "10529125630138"
  },
  {
   "key": "SWIM3-36-OPS-B",
@@ -1909,7 +2013,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Pearl Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "pearl-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "pearl-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529125925050"
  },
  {
   "key": "SWIM3-36-OPS-C",
@@ -1931,7 +2036,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Pearl Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "pearl-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "pearl-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529126056122"
  },
  {
   "key": "SWIM3-36-OPS-H",
@@ -1953,7 +2059,8 @@
   "letter": "H",
   "variant": "Solid Body",
   "title": "Pearl Ruffle One-Piece Swimsuit · Solid Body",
-  "handle": "pearl-ruffle-one-piece-swimsuit-solid-body"
+  "handle": "pearl-ruffle-one-piece-swimsuit-solid-body",
+  "shopify": "10529126088890"
  },
  {
   "key": "SWIM3-36-TWO",
@@ -1968,7 +2075,8 @@
   ],
   "kind": "ls2",
   "title": "Pearl Long Sleeve Two-Piece Swimsuit",
-  "handle": "pearl-long-sleeve-two-piece-swimsuit"
+  "handle": "pearl-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529126547642"
  },
  {
   "key": "SWIM3-36-COV",
@@ -1984,7 +2092,8 @@
   ],
   "kind": "cov",
   "title": "Pearl Swim Coverup",
-  "handle": "pearl-swim-coverup"
+  "handle": "pearl-swim-coverup",
+  "shopify": "10529126777018"
  },
  {
   "key": "SWIM3-38-OPS-C",
@@ -2006,7 +2115,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Sea Star Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "sea-star-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "sea-star-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529126842554"
  },
  {
   "key": "SWIM3-38-OPS-F",
@@ -2028,7 +2138,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Sea Star Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "sea-star-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "sea-star-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529127039162"
  },
  {
   "key": "SWIM3-38-OPS-H",
@@ -2050,7 +2161,8 @@
   "letter": "H",
   "variant": "Solid Body",
   "title": "Sea Star Ruffle One-Piece Swimsuit · Solid Body",
-  "handle": "sea-star-ruffle-one-piece-swimsuit-solid-body"
+  "handle": "sea-star-ruffle-one-piece-swimsuit-solid-body",
+  "shopify": "10529127334074"
  },
  {
   "key": "SWIM3-38-TWO",
@@ -2065,7 +2177,8 @@
   ],
   "kind": "ls2",
   "title": "Sea Star Long Sleeve Two-Piece Swimsuit",
-  "handle": "sea-star-long-sleeve-two-piece-swimsuit"
+  "handle": "sea-star-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529127301306"
  },
  {
   "key": "SWIM3-38-COV",
@@ -2081,7 +2194,8 @@
   ],
   "kind": "cov",
   "title": "Sea Star Swim Coverup",
-  "handle": "sea-star-swim-coverup"
+  "handle": "sea-star-swim-coverup",
+  "shopify": "10529127661754"
  },
  {
   "key": "SWIM3-39-OPS-C",
@@ -2103,7 +2217,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Flamingo Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "flamingo-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "flamingo-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529127923898"
  },
  {
   "key": "SWIM3-39-OPS-F",
@@ -2125,7 +2240,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Flamingo Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "flamingo-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "flamingo-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529128022202"
  },
  {
   "key": "SWIM3-39-OPS-H",
@@ -2147,7 +2263,8 @@
   "letter": "H",
   "variant": "Solid Body",
   "title": "Flamingo Ruffle One-Piece Swimsuit · Solid Body",
-  "handle": "flamingo-ruffle-one-piece-swimsuit-solid-body"
+  "handle": "flamingo-ruffle-one-piece-swimsuit-solid-body",
+  "shopify": "10529128186042"
  },
  {
   "key": "SWIM3-39-TWO",
@@ -2162,7 +2279,8 @@
   ],
   "kind": "ls2",
   "title": "Flamingo Long Sleeve Two-Piece Swimsuit",
-  "handle": "flamingo-long-sleeve-two-piece-swimsuit"
+  "handle": "flamingo-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529128317114"
  },
  {
   "key": "SWIM3-39-COV",
@@ -2178,7 +2296,8 @@
   ],
   "kind": "cov",
   "title": "Flamingo Swim Coverup",
-  "handle": "flamingo-swim-coverup"
+  "handle": "flamingo-swim-coverup",
+  "shopify": "10529128349882"
  },
  {
   "key": "SWIM3-41-OPS-C",
@@ -2200,7 +2319,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Ink Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "ink-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "ink-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529128546490"
  },
  {
   "key": "SWIM3-41-OPS-E",
@@ -2222,7 +2342,8 @@
   "letter": "E",
   "variant": "His-Print Ruffle",
   "title": "Ink Ruffle One-Piece Swimsuit · His-Print Ruffle",
-  "handle": "ink-ruffle-one-piece-swimsuit-his-print-ruffle"
+  "handle": "ink-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "shopify": "10529128710330"
  },
  {
   "key": "SWIM3-41-OPS-F",
@@ -2244,7 +2365,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Ink Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "ink-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "ink-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529128775866"
  },
  {
   "key": "SWIM3-41-TWO",
@@ -2259,7 +2381,8 @@
   ],
   "kind": "ls2",
   "title": "Ink Long Sleeve Two-Piece Swimsuit",
-  "handle": "ink-long-sleeve-two-piece-swimsuit"
+  "handle": "ink-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529129005242"
  },
  {
   "key": "SWIM3-41-COV",
@@ -2275,7 +2398,8 @@
   ],
   "kind": "cov",
   "title": "Ink Swim Coverup",
-  "handle": "ink-swim-coverup"
+  "handle": "ink-swim-coverup",
+  "shopify": "10529129103546"
  },
  {
   "key": "SWIM3-42-OPS-C",
@@ -2297,7 +2421,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Kelp Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "kelp-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "kelp-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529129234618"
  },
  {
   "key": "SWIM3-42-OPS-F",
@@ -2319,7 +2444,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Kelp Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "kelp-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "kelp-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529129463994"
  },
  {
   "key": "SWIM3-42-TWO",
@@ -2334,7 +2460,8 @@
   ],
   "kind": "ls2",
   "title": "Kelp Long Sleeve Two-Piece Swimsuit",
-  "handle": "kelp-long-sleeve-two-piece-swimsuit"
+  "handle": "kelp-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529129529530"
  },
  {
   "key": "SWIM3-42-COV",
@@ -2350,7 +2477,8 @@
   ],
   "kind": "cov",
   "title": "Kelp Swim Coverup",
-  "handle": "kelp-swim-coverup"
+  "handle": "kelp-swim-coverup",
+  "shopify": "10529129758906"
  },
  {
   "key": "SWIM3-43-OPS-B",
@@ -2372,7 +2500,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Sailor Knots Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "sailor-knots-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529129857210"
  },
  {
   "key": "SWIM3-43-OPS-C",
@@ -2384,7 +2513,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Sailor Knots Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "sailor-knots-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529174257850"
  },
  {
   "key": "SWIM3-43-OPS-F",
@@ -2406,7 +2536,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Sailor Knots Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "sailor-knots-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529129988282"
  },
  {
   "key": "SWIM3-43-TWO",
@@ -2421,7 +2552,8 @@
   ],
   "kind": "ls2",
   "title": "Sailor Knots Long Sleeve Two-Piece Swimsuit",
-  "handle": "sailor-knots-long-sleeve-two-piece-swimsuit"
+  "handle": "sailor-knots-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529130086586"
  },
  {
   "key": "SWIM3-43-COV",
@@ -2437,7 +2569,8 @@
   ],
   "kind": "cov",
   "title": "Sailor Knots Swim Coverup",
-  "handle": "sailor-knots-swim-coverup"
+  "handle": "sailor-knots-swim-coverup",
+  "shopify": "10529130381498"
  },
  {
   "key": "SWIM3-44-OPS-B",
@@ -2459,7 +2592,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Signal Flags Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "signal-flags-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529130807482"
  },
  {
   "key": "SWIM3-44-OPS-G",
@@ -2481,7 +2615,8 @@
   "letter": "G",
   "variant": "Ghost Body",
   "title": "Signal Flags Ruffle One-Piece Swimsuit · Ghost Body",
-  "handle": "signal-flags-ruffle-one-piece-swimsuit-ghost-body"
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-ghost-body",
+  "shopify": "10529131069626"
  },
  {
   "key": "SWIM3-44-OPS-H",
@@ -2503,7 +2638,8 @@
   "letter": "H",
   "variant": "Solid Body",
   "title": "Signal Flags Ruffle One-Piece Swimsuit · Solid Body",
-  "handle": "signal-flags-ruffle-one-piece-swimsuit-solid-body"
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-solid-body",
+  "shopify": "10529131299002"
  },
  {
   "key": "SWIM3-44-TWO",
@@ -2518,7 +2654,8 @@
   ],
   "kind": "ls2",
   "title": "Signal Flags Long Sleeve Two-Piece Swimsuit",
-  "handle": "signal-flags-long-sleeve-two-piece-swimsuit"
+  "handle": "signal-flags-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529131528378"
  },
  {
   "key": "SWIM3-44-COV",
@@ -2534,7 +2671,8 @@
   ],
   "kind": "cov",
   "title": "Signal Flags Swim Coverup",
-  "handle": "signal-flags-swim-coverup"
+  "handle": "signal-flags-swim-coverup",
+  "shopify": "10529131987130"
  },
  {
   "key": "SWIM3-45-OPS-B",
@@ -2556,7 +2694,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Bubbles Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "bubbles-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "bubbles-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529132249274"
  },
  {
   "key": "SWIM3-45-OPS-C",
@@ -2578,7 +2717,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Bubbles Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "bubbles-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "bubbles-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529132544186"
  },
  {
   "key": "SWIM3-45-TWO",
@@ -2593,7 +2733,8 @@
   ],
   "kind": "ls2",
   "title": "Bubbles Long Sleeve Two-Piece Swimsuit",
-  "handle": "bubbles-long-sleeve-two-piece-swimsuit"
+  "handle": "bubbles-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529132576954"
  },
  {
   "key": "SWIM3-45-COV",
@@ -2609,7 +2750,8 @@
   ],
   "kind": "cov",
   "title": "Bubbles Swim Coverup",
-  "handle": "bubbles-swim-coverup"
+  "handle": "bubbles-swim-coverup",
+  "shopify": "10529132642490"
  },
  {
   "key": "SWIM3-46-OPS-B",
@@ -2631,7 +2773,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Sea Glass Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "sea-glass-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "sea-glass-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529132937402"
  },
  {
   "key": "SWIM3-46-OPS-C",
@@ -2653,7 +2796,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Sea Glass Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "sea-glass-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "sea-glass-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529133068474"
  },
  {
   "key": "SWIM3-46-TWO",
@@ -2668,7 +2812,8 @@
   ],
   "kind": "ls2",
   "title": "Sea Glass Long Sleeve Two-Piece Swimsuit",
-  "handle": "sea-glass-long-sleeve-two-piece-swimsuit"
+  "handle": "sea-glass-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529132970170"
  },
  {
   "key": "SWIM3-46-COV",
@@ -2684,7 +2829,8 @@
   ],
   "kind": "cov",
   "title": "Sea Glass Swim Coverup",
-  "handle": "sea-glass-swim-coverup"
+  "handle": "sea-glass-swim-coverup",
+  "shopify": "10529133297850"
  },
  {
   "key": "SWIM3-47-OPS-B",
@@ -2706,7 +2852,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Batik Bloom Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "batik-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "batik-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529133461690"
  },
  {
   "key": "SWIM3-47-OPS-F",
@@ -2728,7 +2875,8 @@
   "letter": "F",
   "variant": "His Ghost Ruffle",
   "title": "Batik Bloom Ruffle One-Piece Swimsuit · His Ghost Ruffle",
-  "handle": "batik-bloom-ruffle-one-piece-swimsuit-his-ghost-ruffle"
+  "handle": "batik-bloom-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "shopify": "10529133527226"
  },
  {
   "key": "SWIM3-47-TWO",
@@ -2743,7 +2891,8 @@
   ],
   "kind": "ls2",
   "title": "Batik Bloom Long Sleeve Two-Piece Swimsuit",
-  "handle": "batik-bloom-long-sleeve-two-piece-swimsuit"
+  "handle": "batik-bloom-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529133625530"
  },
  {
   "key": "SWIM3-47-COV",
@@ -2759,7 +2908,8 @@
   ],
   "kind": "cov",
   "title": "Batik Bloom Swim Coverup",
-  "handle": "batik-bloom-swim-coverup"
+  "handle": "batik-bloom-swim-coverup",
+  "shopify": "10529133789370"
  },
  {
   "key": "SWIM3-48-OPS-B",
@@ -2781,7 +2931,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Fan Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "fan-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "fan-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529134084282"
  },
  {
   "key": "SWIM3-48-TWO",
@@ -2796,7 +2947,8 @@
   ],
   "kind": "ls2",
   "title": "Fan Long Sleeve Two-Piece Swimsuit",
-  "handle": "fan-long-sleeve-two-piece-swimsuit"
+  "handle": "fan-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529134018746"
  },
  {
   "key": "SWIM3-48-COV",
@@ -2812,7 +2964,8 @@
   ],
   "kind": "cov",
   "title": "Fan Swim Coverup",
-  "handle": "fan-swim-coverup"
+  "handle": "fan-swim-coverup",
+  "shopify": "10529134346426"
  },
  {
   "key": "SWIM3-49-OPS-B",
@@ -2834,7 +2987,8 @@
   "letter": "B",
   "variant": "Pinstripe Ruffle",
   "title": "Cleaner Shrimp Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
-  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-pinstripe-ruffle"
+  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "shopify": "10529134674106"
  },
  {
   "key": "SWIM3-49-OPS-C",
@@ -2856,7 +3010,8 @@
   "letter": "C",
   "variant": "Accent Ruffle",
   "title": "Cleaner Shrimp Ruffle One-Piece Swimsuit · Accent Ruffle",
-  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-accent-ruffle"
+  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-accent-ruffle",
+  "shopify": "10529134739642"
  },
  {
   "key": "SWIM3-49-TWO",
@@ -2871,7 +3026,8 @@
   ],
   "kind": "ls2",
   "title": "Cleaner Shrimp Long Sleeve Two-Piece Swimsuit",
-  "handle": "cleaner-shrimp-long-sleeve-two-piece-swimsuit"
+  "handle": "cleaner-shrimp-long-sleeve-two-piece-swimsuit",
+  "shopify": "10529134706874"
  },
  {
   "key": "SWIM3-49-COV",
@@ -2887,6 +3043,7 @@
   ],
   "kind": "cov",
   "title": "Cleaner Shrimp Swim Coverup",
-  "handle": "cleaner-shrimp-swim-coverup"
+  "handle": "cleaner-shrimp-swim-coverup",
+  "shopify": "10529135001786"
  }
 ]

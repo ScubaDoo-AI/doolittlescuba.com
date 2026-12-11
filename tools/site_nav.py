@@ -6,7 +6,7 @@ Shop and Our story open a drop-down (<details>, so it works without JavaScript):
              groups are top-level items, here they stay under Shop so the header keeps its five links and the count):
              Tees:          All tees, Signature Series, Certified-ish, Surface Interval; Off topic: 1N73LL1G3NC3, Off-World Hunt Club
              Caps & layers: Caps & beanies, Jackets, Masks (11 Dec), Cap & tee pairs
-             Swim:          His & hers sets, Bikinis, Rash guards
+             Swim:          His & hers sets, by style (11 Dec: ruffle one-pieces, long sleeve two-pieces, coverups, coming soon), Rash guards
              Boat & home:   Towels, Blankets & pillows, Body pillows, Bags (8 Dec), Stickers
              Organic and Everything left the menu (8 Dec 2026); /organic/ stays reachable from the home deck.
   Our story  About us, Logbook, Workshop, Contact
@@ -40,7 +40,10 @@ CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
         (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
 SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
         ('/swim/?style=op', 'One-piece swimsuits', 'nav-swim-one-piece'),   # 8 Dec 2026: swim by style
+        ('/swim/?style=rop', 'Ruffle one-pieces', 'nav-swim-ruffle'),   # 11 Dec 2026: the three PrintKK pieces, coming soon
         ('/swim/?style=bikini', 'Bikinis', 'nav-bikinis'),
+        ('/swim/?style=ls2', 'Long sleeve two-pieces', 'nav-swim-two-piece'),
+        ('/swim/?style=cov', 'Coverups', 'nav-swim-coverups'),
         ('/swim/?style=tr', 'Swim trunks', 'nav-swim-trunks'),
         ('/swim/?style=bs', 'Board shorts', 'nav-swim-board-shorts'),
         ('/rash-guards/', 'Rash guards', 'nav-rashguards')]

@@ -8,6 +8,13 @@ is shown the same way: one front and one back mockup on navy (Eric, 6 Dec 2026).
 set:NN, collection his-and-hers-swim. The list is tools/swim.json (pair name, hers / his design names, product handles,
 Shopify image file names, trim colour); the images are the Shopify product mockups on the brand navy background.
 
+11 Dec 2026 (Eric: "Add these items to the shop and website as coming soon"): three more pieces for her in every pair,
+made to order by PrintKK and not on sale yet: an off-shoulder ruffle one-piece (one card per ruffle style Eric picked,
+74 in all), a long sleeve two-piece (41) and a coverup (42; pair 29 has a second one in his print). The list is
+tools/kk_swim.json; their Shopify images are in tools/kk_swim_images.json (written from the listing job's report).
+Their cards say "Coming soon" and link to the shop listing, which says the same (tag hold:coming-soon). These pieces
+are shown worn, with no face in the picture (Eric, 10 Dec 2026); the ruffle one-piece leads with its flat front and back.
+
 Copy rule (Eric, 5 Dec 2026): the artwork credit is "made, compiled and edited by Eric"; never mention AI or
 computer-generated imagery, and never say "drawn by hand" for this line.
 
@@ -29,6 +36,11 @@ KINDS = [('op', 'One-piece swimsuit', '$49', '$53', 'XS–3XL'),
          ('bd', 'Bandeau bikini', '$55', '$65', '2XS–6XL'),
          ('tr', 'Swim trunks', '$68', '$78', '2XS–6XL'),
          ('bs', 'Board shorts', '$72', '$82', '2XS–6XL')]
+# 11 Dec 2026: the Coming soon pieces. key, garment, price, sizes
+KK = json.load(open(os.path.join(ROOT, 'tools', 'kk_swim.json'), encoding='utf-8'))
+KKIMG = json.load(open(os.path.join(ROOT, 'tools', 'kk_swim_images.json'), encoding='utf-8'))
+KK_KINDS = {'rop': ('Ruffle one-piece', '$49', 'XS–2XL'), 'ls2': ('Long sleeve two-piece', '$59', 'S–2XL'), 'cov': ('Swim coverup', '$39', 'One size')}
+STYLE_KEYS = [k[0] for k in KINDS] + list(KK_KINDS)
 E = html.escape
 
 
@@ -52,6 +64,32 @@ def card(s, key, garment, price, top, sizes):
             f'<span class="sw-buy"><span class="price">{price}–{top}</span><a class="txt" href="{url}" data-umami-event="swim-shop" data-umami-event-swim="{s["n"]}-{key}">In the shop &rarr;</a></span>'
             f'<span class="sh-flip" role="group" aria-label="Show the front or the back"><button type="button" class="on" data-side="front" aria-pressed="true">Front</button>'
             f'<button type="button" data-side="back" aria-pressed="false">Back</button></span></figcaption></figure>')
+
+
+def kk_card(s, e):
+    """A Coming soon piece: same card as the others, with the Coming soon tag beside the shop link."""
+    garment, price, sizes = KK_KINDS[e['kind']]
+    name = s['his'] if e.get('his') else s['hers']
+    what = garment + (f', {e["variant"]}' if e.get('variant') else '') + (' in his print' if e.get('his') else '')
+    front, back = (f'{CDN}{u}&width=1400' for u in KKIMG[e['key']])
+    thumb = f'{CDN}{KKIMG[e["key"]][0]}&width=600'
+    url = f'{SHOP}/products/{e["handle"]}'
+    cid = slug(name) + '-' + e['kind'] + (('-' + slug(e['variant'])) if e.get('variant') else '')
+    ev = f'{s["n"]}-{e["kind"]}{e.get("letter", "")}'
+    view = 'front' if e['kind'] == 'rop' else 'worn, front'
+    return (f'<figure class="sh sw" id="d-{cid}" data-kind="swim" data-line="swim" data-slug="{cid}" data-code="SWIM-{s["n"]}" data-set="{s["n"]}" data-style="{e["kind"]}" data-price="{price}">'
+            f'<button type="button" class="sh-img" data-front="{front}" data-back="{back}" '
+            f'data-cap="{E(name)} — {E(what.lower())} · {E(s["pair"])} · {price} · coming soon" data-umami-event="swim-open" data-umami-event-swim="{ev}">'
+            f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(name)} {E(what.lower())}, part of the {E(s["pair"])} pair: {view}"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(name)}</span><span class="mono sw-who">Hers</span></span>'
+            f'<span class="dz-s">{E(what)} · {sizes}</span>'
+            f'<span class="sw-buy"><span class="price">{price}</span><span class="sw-soon">Coming soon</span><a class="txt" href="{url}" data-umami-event="swim-shop" data-umami-event-swim="{ev}">In the shop &rarr;</a></span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the front or the back"><button type="button" class="on" data-side="front" aria-pressed="true">Front</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Back</button></span></figcaption></figure>')
+
+
+def _each(suffix):
+    return ','.join(f'#pairs[data-style="{k}"]{suffix}' for k in STYLE_KEYS)
 
 
 STYLE = '''<style>
@@ -79,23 +117,28 @@ STYLE = '''<style>
 .sw-styles a{display:inline-block;padding:7px 14px;border:1px solid var(--rule);border-radius:999px;font-size:var(--s-1);text-decoration:none;color:var(--ink);font-weight:600}
 .sw-styles a:hover{border-color:#C8202A;color:#C8202A}
 .sw-styles a[aria-current="true"]{background:#C8202A;border-color:#C8202A;color:#fff}
-#pairs[data-style="op"] .sw:not([data-style="op"]),#pairs[data-style="hw"] .sw:not([data-style="hw"]),#pairs[data-style="st"] .sw:not([data-style="st"]),
-#pairs[data-style="bd"] .sw:not([data-style="bd"]),#pairs[data-style="tr"] .sw:not([data-style="tr"]),#pairs[data-style="bs"] .sw:not([data-style="bs"]),
-#pairs[data-style="bikini"] .sw:not([data-style="hw"]):not([data-style="st"]):not([data-style="bd"]){display:none}
+%%HIDE%%
 #pairs[data-style] .sw-pair{margin-top:0}
 #pairs[data-style] .sw-pair > p,#pairs[data-style] .sw-index{display:none}
 #pairs[data-style] .sw-pair h3{font-size:var(--s1);margin-top:22px}
 /* one cut: a single grid of every pair's piece, not 41 one-card rows */
-#pairs[data-style="op"],#pairs[data-style="hw"],#pairs[data-style="st"],#pairs[data-style="bd"],#pairs[data-style="tr"],#pairs[data-style="bs"]{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 20px}
-#pairs[data-style="op"] > *,#pairs[data-style="hw"] > *,#pairs[data-style="st"] > *,#pairs[data-style="bd"] > *,#pairs[data-style="tr"] > *,#pairs[data-style="bs"] > *{grid-column:1/-1}
-#pairs[data-style="op"] .sw-pair,#pairs[data-style="hw"] .sw-pair,#pairs[data-style="st"] .sw-pair,#pairs[data-style="bd"] .sw-pair,#pairs[data-style="tr"] .sw-pair,#pairs[data-style="bs"] .sw-pair,#pairs[data-style="op"] .sw-grid,#pairs[data-style="hw"] .sw-grid,#pairs[data-style="st"] .sw-grid,#pairs[data-style="bd"] .sw-grid,#pairs[data-style="tr"] .sw-grid,#pairs[data-style="bs"] .sw-grid{display:contents}
-#pairs[data-style="op"] .sw-pair h3,#pairs[data-style="hw"] .sw-pair h3,#pairs[data-style="st"] .sw-pair h3,#pairs[data-style="bd"] .sw-pair h3,#pairs[data-style="tr"] .sw-pair h3,#pairs[data-style="bs"] .sw-pair h3{display:none}
-@media (max-width:900px){#pairs[data-style="op"],#pairs[data-style="hw"],#pairs[data-style="st"],#pairs[data-style="bd"],#pairs[data-style="tr"],#pairs[data-style="bs"]{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (max-width:640px){#pairs[data-style="op"],#pairs[data-style="hw"],#pairs[data-style="st"],#pairs[data-style="bd"],#pairs[data-style="tr"],#pairs[data-style="bs"]{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
+%%ONE%%{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 20px}
+%%ONE_ALL%%{grid-column:1/-1}
+%%ONE_PAIR%%,%%ONE_GRID%%{display:contents}
+%%ONE_H3%%{display:none}
+@media (max-width:900px){%%ONE%%{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:640px){%%ONE%%{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
+/* 11 Dec 2026: the Coming soon pieces */
+.sw-soon{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.sw-pair > p.sw-soon-h{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:22px 0 12px}
 .sw-three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;max-width:960px}
 @media (max-width:760px){.sw-three{grid-template-columns:1fr}}
 .sw-three h3{font-size:var(--s1);margin:0 0 8px}
 </style>'''
+STYLE = (STYLE.replace('%%HIDE%%', ','.join(f'#pairs[data-style="{k}"] .sw:not([data-style="{k}"])' for k in STYLE_KEYS)
+                                    + ',#pairs[data-style="bikini"] .sw:not([data-style="hw"]):not([data-style="st"]):not([data-style="bd"]){display:none}')
+         .replace('%%ONE_ALL%%', _each(' > *')).replace('%%ONE_PAIR%%', _each(' .sw-pair')).replace('%%ONE_GRID%%', _each(' .sw-grid'))
+         .replace('%%ONE_H3%%', _each(' .sw-pair h3')).replace('%%ONE%%', _each('')))
 
 
 def main_block():
@@ -103,7 +146,9 @@ def main_block():
     pairs = ''.join(
         f'<div class="sw-pair" id="pair-{s["n"]}"><h3>{E(s["pair"])} <span class="mono">pair {s["n"]}</span></h3>'
         f'<p>Hers: {E(s["hers"])}, as a one-piece or one of three bikini sets. His: {E(s["his"])}, as swim trunks or board shorts.</p>'
-        f'<div class="sh-grid sw-grid">{"".join(card(s, *k) for k in KINDS)}</div></div>' for s in SETS)
+        f'<div class="sh-grid sw-grid">{"".join(card(s, *k) for k in KINDS)}</div>'
+        f'<p class="sw-soon-h">Coming soon for her</p>'
+        f'<div class="sh-grid sw-grid">{"".join(kk_card(s, e) for e in KK if e["n"] == s["n"])}</div></div>' for s in SETS)
     index = ''.join(f'<li><a href="#pair-{s["n"]}">{E(s["pair"])}</a></li>' for s in SETS)
     h = SETS[0]
     hero = f'{CDN}{h["p"]["op"]["img"]["front"]}&width=900'
@@ -134,13 +179,13 @@ def main_block():
     <section id="pairs" aria-labelledby="pairs-h">
       <div class="head">
         <h2 id="pairs-h">The pairs</h2>
-        <p>Each pair is six pieces: her pattern on a one-piece and on high-waisted, string and bandeau bikini sets, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
+        <p>Each pair is six pieces: her pattern on a one-piece and on high-waisted, string and bandeau bikini sets, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Coming soon for her in every pair: an off-shoulder ruffle one-piece, a long sleeve two-piece and a coverup made to go with them. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
       </div>
-      <ul class="sw-styles" aria-label="Shop by style"><li><a href="/swim/#pairs" data-style="" data-umami-event="swim-style" data-umami-event-style="all">All pairs</a></li><li><a href="/swim/?style=op#pairs" data-style="op" data-umami-event="swim-style" data-umami-event-style="op">One-piece swimsuits</a></li><li><a href="/swim/?style=bikini#pairs" data-style="bikini" data-umami-event="swim-style" data-umami-event-style="bikini">Bikinis</a></li><li><a href="/swim/?style=hw#pairs" data-style="hw" data-umami-event="swim-style" data-umami-event-style="hw">High-waisted</a></li><li><a href="/swim/?style=st#pairs" data-style="st" data-umami-event="swim-style" data-umami-event-style="st">String</a></li><li><a href="/swim/?style=bd#pairs" data-style="bd" data-umami-event="swim-style" data-umami-event-style="bd">Bandeau</a></li><li><a href="/swim/?style=tr#pairs" data-style="tr" data-umami-event="swim-style" data-umami-event-style="tr">Swim trunks</a></li><li><a href="/swim/?style=bs#pairs" data-style="bs" data-umami-event="swim-style" data-umami-event-style="bs">Board shorts</a></li></ul>
+      <ul class="sw-styles" aria-label="Shop by style"><li><a href="/swim/#pairs" data-style="" data-umami-event="swim-style" data-umami-event-style="all">All pairs</a></li><li><a href="/swim/?style=op#pairs" data-style="op" data-umami-event="swim-style" data-umami-event-style="op">One-piece swimsuits</a></li><li><a href="/swim/?style=rop#pairs" data-style="rop" data-umami-event="swim-style" data-umami-event-style="rop">Ruffle one-pieces</a></li><li><a href="/swim/?style=bikini#pairs" data-style="bikini" data-umami-event="swim-style" data-umami-event-style="bikini">Bikinis</a></li><li><a href="/swim/?style=hw#pairs" data-style="hw" data-umami-event="swim-style" data-umami-event-style="hw">High-waisted</a></li><li><a href="/swim/?style=st#pairs" data-style="st" data-umami-event="swim-style" data-umami-event-style="st">String</a></li><li><a href="/swim/?style=bd#pairs" data-style="bd" data-umami-event="swim-style" data-umami-event-style="bd">Bandeau</a></li><li><a href="/swim/?style=ls2#pairs" data-style="ls2" data-umami-event="swim-style" data-umami-event-style="ls2">Long sleeve two-pieces</a></li><li><a href="/swim/?style=cov#pairs" data-style="cov" data-umami-event="swim-style" data-umami-event-style="cov">Coverups</a></li><li><a href="/swim/?style=tr#pairs" data-style="tr" data-umami-event="swim-style" data-umami-event-style="tr">Swim trunks</a></li><li><a href="/swim/?style=bs#pairs" data-style="bs" data-umami-event="swim-style" data-umami-event-style="bs">Board shorts</a></li></ul>
       <ul class="sw-index" aria-label="Jump to a pair">{index}</ul>
 {pairs}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/his-and-hers-swim" data-umami-event="swim-shop-collection">Shop all {n} pairs</a></p>
-      <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs. Patterns made, compiled and edited by Eric Doolittle. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
+      <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs; the Coming soon pieces are shown worn, in their maker&rsquo;s mockups. Patterns made, compiled and edited by Eric Doolittle. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
 
     <section id="swim-specs" aria-labelledby="specs-h">
@@ -201,6 +246,37 @@ def main_block():
           </dl>
         </div>
       </div>
+      <div class="head" style="margin-top:28px"><h2 id="soon-h">Coming soon</h2><p>Three more pieces for her in every pair. They are listed in the shop so you can see them, and open for orders once their samples pass.</p></div>
+      <div class="sw-three">
+        <div>
+          <h3>Ruffle one-piece</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>XS to 2XL</dd>
+            <dt>Fit</dt><dd>Off the shoulder, with a ruffle across the neckline front and back</dd>
+            <dt>Styles</dt><dd>One to three styles a pair, such as a pinstripe ruffle, an accent-colour ruffle, his print on the ruffle or a solid body</dd>
+            <dt>Fabric</dt><dd>Polyester swim fabric</dd>
+            <dt>Price</dt><dd>$49</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Long sleeve two-piece</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>S to 2XL</dd>
+            <dt>Fit</dt><dd>Long sleeve swim top cropped at the waist, with high-waisted bottoms</dd>
+            <dt>Fabric</dt><dd>Polyester and spandex</dd>
+            <dt>Price</dt><dd>$59</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Swim coverup</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>One size, 30 in long</dd>
+            <dt>Fit</dt><dd>Loose V-neck with short open sleeves and side slits; black lace trim</dd>
+            <dt>Fabric</dt><dd>Polyester and spandex</dd>
+            <dt>Price</dt><dd>$39</dd>
+          </dl>
+        </div>
+      </div>
       <p class="dz-note" style="margin-top:16px">All six are printed to order by Printful. Board shorts take longer to arrive than the other two. Light and white areas of any printed swimwear can be less opaque when wet.</p>
     </section>
 
@@ -233,7 +309,7 @@ SWIM_JS = r'''<script>DS.lightbox();
 (function(){var sec=document.getElementById('pairs'),links=document.querySelectorAll('.sw-styles a');
 function set(k){if(k)sec.setAttribute('data-style',k);else sec.removeAttribute('data-style');
 for(var i=0;i<links.length;i++){if(links[i].getAttribute('data-style')===k)links[i].setAttribute('aria-current','true');else links[i].removeAttribute('aria-current');}}
-var ok={op:1,bikini:1,hw:1,st:1,bd:1,tr:1,bs:1},q=(/[?&]style=([a-z]+)/.exec(location.search)||[])[1]||'';set(ok[q]?q:'');
+var ok={op:1,bikini:1,hw:1,st:1,bd:1,tr:1,bs:1,rop:1,ls2:1,cov:1},q=(/[?&]style=([a-z]+)/.exec(location.search)||[])[1]||'';set(ok[q]?q:'');
 for(var i=0;i<links.length;i++)links[i].addEventListener('click',function(e){e.preventDefault();var k=this.getAttribute('data-style');set(k);
 try{history.replaceState(null,'',k?'/swim/?style='+k:'/swim/');}catch(x){}});})();</script>'''
 
@@ -257,7 +333,7 @@ def build():
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", lambda m: SWIM_JS, tail)
     os.makedirs(f'{ROOT}/swim', exist_ok=True)
     open(f'{ROOT}/swim/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
-    print('swim/index.html:', len(SETS), 'pairs,', len(SETS) * len(KINDS), 'pieces')
+    print('swim/index.html:', len(SETS), 'pairs,', len(SETS) * len(KINDS), 'pieces,', len(KK), 'coming soon')
 
 
 if __name__ == '__main__':
