@@ -44,7 +44,7 @@ KIND = {
 }
 STYLE_LINE = {
     'A': 'All-Over: the {hers} print on the ruffle and on the body.',
-    'B': 'Pinstripe Ruffle: a pinstriped ruffle in the print’s own colours over a body in the {hers} print.',
+    'B': 'Pinstripe Ruffle: a solid ruffle finished with pinstripes at the hem, over a body in the {hers} print.',
     'C': 'Accent Ruffle: a solid ruffle in an accent colour taken from the print, over a body in the {hers} print.',
     'D': 'Ghost Ruffle: the ruffle carries a soft tonal version of the {hers} print; the body carries it in full colour.',
     'E': 'His-Print Ruffle: the ruffle carries his {his} print and the body carries her {hers} print.',
