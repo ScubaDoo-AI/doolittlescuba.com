@@ -1,0 +1,24 @@
+[
+ {
+  "code": "DS-PMAP-01",
+  "name": "Barracuda Cay",
+  "kind": "pirate map",
+  "handle": "barracuda-cay-pirate-map-woven-blanket",
+  "live": false,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "A tropical treasure map. Drop anchor at Parrot Cove, follow the red trail past the palms and smoking Mt. Boom, and dig where X marks the spot. Skull Rock keeps a sea cave for a mouth.",
+  "img": "ds-pmap-01"
+ },
+ {
+  "code": "DS-PMAP-02",
+  "name": "Fogbound Isle",
+  "kind": "pirate map",
+  "handle": "fogbound-isle-pirate-map-woven-blanket",
+  "live": false,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "A cold-water treasure map. Drop anchor at Cold Harbor, follow the red trail through the pines and round snow-capped Old Greybeard, and dig where X marks the spot. Foghorn Light stands watch offshore.",
+  "img": "ds-pmap-02"
+ }
+]

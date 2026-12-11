@@ -21,6 +21,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOP = 'https://shop.doolittlescuba.com'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 WOVEN = json.load(open(os.path.join(ROOT, 'tools', 'woven.json'), encoding='utf-8'))
+# 11 Dec 2026 (Eric: "Add to shop and site as coming soon"): the map blankets, tools/woven_maps.json. Blanket only, three
+# sizes, seven yarn colours. Held in the shop (tag hold:coming-soon), so the card says "Coming soon" and has no cart
+# picker; set "live": true per blanket when its sample passes and re-run. Images img/woven/maps/<img>-woven|-art(-t).webp.
+MAPS = json.load(open(os.path.join(ROOT, 'tools', 'woven_maps.json'), encoding='utf-8'))
 E = html.escape
 
 
@@ -57,6 +61,35 @@ def card(p):
             f'{flip}</figcaption></figure>')
 
 
+def map_card(c):
+    slug = re.sub(r'[^a-z0-9]+', '-', f'{c["name"]} {c["kind"]} blanket'.lower()).strip('-')
+    pr = 'from ' + money(c['min'])
+    base = f'/img/woven/maps/{c["img"]}'
+    buy = (f'<a class="txt" href="{SHOP}/products/{c["handle"]}" data-umami-event="woven-shop" data-umami-event-woven="{c["code"]}">In the shop &rarr;</a>'
+           if c.get('live') else '<span class="bp-soon">Coming soon</span>')
+    return (f'<figure class="sh wv" id="d-{slug}" data-kind="woven" data-line="woven-maps" data-slug="{slug}" data-code="{c["code"]}" data-price="{money(c["min"])}">'
+            f'<button type="button" class="sh-img" data-front="{base}-woven.webp" data-back="{base}-art.webp" '
+            f'data-cap="{E(c["name"])} {c["kind"]} woven blanket · 37 × 52, 50 × 60 or 60 × 80 in · {pr}" '
+            f'data-umami-event="woven-open" data-umami-event-woven="{c["code"]}">'
+            f'<img src="{base}-woven-t.webp" width="700" height="700" loading="lazy" decoding="async" draggable="false" alt="{E(c["name"])} {c["kind"]} woven blanket, woven preview at 50 x 60 in"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(c["name"])}</span><span class="mono wv-code">3 sizes</span></span>'
+            f'<span class="dz-s">{E(c["blurb"])}</span>'
+            f'<span class="wv-buy"><span class="price">{pr}</span>{buy}</span>'
+            '<span class="sh-flip" role="group" aria-label="Show the woven preview or the artwork"><button type="button" class="on" data-side="front" aria-pressed="true">Woven</button>'
+            '<button type="button" data-side="back" aria-pressed="false">Artwork</button></span></figcaption></figure>')
+
+
+def maps_block():
+    if not MAPS:
+        return ''
+    live = sum(1 for c in MAPS if c.get('live'))
+    state = ('In the shop now.' if live == len(MAPS) else
+             'The first samples are still to come, so they are marked Coming soon until one passes.')
+    return (f'<div class="wv-set" id="wv-maps"><h3>Map blankets <span class="mono">{len(MAPS)} blankets</span></h3>'
+            f'<p>Treasure maps drawn like old sea charts and woven in seven yarn colours, one for warm water and one for cold. Blanket only, in the same three sizes. {state}</p>'
+            f'<div class="sh-grid wv-grid">{"".join(map_card(c) for c in MAPS)}</div></div>')
+
+
 STYLE = '''<style>
 /* Blankets and pillows: brand navy, four pieces to a design */
 .hero .sheet img{width:100%;height:auto;display:block;border-radius:3px;border:1px solid rgba(255,255,255,.14)}
@@ -67,6 +100,7 @@ STYLE = '''<style>
 .wv-code{font-size:var(--s-1);color:var(--muted);margin-left:auto;white-space:nowrap}
 .wv-buy{display:flex;align-items:baseline;gap:12px;margin-top:4px;flex-wrap:wrap}
 .wv-buy .price{font-weight:700;color:#C8202A}
+.bp-soon{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .wv-set{margin-top:clamp(26px,4vw,44px);scroll-margin-top:90px}
 .wv-set h3{font-size:var(--s2);color:var(--ink);display:flex;align-items:baseline;gap:10px}
 .wv-set h3 .mono{font-size:var(--s-1);color:var(--muted)}
@@ -99,6 +133,7 @@ def main_block():
         f'<div class="wv-set" id="wv-{d[0]["design"]}"><h3>{E(d[0]["name"])} <span class="mono">{len(d)} pieces</span></h3>'
         f'<p>{E(next(p for p in d if p["kind"] == "blanket")["hook"])}</p>'
         f'<div class="sh-grid wv-grid">{"".join(card(p) for p in d)}</div></div>' for d in ds)
+    maps_jump = '<li><a href="#wv-maps" data-umami-event="woven-jump" data-umami-event-woven="maps">Map blankets</a></li>' if MAPS else ''
     return f'''<main>
   <div class="deep hero-band"><div class="wrap">
     <div class="hero">
@@ -123,9 +158,10 @@ def main_block():
       <div class="head">
         <h2 id="woven-h">The blankets and pillows</h2>
         <p>Every design comes four ways: the blanket, pillow A, pillow B, and the set of all three. Tap a picture to see it large, then switch between the woven preview and the artwork.</p>
-        <ul class="wv-jump" aria-label="Jump to a design">{jump}</ul>
+        <ul class="wv-jump" aria-label="Jump to a design">{jump}{maps_jump}</ul>
       </div>
 {sets}
+{maps_block()}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/woven-home" data-umami-event="woven-shop-collection">Shop the blankets and pillows</a></p>
       <figure class="wv-real" style="margin:34px 0 0">
         <figcaption><strong>The real thing.</strong> Our Diver Down set sample, photographed at home. Woven colour comes out a shade darker than the previews: the red weaves as a deep burgundy.</figcaption>
@@ -193,7 +229,7 @@ def build():
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
     os.makedirs(f'{ROOT}/blankets-pillows', exist_ok=True)
     open(f'{ROOT}/blankets-pillows/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
-    print('blankets-pillows/index.html:', len(WOVEN), 'products,', len(designs()), 'designs')
+    print('blankets-pillows/index.html:', len(WOVEN), 'products,', len(designs()), 'designs,', len(MAPS), 'map blankets')
 
 
 if __name__ == '__main__':
