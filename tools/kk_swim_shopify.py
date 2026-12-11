@@ -6,7 +6,7 @@ as coming soon"; prices $49 / $59 / $39).
 pieces, 42 coverups, each belonging to one of the 41 His & Hers swim sets in tools/swim.json. Each product is created
 ACTIVE with the tag hold:coming-soon (tools/launch_hold.py: the shop shows "Coming soon" instead of the buy buttons),
 on the Online Store only, size as the only option, stock not tracked. They are NOT linked to PrintKK yet: the PrintKK
-design code is kept in the metafield ds.printkk_design for the day the samples pass.
+design code is kept in the metafield doolittle.printkk_design for the day the samples pass.
 
 They carry series:swim-kk, not series:swim-pairs: the pair block on the product page reads the His & Hers Swim
 collection 250 products at a time, and 246 are in it already. The description names the set and links the his half
@@ -201,8 +201,8 @@ def product_input(e, srcs, files):
     return {'title': e['title'], 'handle': e['handle'], 'descriptionHtml': description(e), 'vendor': 'Doolittle Scuba Designs',
             'productType': ptype, 'status': 'ACTIVE', 'tags': tags,
             'seo': {'title': seo_title(e), 'description': seo_desc(e)},
-            'metafields': [{'namespace': 'ds', 'key': 'printkk_design', 'type': 'single_line_text_field', 'value': e['design']},
-                           {'namespace': 'ds', 'key': 'printkk_product', 'type': 'single_line_text_field', 'value': e['printkk']}],
+            'metafields': [{'namespace': 'doolittle', 'key': 'printkk_design', 'type': 'single_line_text_field', 'value': e['design']},
+                           {'namespace': 'doolittle', 'key': 'printkk_product', 'type': 'single_line_text_field', 'value': e['printkk']}],
             'productOptions': [{'name': 'Size', 'position': 1, 'values': [{'name': z} for z in sizes]}],
             'variants': [{'optionValues': [{'optionName': 'Size', 'name': z}], 'price': price, 'taxable': True,
                           'sku': sku + ('' if z == 'One size' else f'-{z}'), 'inventoryPolicy': 'CONTINUE',
