@@ -427,5 +427,126 @@
   "handle": "doolittle-scuba-bag-id-field-guide-luggage-cover-ds-lc-39",
   "price": 32,
   "price_big": 36
+ },
+ {
+  "code": "DS-LC-40",
+  "design": "Maison Doolittle",
+  "set": "The Good Life",
+  "blurb": "A navy monogram steamer trunk with tan leather bindings and brass corners. Plongée de luxe, est. 2026.",
+  "printkk": "nLEcSoWuYWC",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-42",
+  "design": "First Class Liveaboard",
+  "set": "The Good Life",
+  "blurb": "Navy diamond quilting and gold piping. Seat 1A, deck 2, nitrox included.",
+  "printkk": "nLEdeUmriTz",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-43",
+  "design": "Surface Interval Reserve",
+  "set": "The Good Life",
+  "blurb": "A black-label case of Brut Réserve, cuvée 60 ft. Best after the safety stop.",
+  "printkk": "nLEdmndfxHy",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-44",
+  "design": "Private Island",
+  "set": "The Good Life",
+  "blurb": "An atoll of overwater villas in a hard case. Reserved for divers. No Wi-Fi, all reef.",
+  "printkk": "nLEdsDRaAUf",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-45",
+  "design": "Doolittle Black",
+  "set": "The Good Life",
+  "blurb": "A brushed black card with a gold chip. Unlimited bottom time, valid thru: last dive.",
+  "printkk": "nLEdyvgsamm",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-46",
+  "design": "Do A Little Luxury",
+  "set": "The Good Life",
+  "blurb": "Navy crocodile grain with gold rails. Nothing to declare but the dive.",
+  "printkk": "nLEoZBTaMdb",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-47",
+  "design": "Do A Little Nothing",
+  "set": "The Good Life",
+  "blurb": "A rattan hamper trunk with a brass plate. Island time, all the time.",
+  "printkk": "nLEpgrSRRpb",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-48",
+  "design": "Do A Little Sailing",
+  "set": "The Good Life",
+  "blurb": "Navy and cream awning stripes with leather bands. Port to starboard, boat to bottom.",
+  "printkk": "nLEpoRHOCuT",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-49",
+  "design": "Do A Lot of Living",
+  "set": "The Good Life",
+  "blurb": "A varnished mahogany yacht chest with brass rails. Varnished, not finished.",
+  "printkk": "nLEpwLBhMCS",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-50",
+  "design": "Do A Little First Class",
+  "set": "The Good Life",
+  "blurb": "Ivory pebbled leather with gold corners. Upgrade: depth.",
+  "printkk": "nLEpDHEzSyC",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
+ },
+ {
+  "code": "DS-LC-51",
+  "design": "Do A Little Shine",
+  "set": "The Good Life",
+  "blurb": "Mother of pearl edged in fine gold. Pearls optional, bubbles included.",
+  "printkk": "nLEpOUaLhHz",
+  "live": false,
+  "handle": "",
+  "price": 32,
+  "price_big": 36
  }
 ]

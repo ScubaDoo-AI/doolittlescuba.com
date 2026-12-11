@@ -128,12 +128,12 @@ NEW['bags'] = cdn_tile('bags', 'backpack · 3 colours', '#122A55', '/bags/',
                        'Bags · the collection', 'Open the bags',
                        'The Doolittle Scuba Under Armour backpack in Black, front (mockup)', 'Bags', 'backpack, $98')
 # 8 Dec 2026 (Eric: the DS-LC handoff, "Own page under Goods"): Luggage covers, after Bags; images on the site, not the CDN
-NEW['luggage'] = ('<figure class="sh" data-line="coll" data-slug="luggage" data-colour="39 designs · S to XL" data-hex="#122A55" data-guide="/luggage-covers/" '
+NEW['luggage'] = ('<figure class="sh" data-line="coll" data-slug="luggage" data-colour="50 designs · S to XL" data-hex="#122A55" data-guide="/luggage-covers/" '
                   'data-text="Stretch luggage covers for the dive bag that always comes out last: a live specimen crate, a 49.9 lb heavy tag, a security scan with one undeclared octopus." hidden>'
                   '<button type="button" class="sh-img" data-front="/img/lc/ds-lc-01-cover.webp" data-sleeve="/img/lc/ds-lc-07-front-back.webp" data-back="/img/lc/ds-lc-33-front-back.webp" '
                   'data-cap="Luggage covers · the collection" aria-label="Open the luggage covers"><img src="/img/lc/ds-lc-01-cover-t.webp" width="600" height="600" '
                   'loading="lazy" decoding="async" alt="The Live Specimen luggage cover on a suitcase (mockup)"></button><figcaption><span class="dz-row"><span class="dz-t">Luggage covers</span></span>'
-                  '<span class="dz-s">39 designs, S to XL · <a href="/luggage-covers/">the page</a></span></figcaption></figure>')
+                  '<span class="dz-s">50 designs, S to XL · <a href="/luggage-covers/">the page</a></span></figcaption></figure>')
 # 11 Dec 2026 (Eric: "Add these masks and balaclavas to the shop and website as coming soon"): Masks, after Caps
 NEW['masks'] = ('<figure class="sh" data-line="coll" data-slug="masks" data-colour="13 mesh masks · 6 balaclavas" data-hex="#122A55" data-guide="/masks/" '
                 'data-text="Sea characters to pull over your head: a merman king, a siren, an admiral, pirates and the keeper of the locker, on mesh face masks and balaclavas. Coming soon." hidden>'

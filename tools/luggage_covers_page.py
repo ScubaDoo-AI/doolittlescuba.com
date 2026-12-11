@@ -2,8 +2,8 @@
 """The luggage covers page, /luggage-covers/ (Eric, 8 Dec 2026: the DS-LC handoff, "Site page + shop drafts",
 "Own page under Goods").
 
-39 stretch luggage covers (DS-LC-01 … 39), printed to order by PrintKK ("Thickened Luggage Cover", sizes S M L XL), in
-five sets: Cargo, Official, Dive Gear, Reef, Certified-ish. The front is the joke; the back is the brand back in the
+Stretch luggage covers (DS-LC-01 … 51, no 41), printed to order by PrintKK ("Thickened Luggage Cover", sizes S M L XL), in
+six sets: Cargo, Official, Dive Gear, Reef, Certified-ish, The Good Life (added 11 Dec 2026). The front is the joke; the back is the brand back in the
 front's colours ("If found, it is probably on its way to a dive."). The list is tools/luggage_covers.json (code, design,
 set, blurb, PrintKK design code, live, handle, price S/M, price_big L/XL; Eric 8 Dec 2026: $32 and $36). Images: img/lc/ds-lc-NN-front-back.webp (front beside back, from
 the handoff's 1200 x 1800 faces) and img/lc/ds-lc-NN-cover.webp (PrintKK's mockup on a suitcase; only DS-LC-01's is used, as the hero: the handoff's mockups mix suitcase fronts with
@@ -26,7 +26,8 @@ SETS = [('cargo', 'Cargo', 'Crates, containers and treasure: what the bag is pre
         ('official', 'Official', 'Tags, notices, passes and paperwork, all of it slightly off.'),
         ('dive-gear', 'Dive Gear', 'The flag, the gauge, the cylinder and the chamber.'),
         ('reef', 'Reef', 'Coral, sharks, an aquarium and an octopus on its way out of the zipper.'),
-        ('certified-ish', 'Certified-ish', 'The Certified-ish course drawings and their paperwork, issued to the bag.')]
+        ('certified-ish', 'Certified-ish', 'The Certified-ish course drawings and their paperwork, issued to the bag.'),
+        ('the-good-life', 'The Good Life', 'The bag dressed as the luggage it wishes it was: a monogram steamer trunk, first-class quilting, rattan, mahogany and mother of pearl, printed round the sides so the whole case reads as the trunk.')]
 
 
 def price(c):
@@ -97,7 +98,7 @@ def main_block():
       <div class="hero-copy">
         <p class="eyebrow">Doolittle Scuba &middot; Luggage covers</p>
         <h1>Spot your bag on carousel 3.</h1>
-        <p class="lede">{n} stretch luggage covers for the dive bag that always comes out last: a crate with something looking back through the vent, a 49.9 lb heavy tag, a security scan with one undeclared octopus, and the Certified-ish drawings issued to the bag. The back says where it is going.{price_line}</p>
+        <p class="lede">{n} stretch luggage covers for the dive bag that always comes out last: a crate with something looking back through the vent, a 49.9 lb heavy tag, a security scan with one undeclared octopus, the Certified-ish drawings issued to the bag, and The Good Life: a monogram steamer trunk, mahogany, rattan and mother of pearl. The back says where it is going.{price_line}</p>
         <div class="cta">
           <a class="btn" data-umami-event="hero-lc" href="#covers">See the covers</a>
           <a class="btn ghost" data-umami-event="hero-lc-sizes" href="#lc-specs">Sizes</a>
@@ -125,7 +126,7 @@ def main_block():
     <section id="lc-specs" aria-labelledby="specs-h">
       <div class="head"><h2 id="specs-h">The luggage cover</h2></div>
       <dl class="bp-specs">
-        <dt>Sizes</dt><dd>S fits 18<dt>Fits</dt><dd>Four sizes, S to XL, for carry-on to large checked suitcases</dd>ndash;21 in suitcases, M 22<dt>Fits</dt><dd>Four sizes, S to XL, for carry-on to large checked suitcases</dd>ndash;24 in, L 25<dt>Fits</dt><dd>Four sizes, S to XL, for carry-on to large checked suitcases</dd>ndash;28 in, XL 29<dt>Fits</dt><dd>Four sizes, S to XL, for carry-on to large checked suitcases</dd>ndash;32 in (height without the wheels). For a soft-shell case, go one size up.</dd>
+        <dt>Sizes</dt><dd>S fits 18&ndash;21 in suitcases, M 22&ndash;24 in, L 25&ndash;28 in, XL 29&ndash;32 in (height without the wheels). For a soft-shell case, go one size up.</dd>
         <dt>Print</dt><dd>Front and back, edge to edge</dd>
         <dt>Cover</dt><dd>Thick stretch fabric that slips over the case, with openings for the handles and wheels</dd>
         <dt>Made</dt><dd>Made to order</dd>
