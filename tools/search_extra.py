@@ -129,6 +129,10 @@ def main():
         for f in figures('blankets-pillows'):
             piece, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
             design = attr(f, 'data-cap').split(' woven ')[0]
+            if attr(f, 'data-line') == 'woven-maps':  # 11 Dec 2026: the map blankets (coming soon); the card title is the map's name
+                add(attr(f, 'data-slug'), f'{design} woven blanket', 'Woven · Map blanket', 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
+                    ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket throw home pirate treasure map coming soon']), None)
+                continue
             add(attr(f, 'data-slug'), f'{design} woven {piece.lower()}', 'Woven · ' + piece, 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket pillow throw home']), find_product(attr(f, 'data-buy')))
     # 8 Dec 2026: the bags (/bags/), one card per colour
