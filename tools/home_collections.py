@@ -25,7 +25,7 @@ SHOP = 'https://shop.doolittlescuba.com'
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
 # 4 Dec 2026 (Eric 10:25 "bigger yet apparel and goods"): apparel first (lines, gear, custom, off topic), then goods.
-ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'organic', 'rash-guards', 'swim', 'custom', 'towels',
+ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'masks', 'organic', 'rash-guards', 'swim', 'custom', 'towels',
          'woven', 'body-pillows', 'bags', 'luggage', 'stickers', 'n73', 'off-world']  # 4 Dec 2026 21:20: swim after rash guards, body pillows after blankets & pillows
 # 4 Dec 2026 (Eric 10:39 "apparel with a drop down, next goods ... then off topic"; two rows, no dropdown): each tile
 # belongs to a group, and the deck's line bar (Apparel / Goods / Off topic) shows one group at a time, as on the shop.
@@ -134,6 +134,13 @@ NEW['luggage'] = ('<figure class="sh" data-line="coll" data-slug="luggage" data-
                   'data-cap="Luggage covers · the collection" aria-label="Open the luggage covers"><img src="/img/lc/ds-lc-01-cover-t.webp" width="600" height="600" '
                   'loading="lazy" decoding="async" alt="The Live Specimen luggage cover on a suitcase (mockup)"></button><figcaption><span class="dz-row"><span class="dz-t">Luggage covers</span></span>'
                   '<span class="dz-s">39 designs, S to XL · <a href="/luggage-covers/">the page</a></span></figcaption></figure>')
+# 11 Dec 2026 (Eric: "Add these masks and balaclavas to the shop and website as coming soon"): Masks, after Caps
+NEW['masks'] = ('<figure class="sh" data-line="coll" data-slug="masks" data-colour="13 mesh masks · 6 balaclavas" data-hex="#122A55" data-guide="/masks/" '
+                'data-text="Sea characters to pull over your head: a merman king, a siren, an admiral, pirates and the keeper of the locker, on mesh face masks and balaclavas. Coming soon." hidden>'
+                '<button type="button" class="sh-img" data-front="/img/masks/ds-mask-01-front-back.webp" data-sleeve="/img/masks/ds-mask-15-front-back.webp" data-back="/img/masks/ds-bal-11-front-back.webp" '
+                'data-cap="Masks · the collection" aria-label="Open the masks"><img src="/img/masks/ds-mask-01-front-back-t.webp" width="800" height="600" '
+                'loading="lazy" decoding="async" alt="The Merman King mesh face mask: the front beside the back"></button><figcaption><span class="dz-row"><span class="dz-t">Masks</span></span>'
+                '<span class="dz-s">coming soon · <a href="/masks/">the page</a></span></figcaption></figure>')
 for _k in ('beach-towels', 'woven'):  # their image files carry no ?v=, so the width is the first query part
     NEW[_k] = NEW[_k].replace('.jpg&width=600', '.jpg?width=600')
 NEW['beach-towels'] = NEW['beach-towels'].replace('">the page</a>', '">the shop</a>')  # still on the shop only (woven has /blankets-pillows/ since 8 Dec 2026)

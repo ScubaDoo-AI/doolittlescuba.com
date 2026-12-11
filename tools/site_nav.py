@@ -5,7 +5,7 @@ Shop and Our story open a drop-down (<details>, so it works without JavaScript):
   Shop       the shop's Main menu, group for group (8 Dec 2026: by product type, four columns; on the shop the same
              groups are top-level items, here they stay under Shop so the header keeps its five links and the count):
              Tees:          All tees, Signature Series, Certified-ish, Surface Interval; Off topic: 1N73LL1G3NC3, Off-World Hunt Club
-             Caps & layers: Caps & beanies, Jackets, Cap & tee pairs
+             Caps & layers: Caps & beanies, Jackets, Masks (11 Dec), Cap & tee pairs
              Swim:          His & hers sets, Bikinis, Rash guards
              Boat & home:   Towels, Blankets & pillows, Body pillows, Bags (8 Dec), Stickers
              Organic and Everything left the menu (8 Dec 2026); /organic/ stays reachable from the home deck.
@@ -36,6 +36,7 @@ TEES = [(SHOP + 'tees', 'All tees', 'nav-tees'),
 CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
         ('/polos/', 'Polos', 'nav-polos'),   # 9 Dec 2026: the UA women's tech polo passed proofing
         # ('/jackets/', 'Jackets', 'nav-jackets'),   # 9 Dec 2026: jackets retired, off the site until one passes
+        ('/masks/', 'Masks', 'nav-masks'),   # 11 Dec 2026: the sea character mesh masks and balaclavas (coming soon)
         (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
 SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
         ('/swim/?style=op', 'One-piece swimsuits', 'nav-swim-one-piece'),   # 8 Dec 2026: swim by style

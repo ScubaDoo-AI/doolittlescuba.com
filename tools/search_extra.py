@@ -150,6 +150,13 @@ def main():
             name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
             add(attr(f, 'data-slug'), name + ' luggage cover', 'Luggage cover · S to XL', 'Luggage covers', '/luggage-covers/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'luggage cover suitcase bag travel']), None)
+    # 11 Dec 2026: the sea character masks and balaclavas (/masks/)
+    if os.path.exists(f'{SITE}/masks/index.html'):
+        for f in figures('masks'):
+            name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
+            what = 'balaclava' if attr(f, 'data-kind') == 'balaclava' else 'mesh face mask'
+            add(attr(f, 'data-slug'), f'{name} {what}', what.capitalize() + ' · one size', 'Masks', '/masks/', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'mask face mask balaclava hood costume character']), None)
     # jackets
     for f in figures('jackets'):
         name, sub = inner(f, 'dz-t') or attr(f, 'data-cap').split(' · ')[0], inner(f, 'dz-s')

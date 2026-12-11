@@ -1,0 +1,192 @@
+[
+ {
+  "code": "DS-MASK-01",
+  "design": "Merman King",
+  "kind": "mask",
+  "blurb": "A sea king with scaled blue skin, a white beard down to the hem and a stare that outranks you. The back is all silver hair and shells.",
+  "printkk": "nLETYuQKWSm",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-02",
+  "design": "Sea Woman",
+  "kind": "mask",
+  "blurb": "Black hair strung with pearls, a patch of mermaid scale on each cheek and a fish-face kiss. Pearls all the way down the back.",
+  "printkk": "nLEUFBUhLAL",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-04",
+  "design": "Pirate Lady",
+  "kind": "mask",
+  "blurb": "Red curls, freckles, gold hoops and the grin of someone who already has your treasure map.",
+  "printkk": "nLErDQRriYv",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-05",
+  "design": "Admiral",
+  "kind": "mask",
+  "blurb": "A powdered wig, round spectacles and a moustache that has opinions. The back is curls and a black silk bow.",
+  "printkk": "nLEsfYQGjjy",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-06",
+  "design": "Locker Keeper",
+  "kind": "mask",
+  "blurb": "Barnacles for a crown, a kelp beard and a smile from the bottom of the sea. Whatever you dropped overboard, he has it.",
+  "printkk": "nLEsNdQlFsK",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-07",
+  "design": "Siren",
+  "kind": "mask",
+  "blurb": "Sea-green hair full of pearls and a laugh with more teeth in it than you were expecting.",
+  "printkk": "nLEWjWaFdQe",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-08",
+  "design": "Sea Cyclops",
+  "kind": "mask",
+  "blurb": "One eye in a brass goggle, blue barnacled skin, kelp for hair and a very wide grin. The goggle strap buckles at the back.",
+  "printkk": "nLEtyCjTTZq",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-09",
+  "design": "Cyclops",
+  "kind": "mask",
+  "blurb": "A bald head, a handlebar moustache and one brass-rimmed eye on a leather strap. The buckle is on the back.",
+  "printkk": "nLEXvUQqJqn",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-10",
+  "design": "Pirate Granny",
+  "kind": "mask",
+  "blurb": "A navy bandana, gold hoops, long grey hair and sixty years of sea stories. She has heard yours before.",
+  "printkk": "nLEYIEviDim",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-11",
+  "design": "Tentacle Hair",
+  "kind": "mask",
+  "blurb": "Violet skin, green eyes and hair that is entirely octopus arms. The back is the octopus.",
+  "printkk": "nLEZRYUgEQu",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-13",
+  "design": "Pirate Bandana",
+  "kind": "mask",
+  "blurb": "A gold bandana, an eye patch, an earring and a moustache with a curl in it. The knot and tails hang down the back.",
+  "printkk": "nLFbtfOPpTO",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-14",
+  "design": "Old Man of the Sea",
+  "kind": "mask",
+  "blurb": "White hair, sea-blue eyes, a week of beard and two starfish that have settled in for good.",
+  "printkk": "nLFcGLKlmZG",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-MASK-15",
+  "design": "Blind Pirate",
+  "kind": "mask",
+  "blurb": "Two eye patches, a striped bandana and a beard that keeps laughing anyway. The patch cords cross and tie at the back.",
+  "printkk": "nLEuatnNBNH",
+  "live": false,
+  "handle": null,
+  "price": 29
+ },
+ {
+  "code": "DS-BAL-01",
+  "design": "Merman King",
+  "kind": "balaclava",
+  "blurb": "A sea king with scaled blue skin, a white beard down to the hem and a stare that outranks you. The back is all silver hair and shells.",
+  "printkk": "nLFeqapFJLj",
+  "live": false,
+  "handle": null,
+  "price": 18
+ },
+ {
+  "code": "DS-BAL-02",
+  "design": "Sea Woman",
+  "kind": "balaclava",
+  "blurb": "Black hair strung with pearls, a patch of mermaid scale on each cheek and a fish-face kiss. Pearls all the way down the back.",
+  "printkk": "nLFgBHJqqIu",
+  "live": false,
+  "handle": null,
+  "price": 18
+ },
+ {
+  "code": "DS-BAL-04",
+  "design": "Pirate Lady",
+  "kind": "balaclava",
+  "blurb": "Red curls, freckles, gold hoops and the grin of someone who already has your treasure map.",
+  "printkk": "nLEEMkjNFCD",
+  "live": false,
+  "handle": null,
+  "price": 18
+ },
+ {
+  "code": "DS-BAL-06",
+  "design": "Locker Keeper",
+  "kind": "balaclava",
+  "blurb": "Barnacles for a crown, a kelp beard and a smile from the bottom of the sea. Whatever you dropped overboard, he has it.",
+  "printkk": "nLEGsPDKcML",
+  "live": false,
+  "handle": null,
+  "price": 18
+ },
+ {
+  "code": "DS-BAL-07",
+  "design": "Siren",
+  "kind": "balaclava",
+  "blurb": "Sea-green hair full of pearls and a laugh with more teeth in it than you were expecting.",
+  "printkk": "nLFiLZSrJNG",
+  "live": false,
+  "handle": null,
+  "price": 18
+ },
+ {
+  "code": "DS-BAL-11",
+  "design": "Tentacle Hair",
+  "kind": "balaclava",
+  "blurb": "Violet skin, green eyes and hair that is entirely octopus arms. The back is the octopus.",
+  "printkk": "nLFjCAyPBGm",
+  "live": false,
+  "handle": null,
+  "price": 18
+ }
+]
