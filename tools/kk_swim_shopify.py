@@ -5,7 +5,8 @@ as coming soon"; prices $49 / $59 / $39).
 157 products from tools/kk_swim.json: 74 ruffle one-pieces (one per ruffle style Eric picked), 41 long sleeve two
 pieces, 42 coverups, each belonging to one of the 41 His & Hers swim sets in tools/swim.json. Each product is created
 ACTIVE with the tag hold:coming-soon (tools/launch_hold.py: the shop shows "Coming soon" instead of the buy buttons),
-on the Online Store only, size as the only option, stock not tracked. They are NOT linked to PrintKK yet: the PrintKK
+size as the only option, stock not tracked. The job cannot publish (no write_publications scope): the products were put
+on the Online Store channel, and only that one, through the Shopify connector on 11 Dec 2026. They are NOT linked to PrintKK yet: the PrintKK
 design code is kept in the metafield doolittle.printkk_design for the day the samples pass.
 
 They carry series:swim-kk, not series:swim-pairs: the pair block on the product page reads the His & Hers Swim
@@ -220,9 +221,8 @@ def one(e, apply):
         r = gql(SET_M, {'i': product_input(e, stage(files), files)})['productSet']
         if r['userErrors']: rec['error'] = str(r['userErrors']); return rec
         rec['id'] = r['product']['id']
-        p = gql(PUB_M, {'id': rec['id'], 'p': [{'publicationId': ONLINE_STORE}]})['publishablePublish']
-        if p['userErrors']: rec['publish_error'] = str(p['userErrors'])
-        return rec
+        return rec                                                 # publishing to the Online Store is done by hand or through the
+                                                                   # Shopify connector: this app has no write_publications scope
     except BaseException as x:
         return {'key': e['key'], 'handle': e['handle'], 'error': repr(x)[:400]}
 
