@@ -1,11 +1,5 @@
 [
  {
-  "key": "SWIM3-01-OP",
-  "src": "swim3-01",
-  "name": "Ruffle One-Piece DS-SWIM-01 Mermaid Treasury",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-01-TWO",
   "src": "swim3-01",
   "name": "Long Sleeve Two Piece DS-SWIM-01 Mermaid Treasury",
@@ -16,12 +10,6 @@
   "src": "swim3-01",
   "name": "Coverup DS-SWIM-01 Mermaid Treasury",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-02-OP",
-  "src": "swim3-02",
-  "name": "Ruffle One-Piece DS-SWIM-02 Hold Fast",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-02-TWO",
@@ -36,12 +24,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-03-OP",
-  "src": "swim3-03",
-  "name": "Ruffle One-Piece DS-SWIM-03 Guiding Light",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-03-TWO",
   "src": "swim3-03",
   "name": "Long Sleeve Two Piece DS-SWIM-03 Guiding Light",
@@ -52,12 +34,6 @@
   "src": "swim3-03",
   "name": "Coverup DS-SWIM-03 Guiding Light",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-04-OP",
-  "src": "swim3-04",
-  "name": "Ruffle One-Piece DS-SWIM-04 Jelly Bloom",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-04-TWO",
@@ -72,12 +48,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-05-OP",
-  "src": "swim3-05",
-  "name": "Ruffle One-Piece DS-SWIM-05 Pilot Fish",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-05-TWO",
   "src": "swim3-05",
   "name": "Long Sleeve Two Piece DS-SWIM-05 Pilot Fish",
@@ -88,12 +58,6 @@
   "src": "swim3-05",
   "name": "Coverup DS-SWIM-05 Pilot Fish",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-06-OP",
-  "src": "swim3-06",
-  "name": "Ruffle One-Piece DS-SWIM-06 Anemone",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-06-TWO",
@@ -108,12 +72,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-07-OP",
-  "src": "swim3-07",
-  "name": "Ruffle One-Piece DS-SWIM-07 Deco Siren",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-07-TWO",
   "src": "swim3-07",
   "name": "Long Sleeve Two Piece DS-SWIM-07 Deco Siren",
@@ -124,12 +82,6 @@
   "src": "swim3-07",
   "name": "Coverup DS-SWIM-07 Deco Siren",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-08-OP",
-  "src": "swim3-08",
-  "name": "Ruffle One-Piece DS-SWIM-08 The Loot",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-08-TWO",
@@ -144,12 +96,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-09-OP",
-  "src": "swim3-09",
-  "name": "Ruffle One-Piece DS-SWIM-09 Moon Phases",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-09-TWO",
   "src": "swim3-09",
   "name": "Long Sleeve Two Piece DS-SWIM-09 Moon Phases",
@@ -160,12 +106,6 @@
   "src": "swim3-09",
   "name": "Coverup DS-SWIM-09 Moon Phases",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-10-OP",
-  "src": "swim3-10",
-  "name": "Ruffle One-Piece DS-SWIM-10 Coral Garden",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-10-TWO",
@@ -180,12 +120,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-11-OP",
-  "src": "swim3-11",
-  "name": "Ruffle One-Piece DS-SWIM-11 Hibiscus",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-11-TWO",
   "src": "swim3-11",
   "name": "Long Sleeve Two Piece DS-SWIM-11 Hibiscus",
@@ -196,12 +130,6 @@
   "src": "swim3-11",
   "name": "Coverup DS-SWIM-11 Hibiscus",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-12-OP",
-  "src": "swim3-12",
-  "name": "Ruffle One-Piece DS-SWIM-12 Plankton",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-12-TWO",
@@ -216,12 +144,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-13-OP",
-  "src": "swim3-13",
-  "name": "Ruffle One-Piece DS-SWIM-13 Selkie",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-13-TWO",
   "src": "swim3-13",
   "name": "Long Sleeve Two Piece DS-SWIM-13 Selkie",
@@ -232,12 +154,6 @@
   "src": "swim3-13",
   "name": "Coverup DS-SWIM-13 Selkie",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-14-OP",
-  "src": "swim3-14",
-  "name": "Ruffle One-Piece DS-SWIM-14 Nile Lotus",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-14-TWO",
@@ -252,12 +168,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-16-OP",
-  "src": "swim3-16",
-  "name": "Ruffle One-Piece DS-SWIM-16 Nebula Jelly",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-16-TWO",
   "src": "swim3-16",
   "name": "Long Sleeve Two Piece DS-SWIM-16 Nebula Jelly",
@@ -268,12 +178,6 @@
   "src": "swim3-16",
   "name": "Coverup DS-SWIM-16 Nebula Jelly",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-17-OP",
-  "src": "swim3-17",
-  "name": "Ruffle One-Piece DS-SWIM-17 Koi & Peony",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-17-TWO",
@@ -288,12 +192,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-18-OP",
-  "src": "swim3-18",
-  "name": "Ruffle One-Piece DS-SWIM-18 La Sirena",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-18-TWO",
   "src": "swim3-18",
   "name": "Long Sleeve Two Piece DS-SWIM-18 La Sirena",
@@ -304,12 +202,6 @@
   "src": "swim3-18",
   "name": "Coverup DS-SWIM-18 La Sirena",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-19-OP",
-  "src": "swim3-19",
-  "name": "Ruffle One-Piece DS-SWIM-19 The Reef",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-19-TWO",
@@ -324,12 +216,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-20-OP",
-  "src": "swim3-20",
-  "name": "Ruffle One-Piece DS-SWIM-20 Aurora",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-20-TWO",
   "src": "swim3-20",
   "name": "Long Sleeve Two Piece DS-SWIM-20 Aurora",
@@ -340,12 +226,6 @@
   "src": "swim3-20",
   "name": "Coverup DS-SWIM-20 Aurora",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-21-OP",
-  "src": "swim3-21",
-  "name": "Ruffle One-Piece DS-SWIM-21 Clockwork Reef",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-21-TWO",
@@ -360,12 +240,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-22-OP",
-  "src": "swim3-22",
-  "name": "Ruffle One-Piece DS-SWIM-22 Got Away",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-22-TWO",
   "src": "swim3-22",
   "name": "Long Sleeve Two Piece DS-SWIM-22 Got Away",
@@ -376,12 +250,6 @@
   "src": "swim3-22",
   "name": "Coverup DS-SWIM-22 Got Away",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-23-OP",
-  "src": "swim3-23",
-  "name": "Ruffle One-Piece DS-SWIM-23 The Letter",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-23-TWO",
@@ -396,12 +264,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-26-OP",
-  "src": "swim3-26",
-  "name": "Ruffle One-Piece DS-SWIM-26 Sea Fan",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-26-TWO",
   "src": "swim3-26",
   "name": "Long Sleeve Two Piece DS-SWIM-26 Sea Fan",
@@ -412,12 +274,6 @@
   "src": "swim3-26",
   "name": "Coverup DS-SWIM-26 Sea Fan",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-27-OP",
-  "src": "swim3-27",
-  "name": "Ruffle One-Piece DS-SWIM-27 Star Chart",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-27-TWO",
@@ -432,12 +288,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-28-OP",
-  "src": "swim3-28",
-  "name": "Ruffle One-Piece DS-SWIM-28 Moon Jelly",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-28-TWO",
   "src": "swim3-28",
   "name": "Long Sleeve Two Piece DS-SWIM-28 Moon Jelly",
@@ -448,12 +298,6 @@
   "src": "swim3-28",
   "name": "Coverup DS-SWIM-28 Moon Jelly",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-29-OP",
-  "src": "swim3-29",
-  "name": "Ruffle One-Piece DS-SWIM-29 Bait Ball",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-29-TWO",
@@ -481,12 +325,6 @@
   ]
  },
  {
-  "key": "SWIM3-30-OP",
-  "src": "swim3-30",
-  "name": "Ruffle One-Piece DS-SWIM-30 Caustics",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-30-TWO",
   "src": "swim3-30",
   "name": "Long Sleeve Two Piece DS-SWIM-30 Caustics",
@@ -497,12 +335,6 @@
   "src": "swim3-30",
   "name": "Coverup DS-SWIM-30 Caustics",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-31-OP",
-  "src": "swim3-31",
-  "name": "Ruffle One-Piece DS-SWIM-31 Seagrass",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-31-TWO",
@@ -517,12 +349,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-35-OP",
-  "src": "swim3-35",
-  "name": "Ruffle One-Piece DS-SWIM-35 Lemon",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-35-TWO",
   "src": "swim3-35",
   "name": "Long Sleeve Two Piece DS-SWIM-35 Lemon",
@@ -533,12 +359,6 @@
   "src": "swim3-35",
   "name": "Coverup DS-SWIM-35 Lemon",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-36-OP",
-  "src": "swim3-36",
-  "name": "Ruffle One-Piece DS-SWIM-36 Pearl",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-36-TWO",
@@ -553,12 +373,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-38-OP",
-  "src": "swim3-38",
-  "name": "Ruffle One-Piece DS-SWIM-38 Sea Star",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-38-TWO",
   "src": "swim3-38",
   "name": "Long Sleeve Two Piece DS-SWIM-38 Sea Star",
@@ -569,12 +383,6 @@
   "src": "swim3-38",
   "name": "Coverup DS-SWIM-38 Sea Star",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-39-OP",
-  "src": "swim3-39",
-  "name": "Ruffle One-Piece DS-SWIM-39 Flamingo",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-39-TWO",
@@ -589,12 +397,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-41-OP",
-  "src": "swim3-41",
-  "name": "Ruffle One-Piece DS-SWIM-41 Ink",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-41-TWO",
   "src": "swim3-41",
   "name": "Long Sleeve Two Piece DS-SWIM-41 Ink",
@@ -605,12 +407,6 @@
   "src": "swim3-41",
   "name": "Coverup DS-SWIM-41 Ink",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-42-OP",
-  "src": "swim3-42",
-  "name": "Ruffle One-Piece DS-SWIM-42 Kelp",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-42-TWO",
@@ -625,12 +421,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-43-OP",
-  "src": "swim3-43",
-  "name": "Ruffle One-Piece DS-SWIM-43 Sailor Knots",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-43-TWO",
   "src": "swim3-43",
   "name": "Long Sleeve Two Piece DS-SWIM-43 Sailor Knots",
@@ -641,12 +431,6 @@
   "src": "swim3-43",
   "name": "Coverup DS-SWIM-43 Sailor Knots",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-44-OP",
-  "src": "swim3-44",
-  "name": "Ruffle One-Piece DS-SWIM-44 Signal Flags",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-44-TWO",
@@ -661,12 +445,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-45-OP",
-  "src": "swim3-45",
-  "name": "Ruffle One-Piece DS-SWIM-45 Bubbles",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-45-TWO",
   "src": "swim3-45",
   "name": "Long Sleeve Two Piece DS-SWIM-45 Bubbles",
@@ -677,12 +455,6 @@
   "src": "swim3-45",
   "name": "Coverup DS-SWIM-45 Bubbles",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-46-OP",
-  "src": "swim3-46",
-  "name": "Ruffle One-Piece DS-SWIM-46 Sea Glass",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-46-TWO",
@@ -697,12 +469,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-47-OP",
-  "src": "swim3-47",
-  "name": "Ruffle One-Piece DS-SWIM-47 Batik Bloom",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-47-TWO",
   "src": "swim3-47",
   "name": "Long Sleeve Two Piece DS-SWIM-47 Batik Bloom",
@@ -715,12 +481,6 @@
   "product": "VCKPQ1"
  },
  {
-  "key": "SWIM3-48-OP",
-  "src": "swim3-48",
-  "name": "Ruffle One-Piece DS-SWIM-48 Fan",
-  "product": "19CGMB"
- },
- {
   "key": "SWIM3-48-TWO",
   "src": "swim3-48",
   "name": "Long Sleeve Two Piece DS-SWIM-48 Fan",
@@ -731,12 +491,6 @@
   "src": "swim3-48",
   "name": "Coverup DS-SWIM-48 Fan",
   "product": "VCKPQ1"
- },
- {
-  "key": "SWIM3-49-OP",
-  "src": "swim3-49",
-  "name": "Ruffle One-Piece DS-SWIM-49 Cleaner Shrimp",
-  "product": "19CGMB"
  },
  {
   "key": "SWIM3-49-TWO",
