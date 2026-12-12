@@ -9,14 +9,18 @@
     "handle": "mermaid-treasury-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b1316db15554.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b1316db18fcd.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b1316db18fcd.jpg?v=1796429118",
+     "wf": "Mermaid-Treasury-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Mermaid-Treasury-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "buccaneer-flash-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b13177b978fd.jpg?v=1796428021",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b13177b98042.jpg?v=1796428021"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b13177b98042.jpg?v=1796428021",
+     "wf": "Buccaneer-Flash-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Buccaneer-Flash-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -30,21 +34,27 @@
     "handle": "mermaid-treasury-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15755182131.jpg?v=1796572820",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15755183ace.jpg?v=1796572820"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15755183ace.jpg?v=1796572820",
+     "wf": "Mermaid-Treasury-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Mermaid-Treasury-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "mermaid-treasury-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15756f9250f.jpg?v=1796572820",
-     "back": "all-over-print-string-bikini-white-back-6b15756f9300d.jpg?v=1796572820"
+     "back": "all-over-print-string-bikini-white-back-6b15756f9300d.jpg?v=1796572820",
+     "wf": "Mermaid-Treasury-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Mermaid-Treasury-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "mermaid-treasury-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15950ea372e.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15950ea28a8.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15950ea28a8.jpg?v=1796586994",
+     "wf": "Mermaid-Treasury-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Mermaid-Treasury-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -63,14 +73,18 @@
     "handle": "hold-fast-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131993c958d.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131993ca49a.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131993ca49a.jpg?v=1796429118",
+     "wf": "Hold-Fast-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Hold-Fast-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "release-the-kraken-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b1319f28505e.jpg?v=1796428021",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b1319f286892.jpg?v=1796428021"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b1319f286892.jpg?v=1796428021",
+     "wf": "Release-the-Kraken-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Release-the-Kraken-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -84,21 +98,27 @@
     "handle": "hold-fast-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1575d29e214.jpg?v=1796572820",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1575d29e92b.jpg?v=1796572820"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1575d29e92b.jpg?v=1796572820",
+     "wf": "Hold-Fast-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Hold-Fast-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "hold-fast-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1575ee21301.jpg?v=1796572820",
-     "back": "all-over-print-string-bikini-white-back-6b1575ee22fbf.jpg?v=1796572820"
+     "back": "all-over-print-string-bikini-white-back-6b1575ee22fbf.jpg?v=1796572820",
+     "wf": "Hold-Fast-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Hold-Fast-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "hold-fast-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15956ddc780.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15956ddb4a6.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15956ddb4a6.jpg?v=1796586994",
+     "wf": "Hold-Fast-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Hold-Fast-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -117,14 +137,18 @@
     "handle": "guiding-light-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131a290efd4.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131a290fb26.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131a290fb26.jpg?v=1796429118",
+     "wf": "Guiding-Light-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Guiding-Light-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "night-squall-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131a4be2912.jpg?v=1796428021",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131a4be30c9.jpg?v=1796428022"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131a4be30c9.jpg?v=1796428022",
+     "wf": "Night-Squall-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Night-Squall-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -138,21 +162,27 @@
     "handle": "guiding-light-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15760dd0386.jpg?v=1796572820",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15760dd1dc7.jpg?v=1796572820"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15760dd1dc7.jpg?v=1796572820",
+     "wf": "Guiding-Light-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Guiding-Light-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "guiding-light-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1576281ae5c.jpg?v=1796572820",
-     "back": "all-over-print-string-bikini-white-back-6b1576281b826.jpg?v=1796572820"
+     "back": "all-over-print-string-bikini-white-back-6b1576281b826.jpg?v=1796572820",
+     "wf": "Guiding-Light-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Guiding-Light-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "guiding-light-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b1595d889629.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b1595d889189.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b1595d889189.jpg?v=1796586994",
+     "wf": "Guiding-Light-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Guiding-Light-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -171,14 +201,18 @@
     "handle": "jelly-bloom-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131a6e343cd.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131a6e36f78.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131a6e36f78.jpg?v=1796429118",
+     "wf": "Jelly-Bloom-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Jelly-Bloom-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "anglerfish-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131a8e1f84f.jpg?v=1796428022",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131a8e21063.jpg?v=1796428022"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131a8e21063.jpg?v=1796428022",
+     "wf": "Anglerfish-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Anglerfish-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -192,21 +226,27 @@
     "handle": "jelly-bloom-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157649889ad.jpg?v=1796572820",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157649890a7.jpg?v=1796572820"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157649890a7.jpg?v=1796572820",
+     "wf": "Jelly-Bloom-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Jelly-Bloom-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "jelly-bloom-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157663c1630.jpg?v=1796572820",
-     "back": "all-over-print-string-bikini-white-back-6b157663c393d.jpg?v=1796572820"
+     "back": "all-over-print-string-bikini-white-back-6b157663c393d.jpg?v=1796572820",
+     "wf": "Jelly-Bloom-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Jelly-Bloom-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "jelly-bloom-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b1596662e0c2.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b1596662db73.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b1596662db73.jpg?v=1796586994",
+     "wf": "Jelly-Bloom-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Jelly-Bloom-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -225,14 +265,18 @@
     "handle": "pilot-fish-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131ab383809.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ab384949.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ab384949.jpg?v=1796429118",
+     "wf": "Pilot-Fish-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Pilot-Fish-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "shark-patrol-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131ad5ab2eb.jpg?v=1796428022",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ad5acc78.jpg?v=1796428022"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ad5acc78.jpg?v=1796428022",
+     "wf": "Shark-Patrol-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Shark-Patrol-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -246,21 +290,27 @@
     "handle": "pilot-fish-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15953d97306.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15953d95d74.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15953d95d74.jpg?v=1796586994",
+     "wf": "Pilot-Fish-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Pilot-Fish-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "hw": {
     "handle": "pilot-fish-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1576894e7c9.jpg?v=1796572821",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15768950a6d.jpg?v=1796572820"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15768950a6d.jpg?v=1796572820",
+     "wf": "Pilot-Fish-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Pilot-Fish-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "pilot-fish-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1576a338615.jpg?v=1796572820",
-     "back": "all-over-print-string-bikini-white-back-6b1576a33a66b.jpg?v=1796572820"
+     "back": "all-over-print-string-bikini-white-back-6b1576a33a66b.jpg?v=1796572820",
+     "wf": "Pilot-Fish-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Pilot-Fish-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -279,14 +329,18 @@
     "handle": "anemone-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131af8acc9e.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131af8afc69.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131af8afc69.jpg?v=1796429118",
+     "wf": "Anemone-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Anemone-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "clownfish-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131b11d2a55.jpg?v=1796428022",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131b11d4697.jpg?v=1796428022"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131b11d4697.jpg?v=1796428022",
+     "wf": "Clownfish-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Clownfish-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -300,21 +354,27 @@
     "handle": "anemone-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1576b28925f.jpg?v=1796572821",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1576b28adb8.jpg?v=1796572821"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1576b28adb8.jpg?v=1796572821",
+     "wf": "Anemone-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Anemone-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "anemone-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1576ce7d021.jpg?v=1796572821",
-     "back": "all-over-print-string-bikini-white-back-6b1576ce7d6ba.jpg?v=1796572821"
+     "back": "all-over-print-string-bikini-white-back-6b1576ce7d6ba.jpg?v=1796572821",
+     "wf": "Anemone-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Anemone-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "anemone-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b1596d40cafd.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b1596d40bc49.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b1596d40bc49.jpg?v=1796586994",
+     "wf": "Anemone-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Anemone-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -333,14 +393,18 @@
     "handle": "deco-siren-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131b3be8e5a.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131b3be9fa2.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131b3be9fa2.jpg?v=1796429119",
+     "wf": "Deco-Siren-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Deco-Siren-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "copper-helmet-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131b5dbdefd.jpg?v=1796428022",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131b5dbeea4.jpg?v=1796428022"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131b5dbeea4.jpg?v=1796428022",
+     "wf": "Copper-Helmet-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Copper-Helmet-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -354,21 +418,27 @@
     "handle": "deco-siren-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1576f30b7fb.jpg?v=1796572821",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1576f30d0a3.jpg?v=1796572821"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1576f30d0a3.jpg?v=1796572821",
+     "wf": "Deco-Siren-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Deco-Siren-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "deco-siren-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15770d5b532.jpg?v=1796572823",
-     "back": "all-over-print-string-bikini-white-back-6b15770d5cd81.jpg?v=1796572821"
+     "back": "all-over-print-string-bikini-white-back-6b15770d5cd81.jpg?v=1796572821",
+     "wf": "Deco-Siren-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Deco-Siren-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "deco-siren-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15974d5d905.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15974d5cb75.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15974d5cb75.jpg?v=1796586994",
+     "wf": "Deco-Siren-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Deco-Siren-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -394,35 +464,45 @@
     "handle": "the-loot-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131b81b21c3.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131b81b340f.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131b81b340f.jpg?v=1796429119",
+     "wf": "The-Loot-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "The-Loot-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "x-marks-the-spot-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131ba2e15ce.jpg?v=1796428023",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ba2e33f0.jpg?v=1796428023"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ba2e33f0.jpg?v=1796428023",
+     "wf": "X-Marks-the-Spot-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "X-Marks-the-Spot-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "hw": {
     "handle": "the-loot-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15772bf29b6.jpg?v=1796572824",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15772c0083e.jpg?v=1796572823"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15772c0083e.jpg?v=1796572823",
+     "wf": "The-Loot-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Loot-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "the-loot-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15774808566.jpg?v=1796572823",
-     "back": "all-over-print-string-bikini-white-back-6b15774809deb.jpg?v=1796572823"
+     "back": "all-over-print-string-bikini-white-back-6b15774809deb.jpg?v=1796572823",
+     "wf": "The-Loot-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Loot-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "the-loot-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b1597c884e4b.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b1597c8840d8.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b1597c8840d8.jpg?v=1796586994",
+     "wf": "The-Loot-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Loot-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -441,14 +521,18 @@
     "handle": "moon-phases-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131baed7793.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131baedadae.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131baedadae.jpg?v=1796429118",
+     "wf": "Moon-Phases-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Phases-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "great-wave-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131bd331b0f.jpg?v=1796428023",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131bd33418f.jpg?v=1796428023"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131bd33418f.jpg?v=1796428023",
+     "wf": "Great-Wave-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Great-Wave-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -462,21 +546,27 @@
     "handle": "moon-phases-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157767143f1.jpg?v=1796572823",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15776715561.jpg?v=1796572823"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15776715561.jpg?v=1796572823",
+     "wf": "Moon-Phases-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Phases-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "moon-phases-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1577827a692.jpg?v=1796572823",
-     "back": "all-over-print-string-bikini-white-back-6b1577827ae75.jpg?v=1796572823"
+     "back": "all-over-print-string-bikini-white-back-6b1577827ae75.jpg?v=1796572823",
+     "wf": "Moon-Phases-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Phases-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "moon-phases-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159835de5b3.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159835de156.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159835de156.jpg?v=1796586994",
+     "wf": "Moon-Phases-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Phases-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -495,14 +585,18 @@
     "handle": "coral-garden-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131bf57e651.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131bf580d08.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131bf580d08.jpg?v=1796429118",
+     "wf": "Coral-Garden-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Coral-Garden-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "octopus-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131c1a52983.jpg?v=1796428023",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131c1a54194.jpg?v=1796428023"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131c1a54194.jpg?v=1796428023",
+     "wf": "Octopus-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Octopus-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -516,21 +610,27 @@
     "handle": "coral-garden-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1577a40e131.jpg?v=1796572823",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1577a40fcc5.jpg?v=1796572823"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1577a40fcc5.jpg?v=1796572823",
+     "wf": "Coral-Garden-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Coral-Garden-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "coral-garden-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1577bfe4971.jpg?v=1796572823",
-     "back": "all-over-print-string-bikini-white-back-6b1577bfe5151.jpg?v=1796572823"
+     "back": "all-over-print-string-bikini-white-back-6b1577bfe5151.jpg?v=1796572823",
+     "wf": "Coral-Garden-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Coral-Garden-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "coral-garden-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b1598b634d59.jpg?v=1796586995",
-     "back": "all-over-print-bandeau-bikini-white-back-6b1598b633b0f.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b1598b633b0f.jpg?v=1796586994",
+     "wf": "Coral-Garden-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Coral-Garden-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -549,14 +649,18 @@
     "handle": "hibiscus-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131c3883da8.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131c3884d4c.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131c3884d4c.jpg?v=1796429119",
+     "wf": "Hibiscus-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Hibiscus-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "tiki-bar-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131c60ce4b7.jpg?v=1796428090",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131c60d0b99.jpg?v=1796428090"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131c60d0b99.jpg?v=1796428090",
+     "wf": "Tiki-Bar-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Tiki-Bar-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -570,21 +674,27 @@
     "handle": "hibiscus-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1577e1f21f9.jpg?v=1796572824",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1577e1f3d9e.jpg?v=1796572823"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1577e1f3d9e.jpg?v=1796572823",
+     "wf": "Hibiscus-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Hibiscus-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "hibiscus-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1577fe4eb7b.jpg?v=1796572823",
-     "back": "all-over-print-string-bikini-white-back-6b1577fe50bd3.jpg?v=1796572823"
+     "back": "all-over-print-string-bikini-white-back-6b1577fe50bd3.jpg?v=1796572823",
+     "wf": "Hibiscus-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Hibiscus-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "hibiscus-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b1599368a209.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b1599368941f.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b1599368941f.jpg?v=1796586994",
+     "wf": "Hibiscus-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Hibiscus-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -603,14 +713,18 @@
     "handle": "plankton-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131c7aa3bb4.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131c7aa6a08.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131c7aa6a08.jpg?v=1796429118",
+     "wf": "Plankton-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Plankton-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "manta-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131c93b2670.jpg?v=1796428091",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131c93b30ea.jpg?v=1796428090"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131c93b30ea.jpg?v=1796428090",
+     "wf": "Manta-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Manta-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -624,21 +738,27 @@
     "handle": "plankton-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15781496b34.jpg?v=1796572824",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157814985c4.jpg?v=1796572824"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157814985c4.jpg?v=1796572824",
+     "wf": "Plankton-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Plankton-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "plankton-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15782de7f81.jpg?v=1796572824",
-     "back": "all-over-print-string-bikini-white-back-6b15782de8741.jpg?v=1796572824"
+     "back": "all-over-print-string-bikini-white-back-6b15782de8741.jpg?v=1796572824",
+     "wf": "Plankton-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Plankton-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "plankton-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15999bc46ca.jpg?v=1796586994",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15999bc4082.jpg?v=1796586994"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15999bc4082.jpg?v=1796586994",
+     "wf": "Plankton-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Plankton-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -657,14 +777,18 @@
     "handle": "selkie-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131cc3b2cc6.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131cc3b3906.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131cc3b3906.jpg?v=1796429119",
+     "wf": "Selkie-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Selkie-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "longship-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131ce73318a.jpg?v=1796428091",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ce734af1.jpg?v=1796428091"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ce734af1.jpg?v=1796428091",
+     "wf": "Longship-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Longship-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -678,21 +802,27 @@
     "handle": "selkie-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157856844b1.jpg?v=1796572824",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157856863a8.jpg?v=1796572824"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157856863a8.jpg?v=1796572824",
+     "wf": "Selkie-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Selkie-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "selkie-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15786d9009c.jpg?v=1796572824",
-     "back": "all-over-print-string-bikini-white-back-6b15786d91e37.jpg?v=1796572824"
+     "back": "all-over-print-string-bikini-white-back-6b15786d91e37.jpg?v=1796572824",
+     "wf": "Selkie-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Selkie-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "selkie-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159a1224ea7.jpg?v=1796586995",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159a1224140.jpg?v=1796586995"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159a1224140.jpg?v=1796586995",
+     "wf": "Selkie-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Selkie-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -711,14 +841,18 @@
     "handle": "nile-lotus-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131d07c1a69.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d07c4900.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d07c4900.jpg?v=1796429119",
+     "wf": "Nile-Lotus-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Nile-Lotus-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "black-figure-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131d3266737.jpg?v=1796428091",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131d32673c5.jpg?v=1796428091"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131d32673c5.jpg?v=1796428091",
+     "wf": "Black-Figure-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Black-Figure-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -732,21 +866,27 @@
     "handle": "nile-lotus-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1578b1c87c2.jpg?v=1796572824",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1578b1c9c9d.jpg?v=1796572824"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1578b1c9c9d.jpg?v=1796572824",
+     "wf": "Nile-Lotus-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Nile-Lotus-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "nile-lotus-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1578cdb75de.jpg?v=1796572826",
-     "back": "all-over-print-string-bikini-white-back-6b1578cdb8f18.jpg?v=1796572826"
+     "back": "all-over-print-string-bikini-white-back-6b1578cdb8f18.jpg?v=1796572826",
+     "wf": "Nile-Lotus-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Nile-Lotus-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "nile-lotus-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159a96669e1.jpg?v=1796586995",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159a9666368.jpg?v=1796586995"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159a9666368.jpg?v=1796586995",
+     "wf": "Nile-Lotus-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Nile-Lotus-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -765,14 +905,18 @@
     "handle": "nebula-jelly-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131d5064ab2.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d50656c5.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d50656c5.jpg?v=1796429118",
+     "wf": "Nebula-Jelly-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Nebula-Jelly-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "astro-diver-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131d6f89e44.jpg?v=1796428091",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131d6f8bae6.jpg?v=1796428091"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131d6f8bae6.jpg?v=1796428091",
+     "wf": "Astro-Diver-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Astro-Diver-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -786,21 +930,27 @@
     "handle": "nebula-jelly-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1578f2e34d1.jpg?v=1796572826",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1578f2e4eeb.jpg?v=1796572826"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1578f2e4eeb.jpg?v=1796572826",
+     "wf": "Nebula-Jelly-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Nebula-Jelly-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "nebula-jelly-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15790d61748.jpg?v=1796572826",
-     "back": "all-over-print-string-bikini-white-back-6b15790d62f7f.jpg?v=1796572826"
+     "back": "all-over-print-string-bikini-white-back-6b15790d62f7f.jpg?v=1796572826",
+     "wf": "Nebula-Jelly-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Nebula-Jelly-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "nebula-jelly-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159af9cca3c.jpg?v=1796586995",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159af9cb5e3.jpg?v=1796586995"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159af9cb5e3.jpg?v=1796586995",
+     "wf": "Nebula-Jelly-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Nebula-Jelly-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -819,14 +969,18 @@
     "handle": "koi-peony-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131d919e16f.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d919f355.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d919f355.jpg?v=1796429119",
+     "wf": "Koi-and-Peony-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Koi-and-Peony-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "sea-dragon-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131da783d4c.jpg?v=1796428091",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131da78432c.jpg?v=1796428091"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131da78432c.jpg?v=1796428091",
+     "wf": "Sea-Dragon-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Dragon-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -840,21 +994,27 @@
     "handle": "koi-peony-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15792b03187.jpg?v=1796572826",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15792b03c7b.jpg?v=1796572826"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15792b03c7b.jpg?v=1796572826",
+     "wf": "Koi-and-Peony-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Koi-and-Peony-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "koi-peony-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1579462f149.jpg?v=1796572826",
-     "back": "all-over-print-string-bikini-white-back-6b15794630a08.jpg?v=1796572826"
+     "back": "all-over-print-string-bikini-white-back-6b15794630a08.jpg?v=1796572826",
+     "wf": "Koi-and-Peony-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Koi-and-Peony-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "koi-peony-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159b1fca771.jpg?v=1796586995",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159b1fc99c9.jpg?v=1796586995"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159b1fc99c9.jpg?v=1796586995",
+     "wf": "Koi-and-Peony-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Koi-and-Peony-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -873,14 +1033,18 @@
     "handle": "la-sirena-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131dd697586.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131dd69a88f.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131dd69a88f.jpg?v=1796429119",
+     "wf": "La-Sirena-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "La-Sirena-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "skeleton-divers-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131df518322.jpg?v=1796428091",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131df519b81.jpg?v=1796428092"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131df519b81.jpg?v=1796428092",
+     "wf": "Skeleton-Divers-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Skeleton-Divers-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -894,21 +1058,27 @@
     "handle": "la-sirena-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15b0637e6d6.jpg?v=1796586995",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15b0637eb9f.jpg?v=1796586995"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15b0637eb9f.jpg?v=1796586995",
+     "wf": "La-Sirena-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "La-Sirena-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "la-sirena-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15aadbc905f.jpg?v=1796586996",
-     "back": "all-over-print-string-bikini-white-back-6b15aadbc9573.jpg?v=1796586996"
+     "back": "all-over-print-string-bikini-white-back-6b15aadbc9573.jpg?v=1796586996",
+     "wf": "La-Sirena-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "La-Sirena-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "la-sirena-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15938a586cb.jpg?v=1796586996",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15938a5728e.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15938a5728e.jpg?v=1796586996",
+     "wf": "La-Sirena-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "La-Sirena-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -927,14 +1097,18 @@
     "handle": "the-reef-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131e1d9be55.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e1d9f27b.jpg?v=1796429118"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e1d9f27b.jpg?v=1796429118",
+     "wf": "The-Reef-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "The-Reef-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "the-wreck-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131e3f35226.jpg?v=1796428153",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e3f3694f.jpg?v=1796428153"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e3f3694f.jpg?v=1796428153",
+     "wf": "The-Wreck-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "The-Wreck-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -948,21 +1122,27 @@
     "handle": "the-reef-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15beab2a5a3.jpg?v=1796587485",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15beab2a9f1.jpg?v=1796587485"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15beab2a9f1.jpg?v=1796587485",
+     "wf": "The-Reef-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Reef-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "the-reef-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15bee6da396.jpg?v=1796587485",
-     "back": "all-over-print-string-bikini-white-back-6b15bee6daad4.jpg?v=1796587485"
+     "back": "all-over-print-string-bikini-white-back-6b15bee6daad4.jpg?v=1796587485",
+     "wf": "The-Reef-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Reef-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "the-reef-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159b86907a1.jpg?v=1796586997",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159b868f860.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159b868f860.jpg?v=1796586996",
+     "wf": "The-Reef-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Reef-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -981,14 +1161,18 @@
     "handle": "aurora-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131e68378a6.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e683a676.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e683a676.jpg?v=1796429119",
+     "wf": "Aurora-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Aurora-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "narwhal-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131e8dc569c.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e8dc70cf.jpg?v=1796428154"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e8dc70cf.jpg?v=1796428154",
+     "wf": "Narwhal-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Narwhal-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1002,21 +1186,27 @@
     "handle": "aurora-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1579e3862c9.jpg?v=1796572826",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1579e3868a2.jpg?v=1796572827"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1579e3868a2.jpg?v=1796572827",
+     "wf": "Aurora-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Aurora-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "aurora-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1579fbeb34b.jpg?v=1796572826",
-     "back": "all-over-print-string-bikini-white-back-6b1579fbeba0c.jpg?v=1796572826"
+     "back": "all-over-print-string-bikini-white-back-6b1579fbeba0c.jpg?v=1796572826",
+     "wf": "Aurora-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Aurora-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "aurora-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159c0b7ec7a.jpg?v=1796586996",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159c0b7e496.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159c0b7e496.jpg?v=1796586996",
+     "wf": "Aurora-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Aurora-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1035,14 +1225,18 @@
     "handle": "clockwork-reef-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131ea8f1565.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ea8f29d5.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ea8f29d5.jpg?v=1796429119",
+     "wf": "Clockwork-Reef-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Clockwork-Reef-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "brass-sub-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131ecac6adc.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ecac7537.jpg?v=1796428154"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ecac7537.jpg?v=1796428154",
+     "wf": "Brass-Sub-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Brass-Sub-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1056,21 +1250,27 @@
     "handle": "clockwork-reef-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157a1ab876d.jpg?v=1796572827",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157a1ab9fbe.jpg?v=1796572827"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157a1ab9fbe.jpg?v=1796572827",
+     "wf": "Clockwork-Reef-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Clockwork-Reef-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "clockwork-reef-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157a3278d31.jpg?v=1796572827",
-     "back": "all-over-print-string-bikini-white-back-6b157a32792eb.jpg?v=1796572827"
+     "back": "all-over-print-string-bikini-white-back-6b157a32792eb.jpg?v=1796572827",
+     "wf": "Clockwork-Reef-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Clockwork-Reef-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "clockwork-reef-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159d23ba395.jpg?v=1796586996",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159d23b9dd0.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159d23b9dd0.jpg?v=1796586996",
+     "wf": "Clockwork-Reef-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Clockwork-Reef-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1089,14 +1289,18 @@
     "handle": "got-away-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131eee4471f.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131eee4553c.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131eee4553c.jpg?v=1796429119",
+     "wf": "Got-Away-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Got-Away-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "the-lure-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131f11e2351.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f11e3d90.jpg?v=1796428154"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f11e3d90.jpg?v=1796428154",
+     "wf": "The-Lure-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "The-Lure-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1110,21 +1314,27 @@
     "handle": "got-away-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157a57c8ee9.jpg?v=1796572913",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157a57c95ed.jpg?v=1796572827"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157a57c95ed.jpg?v=1796572827",
+     "wf": "Got-Away-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Got-Away-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "got-away-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157a70b1e16.jpg?v=1796572913",
-     "back": "all-over-print-string-bikini-white-back-6b157a70b3d4f.jpg?v=1796572913"
+     "back": "all-over-print-string-bikini-white-back-6b157a70b3d4f.jpg?v=1796572913",
+     "wf": "Got-Away-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Got-Away-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "got-away-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159e50c631b.jpg?v=1796586996",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159e50c539e.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159e50c539e.jpg?v=1796586996",
+     "wf": "Got-Away-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Got-Away-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1143,14 +1353,18 @@
     "handle": "the-letter-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131d8607840.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d860a8cc.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131d860a8cc.jpg?v=1796429119",
+     "wf": "The-Letter-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "The-Letter-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "the-bottle-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131db17d466.jpg?v=1796428091",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131db17dcd6.jpg?v=1796428091"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131db17dcd6.jpg?v=1796428091",
+     "wf": "The-Bottle-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "The-Bottle-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1164,21 +1378,27 @@
     "handle": "the-letter-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15b0c48f74a.jpg?v=1796586997",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15b0c490568.jpg?v=1796586996"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15b0c490568.jpg?v=1796586996",
+     "wf": "The-Letter-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Letter-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "the-letter-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15ac20773af.jpg?v=1796586996",
-     "back": "all-over-print-string-bikini-white-back-6b15ac20781c2.jpg?v=1796586996"
+     "back": "all-over-print-string-bikini-white-back-6b15ac20781c2.jpg?v=1796586996",
+     "wf": "The-Letter-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Letter-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "the-letter-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159ee5debeb.jpg?v=1796586997",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159ee5ddd57.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159ee5ddd57.jpg?v=1796586996",
+     "wf": "The-Letter-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "The-Letter-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1197,14 +1417,18 @@
     "handle": "sea-fan-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131dc483ad7.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131dc48666d.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131dc48666d.jpg?v=1796429119",
+     "wf": "Sea-Fan-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Fan-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "lionfish-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131de3339d1.jpg?v=1796428092",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131de33529a.jpg?v=1796428091"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131de33529a.jpg?v=1796428091",
+     "wf": "Lionfish-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Lionfish-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1218,21 +1442,27 @@
     "handle": "sea-fan-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157ac8eab7b.jpg?v=1796572914",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157ac8ec3f6.jpg?v=1796572914"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157ac8ec3f6.jpg?v=1796572914",
+     "wf": "Sea-Fan-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Fan-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "sea-fan-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157ae01366c.jpg?v=1796572914",
-     "back": "all-over-print-string-bikini-white-back-6b157ae015446.jpg?v=1796572914"
+     "back": "all-over-print-string-bikini-white-back-6b157ae015446.jpg?v=1796572914",
+     "wf": "Sea-Fan-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Fan-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "sea-fan-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b159f7dc4500.jpg?v=1796586996",
-     "back": "all-over-print-bandeau-bikini-white-back-6b159f7dc40db.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b159f7dc40db.jpg?v=1796586996",
+     "wf": "Sea-Fan-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Fan-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1251,14 +1481,18 @@
     "handle": "star-chart-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131e04b16ff.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e04b21fb.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e04b21fb.jpg?v=1796429119",
+     "wf": "Star-Chart-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Star-Chart-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "whale-shark-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131e2249137.jpg?v=1796428092",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e2249730.jpg?v=1796428092"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e2249730.jpg?v=1796428092",
+     "wf": "Whale-Shark-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Whale-Shark-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1272,21 +1506,27 @@
     "handle": "star-chart-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157b0bc6063.jpg?v=1796572914",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157b0bc6a1d.jpg?v=1796572914"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157b0bc6a1d.jpg?v=1796572914",
+     "wf": "Star-Chart-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Star-Chart-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "star-chart-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157b256f173.jpg?v=1796572914",
-     "back": "all-over-print-string-bikini-white-back-6b157b2570f37.jpg?v=1796572914"
+     "back": "all-over-print-string-bikini-white-back-6b157b2570f37.jpg?v=1796572914",
+     "wf": "Star-Chart-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Star-Chart-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "star-chart-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15a016c21fc.jpg?v=1796586997",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15a016c13a0.jpg?v=1796586996"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15a016c13a0.jpg?v=1796586996",
+     "wf": "Star-Chart-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Star-Chart-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1305,14 +1545,18 @@
     "handle": "moon-jelly-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131e3b01138.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e3b02561.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e3b02561.jpg?v=1796429119",
+     "wf": "Moon-Jelly-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Jelly-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "turtle-shell-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131e65b4637.jpg?v=1796428153",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e65b5606.jpg?v=1796428153"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e65b5606.jpg?v=1796428153",
+     "wf": "Turtle-Shell-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Turtle-Shell-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1326,21 +1570,27 @@
     "handle": "moon-jelly-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157b44519b0.jpg?v=1796572914",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157b44521a3.jpg?v=1796572914"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157b44521a3.jpg?v=1796572914",
+     "wf": "Moon-Jelly-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Jelly-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "moon-jelly-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157b5cacca3.jpg?v=1796572914",
-     "back": "all-over-print-string-bikini-white-back-6b157b5cad998.jpg?v=1796572914"
+     "back": "all-over-print-string-bikini-white-back-6b157b5cad998.jpg?v=1796572914",
+     "wf": "Moon-Jelly-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Jelly-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "moon-jelly-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15a06a42675.jpg?v=1796586996",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15a06a41fe1.jpg?v=1796586997"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15a06a41fe1.jpg?v=1796586997",
+     "wf": "Moon-Jelly-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Moon-Jelly-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1359,14 +1609,18 @@
     "handle": "bait-ball-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131e7ea040b.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e7ea16f6.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131e7ea16f6.jpg?v=1796429119",
+     "wf": "Bait-Ball-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Bait-Ball-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "hammerhead-school-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131e9c73e85.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e9c74a55.jpg?v=1796428154"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131e9c74a55.jpg?v=1796428154",
+     "wf": "Hammerhead-School-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Hammerhead-School-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1380,21 +1634,27 @@
     "handle": "bait-ball-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157d23cb06e.jpg?v=1796572914",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157d23cb871.jpg?v=1796572914"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157d23cb871.jpg?v=1796572914",
+     "wf": "Bait-Ball-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Bait-Ball-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "bait-ball-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157d3cad069.jpg?v=1796572914",
-     "back": "all-over-print-string-bikini-white-back-6b157d3cadbb1.jpg?v=1796572914"
+     "back": "all-over-print-string-bikini-white-back-6b157d3cadbb1.jpg?v=1796572914",
+     "wf": "Bait-Ball-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Bait-Ball-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "bait-ball-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15a0da15c16.jpg?v=1796586997",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15a0da1572f.jpg?v=1796586997"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15a0da1572f.jpg?v=1796586997",
+     "wf": "Bait-Ball-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Bait-Ball-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1413,14 +1673,18 @@
     "handle": "caustics-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131ec2a1a76.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ec2a29ed.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ec2a29ed.jpg?v=1796429119",
+     "wf": "Caustics-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Caustics-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "blue-rings-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131ee020f50.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ee02260e.jpg?v=1796428154"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131ee02260e.jpg?v=1796428154",
+     "wf": "Blue-Rings-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Blue-Rings-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1434,21 +1698,27 @@
     "handle": "caustics-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157d882fcd0.jpg?v=1796572914",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157d8830690.jpg?v=1796572914"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157d8830690.jpg?v=1796572914",
+     "wf": "Caustics-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Caustics-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "caustics-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157d9ea10e9.jpg?v=1796572914",
-     "back": "all-over-print-string-bikini-white-back-6b157d9ea1793.jpg?v=1796572914"
+     "back": "all-over-print-string-bikini-white-back-6b157d9ea1793.jpg?v=1796572914",
+     "wf": "Caustics-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Caustics-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "caustics-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15a163a6455.jpg?v=1796586997",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15a163a5fec.jpg?v=1796586997"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15a163a5fec.jpg?v=1796586997",
+     "wf": "Caustics-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Caustics-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1467,14 +1737,18 @@
     "handle": "seagrass-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131ef55d4ab.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ef55e7df.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131ef55e7df.jpg?v=1796429119",
+     "wf": "Seagrass-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Seagrass-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "seahorse-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131f1ab4d61.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f1ab6763.jpg?v=1796428154"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f1ab6763.jpg?v=1796428154",
+     "wf": "Seahorse-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Seahorse-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1488,21 +1762,27 @@
     "handle": "seagrass-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157dde3936f.jpg?v=1796572916",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157dde39a85.jpg?v=1796572916"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157dde39a85.jpg?v=1796572916",
+     "wf": "Seagrass-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Seagrass-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "seagrass-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157dfb6f8af.jpg?v=1796572916",
-     "back": "all-over-print-string-bikini-white-back-6b157dfb70169.jpg?v=1796572916"
+     "back": "all-over-print-string-bikini-white-back-6b157dfb70169.jpg?v=1796572916",
+     "wf": "Seagrass-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Seagrass-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "seagrass-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15b485c1819.jpg?v=1796586997",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15b485c04cf.jpg?v=1796586997"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15b485c04cf.jpg?v=1796586997",
+     "wf": "Seagrass-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Seagrass-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1521,14 +1801,18 @@
     "handle": "lemon-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131f3426aac.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131f3429ae5.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131f3429ae5.jpg?v=1796429119",
+     "wf": "Lemon-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Lemon-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "lobster-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131f5128f3c.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f51297e6.jpg?v=1796428154"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f51297e6.jpg?v=1796428154",
+     "wf": "Lobster-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Lobster-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1542,21 +1826,27 @@
     "handle": "lemon-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157e1a9611a.jpg?v=1796572916",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157e1a96b7d.jpg?v=1796572916"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157e1a96b7d.jpg?v=1796572916",
+     "wf": "Lemon-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Lemon-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "lemon-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157e32769e4.jpg?v=1796572916",
-     "back": "all-over-print-string-bikini-white-back-6b157e3277088.jpg?v=1796572916"
+     "back": "all-over-print-string-bikini-white-back-6b157e3277088.jpg?v=1796572916",
+     "wf": "Lemon-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Lemon-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "lemon-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15b4b8cdbfe.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15b4b8ccc0b.jpg?v=1796586998"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15b4b8ccc0b.jpg?v=1796586998",
+     "wf": "Lemon-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Lemon-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1575,14 +1865,18 @@
     "handle": "pearl-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131f6aa4296.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131f6aa5046.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131f6aa5046.jpg?v=1796429119",
+     "wf": "Pearl-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Pearl-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "oyster-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131f837f62a.jpg?v=1796428154",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f8380fa6.jpg?v=1796428155"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131f8380fa6.jpg?v=1796428155",
+     "wf": "Oyster-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Oyster-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1596,21 +1890,27 @@
     "handle": "pearl-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157e518ab1a.jpg?v=1796572916",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157e518c3a6.jpg?v=1796572916"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157e518c3a6.jpg?v=1796572916",
+     "wf": "Pearl-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Pearl-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "pearl-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157e672ccd2.jpg?v=1796572916",
-     "back": "all-over-print-string-bikini-white-back-6b157e672e9bb.jpg?v=1796572916"
+     "back": "all-over-print-string-bikini-white-back-6b157e672e9bb.jpg?v=1796572916",
+     "wf": "Pearl-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Pearl-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "pearl-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15b4e49f410.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15b4e49e5ab.jpg?v=1796586998"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15b4e49e5ab.jpg?v=1796586998",
+     "wf": "Pearl-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Pearl-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1629,14 +1929,18 @@
     "handle": "sea-star-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131fad4aab1.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131fad4da28.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131fad4da28.jpg?v=1796429119",
+     "wf": "Sea-Star-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Star-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "urchin-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b131fc218d8e.jpg?v=1796428155",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b131fc2197d2.jpg?v=1796428155"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b131fc2197d2.jpg?v=1796428155",
+     "wf": "Urchin-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Urchin-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1650,21 +1954,27 @@
     "handle": "sea-star-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157eb494235.jpg?v=1796572916",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157eb494dc5.jpg?v=1796572916"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157eb494dc5.jpg?v=1796572916",
+     "wf": "Sea-Star-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Star-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "sea-star-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157ed07a49a.jpg?v=1796572916",
-     "back": "all-over-print-string-bikini-white-back-6b157ed07aaad.jpg?v=1796572916"
+     "back": "all-over-print-string-bikini-white-back-6b157ed07aaad.jpg?v=1796572916",
+     "wf": "Sea-Star-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Star-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "sea-star-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15b5246409e.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15b52463ac1.jpg?v=1796586998"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15b52463ac1.jpg?v=1796586998",
+     "wf": "Sea-Star-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Star-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1683,14 +1993,18 @@
     "handle": "flamingo-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b131fea78543.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b131fea79736.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b131fea79736.jpg?v=1796429119",
+     "wf": "Flamingo-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Flamingo-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "gator-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b1320096d593.jpg?v=1796428218",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b1320096ee6b.jpg?v=1796428218"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b1320096ee6b.jpg?v=1796428218",
+     "wf": "Gator-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Gator-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1704,21 +2018,27 @@
     "handle": "flamingo-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157ef304271.jpg?v=1796572916",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157ef304cf2.jpg?v=1796572916"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157ef304cf2.jpg?v=1796572916",
+     "wf": "Flamingo-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Flamingo-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "flamingo-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157f0bee281.jpg?v=1796572916",
-     "back": "all-over-print-string-bikini-white-back-6b157f0befb6c.jpg?v=1796572916"
+     "back": "all-over-print-string-bikini-white-back-6b157f0befb6c.jpg?v=1796572916",
+     "wf": "Flamingo-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Flamingo-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "flamingo-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15a4025b995.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15a4025aa92.jpg?v=1796586998"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15a4025aa92.jpg?v=1796586998",
+     "wf": "Flamingo-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Flamingo-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1737,14 +2057,18 @@
     "handle": "ink-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b1320394af16.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b1320394c68b.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b1320394c68b.jpg?v=1796429119",
+     "wf": "Ink-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Ink-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "reef-squid-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b1320480d994.jpg?v=1796428218",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b1320480e140.jpg?v=1796428218"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b1320480e140.jpg?v=1796428218",
+     "wf": "Reef-Squid-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Reef-Squid-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1758,21 +2082,27 @@
     "handle": "ink-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157f28d5f2b.jpg?v=1796572917",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157f28d688d.jpg?v=1796572916"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157f28d688d.jpg?v=1796572916",
+     "wf": "Ink-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Ink-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "ink-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157f45c5c17.jpg?v=1796572917",
-     "back": "all-over-print-string-bikini-white-back-6b157f45c62a3.jpg?v=1796572917"
+     "back": "all-over-print-string-bikini-white-back-6b157f45c62a3.jpg?v=1796572917",
+     "wf": "Ink-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Ink-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "ink-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15bc7f9f0e9.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15bc7f9e982.jpg?v=1796586998"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15bc7f9e982.jpg?v=1796586998",
+     "wf": "Ink-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Ink-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1791,14 +2121,18 @@
     "handle": "kelp-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b132077e9ed4.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b132077ed4c0.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b132077ed4c0.jpg?v=1796429119",
+     "wf": "Kelp-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Kelp-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "otter-raft-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b13209872219.jpg?v=1796428218",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b13209873cdc.jpg?v=1796428218"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b13209873cdc.jpg?v=1796428218",
+     "wf": "Otter-Raft-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Otter-Raft-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1812,21 +2146,27 @@
     "handle": "kelp-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b157f870d620.jpg?v=1796572917",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b157f870e28b.jpg?v=1796572916"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b157f870e28b.jpg?v=1796572916",
+     "wf": "Kelp-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Kelp-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "kelp-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b157f9fd6bce.jpg?v=1796572917",
-     "back": "all-over-print-string-bikini-white-back-6b157f9fd7300.jpg?v=1796572917"
+     "back": "all-over-print-string-bikini-white-back-6b157f9fd7300.jpg?v=1796572917",
+     "wf": "Kelp-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Kelp-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "kelp-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15aa270c6b0.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15aa270b664.jpg?v=1796586998"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15aa270b664.jpg?v=1796586998",
+     "wf": "Kelp-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Kelp-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1845,14 +2185,18 @@
     "handle": "sailor-knots-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b1320b24f69f.jpg?v=1796429052",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b1320b252da9.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b1320b252da9.jpg?v=1796429119",
+     "wf": "Sailor-Knots-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Sailor-Knots-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "anchor-chain-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b1320db1c3eb.jpg?v=1796428218",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b1320db1ddd4.jpg?v=1796428218"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b1320db1ddd4.jpg?v=1796428218",
+     "wf": "Anchor-Chain-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Anchor-Chain-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1866,21 +2210,27 @@
     "handle": "sailor-knots-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15aa73c0ff2.jpg?v=1796586998",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15aa73c16b7.jpg?v=1796586998"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15aa73c16b7.jpg?v=1796586998",
+     "wf": "Sailor-Knots-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sailor-Knots-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "sailor-knots-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15b02e58fd0.jpg?v=1796586998",
-     "back": "all-over-print-string-bikini-white-back-6b15b02e59e14.jpg?v=1796586998"
+     "back": "all-over-print-string-bikini-white-back-6b15b02e59e14.jpg?v=1796586998",
+     "wf": "Sailor-Knots-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sailor-Knots-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "sailor-knots-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15aa51c6c29.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15aa51c5966.jpg?v=1796586998"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15aa51c5966.jpg?v=1796586998",
+     "wf": "Sailor-Knots-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sailor-Knots-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1899,14 +2249,18 @@
     "handle": "signal-flags-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b1320f1926c0.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b1320f193782.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b1320f193782.jpg?v=1796429119",
+     "wf": "Signal-Flags-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Signal-Flags-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "sea-chart-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b13211a412b4.jpg?v=1796428218",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b13211a42ffc.jpg?v=1796428218"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b13211a42ffc.jpg?v=1796428218",
+     "wf": "Sea-Chart-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Chart-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1920,21 +2274,27 @@
     "handle": "signal-flags-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1582b950ad0.jpg?v=1796572919",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1582b951348.jpg?v=1796572919"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1582b951348.jpg?v=1796572919",
+     "wf": "Signal-Flags-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Signal-Flags-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "signal-flags-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b1582cddab7c.jpg?v=1796572919",
-     "back": "all-over-print-string-bikini-white-back-6b1582cddb1fa.jpg?v=1796572919"
+     "back": "all-over-print-string-bikini-white-back-6b1582cddb1fa.jpg?v=1796572919",
+     "wf": "Signal-Flags-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Signal-Flags-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "signal-flags-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15aa7bce251.jpg?v=1796586998",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15aa7bcdba4.jpg?v=1796586999"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15aa7bcdba4.jpg?v=1796586999",
+     "wf": "Signal-Flags-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Signal-Flags-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -1953,14 +2313,18 @@
     "handle": "bubbles-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b1321298f48f.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b13212992666.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b13212992666.jpg?v=1796429119",
+     "wf": "Bubbles-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Bubbles-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "dive-gauges-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b132143086eb.jpg?v=1796428219",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b13214309ed3.jpg?v=1796428219"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b13214309ed3.jpg?v=1796428219",
+     "wf": "Dive-Gauges-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Dive-Gauges-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -1974,21 +2338,27 @@
     "handle": "bubbles-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b1583113aeaf.jpg?v=1796572919",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b1583113c73d.jpg?v=1796572919"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b1583113c73d.jpg?v=1796572919",
+     "wf": "Bubbles-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Bubbles-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "bubbles-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15832a0af47.jpg?v=1796572919",
-     "back": "all-over-print-string-bikini-white-back-6b15832a0b669.jpg?v=1796572919"
+     "back": "all-over-print-string-bikini-white-back-6b15832a0b669.jpg?v=1796572919",
+     "wf": "Bubbles-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Bubbles-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "bubbles-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15aaa1682f9.jpg?v=1796586999",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15aaa167c86.jpg?v=1796586999"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15aaa167c86.jpg?v=1796586999",
+     "wf": "Bubbles-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Bubbles-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -2007,14 +2377,18 @@
     "handle": "sea-glass-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b132169f284c.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b132169f3862.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b132169f3862.jpg?v=1796429119",
+     "wf": "Sea-Glass-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Glass-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "shark-teeth-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b13217b5e167.jpg?v=1796428219",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b13217b5e858.jpg?v=1796428219"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b13217b5e858.jpg?v=1796428219",
+     "wf": "Shark-Teeth-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Shark-Teeth-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -2028,21 +2402,27 @@
     "handle": "sea-glass-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15835182c71.jpg?v=1796572919",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15835184ad3.jpg?v=1796572919"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15835184ad3.jpg?v=1796572919",
+     "wf": "Sea-Glass-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Glass-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "sea-glass-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15836b9f8fb.jpg?v=1796572919",
-     "back": "all-over-print-string-bikini-white-back-6b15836ba0124.jpg?v=1796572919"
+     "back": "all-over-print-string-bikini-white-back-6b15836ba0124.jpg?v=1796572919",
+     "wf": "Sea-Glass-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Glass-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "sea-glass-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15aad64b959.jpg?v=1796586999",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15aad64a5a6.jpg?v=1796586999"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15aad64a5a6.jpg?v=1796586999",
+     "wf": "Sea-Glass-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Sea-Glass-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -2061,14 +2441,18 @@
     "handle": "batik-bloom-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b13219bd7e43.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b13219bdada6.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b13219bdada6.jpg?v=1796429119",
+     "wf": "Batik-Bloom-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Batik-Bloom-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "batik-tide-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b1321d5dcdb8.jpg?v=1796428219",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b1321d5dd48e.jpg?v=1796428219"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b1321d5dd48e.jpg?v=1796428219",
+     "wf": "Batik-Tide-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Batik-Tide-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -2082,21 +2466,27 @@
     "handle": "batik-bloom-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b158383af370.jpg?v=1796572919",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b158383b11a8.jpg?v=1796572919"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b158383b11a8.jpg?v=1796572919",
+     "wf": "Batik-Bloom-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Batik-Bloom-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "batik-bloom-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15839d7f727.jpg?v=1796572919",
-     "back": "all-over-print-string-bikini-white-back-6b15839d80ec9.jpg?v=1796572920"
+     "back": "all-over-print-string-bikini-white-back-6b15839d80ec9.jpg?v=1796572920",
+     "wf": "Batik-Bloom-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Batik-Bloom-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "batik-bloom-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15bcb9637b3.jpg?v=1796586999",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15bcb9630f3.jpg?v=1796586999"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15bcb9630f3.jpg?v=1796586999",
+     "wf": "Batik-Bloom-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Batik-Bloom-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -2115,14 +2505,18 @@
     "handle": "fan-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b1321fca29e8.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b1321fca3b61.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b1321fca3b61.jpg?v=1796429119",
+     "wf": "Fan-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Fan-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "spanish-dancer-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b13224faf934.jpg?v=1796428219",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b13224fb1602.jpg?v=1796428219"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b13224fb1602.jpg?v=1796428219",
+     "wf": "Spanish-Dancer-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Spanish-Dancer-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -2136,21 +2530,27 @@
     "handle": "fan-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15aaa1dcd35.jpg?v=1796586999",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15aaa1ddce3.jpg?v=1796586999"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15aaa1ddce3.jpg?v=1796586999",
+     "wf": "Fan-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Fan-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "fan-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b15b05db19aa.jpg?v=1796586999",
-     "back": "all-over-print-string-bikini-white-back-6b15b05db21f9.jpg?v=1796586999"
+     "back": "all-over-print-string-bikini-white-back-6b15b05db21f9.jpg?v=1796586999",
+     "wf": "Fan-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Fan-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "fan-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15ac2f41a0e.jpg?v=1796586999",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15ac2f41610.jpg?v=1796586999"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15ac2f41610.jpg?v=1796586999",
+     "wf": "Fan-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Fan-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },
@@ -2169,14 +2569,18 @@
     "handle": "cleaner-shrimp-one-piece-swimsuit",
     "img": {
      "front": "all-over-print-one-piece-swimsuit-white-front-6b132285ea97b.jpg?v=1796429053",
-     "back": "all-over-print-one-piece-swimsuit-white-back-6b132285eb864.jpg?v=1796429119"
+     "back": "all-over-print-one-piece-swimsuit-white-back-6b132285eb864.jpg?v=1796429119",
+     "wf": "Cleaner-Shrimp-One-Piece-Swimsuit---on-body-front.jpg?v=1797092314",
+     "wb": "Cleaner-Shrimp-One-Piece-Swimsuit---on-body-back.jpg?v=1797092314"
     }
    },
    "tr": {
     "handle": "moray-swim-trunks",
     "img": {
      "front": "all-over-print-recycled-swim-trunks-white-front-6b1322a5e9469.jpg?v=1796428219",
-     "back": "all-over-print-recycled-swim-trunks-white-back-6b1322a5e9f51.jpg?v=1796428219"
+     "back": "all-over-print-recycled-swim-trunks-white-back-6b1322a5e9f51.jpg?v=1796428219",
+     "wf": "Moray-Swim-Trunks---on-body-front.jpg?v=1797092314",
+     "wb": "Moray-Swim-Trunks---on-body-back.jpg?v=1797092314"
     }
    },
    "bs": {
@@ -2190,21 +2594,27 @@
     "handle": "cleaner-shrimp-high-waisted-bikini",
     "img": {
      "front": "all-over-print-high-waisted-bikini-white-front-6b15841ddae58.jpg?v=1796572920",
-     "back": "all-over-print-high-waisted-bikini-white-back-6b15841ddb51d.jpg?v=1796572920"
+     "back": "all-over-print-high-waisted-bikini-white-back-6b15841ddb51d.jpg?v=1796572920",
+     "wf": "Cleaner-Shrimp-High-Waisted-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Cleaner-Shrimp-High-Waisted-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "st": {
     "handle": "cleaner-shrimp-string-bikini",
     "img": {
      "front": "all-over-print-string-bikini-white-front-6b158435c40de.jpg?v=1796572920",
-     "back": "all-over-print-string-bikini-white-back-6b158435c6014.jpg?v=1796572920"
+     "back": "all-over-print-string-bikini-white-back-6b158435c6014.jpg?v=1796572920",
+     "wf": "Cleaner-Shrimp-String-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Cleaner-Shrimp-String-Bikini---on-body-back.jpg?v=1797092314"
     }
    },
    "bd": {
     "handle": "cleaner-shrimp-bandeau-bikini",
     "img": {
      "front": "all-over-print-bandeau-bikini-white-front-6b15ba917aa1d.jpg?v=1796586999",
-     "back": "all-over-print-bandeau-bikini-white-back-6b15ba9179a93.jpg?v=1796586999"
+     "back": "all-over-print-bandeau-bikini-white-back-6b15ba9179a93.jpg?v=1796586999",
+     "wf": "Cleaner-Shrimp-Bandeau-Bikini---on-body-front.jpg?v=1797092314",
+     "wb": "Cleaner-Shrimp-Bandeau-Bikini---on-body-back.jpg?v=1797092314"
     }
    }
   },

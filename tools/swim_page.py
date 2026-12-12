@@ -15,6 +15,11 @@ tools/kk_swim.json; their Shopify images are in tools/kk_swim_images.json (writt
 Their cards say "Coming soon" and link to the shop listing, which says the same (tag hold:coming-soon). These pieces
 are shown worn, with no face in the picture (Eric, 10 Dec 2026); the ruffle one-piece leads with its flat front and back.
 
+12 Dec 2026 (Eric: "All approved add to all standard stock and site products applicable"): the Printful pieces got
+Printful's own model photos, cropped below the chin and set on the store navy (tools/onbody_add.py, run on the
+onbody-assets branch). In swim.json their img has wf / wb (worn front / back) beside the flat front / back; a card shows
+the worn pair when it has one. Board shorts have no model photo on Printful and keep the flat mockups.
+
 Copy rule (Eric, 5 Dec 2026): the artwork credit is "made, compiled and edited by Eric"; never mention AI or
 computer-generated imagery, and never say "drawn by hand" for this line.
 
@@ -51,14 +56,18 @@ def slug(s):
 def card(s, key, garment, price, top, sizes):
     p = s['p'][key]
     who, name = ('His', s['his']) if key in ('tr', 'bs') else ('Hers', s['hers'])
-    front, back = (f'{CDN}{p["img"][v]}&width=1400' for v in ('front', 'back'))
-    thumb = f'{CDN}{p["img"]["front"]}&width=600'
+    # 12 Dec 2026: pieces with on-body photos (no face shown) lead with them, like the PrintKK pieces; board shorts
+    # have no Printful model photo and keep the flat mockups
+    fk, bk = ('wf', 'wb') if p['img'].get('wf') else ('front', 'back')
+    front, back = (f'{CDN}{p["img"][v]}&width=1400' for v in (fk, bk))
+    thumb = f'{CDN}{p["img"][fk]}&width=600'
+    view = 'worn, front' if fk == 'wf' else 'front mockup'
     url = f'{SHOP}/products/{p["handle"]}'
     cid = f'{slug(name)}-{key}'
     return (f'<figure class="sh sw" id="d-{cid}" data-kind="swim" data-line="swim" data-slug="{cid}" data-code="SWIM-{s["n"]}" data-set="{s["n"]}" data-style="{key}" data-price="{price}">'
             f'<button type="button" class="sh-img" data-front="{front}" data-back="{back}" '
             f'data-cap="{E(name)} — {garment.lower()} · {E(s["pair"])} · from {price}" data-umami-event="swim-open" data-umami-event-swim="{s["n"]}-{key}">'
-            f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(name)} {garment.lower()}, {who.lower()} half of the {E(s["pair"])} pair: front mockup"></button>'
+            f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(name)} {garment.lower()}, {who.lower()} half of the {E(s["pair"])} pair: {view}"></button>'
             f'<figcaption><span class="dz-row"><span class="dz-t">{E(name)}</span><span class="mono sw-who">{who}</span></span>'
             f'<span class="dz-s">{garment} · {sizes}</span>'
             f'<span class="sw-buy"><span class="price">{price}–{top}</span><a class="txt" href="{url}" data-umami-event="swim-shop" data-umami-event-swim="{s["n"]}-{key}">In the shop &rarr;</a></span>'
