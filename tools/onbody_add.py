@@ -20,7 +20,7 @@ import importlib.util as u
 s = u.spec_from_file_location('aquatic_order', os.path.join(HERE, 'aquatic_order.py')); ao = u.module_from_spec(s); s.loader.exec_module(ao)
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else 'onbody'
-APPLY = '--apply' in sys.argv
+APPLY = "--apply" in sys.argv
 OUT = "onbody-out"; os.makedirs(OUT, exist_ok=True)
 VIEWS = ['front', 'back', 'side']
 
