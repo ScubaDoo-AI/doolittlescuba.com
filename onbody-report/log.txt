@@ -1,2 +1,204 @@
 swim-pairs products in Shopify: 246
-Counter({'dry': 202})
+added Anemone Bandeau Bikini 2
+added Aurora Bandeau Bikini 2
+added Bait Ball Bandeau Bikini 2
+added Batik Bloom Bandeau Bikini 2
+added Bubbles Bandeau Bikini 2
+added Caustics Bandeau Bikini 2
+added Cleaner Shrimp Bandeau Bikini 2
+added Clockwork Reef Bandeau Bikini 2
+added Coral Garden Bandeau Bikini 2
+added Deco Siren Bandeau Bikini 2
+added Fan Bandeau Bikini 2
+added Flamingo Bandeau Bikini 2
+added Got Away Bandeau Bikini 2
+added Guiding Light Bandeau Bikini 2
+added Hibiscus Bandeau Bikini 2
+added Hold Fast Bandeau Bikini 2
+added Ink Bandeau Bikini 2
+added Jelly Bloom Bandeau Bikini 2
+added Kelp Bandeau Bikini 2
+added Koi and Peony Bandeau Bikini 2
+added La Sirena Bandeau Bikini 2
+added Lemon Bandeau Bikini 2
+added Mermaid Treasury Bandeau Bikini 2
+added Moon Jelly Bandeau Bikini 2
+added Moon Phases Bandeau Bikini 2
+added Nebula Jelly Bandeau Bikini 2
+added Nile Lotus Bandeau Bikini 2
+added Pearl Bandeau Bikini 2
+added Pilot Fish Bandeau Bikini 2
+added Plankton Bandeau Bikini 2
+added Sailor Knots Bandeau Bikini 2
+added Sea Fan Bandeau Bikini 2
+added Sea Glass Bandeau Bikini 2
+added Sea Star Bandeau Bikini 2
+added Seagrass Bandeau Bikini 2
+added Selkie Bandeau Bikini 2
+added Signal Flags Bandeau Bikini 2
+added Star Chart Bandeau Bikini 2
+added The Letter Bandeau Bikini 2
+added The Loot Bandeau Bikini 2
+added The Reef Bandeau Bikini 2
+added Anemone High-Waisted Bikini 3
+added Aurora High-Waisted Bikini 3
+added Bait Ball High-Waisted Bikini 3
+added Batik Bloom High-Waisted Bikini 3
+added Bubbles High-Waisted Bikini 3
+added Caustics High-Waisted Bikini 3
+added Cleaner Shrimp High-Waisted Bikini 3
+added Clockwork Reef High-Waisted Bikini 3
+added Coral Garden High-Waisted Bikini 3
+added Deco Siren High-Waisted Bikini 3
+added Fan High-Waisted Bikini 3
+added Flamingo High-Waisted Bikini 3
+added Got Away High-Waisted Bikini 3
+added Guiding Light High-Waisted Bikini 3
+added Hibiscus High-Waisted Bikini 3
+added Hold Fast High-Waisted Bikini 3
+added Ink High-Waisted Bikini 3
+added Jelly Bloom High-Waisted Bikini 3
+added Kelp High-Waisted Bikini 3
+added Koi and Peony High-Waisted Bikini 3
+added La Sirena High-Waisted Bikini 3
+added Lemon High-Waisted Bikini 3
+added Mermaid Treasury High-Waisted Bikini 3
+added Moon Jelly High-Waisted Bikini 3
+added Moon Phases High-Waisted Bikini 3
+added Nebula Jelly High-Waisted Bikini 3
+added Nile Lotus High-Waisted Bikini 3
+added Pearl High-Waisted Bikini 3
+added Pilot Fish High-Waisted Bikini 3
+added Plankton High-Waisted Bikini 3
+added Sailor Knots High-Waisted Bikini 3
+added Sea Fan High-Waisted Bikini 3
+added Sea Glass High-Waisted Bikini 3
+added Sea Star High-Waisted Bikini 3
+added Seagrass High-Waisted Bikini 3
+added Selkie High-Waisted Bikini 3
+added Signal Flags High-Waisted Bikini 3
+added Star Chart High-Waisted Bikini 3
+added The Letter High-Waisted Bikini 3
+added The Loot High-Waisted Bikini 3
+added The Reef High-Waisted Bikini 3
+added Anemone One-Piece Swimsuit 3
+added Aurora One-Piece Swimsuit 3
+added Bait Ball One-Piece Swimsuit 3
+added Batik Bloom One-Piece Swimsuit 3
+added Bubbles One-Piece Swimsuit 3
+added Caustics One-Piece Swimsuit 3
+added Cleaner Shrimp One-Piece Swimsuit 3
+added Clockwork Reef One-Piece Swimsuit 3
+added Coral Garden One-Piece Swimsuit 3
+added Deco Siren One-Piece Swimsuit 3
+added Fan One-Piece Swimsuit 3
+added Flamingo One-Piece Swimsuit 3
+added Got Away One-Piece Swimsuit 3
+added Guiding Light One-Piece Swimsuit 3
+added Hibiscus One-Piece Swimsuit 3
+added Ink One-Piece Swimsuit 3
+added Jelly Bloom One-Piece Swimsuit 3
+added Kelp One-Piece Swimsuit 3
+added Koi and Peony One-Piece Swimsuit 3
+added La Sirena One-Piece Swimsuit 3
+added Lemon One-Piece Swimsuit 3
+added Moon Jelly One-Piece Swimsuit 3
+added Moon Phases One-Piece Swimsuit 3
+added Nebula Jelly One-Piece Swimsuit 3
+added Nile Lotus One-Piece Swimsuit 3
+added Pearl One-Piece Swimsuit 3
+added Pilot Fish One-Piece Swimsuit 3
+added Plankton One-Piece Swimsuit 3
+added Sailor Knots One-Piece Swimsuit 3
+added Sea Fan One-Piece Swimsuit 3
+added Sea Glass One-Piece Swimsuit 3
+added Sea Star One-Piece Swimsuit 3
+added Seagrass One-Piece Swimsuit 3
+added Selkie One-Piece Swimsuit 3
+added Signal Flags One-Piece Swimsuit 3
+added Star Chart One-Piece Swimsuit 3
+added The Letter One-Piece Swimsuit 3
+added The Loot One-Piece Swimsuit 3
+added The Reef One-Piece Swimsuit 3
+added Anemone String Bikini 3
+added Aurora String Bikini 3
+added Bait Ball String Bikini 3
+added Batik Bloom String Bikini 3
+added Bubbles String Bikini 3
+added Caustics String Bikini 3
+added Cleaner Shrimp String Bikini 3
+added Clockwork Reef String Bikini 3
+added Coral Garden String Bikini 3
+added Deco Siren String Bikini 3
+added Fan String Bikini 3
+added Flamingo String Bikini 3
+added Got Away String Bikini 3
+added Guiding Light String Bikini 3
+added Hibiscus String Bikini 3
+added Hold Fast String Bikini 3
+added Ink String Bikini 3
+added Jelly Bloom String Bikini 3
+added Kelp String Bikini 3
+added Koi and Peony String Bikini 3
+added La Sirena String Bikini 3
+added Lemon String Bikini 3
+added Mermaid Treasury String Bikini 3
+added Moon Jelly String Bikini 3
+added Moon Phases String Bikini 3
+added Nebula Jelly String Bikini 3
+added Nile Lotus String Bikini 3
+added Pearl String Bikini 3
+added Pilot Fish String Bikini 3
+added Plankton String Bikini 3
+added Sailor Knots String Bikini 3
+added Sea Fan String Bikini 3
+added Sea Glass String Bikini 3
+added Sea Star String Bikini 3
+added Seagrass String Bikini 3
+added Selkie String Bikini 3
+added Signal Flags String Bikini 3
+added Star Chart String Bikini 3
+added The Letter String Bikini 3
+added The Loot String Bikini 3
+added The Reef String Bikini 3
+added Anchor Chain Swim Trunks 3
+added Anglerfish Swim Trunks 3
+added Astro Diver Swim Trunks 3
+added Batik Tide Swim Trunks 3
+added Black-Figure Swim Trunks 3
+added Blue Rings Swim Trunks 3
+added Brass Sub Swim Trunks 3
+added Clownfish Swim Trunks 3
+added Copper Helmet Swim Trunks 3
+added Dive Gauges Swim Trunks 3
+added Gator Swim Trunks 3
+added Great Wave Swim Trunks 3
+added Hammerhead School Swim Trunks 3
+added Lionfish Swim Trunks 3
+added Lobster Swim Trunks 3
+added Longship Swim Trunks 3
+added Manta Swim Trunks 3
+added Moray Swim Trunks 3
+added Narwhal Swim Trunks 3
+added Night Squall Swim Trunks 3
+added Octopus Swim Trunks 3
+added Otter Raft Swim Trunks 3
+added Oyster Swim Trunks 3
+added Reef Squid Swim Trunks 3
+added Release the Kraken Swim Trunks 3
+added Sea Chart Swim Trunks 3
+added Sea Dragon Swim Trunks 3
+added Seahorse Swim Trunks 3
+added Shark Patrol Swim Trunks 3
+added Shark Teeth Swim Trunks 3
+added Skeleton Divers Swim Trunks 3
+added Spanish Dancer Swim Trunks 3
+added The Bottle Swim Trunks 3
+added The Lure Swim Trunks 3
+added The Wreck Swim Trunks 3
+added Tiki Bar Swim Trunks 3
+added Turtle Shell Swim Trunks 3
+added Urchin Swim Trunks 3
+added Whale Shark Swim Trunks 3
+added X Marks the Spot Swim Trunks 3
+Counter({'added': 202})
