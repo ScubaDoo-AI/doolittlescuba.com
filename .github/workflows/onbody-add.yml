@@ -24,7 +24,7 @@ jobs:
         run: |
           set -o pipefail
           mkdir -p onbody-out; MODE=$(cat onbody/MODE)
-          A=""; [ "$MODE" = apply ] && A="--apply"
+          A=""; case "$MODE" in apply*) A="--apply";; esac
           python tools/onbody_add.py onbody $A 2>&1 | tee onbody-out/log.txt || true
       - name: Commit report
         if: always()
