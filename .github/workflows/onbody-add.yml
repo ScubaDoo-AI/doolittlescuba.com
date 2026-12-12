@@ -1,0 +1,33 @@
+name: On-body swim photos (Shopify)
+# Adds the face-free on-body photos (onbody/ on this branch) to the Printful his & hers swim listings.
+# Runs on a push to the onbody-assets branch. onbody/MODE = dry | apply. tools/onbody_add.py; report committed back.
+on:
+  push:
+    branches: [onbody-assets]
+    paths: ['onbody/MODE']
+permissions:
+  contents: write
+concurrency: { group: onbody-add, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: |
+          set -o pipefail
+          mkdir -p onbody-out; MODE=$(cat onbody/MODE)
+          A=""; [ "$MODE" = apply ] && A="--apply"
+          python tools/onbody_add.py onbody $A 2>&1 | tee onbody-out/log.txt || true
+      - name: Commit report
+        if: always()
+        run: |
+          mkdir -p onbody-report && cp -r onbody-out/* onbody-report/ 2>/dev/null || true
+          git config user.name "onbody-bot"; git config user.email "onbody-bot@users.noreply.github.com"
+          git add onbody-report && git commit -m "onbody: report ($(cat onbody/MODE))" && git push || true
