@@ -25,7 +25,7 @@ jobs:
         run: |
           set -o pipefail
           MODE=$(cat bg-audit/MODE); A=""; case "$MODE" in apply*) A="--apply";; esac
-          mkdir -p out
+          mkdir -p out; sleep $(( ${{ matrix.shard }} * 100 ))   # stagger the store listing (Shopify throttles 4 at once)
           python tools/store_bg_audit.py --shard ${{ matrix.shard }}/4 --out out $A 2>&1 | tee out/log-${{ matrix.shard }}.txt || true
       - uses: actions/upload-artifact@v4
         if: always()
