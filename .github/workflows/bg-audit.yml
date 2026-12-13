@@ -34,7 +34,7 @@ jobs:
         if: always()
         run: |
           MODE=$(cat bg-audit/MODE); D=bg-audit-out/$MODE/${{ matrix.shard }}
-          mkdir -p $D && cp out/*.json out/*.txt $D/ 2>/dev/null; cp -r out/sheets $D/ 2>/dev/null || true
+          mkdir -p $D; cp out/*.json $D/ 2>/dev/null || true; cp out/*.txt $D/ 2>/dev/null || true; cp -r out/sheets $D/ 2>/dev/null || true
           git config user.name "bg-audit-bot"; git config user.email "bg-audit-bot@users.noreply.github.com"
           git add bg-audit-out && git commit -q -m "bg-audit: shard ${{ matrix.shard }} ($MODE)" || exit 0
           for i in 1 2 3 4 5 6; do git pull -q --rebase origin bg-audit && git push -q origin HEAD:bg-audit && exit 0; sleep $((RANDOM % 20 + 5)); done
