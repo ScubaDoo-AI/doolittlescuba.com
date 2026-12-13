@@ -19,3 +19,9 @@ people may be shown, faces may not. 12 Dec: "All approved add to all standard st
 - /swim/: tools/swim.json img now has wf / wb (worn front / back) for those five pieces; tools/swim_page.py shows the
   worn pair on the card when there is one (Front / Back toggle unchanged), alt text "worn, front". Board shorts stay flat.
   Same treatment as the PrintKK Coming soon pieces, so every swimsuit is presented the same way.
+
+## 13 Dec 2026: flat mockups back on the site cards
+Eric: "These images should be added in addition to the other product images." The shop listings already kept their flat
+front and back (on-body photos were added around them). On /swim/ the cards for the five pieces had swapped the flats
+for the worn photos; they now carry all four: Worn (default, matches the shop's first image), Worn back, Front, Back.
+js/deck.js: the lightbox caption names the view picked (from the button label).

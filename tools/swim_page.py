@@ -56,22 +56,28 @@ def slug(s):
 def card(s, key, garment, price, top, sizes):
     p = s['p'][key]
     who, name = ('His', s['his']) if key in ('tr', 'bs') else ('Hers', s['hers'])
-    # 12 Dec 2026: pieces with on-body photos (no face shown) lead with them, like the PrintKK pieces; board shorts
-    # have no Printful model photo and keep the flat mockups
-    fk, bk = ('wf', 'wb') if p['img'].get('wf') else ('front', 'back')
-    front, back = (f'{CDN}{p["img"][v]}&width=1400' for v in (fk, bk))
-    thumb = f'{CDN}{p["img"][fk]}&width=600'
-    view = 'worn, front' if fk == 'wf' else 'front mockup'
+    # 12 Dec 2026: pieces with on-body photos (no face shown) open on the worn front, like the shop listing; 13 Dec (Eric:
+    # "These images should be added in addition to the other product images") the flat front and back stay on the card
+    # beside them. Board shorts have no Printful model photo and keep the flat mockups only.
+    I = p['img']; W = bool(I.get('wf'))
+    front, back = (f'{CDN}{I[v]}&width=1400' for v in ('front', 'back'))
+    worn = f' data-worn="{CDN}{I["wf"]}&width=1400" data-wornback="{CDN}{I["wb"]}&width=1400" data-side="worn"' if W else ''
+    thumb = f'{CDN}{I["wf" if W else "front"]}&width=600'
+    view = 'worn, front' if W else 'front mockup'
+    flip = ((f'<button type="button" class="on" data-side="worn" aria-pressed="true">Worn</button>'
+             f'<button type="button" data-side="wornback" aria-pressed="false">Worn back</button>'
+             f'<button type="button" data-side="front" aria-pressed="false">Front</button>') if W else
+            f'<button type="button" class="on" data-side="front" aria-pressed="true">Front</button>')
     url = f'{SHOP}/products/{p["handle"]}'
     cid = f'{slug(name)}-{key}'
     return (f'<figure class="sh sw" id="d-{cid}" data-kind="swim" data-line="swim" data-slug="{cid}" data-code="SWIM-{s["n"]}" data-set="{s["n"]}" data-style="{key}" data-price="{price}">'
-            f'<button type="button" class="sh-img" data-front="{front}" data-back="{back}" '
+            f'<button type="button" class="sh-img" data-front="{front}" data-back="{back}"{worn} '
             f'data-cap="{E(name)} — {garment.lower()} · {E(s["pair"])} · from {price}" data-umami-event="swim-open" data-umami-event-swim="{s["n"]}-{key}">'
             f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(name)} {garment.lower()}, {who.lower()} half of the {E(s["pair"])} pair: {view}"></button>'
             f'<figcaption><span class="dz-row"><span class="dz-t">{E(name)}</span><span class="mono sw-who">{who}</span></span>'
             f'<span class="dz-s">{garment} · {sizes}</span>'
             f'<span class="sw-buy"><span class="price">{price}–{top}</span><a class="txt" href="{url}" data-umami-event="swim-shop" data-umami-event-swim="{s["n"]}-{key}">In the shop &rarr;</a></span>'
-            f'<span class="sh-flip" role="group" aria-label="Show the front or the back"><button type="button" class="on" data-side="front" aria-pressed="true">Front</button>'
+            f'<span class="sh-flip" role="group" aria-label="Show the suit worn, or the front or back mockup">{flip}'
             f'<button type="button" data-side="back" aria-pressed="false">Back</button></span></figcaption></figure>')
 
 

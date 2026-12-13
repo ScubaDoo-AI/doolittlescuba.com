@@ -361,7 +361,7 @@ window.DS=(function(){
     b.addEventListener('click',function(){
       var fig=b.closest('.sh'), btn=fig.querySelector('.sh-img'), img=btn.querySelector('img'), side=b.dataset.side;
       var full=btn.dataset[side]; if(!full) return;
-      img.src=full.replace('.webp','-t.webp'); btn.dataset.side=side;
+      img.src=full.replace('.webp','-t.webp'); btn.dataset.side=side; btn.dataset.lab=b.textContent.toLowerCase();
       img.alt=img.alt.replace(/: (chest|back) print[^]*$/, side==='back' ? ': back print with the full site illustration, facts, species and water notes' : ': chest print with dive flag, site name and coordinates');
       fig.querySelectorAll('.sh-flip button').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
     });
@@ -369,7 +369,7 @@ window.DS=(function(){
   grid.querySelectorAll('.sh-img').forEach(function(btn){
     btn.addEventListener('click',function(){
       var side=btn.dataset.side||'front', full=btn.dataset[side]||btn.dataset.front;
-      im.src=full; im.alt=btn.querySelector('img').alt; cap.textContent=btn.dataset.cap+(btn.dataset.back?(side==='back'?' · back':' · front'):'');
+      im.src=full; im.alt=btn.querySelector('img').alt; cap.textContent=btn.dataset.cap+(btn.dataset.lab?' · '+btn.dataset.lab:(btn.dataset.back?(side==='back'?' · back':(side==='worn'?' · worn':' · front')):''));
       if(lb.showModal) lb.showModal(); else window.open(full,'_blank');
     });
   });
