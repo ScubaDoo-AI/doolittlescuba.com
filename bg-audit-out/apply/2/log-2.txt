@@ -1,0 +1,3 @@
+1463 images in this shard (apply)
+1201/1463 doolittle-scuba-inspection-ish-notice-luggage-cover-ds-lc-34 card-text
+methods: {'navy-ground': 956, 'transparent': 45, 'keyed': 73, 'card-art': 55, 'skip-fullbleed': 322, 'card-text': 12} | changes: 252 | with gaps: 67 | replaced: 252 | errors: 0
