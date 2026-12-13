@@ -23,8 +23,9 @@ import dark_bg as D
 
 
 def skin(rgb):
+    """Skin tones only: red ink and red print (g well under half of r) do not count."""
     r, g, b = (rgb[..., i].astype(int) for i in range(3))
-    return (r > 90) & (g > 40) & (b > 20) & (r > g) & (r > b) & (r - g > 12) & (r - b > 20) & ((r - b) < 150)
+    return (r > 95) & (r > g) & (g > b) & (r - g > 10) & (r - b > 25) & (g > 0.48 * r) & (b > 0.3 * r) & (r - b < 140)
 
 
 def gaps(im):
@@ -36,6 +37,8 @@ def gaps(im):
     edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     sizes = np.bincount(lab.ravel())
     sk = skin(rgb)
+    # only pictures of a person: skin makes up a real part of the picture (a hand or an arm at least)
+    if sk.mean() < 0.03: return None, []
     keep, shares = np.zeros((H, W), bool), []
     lum = rgb.mean(2)
     for i in np.where(sizes >= max(150, int(W * H * 0.00012)))[0]:
@@ -43,9 +46,25 @@ def gaps(im):
         m = lab == i
         if lum[m].std() > 4.5: continue                          # textured: a white panel of fabric, not background
         ring = binary_dilation(m, iterations=max(3, W // 300)) & ~m
-        if ring.sum() == 0 or sk[ring].mean() < 0.45: continue   # not ringed by skin: leave it (garment detail)
+        if ring.sum() == 0 or sk[ring].mean() < 0.6: continue   # not ringed by skin: leave it (garment detail)
         keep |= m; shares.append(round(float(m.sum()) / (W * H), 5))
     return (keep if shares else None), shares
+
+
+def floating_text(im):
+    """True when the white-keyed picture has lettering floating on the white ground (a feature graphic such as
+    "Zipper + Buckle / Double protection"): many small dark separate pieces. On navy that text would vanish, so the
+    picture is kept whole as a card."""
+    keyed, _ = D.white_key(im)
+    m = np.array(keyed.split()[-1]) > 128
+    lab, n = label(m)
+    if n < 12: return False
+    sizes = np.bincount(lab.ravel()); W, H = im.size
+    small = [i for i in range(1, n + 1) if 20 <= sizes[i] <= W * H * 0.0015]
+    if len(small) < 12: return False
+    lum = np.array(im.convert('L'))
+    dark = sum(1 for i in small if lum[lab == i].mean() < 110)
+    return dark >= 12
 
 
 def fill_gaps(im, mask):
@@ -92,8 +111,11 @@ def main():
         rec = {'id': row['id'], 'product': row['product'], 'status': row['status'], 'url': row['url']}; report.append(rec)
         try:
             raw = D.fetch(row['url']); im = Image.open(io.BytesIO(raw)); im.load()
-            new, how = D.transform(im, row['tags']); rec['method'] = how
-            base = new if new is not None else (im if how == 'already' else None)
+            new, how = D.transform(im, row['tags'])
+            if how == 'keyed' and floating_text(im): new, how = D.card(im, *im.size), 'card-text'
+            rec['method'] = how
+            sticker = 'sticker' in row['tags'] or 'stickers' in row['tags']
+            base = None if (how.startswith('card') or sticker) else (new if new is not None else (im if how == 'already' else None))
             if base is not None:
                 mask, shares = gaps(base)
                 if shares:
