@@ -1,0 +1,4 @@
+1463 images in this shard (apply)
+1101/1463 cleaner-shrimp-bandeau-bikini skip-fullbleed
+1201/1463 doolittle-scuba-inspection-ish-notice-luggage-cover-ds-lc-34 keyed
+methods: {'navy-ground': 964, 'transparent': 45, 'keyed': 57, 'card-art': 55, 'skip-fullbleed': 329, 'card-text': 13} | changes: 226 | with gaps: 56 | replaced: 226 | errors: 0
