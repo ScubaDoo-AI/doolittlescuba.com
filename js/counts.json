@@ -1,6 +1,6 @@
 {
- "total": 1025,
- "apparel": 535,
+ "total": 1026,
+ "apparel": 536,
  "goods": 125,
  "offtopic": 96,
  "lines": {
@@ -9,7 +9,7 @@
   "aquatic-comic": 120,
   "hats": 43,
   "organic": 242,
-  "jackets": 0,
+  "jackets": 1,
   "his-and-hers-swim": 246,
   "towels": 38,
   "hand-towels": 25,
