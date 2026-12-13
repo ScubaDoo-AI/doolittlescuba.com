@@ -5,7 +5,7 @@ branded backgrounds with branded backgrounds, check for white spots btw arms and
 For every product image (ACTIVE and DRAFT products, tools/dark_bg.py inventory):
   1. not yet on the branded wallpaper → tools/dark_bg.py transform() as before: a plain ground (white or one flat
      colour) is cut out and placed on the wallpaper; a scenic photo / close-up that fills the frame is left alone.
-  2. then (on the converted image, or on an image already on the wallpaper) the WHITE-GAP check: a near-white patch
+  2. then, on swim listings (the only ones with photos of people), the WHITE-GAP check: a near-white patch
      that does not touch the picture's edge, is flat (studio background, not fabric), and is mostly ringed by skin is a
      gap the edge flood could not reach (between arm and torso, wrist and hip, between the legs). It is filled with the
      wallpaper at the same place.
@@ -18,7 +18,7 @@ import argparse, io, json, os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter
-from scipy.ndimage import label, binary_dilation
+from scipy.ndimage import label, binary_dilation, binary_erosion
 import dark_bg as D
 
 
@@ -45,6 +45,8 @@ def gaps(im):
         if i == 0 or i in edge: continue
         m = lab == i
         if lum[m].std() > 4.5: continue                          # textured: a white panel of fabric, not background
+        ys, xs = np.where(m); sub = m[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+        if binary_erosion(np.pad(sub, 2), iterations=2).sum() < 0.1 * sub.sum(): continue   # thin: lettering or a line
         ring = binary_dilation(m, iterations=max(3, W // 300)) & ~m
         if ring.sum() == 0 or sk[ring].mean() < 0.6: continue   # not ringed by skin: leave it (garment detail)
         keep |= m; shares.append(round(float(m.sum()) / (W * H), 5))
@@ -124,7 +126,8 @@ def main():
             if how == 'keyed' and floating_text(im): new, how = D.card(im, *im.size), 'card-text'
             rec['method'] = how
             sticker = 'sticker' in row['tags'] or 'stickers' in row['tags']
-            base = None if (how.startswith('card') or sticker) else (new if new is not None else (im if (how == 'already' or (how == 'skip-fullbleed' and sides_on_wallpaper(im))) else None))
+            people = 'swim' in row['tags']                      # the only listings with worn (on-body) photos
+            base = None if (how.startswith('card') or sticker or not people) else (new if new is not None else (im if (how == 'already' or (how == 'skip-fullbleed' and sides_on_wallpaper(im))) else None))
             if base is not None:
                 mask, shares = gaps(base)
                 if shares:
