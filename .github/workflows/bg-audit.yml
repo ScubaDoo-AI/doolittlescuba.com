@@ -1,0 +1,40 @@
+name: Store image audit (branded background + white gaps)
+# tools/store_bg_audit.py over every product image. Runs on a push to the bg-audit branch that changes bg-audit/MODE
+# (dry | apply...). Each shard commits its report and before|after sheets to bg-audit-out/; backups go to the artifact.
+on:
+  push:
+    branches: [bg-audit]
+    paths: ['bg-audit/MODE']
+permissions:
+  contents: write
+concurrency: { group: bg-audit, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy: { fail-fast: false, matrix: { shard: [0, 1, 2, 3] } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install pillow numpy scipy "rembg[cpu]"
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+        run: |
+          set -o pipefail
+          MODE=$(cat bg-audit/MODE); A=""; case "$MODE" in apply*) A="--apply";; esac
+          mkdir -p out
+          python tools/store_bg_audit.py --shard ${{ matrix.shard }}/4 --out out $A 2>&1 | tee out/log-${{ matrix.shard }}.txt || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'bg-audit-backups-${{ matrix.shard }}-${{ github.run_id }}', path: out/backups, if-no-files-found: ignore, retention-days: 90 }
+      - name: Commit report
+        if: always()
+        run: |
+          MODE=$(cat bg-audit/MODE); D=bg-audit-out/$MODE/${{ matrix.shard }}
+          mkdir -p $D && cp out/*.json out/*.txt $D/ 2>/dev/null; cp -r out/sheets $D/ 2>/dev/null || true
+          git config user.name "bg-audit-bot"; git config user.email "bg-audit-bot@users.noreply.github.com"
+          git add bg-audit-out && git commit -q -m "bg-audit: shard ${{ matrix.shard }} ($MODE)" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin bg-audit && git push -q origin HEAD:bg-audit && exit 0; sleep $((RANDOM % 20 + 5)); done
