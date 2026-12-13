@@ -67,6 +67,15 @@ def floating_text(im):
     return dark >= 12
 
 
+def sides_on_wallpaper(im):
+    """True when the left and right edges are the branded wallpaper: an on-body photo that runs off the top and bottom
+    (treated as full-frame by dark_bg) but is already on the brand background. Scenic photos fail this."""
+    rgb = im.convert('RGB'); w, h = rgb.size
+    pts = [(x, int(h * f / 20)) for f in range(1, 20) for x in (2, w - 3)]
+    near = lambda p, c: max(abs(p[i] - c[i]) for i in range(3)) <= 14
+    return sum(1 for q in pts if near(rgb.getpixel(q), D.BG) or near(rgb.getpixel(q), D.TILE)) >= 0.85 * len(pts)
+
+
 def fill_gaps(im, mask):
     w, h = im.size
     wall = D.wallpaper(w, h)
@@ -115,7 +124,7 @@ def main():
             if how == 'keyed' and floating_text(im): new, how = D.card(im, *im.size), 'card-text'
             rec['method'] = how
             sticker = 'sticker' in row['tags'] or 'stickers' in row['tags']
-            base = None if (how.startswith('card') or sticker) else (new if new is not None else (im if how == 'already' else None))
+            base = None if (how.startswith('card') or sticker) else (new if new is not None else (im if (how == 'already' or (how == 'skip-fullbleed' and sides_on_wallpaper(im))) else None))
             if base is not None:
                 mask, shares = gaps(base)
                 if shares:
