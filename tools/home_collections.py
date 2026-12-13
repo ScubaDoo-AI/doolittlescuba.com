@@ -25,7 +25,7 @@ SHOP = 'https://shop.doolittlescuba.com'
 # (Jackets, Rash guards, Stickers, Hand towels, Custom), then off topic with 1N73LL1G3NC3 before Off-World. Caps stays
 # after Surface Interval, where the shop's collection-page deck has it.
 # 4 Dec 2026 (Eric 10:25 "bigger yet apparel and goods"): apparel first (lines, gear, custom, off topic), then goods.
-ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'masks', 'organic', 'rash-guards', 'swim', 'custom', 'towels',
+ORDER = ['pairs', 'signature', 'certified-ish', 'aquatic', 'caps', 'masks', 'organic', 'jackets', 'rash-guards', 'swim', 'custom', 'towels',
          'woven', 'body-pillows', 'bags', 'luggage', 'stickers', 'n73', 'off-world']  # 4 Dec 2026 21:20: swim after rash guards, body pillows after blankets & pillows
 # 4 Dec 2026 (Eric 10:39 "apparel with a drop down, next goods ... then off topic"; two rows, no dropdown): each tile
 # belongs to a group, and the deck's line bar (Apparel / Goods / Off topic) shows one group at a time, as on the shop.
@@ -67,13 +67,13 @@ def cdn_tile(slug, colour, hexc, guide, text, front, sleeve, back, cap, label, a
 
 
 NEW.update({
-    'jackets': cdn_tile('jackets', 'windbreaker · anorak', '#212327', '/jackets/',
-                        'The DS mark on a windbreaker and a packable anorak, for the boat ride home.',
+    'jackets': cdn_tile('jackets', 'windbreaker · Black or Navy', '#212327', '/jackets/',
+                        'The DS mark on a light windbreaker, for the boat ride home.',
                         'unisex-basic-windbreaker-black-front-6b03be372393d.jpg?v=1795753324',
                         'unisex-basic-windbreaker-navy-front-6b03be3723dac.jpg?v=1795753099',
-                        'unisex-champion-packable-anorak-black-front-6b03bd5508355.jpg?v=1795753298',
+                        'unisex-basic-windbreaker-black-front-6b03be372393d.jpg?v=1795753324',
                         'Jackets · the collection', 'Open the jackets',
-                        'The Mark windbreaker in black, the DS mark on the chest (Printful mockup)', 'Jackets', 'the DS mark, embroidered'),
+                        'The Mark windbreaker in black, the DS mark on the chest (Printful mockup)', 'Jackets', 'windbreaker, $45'),
     'stickers': cdn_tile('stickers', 'UV achievement stickers', '#C8202A', '/stickers/',
                          'Achievement Unlocked: UV stickers for the things every diver earns, three to a sheet or one at a time.',
                          'achievement-freshly-certified.jpg?v=1794624492', 'achievement-not-on-my-watch.jpg?v=1794624492',
@@ -154,7 +154,7 @@ NEW['caps'] = (NEW['caps'].replace('cap-dark-black-bart.webp', 'cap-dark-black-b
 
 # tiles rebuilt from NEW even when the page already has them, and tiles taken off the deck
 REPLACE = {'towels', 'beach-towels', 'swim', 'body-pillows', 'luggage'}  # beach-towels: 4 Dec, renamed beach blanket towels  # 4 Dec 2026: Hand towels tile now covers Water Hazard and House Colors
-DROP = {'house-colors', 'beach-towels', 'jackets'}  # jackets: 9 Dec 2026, both retired (anorak sample failed), off the site until one passes  # beach-towels: 4 Dec 10:24, under the one Towels tile  # 4 Dec 2026: under the Hand towels tile
+DROP = {'house-colors', 'beach-towels'}  # jackets back 13 Dec 2026: the windbreaker passed (the anorak stays off)  # beach-towels: 4 Dec 10:24, under the one Towels tile  # 4 Dec 2026: under the Hand towels tile
 
 
 def main():

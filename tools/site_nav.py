@@ -35,7 +35,7 @@ TEES = [(SHOP + 'tees', 'All tees', 'nav-tees'),
         ('/off-world/', 'Off-World Hunt Club', 'nav-off-world')]
 CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
         ('/polos/', 'Polos', 'nav-polos'),   # 9 Dec 2026: the UA women's tech polo passed proofing
-        # ('/jackets/', 'Jackets', 'nav-jackets'),   # 9 Dec 2026: jackets retired, off the site until one passes
+        ('/jackets/', 'Jackets', 'nav-jackets'),   # 13 Dec 2026: back, windbreaker only (passed its sample)
         ('/masks/', 'Masks', 'nav-masks'),   # 11 Dec 2026: the sea character mesh masks and balaclavas (coming soon)
         (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
 SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
