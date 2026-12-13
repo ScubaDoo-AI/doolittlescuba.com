@@ -1,0 +1,1 @@
+Shopify 200: {'errors': [{'message': 'Throttled', 'extensions': {'code': 'THROTTLED', 'documentation': 'https://shopify.dev/api/usage/rate-limits'}}], 'extensions': {'cost': {'requestedQueryCost': 121, 'actualQueryCost': None, 'throttleStatus': {'maximumAvailable': 2000.0, 'currentlyAvailable': 78, 'restoreRate': 100.0}}}}
