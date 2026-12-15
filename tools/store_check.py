@@ -36,6 +36,7 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 OPEN = urllib.request.build_opener(NoRedirect)
 HDR, SIGNED = headers()
+SOCIAL = r"(^|\.)(x|twitter|instagram|facebook|tiktok|linkedin|snapchat|pinterest|youtube)\.com$"
 
 
 def fetch(url, method="GET", follow=5):
@@ -164,11 +165,15 @@ def main():
 
     if args.check_links:
         for l in sorted(links_all):
-            if re.search(r"/(cart|account|checkouts?)\b|mailto:|tel:", l):
+            if re.search(r"/(cart|account|checkouts?|customer_authentication)\b|mailto:|tel:", l):
                 continue
             s, _, _, _ = fetch(l, "HEAD")
             if s in (405, 403) and urllib.parse.urlparse(l).netloc != host:
                 s, _, _, _ = fetch(l)
+            # Social sites refuse automated visitors (403/429/999); that is not a broken link.
+            if s in (0, 400, 403, 429, 999) and re.search(SOCIAL, urllib.parse.urlparse(l).netloc):
+                rep.setdefault("unverified_links", []).append({"url": l, "status": s})
+                continue
             if s >= 400 or s == 0:
                 rep["broken_links"].append({"url": l, "status": s})
             time.sleep(0.15)
@@ -180,6 +185,9 @@ def main():
             f"{len(bad)} pages with problems · {len(rep['broken_links'])} broken links · {len(dup)} duplicate titles", ""]
     if rep["broken_links"]:
         out += ["## Broken links", *[f"- {b['status']} {b['url']}" for b in rep["broken_links"]], ""]
+    if rep.get("unverified_links"):
+        out += ["## Social links not verified (site blocks bots — not a failure)",
+                *[f"- {b['status']} {b['url']}" for b in rep["unverified_links"]], ""]
     if dup:
         out += ["## Duplicate titles", *[f"- {n}× {t}" for t, n in dup.items()], ""]
     if bad:
