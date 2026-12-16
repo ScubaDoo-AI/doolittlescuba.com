@@ -36,8 +36,8 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
 - `js/deck.js`: the line, its price ($48) and its specs.
 
 ## Still to do
-- The print-quality tagline: `tools/assets/DS_tagline_4B_flat_navy-red.png` (from the 4B vector in the business folder).
-  Until it is there the order job stops rather than print the screen copy; the mockups use the screen copy.
+- ~~The print-quality tagline~~ done 16 Dec: `tools/assets/DS_tagline_4B_flat_navy-red.png`, 3000 px, rendered from `Store\Branding\DS Mark\Tagline 4B Vector\DS_tagline_4B_flat_navy-red.svg`.
+  The 54 sample masters were re-rendered from it; the shop and site mockups still use the screen copy (no visible difference at that size).
 - Live theme: the `personalize:watcher` labels.
 - `custom/bw-variants.json` (`tools/bubble_watcher.py variants`) before `BW_LIVE=true`.
 - Samples, one per scheme; then remove `hold:coming-soon` / `coming-soon` and set `BW_LIVE=true`.
