@@ -1,0 +1,34 @@
+# 16 Dec 2026: Bubble Watcher, any colour and any design (shop and site)
+
+Eric: "Bubble watcher Series; make them any color and design in the shop and website", then "On Bubble watcher shirt
+instead of the logo (moved to back) Use the Tagline" and, from the proof, the real tagline (no joke version).
+
+## The design change
+- **Chest:** the 4B "Do A Little Scuba" tagline (3 in wide) over the slogan, in place of the DS mark.
+- **Back:** the joke, then the DS mark (2 in tall) at the foot, 0.5 in above the bottom of the print area.
+- Inks by shirt colour, as approved on 4 Dec: A navy + red (12 bright colours), B white + red (Black, True Navy,
+  Graphite), C white + navy (Red). The tagline's navy parts take the main ink, its red parts the accent.
+
+## Files
+- `tools/bubble_watcher.json`: the 18 designs (N01–N18), the 16 colours with their schemes and SKU codes, price $48 / $51.
+  Kept apart from `tools/aquatic_designs.json` so the twelve tools that read that file are untouched.
+- `tools/aquatic_print.py`: ink schemes, the tagline head on the chest, the mark at the foot of the back;
+  `bw <dir>` renders all 54 sample-name masters; `order N17 <dir> --name Sam --name2 Alex --colour red`.
+- `tools/aquatic_order.py`, `tools/custom_order.py`: SKU `DS-ACNnn-<colour code>-<size>` → the colour's Comfort Colors
+  1717 variant and ink scheme; names from "Name on the shirt", or "Non-diver" + "Diver" (N17, N18).
+- `tools/bubble_watcher.py`: mockups (`img/aquatic/bw/`, on the store wallpaper), the Shopify product inputs, the 18
+  cards on `/surface-interval/`, and `custom/bw-variants.json` (design → colour → size → variant id).
+- `shopify-theme/blocks/aquatic-personalize.liquid`: mode `personalize:watcher` (Non-diver / Diver). Not yet on the live theme.
+
+## Site
+- `/surface-interval/`: a Bubble Watcher tab with the 18 shirts (Chalky Mint shown, "any of 16 colours"), Coming soon.
+- `/custom/`: the deck cards and the builder mockup show the tagline on the chest and the mark on the back.
+  The builder can add Bubble Watcher to the cart through its own listings (`bwOn()` in `js/ds-custom.js`), held behind
+  `BW_LIVE=false` until the samples pass; until then it stays "send the request".
+- `js/deck.js`: the line, its price ($48) and its specs.
+
+## Still to do
+- The print-quality tagline: `tools/assets/DS_tagline_4B_flat_navy-red.png` (from the 4B vector in the business folder).
+  Until it is there the order job stops rather than print the screen copy; the mockups use the screen copy.
+- Live theme: the `personalize:watcher` labels.
+- Samples, one per scheme; then remove `hold:coming-soon` / `coming-soon` and set `BW_LIVE=true`.

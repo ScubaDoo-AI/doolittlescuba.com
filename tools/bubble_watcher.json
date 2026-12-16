@@ -1,0 +1,338 @@
+{
+ "line": "Surface Interval",
+ "subset": {
+  "key": "bubble-watcher",
+  "name": "Bubble Watcher",
+  "code": "N",
+  "blurb": "For the one who comes on the dive trip and stays dry. Their name, their jokes, any shirt colour.",
+  "labels": {
+   "1": [
+    "Name on the shirt"
+   ],
+   "2": [
+    "Non-diver",
+    "Diver"
+   ]
+  }
+ },
+ "note": "Bubble Watcher (approved 4 Dec 2026): 18 name tees, any of the 16 shirt colours, inks preset by the colour. {N} = the non-diver (first name), {D} = the diver (second name). *word* = punch word in the accent ink. Tagline 4B on every back.",
+ "schemes": {
+  "A": {
+   "ink": "#102A54",
+   "acc": "#DA291C",
+   "label": "navy ink, red S and punch word"
+  },
+  "B": {
+   "ink": "#FFFFFF",
+   "acc": "#DA291C",
+   "label": "white ink, red S and punch word"
+  },
+  "C": {
+   "ink": "#FFFFFF",
+   "acc": "#102A54",
+   "label": "white ink, navy S and punch word"
+  }
+ },
+ "colours": [
+  {
+   "slug": "aqua",
+   "name": "Chalky Mint",
+   "cc": "Chalky Mint",
+   "hex": "#a1f2dc",
+   "scheme": "A",
+   "sku": "CMT"
+  },
+  {
+   "slug": "mustard",
+   "name": "Mustard",
+   "cc": "Mustard",
+   "hex": "#ffbc5a",
+   "scheme": "A",
+   "sku": "MUS"
+  },
+  {
+   "slug": "lagoon-blue",
+   "name": "Lagoon Blue",
+   "cc": "Lagoon Blue",
+   "hex": "#92dedb",
+   "scheme": "A",
+   "sku": "LAG"
+  },
+  {
+   "slug": "neon-lemon",
+   "name": "Neon Lemon",
+   "cc": "Neon Lemon",
+   "hex": "#efff99",
+   "scheme": "A",
+   "sku": "NLM"
+  },
+  {
+   "slug": "mint",
+   "name": "Island Reef",
+   "cc": "Island Reef",
+   "hex": "#b8ffca",
+   "scheme": "A",
+   "sku": "IRF"
+  },
+  {
+   "slug": "lavender",
+   "name": "Orchid",
+   "cc": "Orchid",
+   "hex": "#ead3f2",
+   "scheme": "A",
+   "sku": "ORC"
+  },
+  {
+   "slug": "pink",
+   "name": "Blossom",
+   "cc": "Blossom",
+   "hex": "#ffd6e1",
+   "scheme": "A",
+   "sku": "BLS"
+  },
+  {
+   "slug": "butter",
+   "name": "Butter",
+   "cc": "Butter",
+   "hex": "#ffe09e",
+   "scheme": "A",
+   "sku": "BUT"
+  },
+  {
+   "slug": "light-blue",
+   "name": "Chambray",
+   "cc": "Chambray",
+   "hex": "#d9f3ff",
+   "scheme": "A",
+   "sku": "CHM"
+  },
+  {
+   "slug": "ivory",
+   "name": "Ivory",
+   "cc": "Ivory",
+   "hex": "#fff4d9",
+   "scheme": "A",
+   "sku": "IVY"
+  },
+  {
+   "slug": "sage",
+   "name": "Bay",
+   "cc": "Bay",
+   "hex": "#b8bfab",
+   "scheme": "A",
+   "sku": "BAY"
+  },
+  {
+   "slug": "white",
+   "name": "White",
+   "cc": "White",
+   "hex": "#ffffff",
+   "scheme": "A",
+   "sku": "WHT"
+  },
+  {
+   "slug": "red",
+   "name": "Red",
+   "cc": "Red",
+   "hex": "#bb1035",
+   "scheme": "C",
+   "sku": "RED"
+  },
+  {
+   "slug": "black",
+   "name": "Black",
+   "cc": "Black",
+   "hex": "#1b1b1c",
+   "scheme": "B",
+   "sku": "BLK"
+  },
+  {
+   "slug": "true-navy",
+   "name": "True Navy",
+   "cc": "True Navy",
+   "hex": "#1e2c4a",
+   "scheme": "B",
+   "sku": "TNV"
+  },
+  {
+   "slug": "graphite",
+   "name": "Graphite",
+   "cc": "Graphite",
+   "hex": "#3e3737",
+   "scheme": "B",
+   "sku": "GRA"
+  }
+ ],
+ "sample": {
+  "N": "Sam",
+  "D": "Alex"
+ },
+ "price": [
+  "48.00",
+  "51.00"
+ ],
+ "designs": [
+  {
+   "code": "N01",
+   "slug": "ac-n01-bubble-watcher",
+   "name": "Bubble Watcher",
+   "set": "Bubble Watcher",
+   "front": "{N}:\nprofessional\n*bubble watcher*.",
+   "back": "Counted six divers in.\nCounted six divers out.\nCounted four *margaritas* in between.",
+   "names": 1
+  },
+  {
+   "code": "N02",
+   "slug": "ac-n02-surface-support",
+   "name": "Surface Support",
+   "set": "Bubble Watcher",
+   "front": "{N} is\n*surface* support.",
+   "back": "Holds the towels.\nHolds the room key.\nHolds *every opinion* about how long that dive took.",
+   "names": 1
+  },
+  {
+   "code": "N03",
+   "slug": "ac-n03-zero-dives",
+   "name": "Zero Dives",
+   "set": "Bubble Watcher",
+   "front": "{N} logged\n*zero* dives.",
+   "back": "Bottom time: none.\nMax depth: the hot tub.\nSurface interval: *all week*.",
+   "names": 1
+  },
+  {
+   "code": "N04",
+   "slug": "ac-n04-the-book",
+   "name": "The Book",
+   "set": "Bubble Watcher",
+   "front": "{N} has\na *book*.",
+   "back": "Two tanks, forty feet of vis, one eagle ray.\n{N} read *eleven chapters*.\nBoth parties report a good dive.",
+   "names": 1
+  },
+  {
+   "code": "N05",
+   "slug": "ac-n05-stayed-on-the-boat",
+   "name": "Stayed on the Boat",
+   "set": "Bubble Watcher",
+   "front": "{N}\n*stayed* on the boat.",
+   "back": "Saw two dolphins, a sea turtle and a flying fish.\nThe divers saw *sand*.\n{N} has tried not to mention it. Twice.",
+   "names": 1
+  },
+  {
+   "code": "N06",
+   "slug": "ac-n06-fish-photos",
+   "name": "Fish Photos",
+   "set": "Bubble Watcher",
+   "front": "{N} has seen\nyour *fish photos*.",
+   "back": "All four hundred.\nThe blue one. The other blue one.\n{N} said *wow* every single time.",
+   "names": 1
+  },
+  {
+   "code": "N07",
+   "slug": "ac-n07-pre-dive-check",
+   "name": "Pre-Dive Check",
+   "set": "Bubble Watcher",
+   "front": "{N}’s\npre-dive check:\n*sunscreen*.",
+   "back": "The divers check five things before every dive.\n{N} checks *two*.\nIs there shade. Is there ice.",
+   "names": 1
+  },
+  {
+   "code": "N08",
+   "slug": "ac-n08-married-a-diver",
+   "name": "Married a Diver",
+   "set": "Bubble Watcher",
+   "front": "{N} married\na *diver*.",
+   "back": "For better, for worse.\nFor the 5 a.m. boat call.\nFor the *wetsuit* drying in the shower.\n{N} meant the first two.",
+   "names": 1
+  },
+  {
+   "code": "N09",
+   "slug": "ac-n09-never-empty",
+   "name": "Never Empty",
+   "set": "Bubble Watcher",
+   "front": "{N}’s tank\nis *never empty*.",
+   "back": "The divers get 3000 psi and an hour.\n{N} gets a *bartender* and all afternoon.\nNo safety stop required.",
+   "names": 1
+  },
+  {
+   "code": "N10",
+   "slug": "ac-n10-sea-level",
+   "name": "Sea Level",
+   "set": "Bubble Watcher",
+   "front": "{N} doesn’t\ndo *deep*.",
+   "back": "The divers went to 100 feet looking for meaning.\n{N} found it at *sea level*.\nIt came with a little umbrella.",
+   "names": 1
+  },
+  {
+   "code": "N11",
+   "slug": "ac-n11-doesnt-go-down",
+   "name": "Doesn’t Go Down",
+   "set": "Innuendo",
+   "front": "{N} doesn’t\n*go down*.",
+   "back": "Not for the wreck.\nNot for the reef.\nNot even for the *turtle*.\n{N} has a lounge chair and a firm policy.",
+   "names": 1
+  },
+  {
+   "code": "N12",
+   "slug": "ac-n12-dry-spell",
+   "name": "Dry Spell",
+   "set": "Innuendo",
+   "front": "{N} is on\na *dry spell*.\nOn purpose.",
+   "back": "Day one, dry.\nDay four, still dry.\nThe divers call it a wasted trip.\n{N} calls it a *personal best*.",
+   "names": 1
+  },
+  {
+   "code": "N13",
+   "slug": "ac-n13-not-into-rubber",
+   "name": "Not Into Rubber",
+   "set": "Innuendo",
+   "front": "{N} isn’t\ninto *rubber*.",
+   "back": "Watched six adults wrestle into neoprene at 7 a.m.\n{N} wore *linen*.\nGetting dressed took nine seconds.",
+   "names": 1
+  },
+  {
+   "code": "N14",
+   "slug": "ac-n14-long-hose",
+   "name": "Long Hose",
+   "set": "Innuendo",
+   "front": "{N} has heard\nall about your\n*long hose*.",
+   "back": "Seven feet, apparently.\nIt came up at breakfast.\nIt came up again at dinner.\n{N} remains *unimpressed*.",
+   "names": 1
+  },
+  {
+   "code": "N15",
+   "slug": "ac-n15-strip-show",
+   "name": "Strip Show",
+   "set": "Innuendo",
+   "front": "{N} is here\nfor the\n*strip show*.",
+   "back": "Six divers peeling off wetsuits on a rocking deck.\nNobody looks good doing it.\n{N} has *photos*.",
+   "names": 1
+  },
+  {
+   "code": "N16",
+   "slug": "ac-n16-wet-at-the-bar",
+   "name": "Wet at the Bar",
+   "set": "Innuendo",
+   "front": "{N} only\ngets *wet*\nat the pool bar.",
+   "back": "The divers surfaced cold, salty and starving.\n{N} surfaced from a *nap*.\nOne of us planned this trip correctly.",
+   "names": 1
+  },
+  {
+   "code": "N17",
+   "slug": "ac-n17-down-out",
+   "name": "Down & Out",
+   "set": "Pairs",
+   "front": "{D} goes down.\n{N} goes *out*.",
+   "back": "{D} did four dives.\n{N} did four *happy hours*.\nThey compare notes at dinner.\n{N}’s are better.",
+   "names": 2
+  },
+  {
+   "code": "N18",
+   "slug": "ac-n18-the-tab",
+   "name": "The Tab",
+   "set": "Pairs",
+   "front": "{D} dives.\n{N} *waits*.",
+   "back": "Back in an hour, {D} said.\nThat was the first dive.\n{N} has started a *tab* in {D}’s name.",
+   "names": 2
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 {%- comment -%}
   Doolittle Scuba — name fields for personalized tees (Surface Interval, regular and organic).
-  Shows on products tagged personalize:1 (one name), personalize:buddy (two divers) or personalize:couple (husband and wife).
+  Shows on products tagged personalize:1 (one name), personalize:buddy (two divers), personalize:couple (husband and wife)
+  or personalize:watcher (Bubble Watcher pairs: the non-diver and the diver, 16 Dec 2026).
   The inputs belong to the buy-buttons form of the same section (form attribute), so the names travel as line item
   properties on the order and show in Shopify admin, the order email and Printful.
 
@@ -25,6 +26,8 @@
     assign mode = 'buddy'
   elsif product.tags contains 'personalize:couple'
     assign mode = 'couple'
+  elsif product.tags contains 'personalize:watcher'
+    assign mode = 'watcher'
   endif
   if mode == 'one'
     assign std = 12
@@ -45,6 +48,8 @@
     {%- else -%}
       {%- if mode == 'buddy' -%}
         {%- assign l1 = 'Diver 1' -%}{%- assign l2 = 'Diver 2' -%}
+      {%- elsif mode == 'watcher' -%}
+        {%- assign l1 = 'Non-diver' -%}{%- assign l2 = 'Diver' -%}
       {%- else -%}
         {%- assign l1 = 'Husband' -%}{%- assign l2 = 'Wife' -%}
       {%- endif -%}

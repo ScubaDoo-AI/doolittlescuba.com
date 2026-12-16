@@ -77,6 +77,13 @@ def orders(days, number=None):
 def custom_lines(o):
     L = []
     for li in o['lineItems']['nodes']:
+        bw = AO.SKU_BW.match(li['sku'] or '')
+        if bw:                                                                   # Bubble Watcher, any colour (16 Dec 2026)
+            code, col, size = bw.groups()
+            L.append(dict(kind='ac', code=code, organic=False, colour=AO.BW_COL[col]['slug'], size=size, qty=li['quantity'],
+                          names=[n for n in AO.names_from(code, li['customAttributes'])], mockup='',
+                          price=li['originalUnitPriceSet']['shopMoney']['amount'], line_id=li['id'].rsplit('/', 1)[-1], name=li['name']))
+            continue
         a = AO.SKU_RE.match(li['sku'] or '')
         if a:
             code, organic, size = a.groups()
@@ -264,10 +271,10 @@ def handle(o, dry):
             items.append(CAP.item(p, urls, l['qty'], l['price'], l['line_id'], f'{p.get("label", "Make it yours cap")} · {p["colour"]} · {l["size"]}'))
             continue
         if l['kind'] == 'ac':
-            _, fp, bp = AO.render(dict(code=l['code'], names=l['names']), os.path.join(out, f'line{n + 1}'))
+            _, fp, bp = AO.render(dict(code=l['code'], names=l['names'], colour=l.get('colour')), os.path.join(out, f'line{n + 1}'))
             rep['lines'][n]['files'] = {'front': fp, 'back': bp}
             fu, bu = ('file://' + fp, 'file://' + bp) if dry else AO.upload([fp, bp], f'{o["name"]} aquatic tee {n + 1}')
-            it = AO.item(dict(code=l['code'], size=l['size'], organic=l['organic'], qty=l['qty'], names=l['names'], external_id=l['line_id']), fu, bu)
+            it = AO.item(dict(code=l['code'], size=l['size'], organic=l['organic'], colour=l.get('colour'), qty=l['qty'], names=l['names'], external_id=l['line_id']), fu, bu)
             if l.get('edits'): it['name'] = '⚠ DESIGN EDIT · ' + it['name']   # seen in Printful while approving the draft
             it['retail_price'] = f'{float(l["price"]):.2f}'; items.append(it); continue
         if l['kind'] == 'ser':

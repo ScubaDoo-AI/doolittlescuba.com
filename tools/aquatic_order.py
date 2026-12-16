@@ -15,6 +15,10 @@ Each run does the following:
   5. With --confirm, also confirm it, which starts production and charges the card on file. Leave that off until
      the first draft has been checked in the Printful dashboard.
 
+Bubble Watcher (N01–N18, Eric 16 Dec 2026): any of the 16 shirt colours, SKU DS-ACNnn-<colour code>-<size>
+(codes in tools/bubble_watcher.json). The ink scheme (A / B / C) comes from the shirt colour; names come from
+"Name on the shirt", or "Non-diver" + "Diver" on the two pairs (N17, N18).
+
 Boat Banter (S01–S20) lines are skipped. Printful's Shopify sync fulfils those on its own once linked
 (tools/printful_link.py --only aquatic).
 
@@ -48,11 +52,13 @@ import aquatic_print as AP
 import printful_aquatic as PA
 
 D = AP.D
-BY_CODE = {d['code']: d for d in D['designs']}
+BY_CODE = AP.ALL
+BW_COL = {c['sku']: c for c in AP.BW['colours']}
 SHOP = os.environ.get('SHOPIFY_STORE', 'x00ytr-y9.myshopify.com')
 API_VER = '2026-10'
 PF_STORE = os.environ.get('PRINTFUL_STORE', '18960047')
 SKU_RE = re.compile(r'^DS-AC([WRBCM]\d\d)-TD(O?)-(S|M|L|XL|2XL|3XL)$')   # TDO = the organic edition (Stanley/Stella SATU001, tools/organic.py)
+SKU_BW = re.compile(r'^DS-AC(N\d\d)-(' + '|'.join(BW_COL) + r')-(S|M|L|XL|2XL|3XL)$')
 FULL_AREA = {'top': 0, 'left': 0, 'width': 12, 'height': 16}          # inches, Printful v2 LayerPosition
 
 
@@ -114,6 +120,7 @@ def names_from(code, attrs):
     a = {x['key'].strip().lower(): (x['value'] or '').strip() for x in attrs}
     n = BY_CODE[code]['names']
     if n == 1: return [a.get('name on the shirt', '')]
+    if code[0] == 'N': return [a.get('non-diver', ''), a.get('diver', '')]
     if code[0] == 'B': return [a.get('diver 1', ''), a.get('diver 2', '')]
     return [a.get('husband', ''), a.get('wife', '')]
 
@@ -128,6 +135,12 @@ def from_shopify(number):
                                         zip=s['zip'], phone=s['phone'], email=o['email']).items() if v}
     shirts, skipped = [], []
     for li in o['lineItems']['nodes']:
+        mb = SKU_BW.match(li['sku'] or '')
+        if mb:
+            code, col, size = mb.groups()
+            shirts.append(dict(code=code, size=size, colour=BW_COL[col]['slug'], qty=li['quantity'],
+                               names=names_from(code, li['customAttributes']), external_id=li['id'].rsplit('/', 1)[-1]))
+            continue
         m = SKU_RE.match(li['sku'] or '')
         if not m: skipped.append(li['sku'] or li['name']); continue
         code, organic, size = m.groups()
@@ -144,8 +157,8 @@ def render(shirt, out):
         sys.exit(f'{shirt["code"]}: missing name(s) on the order line {shirt["names"]}. Ask the customer, then use --code mode')
     nm = AP.names_for(d, n1, n2 or None)                      # cleans quotes, enforces 12 / 10 characters
     tag = '_' + '-'.join(re.sub(r'[^A-Za-z0-9]+', '', v) for v in nm.values())
-    AP.build(d, out, nm, tag)
-    stem = f'{out}/AC-{d["code"]}{tag}'
+    sch = AP.scheme_of(shirt['colour']) if d['code'] in AP.BW_CODES else None
+    stem = AP.build(d, out, nm, tag, sch)['stem']
     return nm, f'{stem}_front.png', f'{stem}_back.png'
 
 
@@ -191,8 +204,14 @@ def upload(paths, label):
 # ---------- Printful ----------
 def item(shirt, front_url, back_url):
     d = BY_CODE[shirt['code']]
-    v = next(x for x in PA.plan(all_designs=True) if x['code'] == shirt['code'])['variants']
-    var = next(x for x in v if x['size'] == shirt['size'])
+    if d['code'] in AP.BW_CODES:                       # any colour: the Comfort Colors 1717 variant for the chosen colour
+        import custom_tee as T
+        c = next(x for x in AP.BW['colours'] if x['slug'] == shirt['colour'])
+        vid = T._variants().get((c['cc'], shirt['size'])) or sys.exit(f'Comfort Colors 1717 {c["cc"]} {shirt["size"]} not in Printful\'s catalog')
+        var = dict(variant_id=vid, price=float(AP.BW['price'][0 if shirt['size'] in ('S', 'M', 'L', 'XL') else 1]))
+    else:
+      v = next(x for x in PA.plan(all_designs=True) if x['code'] == shirt['code'])['variants']
+      var = next(x for x in v if x['size'] == shirt['size'])
     if shirt.get('organic'):   # same files and price, organic blank: the SATU001 variant from tools/organic.py
         import importlib.util as _u
         _s = _u.spec_from_file_location('organic', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'organic.py'))
@@ -202,7 +221,8 @@ def item(shirt, front_url, back_url):
         if ovid is None: raise ValueError(f'organic {o["colour"]} {shirt["size"]} is not sold in the US (SATU001); hold and offer another size or the regular tee')
         var = dict(var, variant_id=ovid)
     it = {'source': 'catalog', 'catalog_variant_id': var['variant_id'], 'quantity': shirt.get('qty', 1),
-          'name': f'Surface Interval {shirt["code"]}{" organic" if shirt.get("organic") else ""} {d["name"]} ({" & ".join(shirt["names"])}) {shirt["size"]}',
+          'name': f'Surface Interval {shirt["code"]}{" organic" if shirt.get("organic") else ""} {d["name"]} ({" & ".join(shirt["names"])})'
+                  + (f' {shirt["colour"]}' if shirt.get('colour') else '') + f' {shirt["size"]}',
           'retail_price': f'{var["price"]:.2f}',
           'placements': [{'placement': 'front', 'technique': 'dtg', 'layers': [{'type': 'file', 'url': front_url, 'position': FULL_AREA}]},
                          {'placement': 'back', 'technique': 'dtg', 'layers': [{'type': 'file', 'url': back_url, 'position': FULL_AREA}]}]}
@@ -221,7 +241,8 @@ def main():
         if code not in BY_CODE or BY_CODE[code]['names'] == 0: sys.exit(f'{code} is not a personalized Surface Interval design')
         to = opt('--to') or sys.exit('--to recipient.json is required in --code mode')
         label, recipient = opt('--ref') or f'manual-{code}', json.load(open(to))
-        shirts, skipped = [dict(code=code, size=(opt('--size') or 'L').upper(), qty=int(opt('--qty') or 1),
+        if code in AP.BW_CODES and not opt('--colour'): sys.exit('Bubble Watcher needs --colour <slug>, e.g. aqua, true-navy, red')
+        shirts, skipped = [dict(code=code, size=(opt('--size') or 'L').upper(), qty=int(opt('--qty') or 1), colour=opt('--colour'),
                                 names=[x for x in (opt('--name'), opt('--name2')) if x])], []
     else:
         num = next((x for x in a if not x.startswith('--') and re.fullmatch(r'#?\d+', x)), None) or sys.exit(__doc__)

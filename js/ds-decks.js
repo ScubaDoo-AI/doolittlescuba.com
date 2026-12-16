@@ -20,6 +20,8 @@
   function card(d){
     var s=COL[col][3], top='<div class="dk-top"><span>'+(d.c?d.c+' · ':'')+esc(d.t)+'</span>'+(d.sub?'<span class="dk-tag">'+esc(d.sub)+'</span>':'')+'</div>';
     var use='<button type="button" class="dk-use" data-back="'+esc(slug(d))+'">Customize this shirt</button>';
+    /* Bubble Watcher (Eric, 16 Dec 2026): the tagline over the slogan on the chest, the DS mark at the foot of the back */
+    if(line==='si'&&/^Bubble Watcher/.test(d.g||'')) return top+'<div class="dk-front"><div class="dk-lab">Front · left chest</div><img class="dk-ftg" src="'+u(SCH[s].tag)+'" width="720" height="232" alt="Do A Little Scuba"><p>'+d.f.map(txt).join('<br>')+'</p></div><div class="dk-back"><div class="dk-lab">Back</div>'+d.b.map(function(x){ return '<p>'+txt(x)+'</p>'; }).join('')+'<img class="dk-bmk" src="'+u(SCH[s].mark)+'" width="202" height="220" alt="DS mark"></div>'+use;
     if(line==='si') return top+'<div class="dk-front"><div class="dk-lab">Front · left chest</div><img src="'+u(SCH[s].mark)+'" width="202" height="220" alt="DS mark"><p>'+d.f.map(txt).join('<br>')+'</p></div><div class="dk-back"><div class="dk-lab">Back</div>'+d.b.map(function(x){ return '<p>'+txt(x)+'</p>'; }).join('')+'<img class="dk-tg" src="'+u(SCH[s].tag)+'" width="720" height="232" alt="Do A Little Scuba"></div>'+use;
     var ratio='style="aspect-ratio:'+d.w+'/'+d.h+'"';
     if(line==='n73') return top+'<div class="dk-artbox"><div class="dk-art" '+ratio+'><img loading="lazy" src="'+u('deck/'+d.a+(s==='A'?'-l':'-d')+'.webp')+'" width="'+d.w+'" height="'+d.h+'" alt="'+esc(d.t)+'"></div></div>'+use;

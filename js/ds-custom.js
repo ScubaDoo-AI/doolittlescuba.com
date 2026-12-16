@@ -175,6 +175,13 @@
     var kind=kindOf(), bd=S.back!=='none'&&byId[S.back], sc=SCH[scheme()];
     if(kind==='si'){
       /* Surface Interval: the DS mark over the slogan on the left chest; the story and the tagline on the back. Type is set here as on the deck card. */
+      if(/^Bubble Watcher/.test(bd.g||'')){   /* Bubble Watcher (Eric, 16 Dec 2026): tagline on the chest, the DS mark at the foot of the back */
+        F.appendChild(el('image',{href:u(sc.tag),x:383-46,y:206,width:92,height:92*232/720,preserveAspectRatio:'xMidYMid meet'}));
+        siType(F,bd.f,383,250,124,9.4,true,sc,false);
+        var bb=siType(B,bd.b,300,208,204,11.6,false,sc,true);
+        B.appendChild(img(sc.mark,202,220,300,Math.max(bb+28,439),37,40,false,0));   /* 2 in tall, foot 15.5 in down the area */
+        return;
+      }
       F.appendChild(img(sc.mark,202,220,383,222,40,44,false,0));
       siType(F,bd.f,383,258,124,9.4,true,sc,false);
       var by=siType(B,bd.b,300,208,204,11.6,false,sc,true);
@@ -438,7 +445,11 @@
   function hasLogo(){ return !!S.logo && (S.product==='cap' ? (S.cf==='logo'||S.cb==='logo') : (S.chest==='logo'||S.sleeve==='logo'||S.upper==='logo')); }
   function hasLine(){ if(S.product!=='cap'&&kindOf()==='si') return nameSlots(byId[S.back])>0; return !!S.text.trim() && (S.product==='cap' ? (S.cf==='line'||S.cb==='line') : !!S.tpos); }
   /* Until the print files and the order job follow the three ink schemes (Design, 4 Dec 2026), only what today's job prints as shown goes to the cart. */
-  function requestOnly(){ if(S.product==='cap'||seriesRoute()) return ''; var k=kindOf(); return k==='si'?'Surface Interval in your colour':k==='n73'?'1N73LL1G3NC3 in your colour':k==='ow'?'Off-World Hunt Club in the new inks':scheme()==='C'?'the Red shirt':''; }
+  /* Bubble Watcher (16 Dec 2026): its own shop listings, any of the 16 colours. BW_LIVE opens the cart once the samples pass;
+     the variant ids (design → colour → size) are in custom/bw-variants.json, written by tools/bubble_watcher.py variants. */
+  var BW_LIVE=false;
+  function bwOn(){ var d=S.product!=='cap'&&byId[S.back]; return !!d&&kindOf()==='si'&&/^Bubble Watcher/.test(d.g||''); }
+  function requestOnly(){ if(bwOn()) return BW_LIVE?'':'Bubble Watcher, while the samples are checked'; if(S.product==='cap'||seriesRoute()) return ''; var k=kindOf(); return k==='si'?'Surface Interval in your colour':k==='n73'?'1N73LL1G3NC3 in your colour':k==='ow'?'Off-World Hunt Club in the new inks':scheme()==='C'?'the Red shirt':''; }
   function personal(){ return hasLogo()||hasLine(); }
   /* Embroidery digitization (Eric, 14 Nov): the embroiderer's fee ($6.50 first new file, $2.95 each further one) + $0.50, ONCE per design.
      Only "Your line" makes a new stitch file on a cap: every other element reuses a catalog file. Shopify "Embroidery digitization" DS-DIGI-n. */
@@ -521,6 +532,20 @@
     var tier=hasLine()?'B':'A', f=document.createElement('form'), i=0, cap=S.product==='cap';
     f.method='POST'; f.action=SHOP+'/cart/add'+(window.DS_SRC_UTM?'?'+window.DS_SRC_UTM:''); f.style.display='none';
     var add=function(k,v){ var e=document.createElement('input'); e.type='hidden'; e.name=k; e.value=v; f.appendChild(e); };
+    if(bwOn()){
+      var bd=byId[S.back], code=bd.code;
+      fetch('/custom/bw-variants.json').then(function(r){ return r.json(); }).then(function(V){
+        var v=(V[code]||{})[S.colour]; if(!v){ st.textContent='That colour is not set up yet: send the request instead.'; return; }
+        D.sizes.forEach(function(z){ var q=S.qty[z]||0; if(!q||!v[z]) return;
+          add('items['+i+'][id]',v[z]); add('items['+i+'][quantity]',q);
+          if(nameSlots(bd)>1){ add('items['+i+'][properties][Non-diver]',S.n1.trim()); add('items['+i+'][properties][Diver]',S.n2.trim()); }
+          else add('items['+i+'][properties][Name on the shirt]',S.n1.trim());
+          add('items['+i+'][properties][Mockup]',link()); add('items['+i+'][properties][_design]',design()); i++; });
+        if(!i){ st.textContent='Pick your sizes first.'; return; }
+        add('return_to','/cart'); document.body.appendChild(f); track('custom-add-to-cart',{design:S.back,colour:S.colour,tier:'bw'}); f.submit();
+      });
+      return;
+    }
     var desc=lines().filter(function(l){ return !/^(Sizes|Price|Mockup link|Embroidery digitization):/.test(l); }).join(' · ');
     var R=seriesRoute();
     if(R){
