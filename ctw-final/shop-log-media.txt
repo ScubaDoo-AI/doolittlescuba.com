@@ -1,0 +1,3 @@
+media amelia-island-night-lights-beach-towel 3 new, 3 old removed 
+media amelia-island-night-lights-beach-towel-30x60 3 new, 0 old removed 
+done media 2
