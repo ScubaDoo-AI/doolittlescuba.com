@@ -1,0 +1,254 @@
+[
+ {
+  "code": "CTW-AMJ",
+  "place": "Amelia Island",
+  "state": "Florida",
+  "img": "amj",
+  "live": false,
+  "handle_sat": "amelia-island-satellite-beach-towel",
+  "handle_night": "amelia-island-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-BRU",
+  "place": "Brunswick Islands",
+  "state": "North Carolina",
+  "img": "bru",
+  "live": false,
+  "handle_sat": "brunswick-islands-satellite-beach-towel",
+  "handle_night": "brunswick-islands-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-CFR",
+  "place": "Cape Fear Coast",
+  "state": "North Carolina",
+  "img": "cfr",
+  "live": false,
+  "handle_sat": "cape-fear-coast-satellite-beach-towel",
+  "handle_night": "cape-fear-coast-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-CHS",
+  "place": "Charleston",
+  "state": "South Carolina",
+  "img": "chs",
+  "live": false,
+  "handle_sat": "charleston-satellite-beach-towel",
+  "handle_night": "charleston-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-CRY",
+  "place": "Crystal Coast",
+  "state": "North Carolina",
+  "img": "cry",
+  "live": false,
+  "handle_sat": "crystal-coast-satellite-beach-towel",
+  "handle_night": "crystal-coast-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-CRV",
+  "place": "Crystal River",
+  "state": "Florida",
+  "img": "crv",
+  "live": false,
+  "handle_sat": "crystal-river-satellite-beach-towel",
+  "handle_night": "crystal-river-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-DAY",
+  "place": "Daytona Beach",
+  "state": "Florida",
+  "img": "day",
+  "live": false,
+  "handle_sat": "daytona-beach-satellite-beach-towel",
+  "handle_night": "daytona-beach-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-DES",
+  "place": "Destin & 30A",
+  "state": "Florida",
+  "img": "des",
+  "live": false,
+  "handle_sat": "destin-30a-satellite-beach-towel",
+  "handle_night": "destin-30a-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-FGC",
+  "place": "Forgotten Coast",
+  "state": "Florida",
+  "img": "fgc",
+  "live": false,
+  "handle_sat": "forgotten-coast-satellite-beach-towel",
+  "handle_night": "forgotten-coast-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-FTL",
+  "place": "Fort Lauderdale",
+  "state": "Florida",
+  "img": "ftl",
+  "live": false,
+  "handle_sat": "fort-lauderdale-satellite-beach-towel",
+  "handle_night": "fort-lauderdale-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-GOL",
+  "place": "Golden Isles",
+  "state": "Georgia",
+  "img": "gol",
+  "live": false,
+  "handle_sat": "golden-isles-satellite-beach-towel",
+  "handle_night": "golden-isles-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-GSO",
+  "place": "Gulf Shores",
+  "state": "Alabama",
+  "img": "gso",
+  "live": false,
+  "handle_sat": "gulf-shores-satellite-beach-towel",
+  "handle_night": "gulf-shores-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-HHI",
+  "place": "Hilton Head",
+  "state": "South Carolina",
+  "img": "hhi",
+  "live": false,
+  "handle_sat": "hilton-head-satellite-beach-towel",
+  "handle_night": "hilton-head-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-UKY",
+  "place": "Key Largo",
+  "state": "Florida Keys",
+  "img": "uky",
+  "live": false,
+  "handle_sat": "key-largo-satellite-beach-towel",
+  "handle_night": "key-largo-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-KWL",
+  "place": "Key West",
+  "state": "Florida Keys",
+  "img": "kwl",
+  "live": false,
+  "handle_sat": "key-west-satellite-beach-towel",
+  "handle_night": "key-west-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-MIA",
+  "place": "Miami Beach",
+  "state": "Florida",
+  "img": "mia",
+  "live": false,
+  "handle_sat": "miami-beach-satellite-beach-towel",
+  "handle_night": "miami-beach-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-MOB",
+  "place": "Mobile Bay",
+  "state": "Alabama",
+  "img": "mob",
+  "live": false,
+  "handle_sat": "mobile-bay-satellite-beach-towel",
+  "handle_night": "mobile-bay-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-MYR",
+  "place": "Myrtle Beach",
+  "state": "South Carolina",
+  "img": "myr",
+  "live": false,
+  "handle_sat": "myrtle-beach-satellite-beach-towel",
+  "handle_night": "myrtle-beach-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-OBX",
+  "place": "Outer Banks",
+  "state": "North Carolina",
+  "img": "obx",
+  "live": false,
+  "handle_sat": "outer-banks-satellite-beach-towel",
+  "handle_night": "outer-banks-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-PBI",
+  "place": "Palm Beaches",
+  "state": "Florida",
+  "img": "pbi",
+  "live": false,
+  "handle_sat": "palm-beaches-satellite-beach-towel",
+  "handle_night": "palm-beaches-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-PCB",
+  "place": "Panama City Beach",
+  "state": "Florida",
+  "img": "pcb",
+  "live": false,
+  "handle_sat": "panama-city-beach-satellite-beach-towel",
+  "handle_night": "panama-city-beach-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-PNS",
+  "place": "Pensacola Beach",
+  "state": "Florida",
+  "img": "pns",
+  "live": false,
+  "handle_sat": "pensacola-beach-satellite-beach-towel",
+  "handle_night": "pensacola-beach-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-SWF",
+  "place": "Sanibel & Naples",
+  "state": "Florida",
+  "img": "swf",
+  "live": false,
+  "handle_sat": "sanibel-naples-satellite-beach-towel",
+  "handle_night": "sanibel-naples-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-SRQ",
+  "place": "Sarasota Bay",
+  "state": "Florida",
+  "img": "srq",
+  "live": false,
+  "handle_sat": "sarasota-bay-satellite-beach-towel",
+  "handle_night": "sarasota-bay-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-SPC",
+  "place": "Space Coast",
+  "state": "Florida",
+  "img": "spc",
+  "live": false,
+  "handle_sat": "space-coast-satellite-beach-towel",
+  "handle_night": "space-coast-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-STA",
+  "place": "St. Augustine",
+  "state": "Florida",
+  "img": "sta",
+  "live": false,
+  "handle_sat": "st-augustine-satellite-beach-towel",
+  "handle_night": "st-augustine-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-PIN",
+  "place": "St. Pete & Clearwater",
+  "state": "Florida",
+  "img": "pin",
+  "live": false,
+  "handle_sat": "st-pete-clearwater-satellite-beach-towel",
+  "handle_night": "st-pete-clearwater-night-lights-beach-towel"
+ },
+ {
+  "code": "CTW-TYB",
+  "place": "Tybee Island",
+  "state": "Georgia",
+  "img": "tyb",
+  "live": false,
+  "handle_sat": "tybee-island-satellite-beach-towel",
+  "handle_night": "tybee-island-night-lights-beach-towel"
+ }
+]

@@ -113,6 +113,10 @@ def main():
             add(attr(f, 'data-slug'), 'Dive & Seek: ' + name, 'Seek-and-find beach towel · coming soon', 'Dive & Seek beach towels', '/towels/#dive-and-seek', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'dive and seek seek-and-find hidden object beach towel']), None)
             continue
+        if attr(f, 'data-line') == 'coastal-map':  # 16 Dec 2026: coastal map beach towels (Satellite + Night Lights) on /towels/ (coming soon)
+            add(attr(f, 'data-slug'), name + ' coastal map beach towel', 'Coastal map beach towel · coming soon', 'Coastal map beach towels', '/towels/#coastal-map-towels', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'coastal map satellite night lights beach towel']), None)
+            continue
         if attr(f, 'data-line') == 'signature-beach':  # 16 Dec 2026: Signature Series beach towels on /towels/ (coming soon)
             add(attr(f, 'data-slug'), name + ' beach towel', 'Signature Series beach towel · coming soon', 'Signature Series beach towels', '/towels/#signature-beach-towels', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'signature series beach towel dive site map']), None)

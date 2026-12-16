@@ -134,6 +134,32 @@ def seek_card(b):
             f'<button type="button" data-side="back" aria-pressed="false">Close-up</button></span></figcaption></figure>')
 
 
+# Coastal map beach towels (16 Dec 2026, Eric: "Add to shopify and shop and website"): 28 coasts of NC, SC, GA, FL and AL,
+# each in two looks (Satellite, Night Lights) and two sizes (30 x 60 in $49, 36 x 72 in $59). Shopify tag series:ds-ctw,
+# active with hold:coming-soon. The list is tools/coastal_towels.json: code, place, state, img (stem in img/towels/coastal/:
+# <img>-sat.webp / <img>-night.webp the whole towel, -t.webp thumbnails), handle_sat, handle_night, live.
+COAST = json.load(open(os.path.join(ROOT, 'tools', 'coastal_towels.json'), encoding='utf-8'))
+COAST_PRICE = '$49 · $59'
+
+
+def coast_card(b):
+    img = lambda n: f'/img/towels/coastal/{n}.webp?v={ver(f"img/towels/coastal/{n}.webp")}'
+    if b['live']:
+        buy = (f'<a class="txt" href="{SHOP}/products/{b["handle_sat"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-SAT">Satellite &rarr;</a> '
+               f'<a class="txt" href="{SHOP}/products/{b["handle_night"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-NIGHT">Night Lights &rarr;</a>')
+    else:
+        buy = '<span class="bt-soon">Coming soon</span>'
+    return (f'<figure class="sh tw bt" id="c-{b["img"]}" data-kind="towel" data-line="coastal-map" data-slug="{b["handle_sat"]}" data-code="{b["code"]}" data-price="$49">'
+            f'<button type="button" class="sh-img" data-front="{img(b["img"] + "-sat")}" data-back="{img(b["img"] + "-night")}" '
+            f'data-cap="{E(b["place"])} — coastal map beach towel, Satellite and Night Lights · 30 × 60 in $49 · 36 × 72 in $59" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
+            f'<img src="{img(b["img"] + "-sat-t")}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(b["place"])} coastal map beach towel: the coast from satellite photos with towns, landmarks and dive sites marked"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["place"])}</span><span class="mono tw-code">{b["code"]}</span></span>'
+            f'<span class="dz-s">{E(b["state"])}</span>'
+            f'<span class="tw-buy"><span class="price">{COAST_PRICE}</span>{buy}</span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the Satellite or the Night Lights towel"><button type="button" class="on" data-side="front" aria-pressed="true">Satellite</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Night Lights</button></span></figcaption></figure>')
+
+
 def ver(rel):
     """the ?v= hash bust.py would give; bust.py rewrites it anyway"""
     import hashlib
@@ -201,6 +227,7 @@ def main_block():
           <a class="btn ghost" data-umami-event="hero-towels-signature" href="#signature-beach-towels">Signature beach towels</a>
           <a class="btn ghost" data-umami-event="hero-towels-beach" href="#beach-blanket-towels">Beach blanket towels</a>
           <a class="btn ghost" data-umami-event="hero-towels-seek" href="#dive-and-seek">Dive &amp; Seek</a>
+          <a class="btn ghost" data-umami-event="hero-towels-coastal" href="#coastal-map-towels">Coastal map towels</a>
         </div>
       </div>
       <figure class="sheet" style="margin:0">
@@ -263,6 +290,22 @@ def main_block():
         <dt>Finds</dt><dd>40 per towel, each one different, with the word list on the towel</dd>
         <dt>Made</dt><dd>Made to order by Printful</dd>
         <dt>Price</dt><dd>{SEEK_PRICE}</dd>
+      </dl>
+    </section>
+
+    <section id="coastal-map-towels" aria-labelledby="coast-h">
+      <div class="head">
+        <h2 id="coast-h">Coastal map beach towels</h2>
+        <p>Twenty-eight beach towns and coasts from the Outer Banks to Mobile Bay, mapped from cloud-free satellite passes: the real coastline, sandbars and shallows, with the towns, landmarks and nearby dive sites marked. Each comes in two looks, <em>Satellite</em> by day and <em>Night Lights</em> with the towns lit up, and two sizes. {len(COAST)} coasts{"" if any(b["live"] for b in COAST) else "; coming soon, while the samples are checked"}. Tap a towel to see it large; switch a card to <em>Night Lights</em> for the other look.</p>
+      </div>
+      <div class="sh-grid tw-grid">{"".join(coast_card(b) for b in COAST)}</div>
+      <dl class="tw-specs" style="margin-top:18px">
+        <dt>Sizes</dt><dd>30 &times; 60 in ($49) or 36 &times; 72 in ($59)</dd>
+        <dt>Looks</dt><dd>Satellite (day) and Night Lights</dd>
+        <dt>Fabric</dt><dd>Soft, smooth polyester face over a cotton terry back</dd>
+        <dt>Print</dt><dd>Edge to edge on the face</dd>
+        <dt>Map</dt><dd>Made, compiled and edited by Eric. Contains modified Copernicus Sentinel data 2023&ndash;2026; night lights NASA Earth Observatory / NASA GIBS (VIIRS Black Marble); map data U.S. Census Bureau TIGER/Line</dd>
+        <dt>Made</dt><dd>Made to order by Printful</dd>
       </dl>
     </section>
 
@@ -337,7 +380,7 @@ def build():
     out = head + main_block() + tail
     os.makedirs(f'{ROOT}/towels', exist_ok=True)
     open(f'{ROOT}/towels/index.html', 'w', encoding='utf-8').write(out)
-    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(SIG), 'Signature beach towels +', len(SEEK), 'Dive & Seek +', len(BEACH), 'beach blanket towels')
+    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(SIG), 'Signature beach towels +', len(SEEK), 'Dive & Seek +', len(COAST), 'coastal map +', len(BEACH), 'beach blanket towels')
 
 
 if __name__ == '__main__':
