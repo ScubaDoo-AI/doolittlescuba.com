@@ -1,0 +1,20 @@
+{
+ "AMJ-NIGHT-36": [
+  {
+   "name": "default",
+   "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/05bfec78e93668e2015d491ebd316c66/beach-towel-white-36x72-flat-6b22d763238af.jpg"
+  },
+  {
+   "name": "Lifestyle",
+   "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ad3a1762ae37b3b6d25f51f41e376231/beach-towel-white-36x72-lifestyle-6b22d76323902.jpg"
+  },
+  {
+   "name": "Product details",
+   "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/4f20e231019a7bdd73464d6f3106bc15/beach-towel-white-36x72-product-details-6b22d76323926.jpg"
+  },
+  {
+   "name": "Front",
+   "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/21119002c510bfd7d7076f422f42eee7/beach-towel-white-36x72-front-6b22d76323945.jpg"
+  }
+ ]
+}

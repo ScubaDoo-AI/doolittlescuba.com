@@ -1,0 +1,3 @@
+1575 sync products
+options ['', 'Beach', 'Flat', 'Front', 'Lifestyle', 'Product details'] groups ['Beach', 'Default', 'Flat', 'Lifestyle', 'Lifestyle 2', 'Product details']
+AMJ NIGHT 36 completed 4 ['default', 'Lifestyle', 'Product details', 'Front']
