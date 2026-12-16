@@ -109,6 +109,31 @@ def sig_card(b):
             f'<button type="button" data-side="back" aria-pressed="false">Hanging</button></span></figcaption></figure>')
 
 
+
+# Dive & Seek seek-and-find beach towels (16 Dec 2026, Eric: "These pass put them on the shop and website as coming soon"):
+# 19 editions OI32-OI50 on the 36 x 72 in Printful beach towel (Shopify tag series:ds-oi, $59, active with hold:coming-soon).
+# The list is tools/seek_towels.json: code, title, kind (portrait | landscape | photo), handle, live, line, img (stem in
+# img/towels/seek/: <img>.webp the whole towel, <img>-detail.webp a close-up, -t.webp thumbnails).
+SEEK = json.load(open(os.path.join(ROOT, 'tools', 'seek_towels.json'), encoding='utf-8'))
+SEEK_PRICE = '$59'
+
+
+def seek_card(b):
+    img = lambda n: f'/img/towels/seek/{n}.webp?v={ver(f"img/towels/seek/{n}.webp")}'
+    buy = (f'<a class="txt" href="{SHOP}/products/{b["handle"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}">In the shop &rarr;</a>'
+           if b['live'] else '<span class="bt-soon">Coming soon</span>')
+    hang = 'hung lengthwise' if b['kind'] == 'portrait' else 'hung sideways'
+    return (f'<figure class="sh tw bt" id="s-{b["img"]}" data-kind="towel" data-line="dive-seek" data-slug="{b["handle"]}" data-code="{b["code"]}" data-price="{SEEK_PRICE}">'
+            f'<button type="button" class="sh-img" data-front="{img(b["img"])}" data-back="{img(b["img"] + "-detail")}" '
+            f'data-cap="Dive &amp; Seek: {E(b["title"])} — seek-and-find beach towel · 36 × 72 in · {SEEK_PRICE}" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
+            f'<img src="{img(b["img"] + "-t")}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="Dive &amp; Seek {E(b["title"])} seek-and-find beach towel artwork, {hang}"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["title"])}</span><span class="mono tw-code">{b["code"]}</span></span>'
+            f'<span class="dz-s">{E(b["line"])}</span>'
+            f'<span class="tw-buy"><span class="price">{SEEK_PRICE}</span>{buy}</span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the whole towel or a close-up"><button type="button" class="on" data-side="front" aria-pressed="true">Towel</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Close-up</button></span></figcaption></figure>')
+
+
 def ver(rel):
     """the ?v= hash bust.py would give; bust.py rewrites it anyway"""
     import hashlib
@@ -175,6 +200,7 @@ def main_block():
           <a class="btn ghost" data-umami-event="hero-towels-house" href="#house-colors">House Colors</a>
           <a class="btn ghost" data-umami-event="hero-towels-signature" href="#signature-beach-towels">Signature beach towels</a>
           <a class="btn ghost" data-umami-event="hero-towels-beach" href="#beach-blanket-towels">Beach blanket towels</a>
+          <a class="btn ghost" data-umami-event="hero-towels-seek" href="#dive-and-seek">Dive &amp; Seek</a>
         </div>
       </div>
       <figure class="sheet" style="margin:0">
@@ -216,6 +242,27 @@ def main_block():
         <dt>Print</dt><dd>Edge to edge on the face; the back stays white</dd>
         <dt>Made</dt><dd>Made to order by Printful</dd>
         <dt>Price</dt><dd>{SIG_PRICE}</dd>
+      </dl>
+    </section>
+
+    <section id="dive-and-seek" aria-labelledby="seek-h">
+      <div class="head">
+        <h2 id="seek-h">Dive &amp; Seek beach towels</h2>
+        <p>Seek-and-find on a 36 &times; 72 in beach towel: a crowded dive scene with forty things hiding in it, and the list of what to find printed right on the towel. Twenty-four things, from a teapot to a garden gnome, and sixteen sea creatures in hats or holding something. {len(SEEK)} scenes, {SEEK_PRICE} each{"" if any(b["live"] for b in SEEK) else "; coming soon, while the samples are checked"}. Tap a towel to see it large; switch a card to <em>Close-up</em> to see how small the hiding gets.</p>
+      </div>
+      <h3 style="margin:26px 0 10px">Lengthwise</h3>
+      <div class="sh-grid tw-grid">{"".join(seek_card(b) for b in SEEK if b["kind"] == "portrait")}</div>
+      <h3 style="margin:26px 0 10px">Sideways</h3>
+      <div class="sh-grid tw-grid">{"".join(seek_card(b) for b in SEEK if b["kind"] == "landscape")}</div>
+      <h3 style="margin:26px 0 10px">Photo editions</h3>
+      <div class="sh-grid tw-grid">{"".join(seek_card(b) for b in SEEK if b["kind"] == "photo")}</div>
+      <dl class="tw-specs" style="margin-top:18px">
+        <dt>Size</dt><dd>36 &times; 72 in</dd>
+        <dt>Fabric</dt><dd>Soft, smooth polyester face over a cotton terry back</dd>
+        <dt>Print</dt><dd>Edge to edge on the face</dd>
+        <dt>Finds</dt><dd>40 per towel, each one different, with the word list on the towel</dd>
+        <dt>Made</dt><dd>Made to order by Printful</dd>
+        <dt>Price</dt><dd>{SEEK_PRICE}</dd>
       </dl>
     </section>
 
@@ -290,7 +337,7 @@ def build():
     out = head + main_block() + tail
     os.makedirs(f'{ROOT}/towels', exist_ok=True)
     open(f'{ROOT}/towels/index.html', 'w', encoding='utf-8').write(out)
-    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(SIG), 'Signature beach towels +', len(BEACH), 'beach blanket towels')
+    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(SIG), 'Signature beach towels +', len(SEEK), 'Dive & Seek +', len(BEACH), 'beach blanket towels')
 
 
 if __name__ == '__main__':
