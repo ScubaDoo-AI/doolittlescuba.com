@@ -54,7 +54,7 @@ ORDERS_Q = '''query($q: String!, $a: String) { orders(first: 50, after: $a, quer
   pageInfo { hasNextPage endCursor }
   nodes { id name createdAt displayFinancialStatus cancelledAt email tags
     shippingAddress { name company address1 address2 city provinceCode countryCodeV2 zip phone }
-    lineItems(first: 50) { nodes { id sku quantity name originalUnitPriceSet { shopMoney { amount } } customAttributes { key value } } } } } }'''
+    lineItems(first: 50) { nodes { id sku quantity name product { handle } originalUnitPriceSet { shopMoney { amount } } customAttributes { key value } } } } } }'''
 
 
 def pf_get(path):
@@ -77,10 +77,10 @@ def orders(days, number=None):
 def custom_lines(o):
     L = []
     for li in o['lineItems']['nodes']:
-        bw = AO.SKU_BW.match(li['sku'] or '')
+        bw = AO.bw_line(li)
         if bw:                                                                   # Bubble Watcher, any colour (16 Dec 2026)
-            code, col, size = bw.groups()
-            L.append(dict(kind='ac', code=code, organic=False, colour=AO.BW_COL[col]['slug'], size=size, qty=li['quantity'],
+            code, col, size = bw
+            L.append(dict(kind='ac', code=code, organic=False, colour=col, size=size, qty=li['quantity'],
                           names=[n for n in AO.names_from(code, li['customAttributes'])], mockup='',
                           price=li['originalUnitPriceSet']['shopMoney']['amount'], line_id=li['id'].rsplit('/', 1)[-1], name=li['name']))
             continue

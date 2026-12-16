@@ -14,11 +14,19 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
   Kept apart from `tools/aquatic_designs.json` so the twelve tools that read that file are untouched.
 - `tools/aquatic_print.py`: ink schemes, the tagline head on the chest, the mark at the foot of the back;
   `bw <dir>` renders all 54 sample-name masters; `order N17 <dir> --name Sam --name2 Alex --colour red`.
-- `tools/aquatic_order.py`, `tools/custom_order.py`: SKU `DS-ACNnn-<colour code>-<size>` → the colour's Comfort Colors
-  1717 variant and ink scheme; names from "Name on the shirt", or "Non-diver" + "Diver" (N17, N18).
+- `tools/aquatic_order.py`, `tools/custom_order.py`: SKU `DS-ACBW-<colour code>-<size>` (the same on all 18 listings) plus
+  the product handle → the design, the colour's Comfort Colors 1717 variant and its ink scheme; names from
+  "Name on the shirt", or "Non-diver" + "Diver" (N17, N18).
 - `tools/bubble_watcher.py`: mockups (`img/aquatic/bw/`, on the store wallpaper), the Shopify product inputs, the 18
   cards on `/surface-interval/`, and `custom/bw-variants.json` (design → colour → size → variant id).
 - `shopify-theme/blocks/aquatic-personalize.liquid`: mode `personalize:watcher` (Non-diver / Diver). Not yet on the live theme.
+
+## Shop (done 16 Dec through the Admin API)
+- 18 products, ACTIVE with `coming-soon` + `hold:coming-soon` (no Add to cart), template `personalized`,
+  Colour (16) x Size (6) = 96 variants each, $48 S-XL / $51 2XL-3XL, category T-Shirts, published to Online Store
+  and the headless channel. Six pictures each: Chalky Mint, True Navy and Red, back and front.
+- Product ids: N01 10548331184314 (the others were duplicated from it; `tag:'ac:bubble-watcher'` finds all 18).
+- N17 and N18 carry `personalize:watcher`; their name fields appear once the block below is on the live theme.
 
 ## Site
 - `/surface-interval/`: a Bubble Watcher tab with the 18 shirts (Chalky Mint shown, "any of 16 colours"), Coming soon.
@@ -31,4 +39,5 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
 - The print-quality tagline: `tools/assets/DS_tagline_4B_flat_navy-red.png` (from the 4B vector in the business folder).
   Until it is there the order job stops rather than print the screen copy; the mockups use the screen copy.
 - Live theme: the `personalize:watcher` labels.
+- `custom/bw-variants.json` (`tools/bubble_watcher.py variants`) before `BW_LIVE=true`.
 - Samples, one per scheme; then remove `hold:coming-soon` / `coming-soon` and set `BW_LIVE=true`.

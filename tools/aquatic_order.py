@@ -15,8 +15,8 @@ Each run does the following:
   5. With --confirm, also confirm it, which starts production and charges the card on file. Leave that off until
      the first draft has been checked in the Printful dashboard.
 
-Bubble Watcher (N01–N18, Eric 16 Dec 2026): any of the 16 shirt colours, SKU DS-ACNnn-<colour code>-<size>
-(codes in tools/bubble_watcher.json). The ink scheme (A / B / C) comes from the shirt colour; names come from
+Bubble Watcher (N01–N18, Eric 16 Dec 2026): any of the 16 shirt colours, SKU DS-ACBW-<colour code>-<size>
+(codes in tools/bubble_watcher.json); the design comes from the product's handle (BW_HANDLE). The ink scheme (A / B / C) comes from the shirt colour; names come from
 "Name on the shirt", or "Non-diver" + "Diver" on the two pairs (N17, N18).
 
 Boat Banter (S01–S20) lines are skipped. Printful's Shopify sync fulfils those on its own once linked
@@ -58,7 +58,17 @@ SHOP = os.environ.get('SHOPIFY_STORE', 'x00ytr-y9.myshopify.com')
 API_VER = '2026-10'
 PF_STORE = os.environ.get('PRINTFUL_STORE', '18960047')
 SKU_RE = re.compile(r'^DS-AC([WRBCM]\d\d)-TD(O?)-(S|M|L|XL|2XL|3XL)$')   # TDO = the organic edition (Stanley/Stella SATU001, tools/organic.py)
-SKU_BW = re.compile(r'^DS-AC(N\d\d)-(' + '|'.join(BW_COL) + r')-(S|M|L|XL|2XL|3XL)$')
+SKU_BW = re.compile(r'^DS-ACBW-(' + '|'.join(BW_COL) + r')-(S|M|L|XL|2XL|3XL)$')
+BW_HANDLE = {'surface-interval-bubble-watcher-' + d['slug'].split('-', 2)[2] + '-tee': d['code'] for d in AP.BW['designs']}
+
+
+def bw_line(li):
+    """A Bubble Watcher order line → (code, colour slug, size) or None."""
+    m = SKU_BW.match(li.get('sku') or '')
+    if not m: return None
+    code = BW_HANDLE.get(((li.get('product') or {}).get('handle')) or '')
+    if not code: raise SystemExit(f'Bubble Watcher line {li.get("name")!r}: unknown product handle')
+    return code, BW_COL[m.group(1)]['slug'], m.group(2)
 FULL_AREA = {'top': 0, 'left': 0, 'width': 12, 'height': 16}          # inches, Printful v2 LayerPosition
 
 
@@ -113,7 +123,7 @@ def printful(method, path, body=None):
 ORDER_Q = '''query($q: String!) { orders(first: 1, query: $q) { nodes {
   id name email
   shippingAddress { name company address1 address2 city provinceCode province countryCodeV2 country zip phone }
-  lineItems(first: 50) { nodes { id sku quantity name customAttributes { key value } } } } } }'''
+  lineItems(first: 50) { nodes { id sku quantity name product { handle } customAttributes { key value } } } } } }'''
 
 
 def names_from(code, attrs):
@@ -135,10 +145,10 @@ def from_shopify(number):
                                         zip=s['zip'], phone=s['phone'], email=o['email']).items() if v}
     shirts, skipped = [], []
     for li in o['lineItems']['nodes']:
-        mb = SKU_BW.match(li['sku'] or '')
+        mb = bw_line(li)
         if mb:
-            code, col, size = mb.groups()
-            shirts.append(dict(code=code, size=size, colour=BW_COL[col]['slug'], qty=li['quantity'],
+            code, col, size = mb
+            shirts.append(dict(code=code, size=size, colour=col, qty=li['quantity'],
                                names=names_from(code, li['customAttributes']), external_id=li['id'].rsplit('/', 1)[-1]))
             continue
         m = SKU_RE.match(li['sku'] or '')

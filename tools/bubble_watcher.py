@@ -91,7 +91,7 @@ def product(d):
             'productOptions': [{'name': 'Colour', 'position': 1, 'values': [{'name': c['name']} for c in BW['colours']]},
                                {'name': 'Size', 'position': 2, 'values': [{'name': z} for z in SIZES]}],
             'variants': [{'optionValues': [{'optionName': 'Colour', 'name': c['name']}, {'optionName': 'Size', 'name': z}],
-                          'price': pr[0] if z in ('S', 'M', 'L', 'XL') else pr[1], 'sku': f'DS-AC{d["code"]}-{c["sku"]}-{z}',
+                          'price': pr[0] if z in ('S', 'M', 'L', 'XL') else pr[1], 'sku': f'DS-ACBW-{c["sku"]}-{z}',
                           'inventoryPolicy': 'CONTINUE', 'taxable': True}
                          for c in BW['colours'] for z in SIZES]}
 
@@ -133,13 +133,15 @@ def site():
 
 
 def variants(res):
+    """res: JSON list of {handle, variants: [{id, sku}]} (Admin API) → custom/bw-variants.json, code → colour → size → id."""
     R = json.load(open(res)); out = {}
-    by_name = {c['name']: c['slug'] for c in BW['colours']}
+    code_of = {f'surface-interval-bubble-watcher-{d["slug"].split("-", 2)[2]}-tee': d['code'] for d in BW['designs']}
+    col_of = {c['sku']: c['slug'] for c in BW['colours']}
     for p in R:
+        code = code_of[p['handle']]
         for v in p['variants']:
-            code, cs, z = v['sku'].split('-')[1][2:], None, v['sku'].rsplit('-', 1)[1]
-            cs = next(c['slug'] for c in BW['colours'] if c['sku'] == v['sku'].split('-')[2])
-            out.setdefault(code, {}).setdefault(cs, {})[z] = int(v['id'].rsplit('/', 1)[1])
+            _, _, col, z = v['sku'].split('-', 3)
+            out.setdefault(code, {}).setdefault(col_of[col], {})[z] = int(str(v['id']).rsplit('/', 1)[-1])
     json.dump(out, open(os.path.join(ROOT, 'custom', 'bw-variants.json'), 'w'), separators=(',', ':'))
     print(len(out), 'designs,', sum(len(z) for c in out.values() for z in c.values()), 'variants → custom/bw-variants.json')
 
