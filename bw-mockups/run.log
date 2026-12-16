@@ -1,0 +1,4 @@
+N01-aqua ok ['back', 'front', 'side']
+N01-true-navy ok ['back', 'front', 'side']
+N01-red ok ['back', 'front', 'side']
+done: 3 ok, 0 failed

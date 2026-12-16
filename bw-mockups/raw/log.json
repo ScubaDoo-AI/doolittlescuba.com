@@ -1,0 +1,29 @@
+{
+ "N01-aqua": {
+  "ok": true,
+  "variant": 21514,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "N01-true-navy": {
+  "ok": true,
+  "variant": 15182,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "N01-red": {
+  "ok": true,
+  "variant": 15120,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ }
+}
