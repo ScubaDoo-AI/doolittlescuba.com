@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/bw_media.py", line 6, in <module>
+    import aquatic_order as AO
+  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/aquatic_order.py", line 51, in <module>
+    import aquatic_print as AP
+  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/aquatic_print.py", line 34, in <module>
+    from scipy import ndimage as nd
+ModuleNotFoundError: No module named 'scipy'
