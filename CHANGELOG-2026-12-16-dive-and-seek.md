@@ -16,3 +16,8 @@ Eric, 16 Dec 08:39: "These pass put them on the shop and website as coming soon.
 
 ## Update 09:11: OI31 brought into line
 Eric: "All Dive and Seek towels should be in the same statuses." The original Dive & Seek towel (OI31, Shopify 10527144575162, Printful-linked) went from DRAFT to ACTIVE with `hold:coming-soon` + `coming-soon`, Online Store only, tags `line:dive-and-seek`, `size:36x72`, `orient:portrait` added and `line:illusion-towels` removed. It is now the first card ("The Original") in the Lengthwise row.
+
+## 16 Dec, v3 uniform branding (Eric: "Add DS Mark, move word banks at the bottom to the tops, Add Identical Footer to all"; footer revised "Remove Dive and Seek from Footer Add tag-line design enlarge footer slightly don't over lap dive flags"; "Yes this passes")
+- All 20 towel images (oi31–oi50: main, close-up, thumbnails, Shopify .jpg) replaced with the v3 art: word bank across the top,
+  uniform 1.65 in footer inside the dive-flag border (DS mark + DOOLITTLE SCUBA wordmark · 4B "Do A Little Scuba" tagline · DOOLITTLESCUBA.COM), corner roundel removed.
+- OI31 now shows its art like the other 19 instead of the Printful mockups.
