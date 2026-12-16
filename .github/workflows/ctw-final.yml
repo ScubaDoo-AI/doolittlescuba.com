@@ -1,0 +1,29 @@
+name: CTW final towels
+# DS-CTW coastal beach towels: Printful file swap (36x72), 30x60 links, mockups (tools/ctw_final.py). Branch-only.
+on:
+  push:
+    branches: [ctw-final]
+    paths: ['ctw-final/RUN']
+permissions:
+  contents: write
+concurrency: printful
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+        run: |
+          set -o pipefail
+          python tools/ctw_final.py 2>&1 | tee ctw-final/log-$(cut -d' ' -f1 ctw-final/RUN).txt
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name 'ctw bot'; git config user.email 'actions@users.noreply.github.com'
+          git add ctw-final; git commit -qm "ctw-final: $(cat ctw-final/RUN) log" || exit 0
+          git pull -q --rebase origin ctw-final || true; git push -q origin HEAD:ctw-final

@@ -1,0 +1,562 @@
+[
+ {
+  "code": "AMJ",
+  "look": "NIGHT",
+  "title": "Amelia Island Night Lights Beach Towel",
+  "title30": "Amelia Island Night Lights Beach Towel (30 x 60 in)",
+  "file36": 1147445699,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/AMJ-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/AMJ-NIGHT.jpg"
+ },
+ {
+  "code": "AMJ",
+  "look": "SAT",
+  "title": "Amelia Island Satellite Beach Towel",
+  "title30": "Amelia Island Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/AMJ-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/AMJ-SAT.jpg"
+ },
+ {
+  "code": "BRU",
+  "look": "NIGHT",
+  "title": "Brunswick Islands Night Lights Beach Towel",
+  "title30": "Brunswick Islands Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/BRU-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/BRU-NIGHT.jpg"
+ },
+ {
+  "code": "BRU",
+  "look": "SAT",
+  "title": "Brunswick Islands Satellite Beach Towel",
+  "title30": "Brunswick Islands Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/BRU-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/BRU-SAT.jpg"
+ },
+ {
+  "code": "CFR",
+  "look": "NIGHT",
+  "title": "Cape Fear Coast Night Lights Beach Towel",
+  "title30": "Cape Fear Coast Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CFR-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CFR-NIGHT.jpg"
+ },
+ {
+  "code": "CFR",
+  "look": "SAT",
+  "title": "Cape Fear Coast Satellite Beach Towel",
+  "title30": "Cape Fear Coast Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CFR-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CFR-SAT.jpg"
+ },
+ {
+  "code": "CHS",
+  "look": "NIGHT",
+  "title": "Charleston Night Lights Beach Towel",
+  "title30": "Charleston Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CHS-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CHS-NIGHT.jpg"
+ },
+ {
+  "code": "CHS",
+  "look": "SAT",
+  "title": "Charleston Satellite Beach Towel",
+  "title30": "Charleston Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CHS-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CHS-SAT.jpg"
+ },
+ {
+  "code": "CRV",
+  "look": "NIGHT",
+  "title": "Crystal River Night Lights Beach Towel",
+  "title30": "Crystal River Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRV-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRV-NIGHT.jpg"
+ },
+ {
+  "code": "CRV",
+  "look": "SAT",
+  "title": "Crystal River Satellite Beach Towel",
+  "title30": "Crystal River Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRV-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRV-SAT.jpg"
+ },
+ {
+  "code": "CRY",
+  "look": "NIGHT",
+  "title": "Crystal Coast Night Lights Beach Towel",
+  "title30": "Crystal Coast Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRY-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRY-NIGHT.jpg"
+ },
+ {
+  "code": "CRY",
+  "look": "SAT",
+  "title": "Crystal Coast Satellite Beach Towel",
+  "title30": "Crystal Coast Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRY-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/CRY-SAT.jpg"
+ },
+ {
+  "code": "DAY",
+  "look": "NIGHT",
+  "title": "Daytona Beach Night Lights Beach Towel",
+  "title30": "Daytona Beach Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DAY-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DAY-NIGHT.jpg"
+ },
+ {
+  "code": "DAY",
+  "look": "SAT",
+  "title": "Daytona Beach Satellite Beach Towel",
+  "title30": "Daytona Beach Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DAY-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DAY-SAT.jpg"
+ },
+ {
+  "code": "DES",
+  "look": "NIGHT",
+  "title": "Destin & 30A Night Lights Beach Towel",
+  "title30": "Destin & 30A Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DES-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DES-NIGHT.jpg"
+ },
+ {
+  "code": "DES",
+  "look": "SAT",
+  "title": "Destin & 30A Satellite Beach Towel",
+  "title30": "Destin & 30A Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DES-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/DES-SAT.jpg"
+ },
+ {
+  "code": "FGC",
+  "look": "NIGHT",
+  "title": "Forgotten Coast Night Lights Beach Towel",
+  "title30": "Forgotten Coast Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FGC-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FGC-NIGHT.jpg"
+ },
+ {
+  "code": "FGC",
+  "look": "SAT",
+  "title": "Forgotten Coast Satellite Beach Towel",
+  "title30": "Forgotten Coast Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FGC-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FGC-SAT.jpg"
+ },
+ {
+  "code": "FTL",
+  "look": "NIGHT",
+  "title": "Fort Lauderdale Night Lights Beach Towel",
+  "title30": "Fort Lauderdale Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FTL-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FTL-NIGHT.jpg"
+ },
+ {
+  "code": "FTL",
+  "look": "SAT",
+  "title": "Fort Lauderdale Satellite Beach Towel",
+  "title30": "Fort Lauderdale Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FTL-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/FTL-SAT.jpg"
+ },
+ {
+  "code": "GOL",
+  "look": "NIGHT",
+  "title": "Golden Isles Night Lights Beach Towel",
+  "title30": "Golden Isles Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GOL-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GOL-NIGHT.jpg"
+ },
+ {
+  "code": "GOL",
+  "look": "SAT",
+  "title": "Golden Isles Satellite Beach Towel",
+  "title30": "Golden Isles Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GOL-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GOL-SAT.jpg"
+ },
+ {
+  "code": "GSO",
+  "look": "NIGHT",
+  "title": "Gulf Shores Night Lights Beach Towel",
+  "title30": "Gulf Shores Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GSO-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GSO-NIGHT.jpg"
+ },
+ {
+  "code": "GSO",
+  "look": "SAT",
+  "title": "Gulf Shores Satellite Beach Towel",
+  "title30": "Gulf Shores Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GSO-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/GSO-SAT.jpg"
+ },
+ {
+  "code": "HHI",
+  "look": "NIGHT",
+  "title": "Hilton Head Night Lights Beach Towel",
+  "title30": "Hilton Head Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/HHI-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/HHI-NIGHT.jpg"
+ },
+ {
+  "code": "HHI",
+  "look": "SAT",
+  "title": "Hilton Head Satellite Beach Towel",
+  "title30": "Hilton Head Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/HHI-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/HHI-SAT.jpg"
+ },
+ {
+  "code": "KWL",
+  "look": "NIGHT",
+  "title": "Key West Night Lights Beach Towel",
+  "title30": "Key West Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/KWL-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/KWL-NIGHT.jpg"
+ },
+ {
+  "code": "KWL",
+  "look": "SAT",
+  "title": "Key West Satellite Beach Towel",
+  "title30": "Key West Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/KWL-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/KWL-SAT.jpg"
+ },
+ {
+  "code": "MIA",
+  "look": "NIGHT",
+  "title": "Miami Beach Night Lights Beach Towel",
+  "title30": "Miami Beach Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MIA-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MIA-NIGHT.jpg"
+ },
+ {
+  "code": "MIA",
+  "look": "SAT",
+  "title": "Miami Beach Satellite Beach Towel",
+  "title30": "Miami Beach Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MIA-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MIA-SAT.jpg"
+ },
+ {
+  "code": "MOB",
+  "look": "NIGHT",
+  "title": "Mobile Bay Night Lights Beach Towel",
+  "title30": "Mobile Bay Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MOB-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MOB-NIGHT.jpg"
+ },
+ {
+  "code": "MOB",
+  "look": "SAT",
+  "title": "Mobile Bay Satellite Beach Towel",
+  "title30": "Mobile Bay Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MOB-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MOB-SAT.jpg"
+ },
+ {
+  "code": "MYR",
+  "look": "NIGHT",
+  "title": "Myrtle Beach Night Lights Beach Towel",
+  "title30": "Myrtle Beach Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MYR-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MYR-NIGHT.jpg"
+ },
+ {
+  "code": "MYR",
+  "look": "SAT",
+  "title": "Myrtle Beach Satellite Beach Towel",
+  "title30": "Myrtle Beach Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MYR-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/MYR-SAT.jpg"
+ },
+ {
+  "code": "OBX",
+  "look": "NIGHT",
+  "title": "Outer Banks Night Lights Beach Towel",
+  "title30": "Outer Banks Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/OBX-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/OBX-NIGHT.jpg"
+ },
+ {
+  "code": "OBX",
+  "look": "SAT",
+  "title": "Outer Banks Satellite Beach Towel",
+  "title30": "Outer Banks Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/OBX-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/OBX-SAT.jpg"
+ },
+ {
+  "code": "PBI",
+  "look": "NIGHT",
+  "title": "Palm Beaches Night Lights Beach Towel",
+  "title30": "Palm Beaches Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PBI-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PBI-NIGHT.jpg"
+ },
+ {
+  "code": "PBI",
+  "look": "SAT",
+  "title": "Palm Beaches Satellite Beach Towel",
+  "title30": "Palm Beaches Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PBI-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PBI-SAT.jpg"
+ },
+ {
+  "code": "PCB",
+  "look": "NIGHT",
+  "title": "Panama City Beach Night Lights Beach Towel",
+  "title30": "Panama City Beach Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PCB-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PCB-NIGHT.jpg"
+ },
+ {
+  "code": "PCB",
+  "look": "SAT",
+  "title": "Panama City Beach Satellite Beach Towel",
+  "title30": "Panama City Beach Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PCB-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PCB-SAT.jpg"
+ },
+ {
+  "code": "PIN",
+  "look": "NIGHT",
+  "title": "St. Pete & Clearwater Night Lights Beach Towel",
+  "title30": "St. Pete & Clearwater Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PIN-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PIN-NIGHT.jpg"
+ },
+ {
+  "code": "PIN",
+  "look": "SAT",
+  "title": "St. Pete & Clearwater Satellite Beach Towel",
+  "title30": "St. Pete & Clearwater Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PIN-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PIN-SAT.jpg"
+ },
+ {
+  "code": "PNS",
+  "look": "NIGHT",
+  "title": "Pensacola Beach Night Lights Beach Towel",
+  "title30": "Pensacola Beach Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PNS-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PNS-NIGHT.jpg"
+ },
+ {
+  "code": "PNS",
+  "look": "SAT",
+  "title": "Pensacola Beach Satellite Beach Towel",
+  "title30": "Pensacola Beach Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PNS-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/PNS-SAT.jpg"
+ },
+ {
+  "code": "SPC",
+  "look": "NIGHT",
+  "title": "Space Coast Night Lights Beach Towel",
+  "title30": "Space Coast Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SPC-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SPC-NIGHT.jpg"
+ },
+ {
+  "code": "SPC",
+  "look": "SAT",
+  "title": "Space Coast Satellite Beach Towel",
+  "title30": "Space Coast Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SPC-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SPC-SAT.jpg"
+ },
+ {
+  "code": "SRQ",
+  "look": "NIGHT",
+  "title": "Sarasota Bay Night Lights Beach Towel",
+  "title30": "Sarasota Bay Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SRQ-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SRQ-NIGHT.jpg"
+ },
+ {
+  "code": "SRQ",
+  "look": "SAT",
+  "title": "Sarasota Bay Satellite Beach Towel",
+  "title30": "Sarasota Bay Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SRQ-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SRQ-SAT.jpg"
+ },
+ {
+  "code": "STA",
+  "look": "NIGHT",
+  "title": "St. Augustine Night Lights Beach Towel",
+  "title30": "St. Augustine Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/STA-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/STA-NIGHT.jpg"
+ },
+ {
+  "code": "STA",
+  "look": "SAT",
+  "title": "St. Augustine Satellite Beach Towel",
+  "title30": "St. Augustine Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/STA-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/STA-SAT.jpg"
+ },
+ {
+  "code": "SWF",
+  "look": "NIGHT",
+  "title": "Sanibel & Naples Night Lights Beach Towel",
+  "title30": "Sanibel & Naples Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SWF-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SWF-NIGHT.jpg"
+ },
+ {
+  "code": "SWF",
+  "look": "SAT",
+  "title": "Sanibel & Naples Satellite Beach Towel",
+  "title30": "Sanibel & Naples Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SWF-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/SWF-SAT.jpg"
+ },
+ {
+  "code": "TYB",
+  "look": "NIGHT",
+  "title": "Tybee Island Night Lights Beach Towel",
+  "title30": "Tybee Island Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/TYB-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/TYB-NIGHT.jpg"
+ },
+ {
+  "code": "TYB",
+  "look": "SAT",
+  "title": "Tybee Island Satellite Beach Towel",
+  "title30": "Tybee Island Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/TYB-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/TYB-SAT.jpg"
+ },
+ {
+  "code": "UKY",
+  "look": "NIGHT",
+  "title": "Key Largo Night Lights Beach Towel",
+  "title30": "Key Largo Night Lights Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/UKY-NIGHT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/UKY-NIGHT.jpg"
+ },
+ {
+  "code": "UKY",
+  "look": "SAT",
+  "title": "Key Largo Satellite Beach Towel",
+  "title30": "Key Largo Satellite Beach Towel (30 x 60 in)",
+  "file36": null,
+  "file30": null,
+  "art": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/UKY-SAT.jpg",
+  "art_l": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ctw-final/ctw-final/art/UKY-SAT.jpg"
+ }
+]
