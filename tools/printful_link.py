@@ -16,6 +16,7 @@ The 37 three-sticker packs (DS-PK-*) are not on Printful: Sticker Mule prints th
   PRINTFUL_TOKEN=… tools/printful_link.py --apply --only stickers,n73,offworld
   PRINTFUL_TOKEN=… tools/printful_link.py --apply --only caps        # the 18 embroidered Flexfit 6277 caps (printful_caps.py)
   PRINTFUL_TOKEN=… tools/printful_link.py --apply --only organic     # every organic edition (tools/organic.py)
+  PRINTFUL_TOKEN=… tools/printful_link.py --apply --force --only seek        # the 20 Dive & Seek beach towels (OI31 re-sent with its v3 file)
   PRINTFUL_TOKEN=… tools/printful_link.py --apply --only beanie      # The Mark — Beanie, Stanley/Stella STAU295 (printful_beanie.py)
   PRINTFUL_TOKEN=… tools/printful_link.py --apply --force --only signature,caps --sku DS-NAV   # one site, after a print-file change
 
@@ -83,6 +84,12 @@ def targets(only):
         for p in load('printful_sidemark').plan():
             for v in p['variants']:
                 out[v['sku']] = dict(line='sidemark', ext='sku:' + v['sku'], variant_id=v['variant_id'], files=p['files'], options=p['options'])
+    if 'seek' in only:   # Dive & Seek beach towels OI31-OI50 (v3 uniform branding, 16 Dec 2026): Beach Towel 259, 36x72 variant 22610.
+        # Print files are 5700 x 11100 PDFs in Shopify Files (JPEG wrapped by img2pdf; sideways editions turned 90 deg clockwise onto the portrait canvas).
+        cdn = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-OI_OI%02d_v3_PF-259-22610_5700x11100.pdf'
+        for n in range(31, 51):
+            sku = '6423001_22610' if n == 31 else 'DS-OI%02d-BT36' % n   # OI31 was made in Printful's Design Maker, so it keeps Printful's SKU
+            out[sku] = dict(line='seek', ext='sku:' + sku, variant_id=22610, files=[{'type': 'default', 'url': cdn % n}])
     if 'aquatic' in only:   # Boat Banter S01–S20 only; the personalized Surface Interval tees are ordered by hand
         for p in load('printful_aquatic').plan('dtg'):
             for v in p['variants']:
@@ -125,7 +132,7 @@ if __name__ == '__main__':
     # only open the products whose name belongs to the lines asked for (a 295-product store took 20+ min opening all)
     NAMES = {'aquatic': ['aquatic comic', 'off-gassing', 'surface interval'], 'signature': ['signature series'], 'certifiedish': ['certified-ish'],
              'n73': ['1n73ll1g3nc3'], 'offworld': ['off-world'], 'stickers': ['sticker', 'achievement', 'seal', 'logo', 'bumper', 'kit'],
-             'caps': ['dark cap'], 'beanie': ['beanie'], 'organic': ['organic'], 'jackets': ['anorak', 'windbreaker'], 'sidemark': ['side mark']}
+             'caps': ['dark cap'], 'beanie': ['beanie'], 'organic': ['organic'], 'jackets': ['anorak', 'windbreaker'], 'sidemark': ['side mark'], 'seek': ['dive & seek', 'dive and seek', 'dive &amp; seek']}
     keys = [k for l in only for k in NAMES.get(l, [])]
     if keys and '--all-products' not in sys.argv:
         picked = [sp for sp in items if any(k in (sp.get('name') or '').lower() for k in keys)]
