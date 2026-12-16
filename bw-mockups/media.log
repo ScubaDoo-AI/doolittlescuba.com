@@ -1,8 +1,6 @@
-Traceback (most recent call last):
-  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/bw_media.py", line 6, in <module>
-    import aquatic_order as AO
-  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/aquatic_order.py", line 51, in <module>
-    import aquatic_print as AP
-  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/aquatic_print.py", line 34, in <module>
-    from scipy import ndimage as nd
-ModuleNotFoundError: No module named 'scipy'
+mb0.json {"N02": {"userErrors": []}, "N03": {"userErrors": []}, "N04": {"userErrors": []}, "rm": {"userErrors": []}}
+mb1.json {"N05": {"userErrors": []}, "N06": {"userErrors": []}, "N07": {"userErrors": []}, "rm": {"userErrors": []}}
+mb2.json {"N08": {"userErrors": []}, "N09": {"userErrors": []}, "N10": {"userErrors": []}, "rm": {"userErrors": []}}
+mb3.json {"N11": {"userErrors": []}, "N12": {"userErrors": []}, "N13": {"userErrors": []}, "rm": {"userErrors": []}}
+mb4.json {"N14": {"userErrors": []}, "N15": {"userErrors": []}, "N16": {"userErrors": []}, "rm": {"userErrors": []}}
+mb5.json {"N17": {"userErrors": []}, "N18": {"userErrors": []}, "rm": {"userErrors": []}}
