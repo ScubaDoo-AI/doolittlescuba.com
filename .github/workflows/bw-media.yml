@@ -17,7 +17,9 @@ jobs:
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
-        run: python tools/bw_media.py | tee bw-mockups/media.log
+        run: |
+          set -o pipefail; pip install -q pillow numpy
+          python tools/bw_media.py 2>&1 | tee bw-mockups/media.log
       - name: Commit
         if: always()
         run: |
