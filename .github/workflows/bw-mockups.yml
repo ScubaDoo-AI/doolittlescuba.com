@@ -1,0 +1,31 @@
+name: Bubble Watcher mockups
+# Printful mockups for the 18 Bubble Watcher shirts (tools/bw_mockups.py). Read-only at Printful.
+# Runs on a push to the bw-mockups branch that touches bw-mockups/RUN; commits the WebPs to bw-mockups/raw/ on that branch.
+on:
+  push:
+    branches: [bw-mockups]
+    paths: ['bw-mockups/RUN']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install -q pillow numpy
+      - name: Render
+        env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+        run: |
+          ONLY=$(head -1 bw-mockups/RUN | tr -cd 'N0-9,')
+          python tools/bw_mockups.py bw-mockups/raw "$ONLY" | tee bw-mockups/run.log
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name 'bw-mockups bot'; git config user.email 'actions@users.noreply.github.com'
+          git add bw-mockups/raw bw-mockups/run.log
+          git commit -qm "Bubble Watcher mockups: $(tail -1 bw-mockups/run.log)" || exit 0
+          git push -q origin HEAD:bw-mockups
