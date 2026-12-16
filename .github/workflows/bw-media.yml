@@ -18,7 +18,7 @@ jobs:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
         run: |
-          set -o pipefail; pip install -q pillow numpy
+          set -o pipefail; pip install -q pillow numpy scipy scikit-image opencv-python-headless
           python tools/bw_media.py 2>&1 | tee bw-mockups/media.log
       - name: Commit
         if: always()
