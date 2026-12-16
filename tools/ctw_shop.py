@@ -46,13 +46,22 @@ def gql(q, v=None):
 
 
 def find(handle):
-    d = gql('query($q:String!){products(first:2, query:$q){nodes{id handle title status tags media(first:20){nodes{id}} variants(first:3){nodes{id sku}}}}}',
+    d = gql('query($q:String!){products(first:2, query:$q){nodes{id handle title status tags media(first:20){nodes{id alt}} variants(first:3){nodes{id sku}}}}}',
             {'q': f'handle:{handle}'})
     n = [p for p in d['products']['nodes'] if p['handle'] == handle]
     return n[0] if n else None
 
 
 def h30(x): return x['handle'] + '-30x60'
+
+
+def fetch(url, data=None, method=None, headers=None):
+    for i in range(5):
+        try:
+            return urllib.request.urlopen(urllib.request.Request(url, data=data, method=method, headers=headers or {'User-Agent': 'doolittle-tools'}), timeout=180).read()
+        except Exception as e:
+            print('  retry', i, type(e).__name__, flush=True); time.sleep(5 + 5 * i)
+    raise RuntimeError('fetch failed ' + url[:80])
 
 
 log = {}
@@ -82,13 +91,15 @@ if mode == 'media':
             mk = M.get(f"{x['code']}-{x['look']}-{size}")
             p = find(handle)
             if not (mk and p): print('skip', handle, 'mockups' if not mk else 'product', 'missing', flush=True); continue
+            if [m['alt'] or '' for m in p['media']['nodes']][:1] and (p['media']['nodes'][0]['alt'] or '').endswith('— flat') and len(p['media']['nodes']) == 3:
+                print('done already', handle, flush=True); continue
             pick = {m['name']: m['url'] for m in mk}
             order = [('default', 'flat'), ('Front', 'chair'), ('Product details', 'close-up')]
             srcs = []
             for key, label in order:
                 url = pick.get(key)
                 if not url: continue
-                raw = urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'doolittle-tools'}), timeout=120).read()
+                raw = fetch(url)
                 if key == 'default':   # flat shot comes in landscape; turn it upright so the title reads at the top
                     im = Image.open(io.BytesIO(raw)).convert('RGB').transpose(Image.ROTATE_270)
                     b = io.BytesIO(); im.save(b, 'JPEG', quality=90); raw = b.getvalue()
@@ -97,7 +108,7 @@ if mode == 'media':
                          {'i': [{'filename': fn, 'mimeType': 'image/jpeg', 'httpMethod': 'PUT', 'resource': 'IMAGE', 'fileSize': str(len(raw))}]})
                 t = st['stagedUploadsCreate']['stagedTargets'][0]
                 hdr = {p_['name']: p_['value'] for p_ in t['parameters']}; hdr.setdefault('Content-Type', 'image/jpeg')
-                urllib.request.urlopen(urllib.request.Request(t['url'], data=raw, method='PUT', headers=hdr), timeout=120).read()
+                fetch(t['url'], data=raw, method='PUT', headers=hdr)
                 alt = f"{x['title']}{' 30 x 60 in' if size == '30' else ''} — {label}"
                 srcs.append({'originalSource': t['resourceUrl'], 'mediaContentType': 'IMAGE', 'alt': alt})
             if not APPLY: print('would replace', handle, len(p['media']['nodes']), '->', len(srcs), flush=True); continue
