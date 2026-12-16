@@ -3,5 +3,280 @@
   "sync_product": 508792774,
   "sync_variant": 5717638619,
   "external": "10535986626746"
+ },
+ "AMJ-SAT-36": {
+  "sync_product": 508792140,
+  "sync_variant": 5717636160,
+  "external": "10535985578170"
+ },
+ "BRU-NIGHT-36": {
+  "sync_product": 508855806,
+  "sync_variant": 5717871662,
+  "external": "10536254079162"
+ },
+ "BRU-SAT-36": {
+  "sync_product": 508855197,
+  "sync_variant": 5717869502,
+  "external": "10536250835130"
+ },
+ "CFR-NIGHT-36": {
+  "sync_product": 508779166,
+  "sync_variant": 5717597240,
+  "external": "10535969390778"
+ },
+ "CFR-SAT-36": {
+  "sync_product": 508777828,
+  "sync_variant": 5717593929,
+  "external": "10535967588538"
+ },
+ "CHS-NIGHT-36": {
+  "sync_product": 508856863,
+  "sync_variant": 5717875881,
+  "external": "10536264827066"
+ },
+ "CHS-SAT-36": {
+  "sync_product": 508856628,
+  "sync_variant": 5717874310,
+  "external": "10536260829370"
+ },
+ "CRV-NIGHT-36": {
+  "sync_product": 508823279,
+  "sync_variant": 5717731794,
+  "external": "10536069005498"
+ },
+ "CRV-SAT-36": {
+  "sync_product": 508822569,
+  "sync_variant": 5717729381,
+  "external": "10536064286906"
+ },
+ "CRY-NIGHT-36": {
+  "sync_product": 508833196,
+  "sync_variant": 5717763030,
+  "external": "10536124448954"
+ },
+ "CRY-SAT-36": {
+  "sync_product": 508832594,
+  "sync_variant": 5717760452,
+  "external": "10536120254650"
+ },
+ "DAY-NIGHT-36": {
+  "sync_product": 508797894,
+  "sync_variant": 5717653820,
+  "external": "10535994622138"
+ },
+ "DAY-SAT-36": {
+  "sync_product": 508796513,
+  "sync_variant": 5717649450,
+  "external": "10535992721594"
+ },
+ "DES-NIGHT-36": {
+  "sync_product": 508863523,
+  "sync_variant": 5717911465,
+  "external": "10536312438970"
+ },
+ "DES-SAT-36": {
+  "sync_product": 508862998,
+  "sync_variant": 5717909197,
+  "external": "10536307556538"
+ },
+ "FGC-NIGHT-36": {
+  "sync_product": 508860768,
+  "sync_variant": 5717902873,
+  "external": "10536297693370"
+ },
+ "FGC-SAT-36": {
+  "sync_product": 508859936,
+  "sync_variant": 5717900120,
+  "external": "10536292352186"
+ },
+ "FTL-NIGHT-36": {
+  "sync_product": 508805051,
+  "sync_variant": 5717680773,
+  "external": "10536008712378"
+ },
+ "FTL-SAT-36": {
+  "sync_product": 508804197,
+  "sync_variant": 5717678867,
+  "external": "10536007565498"
+ },
+ "GOL-NIGHT-36": {
+  "sync_product": 508794560,
+  "sync_variant": 5717644574,
+  "external": "10535990853818"
+ },
+ "GOL-SAT-36": {
+  "sync_product": 508793669,
+  "sync_variant": 5717642329,
+  "external": "10535988756666"
+ },
+ "GSO-NIGHT-36": {
+  "sync_product": 508866062,
+  "sync_variant": 5717921980,
+  "external": "10536343240890"
+ },
+ "GSO-SAT-36": {
+  "sync_product": 508865695,
+  "sync_variant": 5717920140,
+  "external": "10536337506490"
+ },
+ "HHI-NIGHT-36": {
+  "sync_product": 508787251,
+  "sync_variant": 5717616295,
+  "external": "10535976239290"
+ },
+ "HHI-SAT-36": {
+  "sync_product": 508785156,
+  "sync_variant": 5717612859,
+  "external": "10535974895802"
+ },
+ "KWL-NIGHT-36": {
+  "sync_product": 508858989,
+  "sync_variant": 5717895630,
+  "external": "10536282816698"
+ },
+ "KWL-SAT-36": {
+  "sync_product": 508858620,
+  "sync_variant": 5717894180,
+  "external": "10536278786234"
+ },
+ "MIA-NIGHT-36": {
+  "sync_product": 508810508,
+  "sync_variant": 5717695539,
+  "external": "10536021000378"
+ },
+ "MIA-SAT-36": {
+  "sync_product": 508809311,
+  "sync_variant": 5717693383,
+  "external": "10536019558586"
+ },
+ "MOB-NIGHT-36": {
+  "sync_product": 508838416,
+  "sync_variant": 5717795296,
+  "external": "10536167538874"
+ },
+ "MOB-SAT-36": {
+  "sync_product": 508837946,
+  "sync_variant": 5717792356,
+  "external": "10536161378490"
+ },
+ "MYR-NIGHT-36": {
+  "sync_product": 508790947,
+  "sync_variant": 5717629943,
+  "external": "10535983317178"
+ },
+ "MYR-SAT-36": {
+  "sync_product": 508790461,
+  "sync_variant": 5717626656,
+  "external": "10535981777082"
+ },
+ "OBX-NIGHT-36": {
+  "sync_product": 508854281,
+  "sync_variant": 5717865988,
+  "external": "10536245690554"
+ },
+ "OBX-SAT-36": {
+  "sync_product": 508853886,
+  "sync_variant": 5717864157,
+  "external": "10536242741434"
+ },
+ "PBI-NIGHT-36": {
+  "sync_product": 508802744,
+  "sync_variant": 5717675073,
+  "external": "10536005501114"
+ },
+ "PBI-SAT-36": {
+  "sync_product": 508802087,
+  "sync_variant": 5717672915,
+  "external": "10536004288698"
+ },
+ "PCB-NIGHT-36": {
+  "sync_product": 508764460,
+  "sync_variant": 5717562161,
+  "external": "10535953727674"
+ },
+ "PCB-SAT-36": {
+  "sync_product": 508761214,
+  "sync_variant": 5717553303,
+  "external": "10535949303994"
+ },
+ "PIN-NIGHT-36": {
+  "sync_product": 508836968,
+  "sync_variant": 5717787069,
+  "external": "10536152367290"
+ },
+ "PIN-SAT-36": {
+  "sync_product": 508836503,
+  "sync_variant": 5717785141,
+  "external": "10536149844154"
+ },
+ "PNS-NIGHT-36": {
+  "sync_product": 508864784,
+  "sync_variant": 5717916649,
+  "external": "10536327545018"
+ },
+ "PNS-SAT-36": {
+  "sync_product": 508864410,
+  "sync_variant": 5717914617,
+  "external": "10536320827578"
+ },
+ "SPC-NIGHT-36": {
+  "sync_product": 508807953,
+  "sync_variant": 5717687705,
+  "external": "10536015659194"
+ },
+ "SPC-SAT-36": {
+  "sync_product": 508806989,
+  "sync_variant": 5717685212,
+  "external": "10536013332666"
+ },
+ "SRQ-NIGHT-36": {
+  "sync_product": 508824694,
+  "sync_variant": 5717736482,
+  "external": "10536077164730"
+ },
+ "SRQ-SAT-36": {
+  "sync_product": 508824235,
+  "sync_variant": 5717734658,
+  "external": "10536074051770"
+ },
+ "STA-NIGHT-36": {
+  "sync_product": 508800624,
+  "sync_variant": 5717663911,
+  "external": "10536000127162"
+ },
+ "STA-SAT-36": {
+  "sync_product": 508799568,
+  "sync_variant": 5717661052,
+  "external": "10535998587066"
+ },
+ "SWF-NIGHT-36": {
+  "sync_product": 508834574,
+  "sync_variant": 5717771519,
+  "external": "10536134377658"
+ },
+ "SWF-SAT-36": {
+  "sync_product": 508833853,
+  "sync_variant": 5717766281,
+  "external": "10536128872634"
+ },
+ "TYB-NIGHT-36": {
+  "sync_product": 508858121,
+  "sync_variant": 5717881533,
+  "external": "10536274559162"
+ },
+ "TYB-SAT-36": {
+  "sync_product": 508857771,
+  "sync_variant": 5717879896,
+  "external": "10536271446202"
+ },
+ "UKY-NIGHT-36": {
+  "sync_product": 508835637,
+  "sync_variant": 5717779748,
+  "external": "10536143257786"
+ },
+ "UKY-SAT-36": {
+  "sync_product": 508835194,
+  "sync_variant": 5717774639,
+  "external": "10536140013754"
  }
 }
