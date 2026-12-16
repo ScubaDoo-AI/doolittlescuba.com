@@ -1,12 +1,12 @@
 {
- "total": 1026,
- "apparel": 536,
- "goods": 125,
+ "total": 1137,
+ "apparel": 554,
+ "goods": 196,
  "offtopic": 96,
  "lines": {
   "signature-series": 198,
   "certified-ish": 82,
-  "aquatic-comic": 120,
+  "aquatic-comic": 138,
   "hats": 43,
   "organic": 242,
   "jackets": 1,
@@ -16,6 +16,7 @@
   "house-colors": 12,
   "beach-towels": 13,
   "woven-home": 36,
+  "body-pillows": 22,
   "stickers": 50,
   "1n73ll1g3nc3": 36,
   "off-world-hunt-club": 60
