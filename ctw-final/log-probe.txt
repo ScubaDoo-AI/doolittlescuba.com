@@ -1,7 +1,7 @@
 1575 sync products
 Amelia Island Night Lights Beach Towel 508792774 ext 10535986626746 sv 5717638619 sku 6841796_22610 variant 22610 synced True
-   file 1145486208 default DS-CTW-AMJ-NIGHT_PF-beach-towel-36x72in_150dpi.jpg 5700 11100 null
-   file 1145490522 preview beach-towel-white-36x72-flat-6b20865836ce5.jpg 2000 2000 null
+   file 1147445699 default DS-CTW-AMJ-NIGHT-final_PF-beach-towel-36x72in_150dpi.jpg 5700 11100 null
+   file 1147452013 preview beach-towel-white-36x72-flat-6b22d6c47012f.png 2000 2000 null
 printfile 8874 {"printfile_id": 84, "width": 9300, "height": 4800, "dpi": 150, "fill_mode": "cover", "can_rotate": true}
 printfile 22610 {"printfile_id": 1265, "width": 11100, "height": 5700, "dpi": 150, "fill_mode": "cover", "can_rotate": true}
 mockup options ['', 'Beach', 'Flat', 'Front', 'Lifestyle', 'Product details'] ['Beach', 'Default', 'Flat', 'Lifestyle', 'Lifestyle 2', 'Product details']
