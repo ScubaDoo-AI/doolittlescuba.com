@@ -16,6 +16,9 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'ctw-final
 mode, *flags = open(os.path.join(ROOT, 'RUN')).read().split()
 APPLY = 'apply' in flags
 PLAN = json.load(open(os.path.join(ROOT, 'plan.json')))
+if 'first' in flags: PLAN = PLAN[:1]
+ONLY = [f[5:] for f in flags if f.startswith('only=')]
+if ONLY: PLAN = [p for p in PLAN if f"{p['code']}-{p['look']}" in ONLY[0].split(',')]
 OUT = {}
 
 
