@@ -7,7 +7,8 @@
   "back": "IT TAPPED BACK.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "live-specimen-gym-bag",
+  "shopify_id": 10547262685370
  },
  {
   "code": "DS-GB-02",
@@ -17,7 +18,8 @@
   "back": "THE REST IS CLASSIFIED.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "top-secret-gym-bag",
+  "shopify_id": 10547262423226
  },
  {
   "code": "DS-GB-03",
@@ -27,7 +29,8 @@
   "back": "ONE GOT AWAY.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "sea-cucumber-crate-gym-bag",
+  "shopify_id": 10547262259386
  },
  {
   "code": "DS-GB-06",
@@ -37,7 +40,8 @@
   "back": "STILL DAMP.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "wet-neoprene-gym-bag",
+  "shopify_id": 10547261898938
  },
  {
   "code": "DS-GB-08",
@@ -47,7 +51,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "diver-down-gym-bag",
+  "shopify_id": 10547261636794
  },
  {
   "code": "DS-GB-09",
@@ -57,7 +62,8 @@
   "back": "ALSO ONE RUBBER DUCK.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "security-scan-gym-bag",
+  "shopify_id": 10547261440186
  },
  {
   "code": "DS-GB-10",
@@ -67,7 +73,8 @@
   "back": "ARRIVING EVENTUALLY.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "ocean-freight-gym-bag",
+  "shopify_id": 10547261309114
  },
  {
   "code": "DS-GB-11",
@@ -77,7 +84,8 @@
   "back": "LOOK. DON'T TOUCH.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "coral-garden-gym-bag",
+  "shopify_id": 10547261210810
  },
  {
   "code": "DS-GB-12",
@@ -87,7 +95,8 @@
   "back": "THINKING ABOUT THE NEXT DIVE.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "brain-coral-gym-bag",
+  "shopify_id": 10547260948666
  },
  {
   "code": "DS-GB-14",
@@ -97,7 +106,8 @@
   "back": "FOUND IT.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "lost-bag-poster-gym-bag",
+  "shopify_id": 10547260784826
  },
  {
   "code": "DS-GB-15",
@@ -107,7 +117,8 @@
   "back": "SAFETY STOP: SPIN CYCLE.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "hyperbaric-laundry-gym-bag",
+  "shopify_id": 10547260522682
  },
  {
   "code": "DS-GB-18",
@@ -117,7 +128,8 @@
   "back": "ON VACATION TOO.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "do-not-tap-the-glass-gym-bag",
+  "shopify_id": 10547259801786
  },
  {
   "code": "DS-GB-19",
@@ -127,7 +139,8 @@
   "back": "AND IT BROUGHT FRIENDS.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "it-followed-me-home-gym-bag",
+  "shopify_id": 10547262881978
  },
  {
   "code": "DS-GB-20",
@@ -137,7 +150,8 @@
   "back": "STAMPED. SOAKED. APPROVED.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "dive-visas-gym-bag",
+  "shopify_id": 10547259211962
  },
  {
   "code": "DS-GB-21",
@@ -147,7 +161,8 @@
   "back": "X MARKS THE BAG.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "here-be-luggage-gym-bag",
+  "shopify_id": 10547258556602
  },
  {
   "code": "DS-GB-22",
@@ -157,7 +172,8 @@
   "back": "TRUST ME.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "nitrox-fill-gym-bag",
+  "shopify_id": 10547258294458
  },
  {
   "code": "DS-GB-23",
@@ -167,7 +183,8 @@
   "back": "NOW BOARDING: ZONE WET.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "boarding-pass-gym-bag",
+  "shopify_id": 10547258130618
  },
  {
   "code": "DS-GB-24",
@@ -177,7 +194,8 @@
   "back": "ASK ME ABOUT MY LAST DIVE.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "will-bring-it-up-gym-bag",
+  "shopify_id": 10547257934010
  },
  {
   "code": "DS-GB-25",
@@ -187,7 +205,8 @@
   "back": "WITNESS STATEMENT: NONE.",
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "shark-bite-gym-bag",
+  "shopify_id": 10547257770170
  },
  {
   "code": "DS-GB-26",
@@ -197,7 +216,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-search-and-recovery-gym-bag",
+  "shopify_id": 10547257540794
  },
  {
   "code": "DS-GB-27",
@@ -207,7 +227,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-drift-diver-gym-bag",
+  "shopify_id": 10547257409722
  },
  {
   "code": "DS-GB-28",
@@ -217,7 +238,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-nitrox-gym-bag",
+  "shopify_id": 10547257180346
  },
  {
   "code": "DS-GB-29",
@@ -227,7 +249,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-tech-diver-gym-bag",
+  "shopify_id": 10547256983738
  },
  {
   "code": "DS-GB-30",
@@ -237,7 +260,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-open-water-diver-gym-bag",
+  "shopify_id": 10547256852666
  },
  {
   "code": "DS-GB-31",
@@ -247,7 +271,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-advanced-open-water-diver-gym-bag",
+  "shopify_id": 10547256459450
  },
  {
   "code": "DS-GB-32",
@@ -257,7 +282,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-c-card-gym-bag",
+  "shopify_id": 10547255869626
  },
  {
   "code": "DS-GB-33",
@@ -267,7 +293,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certificate-of-certified-ish-gym-bag",
+  "shopify_id": 10547255279802
  },
  {
   "code": "DS-GB-34",
@@ -277,7 +304,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "inspection-ish-notice-gym-bag",
+  "shopify_id": 10547254526138
  },
  {
   "code": "DS-GB-35",
@@ -287,7 +315,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "red-eye-specialty-patch-gym-bag",
+  "shopify_id": 10547254395066
  },
  {
   "code": "DS-GB-36",
@@ -297,7 +326,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-deep-diver-gym-bag",
+  "shopify_id": 10547254263994
  },
  {
   "code": "DS-GB-37",
@@ -307,7 +337,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-collage-gym-bag",
+  "shopify_id": 10547244564666
  },
  {
   "code": "DS-GB-39",
@@ -317,7 +348,8 @@
   "back": null,
   "price": 48,
   "live": false,
-  "handle": null
+  "handle": "bag-id-field-guide-gym-bag",
+  "shopify_id": 10547239715002
  },
  {
   "code": "DS-CD-101",
@@ -326,7 +358,8 @@
   "blurb": "A military crate with something looking back through the vent. Do not tap. It taps back.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "live-specimen-cylinder-duffle",
+  "shopify_id": 10547275890874
  },
  {
   "code": "DS-CD-102",
@@ -335,7 +368,8 @@
   "blurb": "A redacted dive-trip file. Eyes only, mask on, defogged.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "top-secret-cylinder-duffle",
+  "shopify_id": 10547275530426
  },
  {
   "code": "DS-CD-103",
@@ -344,7 +378,8 @@
   "blurb": "Doolittle's Extra Fancy sea cucumbers, hand-picked at 60 feet. Not actually cucumbers.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "sea-cucumber-crate-cylinder-duffle",
+  "shopify_id": 10547274612922
  },
  {
   "code": "DS-CD-105",
@@ -353,7 +388,8 @@
   "blurb": "Fragile. Contents: one diver's ego. Handle like a rental regulator.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "fragile-ego-cylinder-duffle",
+  "shopify_id": 10547274219706
  },
  {
   "code": "DS-CD-106",
@@ -362,7 +398,8 @@
   "blurb": "Hazard placard for the wetsuit you packed damp. Do not open indoors.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "wet-neoprene-cylinder-duffle",
+  "shopify_id": 10547273236666
  },
  {
   "code": "DS-CD-108",
@@ -371,7 +408,8 @@
   "blurb": "The diver-down flag on weathered planks. Keep clear, bag surfacing.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "diver-down-cylinder-duffle",
+  "shopify_id": 10547273171130
  },
  {
   "code": "DS-CD-109",
@@ -380,7 +418,8 @@
   "blurb": "A security scan of the bag: fins, mask, regulator, one undeclared octopus and a rubber duck.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "security-scan-cylinder-duffle",
+  "shopify_id": 10547273007290
  },
  {
   "code": "DS-CD-110",
@@ -389,7 +428,8 @@
   "blurb": "A shipping container door for a bag that is mostly dive gear.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "ocean-freight-cylinder-duffle",
+  "shopify_id": 10547272745146
  },
  {
   "code": "DS-CD-111",
@@ -398,7 +438,8 @@
   "blurb": "A coral reef wrap. Please don't touch the coral (or the bag).",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "coral-garden-cylinder-duffle",
+  "shopify_id": 10547272515770
  },
  {
   "code": "DS-CD-112",
@@ -407,7 +448,8 @@
   "blurb": "Brain coral, edge to edge. Because one of us should have one.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "brain-coral-cylinder-duffle",
+  "shopify_id": 10547272089786
  },
  {
   "code": "DS-CD-113",
@@ -416,7 +458,8 @@
   "blurb": "A dive log page for the dive nobody wants: baggage claim, carousel 3.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "dive-log-carousel-3-cylinder-duffle",
+  "shopify_id": 10547271893178
  },
  {
   "code": "DS-CD-114",
@@ -425,7 +468,8 @@
   "blurb": "A lost-bag poster that answers to \"that's mine!\"",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "lost-bag-poster-cylinder-duffle",
+  "shopify_id": 10547271631034
  },
  {
   "code": "DS-CD-115",
@@ -434,7 +478,8 @@
   "blurb": "Hyperbaric Chamber No. 2, currently treating one sock.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "hyperbaric-laundry-cylinder-duffle",
+  "shopify_id": 10547271270586
  },
  {
   "code": "DS-CD-118",
@@ -443,7 +488,8 @@
   "blurb": "An aquarium wrap. Please do not tap the glass, the fish are on vacation too.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "do-not-tap-the-glass-cylinder-duffle",
+  "shopify_id": 10547271106746
  },
  {
   "code": "DS-CD-119",
@@ -452,7 +498,8 @@
   "blurb": "An octopus climbing out of the zipper. It followed me home.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "it-followed-me-home-cylinder-duffle",
+  "shopify_id": 10547270713530
  },
  {
   "code": "DS-CD-120",
@@ -461,7 +508,8 @@
   "blurb": "A passport page of dive-site visa stamps from the Signature Series sites.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "dive-visas-cylinder-duffle",
+  "shopify_id": 10547270549690
  },
  {
   "code": "DS-CD-121",
@@ -470,7 +518,8 @@
   "blurb": "An old chart where X marks the wetsuit. Here be luggage.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "here-be-luggage-cylinder-duffle",
+  "shopify_id": 10547269828794
  },
  {
   "code": "DS-CD-122",
@@ -479,7 +528,8 @@
   "blurb": "A nitrox cylinder wrap with a contents sticker for the bag.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "nitrox-fill-cylinder-duffle",
+  "shopify_id": 10547269370042
  },
  {
   "code": "DS-CD-123",
@@ -488,7 +538,8 @@
   "blurb": "A boarding pass from Dry to Wet. Seat: giant stride.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "boarding-pass-cylinder-duffle",
+  "shopify_id": 10547268911290
  },
  {
   "code": "DS-CD-124",
@@ -497,7 +548,8 @@
   "blurb": "Warning sign: owner is a scuba diver and will bring it up.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "will-bring-it-up-cylinder-duffle",
+  "shopify_id": 10547267797178
  },
  {
   "code": "DS-CD-125",
@@ -506,7 +558,8 @@
   "blurb": "A hard-shell case with a shark bite taken out of it.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "shark-bite-cylinder-duffle",
+  "shopify_id": 10547267633338
  },
  {
   "code": "DS-CD-126",
@@ -515,7 +568,8 @@
   "blurb": "The Certified-ish Search and Recovery drawing, lost luggage division.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-search-and-recovery-cylinder-duffle",
+  "shopify_id": 10547267502266
  },
  {
   "code": "DS-CD-127",
@@ -524,7 +578,8 @@
   "blurb": "The Certified-ish Drift Diver drawing, last seen on carousel 3.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-drift-diver-cylinder-duffle",
+  "shopify_id": 10547267109050
  },
  {
   "code": "DS-CD-128",
@@ -533,7 +588,8 @@
   "blurb": "The Certified-ish Nitrox drawing, analyzed at check-in.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-nitrox-cylinder-duffle",
+  "shopify_id": 10547266977978
  },
  {
   "code": "DS-CD-129",
@@ -542,7 +598,8 @@
   "blurb": "The Certified-ish Tech Diver drawing. Overweight, obviously.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-tech-diver-cylinder-duffle",
+  "shopify_id": 10547266781370
  },
  {
   "code": "DS-CD-130",
@@ -551,7 +608,8 @@
   "blurb": "The Certified-ish Open Water Diver drawing. First checked bag.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-open-water-diver-cylinder-duffle",
+  "shopify_id": 10547266519226
  },
  {
   "code": "DS-CD-131",
@@ -560,7 +618,8 @@
   "blurb": "The Certified-ish Advanced Open Water Diver drawing. Advanced packer.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-advanced-open-water-diver-cylinder-duffle",
+  "shopify_id": 10547266224314
  },
  {
   "code": "DS-CD-132",
@@ -569,7 +628,8 @@
   "blurb": "A giant Certified-ish C-card issued to the bag. Depth limit: bottom of the pile.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-c-card-cylinder-duffle",
+  "shopify_id": 10547265929402
  },
  {
   "code": "DS-CD-133",
@@ -578,7 +638,8 @@
   "blurb": "A framed-style certificate declaring the bag Certified-ish.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certificate-of-certified-ish-cylinder-duffle",
+  "shopify_id": 10547265732794
  },
  {
   "code": "DS-CD-134",
@@ -587,7 +648,8 @@
   "blurb": "A baggage inspection notice for whoever opens it. The sand stays.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "inspection-ish-notice-cylinder-duffle",
+  "shopify_id": 10547265274042
  },
  {
   "code": "DS-CD-135",
@@ -596,7 +658,8 @@
   "blurb": "An embroidered-look Night Diver patch: Red-Eye Flight Specialty.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "red-eye-specialty-patch-cylinder-duffle",
+  "shopify_id": 10547264848058
  },
  {
   "code": "DS-CD-136",
@@ -605,7 +668,8 @@
   "blurb": "The Certified-ish Deep Diver drawing on deep blue water. Bottom of the pile.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-deep-diver-cylinder-duffle",
+  "shopify_id": 10547264159930
  },
  {
   "code": "DS-CD-137",
@@ -614,7 +678,8 @@
   "blurb": "Six Certified-ish drawings on a field notebook with a navy strap.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "certified-ish-collage-cylinder-duffle",
+  "shopify_id": 10547263733946
  },
  {
   "code": "DS-CD-139",
@@ -623,7 +688,8 @@
   "blurb": "A fish ID field guide for spotting your bag. \"The blue one.\"",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "bag-id-field-guide-cylinder-duffle",
+  "shopify_id": 10547240960186
  },
  {
   "code": "DS-CD-01",
@@ -632,7 +698,8 @@
   "blurb": "Dark oak planks and iron hoops, stencilled Doolittle’s Pirate XXX Rum, overproof, aged at 60 feet. For surface intervals only.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "pirate-rum-barrel-cylinder-duffle",
+  "shopify_id": 10547277889722
  },
  {
   "code": "DS-CD-02",
@@ -641,7 +708,8 @@
   "blurb": "A trap full of crabs, claws out through the wire. Trap No. 60. Caution: pinchy. Keep fingers out of the luggage.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "crab-pot-cylinder-duffle",
+  "shopify_id": 10547277562042
  },
  {
   "code": "DS-CD-03",
@@ -650,7 +718,8 @@
   "blurb": "Fish in a knotted bag of water: live fish, they followed me home. Liquids: slightly over 3.4 oz.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "bag-of-water-cylinder-duffle",
+  "shopify_id": 10547276677306
  },
  {
   "code": "DS-CD-04",
@@ -659,7 +728,8 @@
   "blurb": "A rope net full of the catch, with a manila tag: release at baggage claim. Contents may have shifted. Or swum off.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "catch-of-the-day-cylinder-duffle",
+  "shopify_id": 10547276349626
  },
  {
   "code": "DS-CD-05",
@@ -668,6 +738,7 @@
   "blurb": "A planted tank with a brass plaque: please do not tap the glass. The fish are on vacation too.",
   "price": 44,
   "live": false,
-  "handle": null
+  "handle": "aquarium-cylinder-duffle",
+  "shopify_id": 10547276218554
  }
 ]
