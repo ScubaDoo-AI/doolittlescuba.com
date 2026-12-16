@@ -1,67 +1,113 @@
-media outer-banks-satellite-beach-towel 3 new, 3 old removed 
-media outer-banks-satellite-beach-towel-30x60 3 new, 0 old removed 
-media crystal-coast-satellite-beach-towel 3 new, 3 old removed 
-media crystal-coast-satellite-beach-towel-30x60 3 new, 0 old removed 
-media cape-fear-coast-satellite-beach-towel 3 new, 3 old removed 
-media cape-fear-coast-satellite-beach-towel-30x60 3 new, 0 old removed 
-media brunswick-islands-satellite-beach-towel 3 new, 3 old removed 
-media brunswick-islands-satellite-beach-towel-30x60 3 new, 0 old removed 
-media myrtle-beach-satellite-beach-towel 3 new, 3 old removed 
-media myrtle-beach-satellite-beach-towel-30x60 3 new, 0 old removed 
-media charleston-satellite-beach-towel 3 new, 3 old removed 
-media charleston-satellite-beach-towel-30x60 3 new, 0 old removed 
-media hilton-head-satellite-beach-towel 3 new, 3 old removed 
-media hilton-head-satellite-beach-towel-30x60 3 new, 0 old removed 
-media tybee-island-satellite-beach-towel 3 new, 3 old removed 
-media tybee-island-satellite-beach-towel-30x60 3 new, 0 old removed 
-media golden-isles-satellite-beach-towel 3 new, 3 old removed 
-media golden-isles-satellite-beach-towel-30x60 3 new, 0 old removed 
-media amelia-island-satellite-beach-towel 3 new, 3 old removed 
-media amelia-island-satellite-beach-towel-30x60 3 new, 0 old removed 
-media st-augustine-satellite-beach-towel 3 new, 3 old removed 
-media st-augustine-satellite-beach-towel-30x60 3 new, 0 old removed 
-media daytona-beach-satellite-beach-towel 3 new, 3 old removed 
-media daytona-beach-satellite-beach-towel-30x60 3 new, 0 old removed 
-Traceback (most recent call last):
-  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/ctw_shop.py", line 96, in <module>
-    st = gql('mutation($i:[StagedUploadInput!]!){stagedUploadsCreate(input:$i){stagedTargets{url resourceUrl parameters{name value}} userErrors{message}}}',
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/ctw_shop.py", line 38, in gql
-    try: r = json.load(urllib.request.urlopen(req, timeout=90))
-                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
-    return opener.open(url, data, timeout)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
-    response = self._open(req, data)
-               ^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
-    result = self._call_chain(self.handle_open, protocol, protocol +
-             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
-    result = func(*args)
-             ^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
-    return self.do_open(http.client.HTTPSConnection, req,
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
-    r = h.getresponse()
-        ^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
-    response.begin()
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
-    version, status, reason = self._read_status()
-                              ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 304, in _read_status
-    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 720, in readinto
-    return self._sock.recv_into(b)
-           ^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1264, in recv_into
-    return self.read(nbytes, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1116, in read
-    return self._sslobj.read(len, buffer)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-TimeoutError: The read operation timed out
+done already outer-banks-satellite-beach-towel
+done already outer-banks-satellite-beach-towel-30x60
+done already crystal-coast-satellite-beach-towel
+done already crystal-coast-satellite-beach-towel-30x60
+done already cape-fear-coast-satellite-beach-towel
+done already cape-fear-coast-satellite-beach-towel-30x60
+done already brunswick-islands-satellite-beach-towel
+done already brunswick-islands-satellite-beach-towel-30x60
+done already myrtle-beach-satellite-beach-towel
+done already myrtle-beach-satellite-beach-towel-30x60
+done already charleston-satellite-beach-towel
+done already charleston-satellite-beach-towel-30x60
+done already hilton-head-satellite-beach-towel
+done already hilton-head-satellite-beach-towel-30x60
+done already tybee-island-satellite-beach-towel
+done already tybee-island-satellite-beach-towel-30x60
+done already golden-isles-satellite-beach-towel
+done already golden-isles-satellite-beach-towel-30x60
+done already amelia-island-satellite-beach-towel
+done already amelia-island-satellite-beach-towel-30x60
+done already st-augustine-satellite-beach-towel
+done already st-augustine-satellite-beach-towel-30x60
+done already daytona-beach-satellite-beach-towel
+done already daytona-beach-satellite-beach-towel-30x60
+media space-coast-satellite-beach-towel 3 new, 3 old removed 
+media space-coast-satellite-beach-towel-30x60 3 new, 0 old removed 
+media palm-beaches-satellite-beach-towel 3 new, 3 old removed 
+media palm-beaches-satellite-beach-towel-30x60 3 new, 0 old removed 
+media fort-lauderdale-satellite-beach-towel 3 new, 3 old removed 
+media fort-lauderdale-satellite-beach-towel-30x60 3 new, 0 old removed 
+media miami-beach-satellite-beach-towel 3 new, 3 old removed 
+media miami-beach-satellite-beach-towel-30x60 3 new, 0 old removed 
+media key-largo-satellite-beach-towel 3 new, 3 old removed 
+media key-largo-satellite-beach-towel-30x60 3 new, 0 old removed 
+media key-west-satellite-beach-towel 3 new, 3 old removed 
+media key-west-satellite-beach-towel-30x60 3 new, 0 old removed 
+media sanibel-naples-satellite-beach-towel 3 new, 3 old removed 
+media sanibel-naples-satellite-beach-towel-30x60 3 new, 0 old removed 
+media sarasota-bay-satellite-beach-towel 3 new, 3 old removed 
+media sarasota-bay-satellite-beach-towel-30x60 3 new, 0 old removed 
+media st-pete-clearwater-satellite-beach-towel 3 new, 3 old removed 
+media st-pete-clearwater-satellite-beach-towel-30x60 3 new, 0 old removed 
+media crystal-river-satellite-beach-towel 3 new, 3 old removed 
+media crystal-river-satellite-beach-towel-30x60 3 new, 0 old removed 
+media forgotten-coast-satellite-beach-towel 3 new, 3 old removed 
+media forgotten-coast-satellite-beach-towel-30x60 3 new, 0 old removed 
+media panama-city-beach-satellite-beach-towel 3 new, 3 old removed 
+media panama-city-beach-satellite-beach-towel-30x60 3 new, 0 old removed 
+media destin-30a-satellite-beach-towel 3 new, 3 old removed 
+media destin-30a-satellite-beach-towel-30x60 3 new, 0 old removed 
+media pensacola-beach-satellite-beach-towel 3 new, 3 old removed 
+media pensacola-beach-satellite-beach-towel-30x60 3 new, 0 old removed 
+media gulf-shores-satellite-beach-towel 3 new, 3 old removed 
+media gulf-shores-satellite-beach-towel-30x60 3 new, 0 old removed 
+media mobile-bay-satellite-beach-towel 3 new, 3 old removed 
+media mobile-bay-satellite-beach-towel-30x60 3 new, 0 old removed 
+media outer-banks-night-lights-beach-towel 3 new, 3 old removed 
+media outer-banks-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media crystal-coast-night-lights-beach-towel 3 new, 3 old removed 
+media crystal-coast-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media cape-fear-coast-night-lights-beach-towel 3 new, 3 old removed 
+media cape-fear-coast-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media brunswick-islands-night-lights-beach-towel 3 new, 3 old removed 
+media brunswick-islands-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media myrtle-beach-night-lights-beach-towel 3 new, 3 old removed 
+media myrtle-beach-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media charleston-night-lights-beach-towel 3 new, 3 old removed 
+media charleston-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media hilton-head-night-lights-beach-towel 3 new, 3 old removed 
+media hilton-head-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media tybee-island-night-lights-beach-towel 3 new, 3 old removed 
+media tybee-island-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media golden-isles-night-lights-beach-towel 3 new, 3 old removed 
+media golden-isles-night-lights-beach-towel-30x60 3 new, 0 old removed 
+done already amelia-island-night-lights-beach-towel
+done already amelia-island-night-lights-beach-towel-30x60
+media st-augustine-night-lights-beach-towel 3 new, 3 old removed 
+media st-augustine-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media daytona-beach-night-lights-beach-towel 3 new, 3 old removed 
+media daytona-beach-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media space-coast-night-lights-beach-towel 3 new, 3 old removed 
+media space-coast-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media palm-beaches-night-lights-beach-towel 3 new, 3 old removed 
+media palm-beaches-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media fort-lauderdale-night-lights-beach-towel 3 new, 3 old removed 
+media fort-lauderdale-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media miami-beach-night-lights-beach-towel 3 new, 3 old removed 
+media miami-beach-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media key-largo-night-lights-beach-towel 3 new, 3 old removed 
+media key-largo-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media key-west-night-lights-beach-towel 3 new, 3 old removed 
+media key-west-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media sanibel-naples-night-lights-beach-towel 3 new, 3 old removed 
+media sanibel-naples-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media sarasota-bay-night-lights-beach-towel 3 new, 3 old removed 
+media sarasota-bay-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media st-pete-clearwater-night-lights-beach-towel 3 new, 3 old removed 
+media st-pete-clearwater-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media crystal-river-night-lights-beach-towel 3 new, 3 old removed 
+media crystal-river-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media forgotten-coast-night-lights-beach-towel 3 new, 3 old removed 
+media forgotten-coast-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media panama-city-beach-night-lights-beach-towel 3 new, 3 old removed 
+media panama-city-beach-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media destin-30a-night-lights-beach-towel 3 new, 3 old removed 
+media destin-30a-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media pensacola-beach-night-lights-beach-towel 3 new, 3 old removed 
+media pensacola-beach-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media gulf-shores-night-lights-beach-towel 3 new, 3 old removed 
+media gulf-shores-night-lights-beach-towel-30x60 3 new, 0 old removed 
+media mobile-bay-night-lights-beach-towel 3 new, 3 old removed 
+media mobile-bay-night-lights-beach-towel-30x60 3 new, 0 old removed 
+done media 86
