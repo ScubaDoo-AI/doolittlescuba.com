@@ -39,6 +39,39 @@ def fit(*options):
     return o[:MAX_D - 1].rsplit(' ', 1)[0].rstrip(',;:') + '.'
 
 
+def lead(d, name):
+    """Name from the title; hook = the one-liner after the opening 'Name.' sentence (or the first sentence)."""
+    parts = [x.strip() for x in re.split(r'(?<=[.!?])\s*(?=[A-Z“])', d, maxsplit=2)]
+    first = parts[0].rstrip('.') if parts else ''
+    first = re.sub(r'^The (.+) set$', r'\1', first)
+    hook = parts[1] if len(parts) > 1 and first.split(',')[0].lower() in name.lower() else (parts[0] if parts else '')
+    if len(hook) > 90:
+        hook = ''
+    return name, hook
+
+
+_FILLER = [r'\s*Coming soon\.', r'\s*Printed to order\.', r',? made to order', r'\s*One size\.',
+           r'the hand-drawn ', r'hand-drawn ']
+
+
+def shorten(text):
+    """Tighten an over-long generated description in its own words: drop filler, then middle sentences."""
+    t = _c(text)
+    t = re.sub(r'Part of the (.+?) his-and-hers swim pair by Doolittle Scuba\.', r'From the \1 his-and-hers swim pair.', t)
+    t = re.sub(r'(Swim coverup made to go with the (.+?) pair\.)(.*)From the \2 his-and-hers swim pair\.', r'\1\3', t)
+    t = t.replace('for $8 less than buying the two apart', '$8 less than apart')
+    for f in _FILLER:
+        if len(t) <= MAX_D: break
+        t = _c(re.sub(f, lambda m: ' the ' if 'the' in f else '', t)).replace(' the the ', ' the ')
+    sents = re.split(r'(?<=[.!?])(?<!est\.)\s+', t)
+    while len(' '.join(sents)) > MAX_D and len(sents) > 2:
+        mid = max(range(1, len(sents) - 1), key=lambda i: len(sents[i]))
+        sents.pop(mid)
+    t = re.sub(r'\b(the|in the|with the) The ', lambda m: m.group(1) + ' ', ' '.join(sents)).replace('in the ', 'in the ', 1)
+    t = re.sub(r'\bthe The ', 'The ', t)
+    return t if len(t) <= MAX_D else fit(t)
+
+
 ONE_OFF = {
     'the-mark-dark-cap': "The Mark brand cap: the Doolittle Scuba DS mark embroidered in white and red on a black Flexfit 6277 fitted cap, tagline across the back.",
     'the-seal-dark-cap': "The Seal brand cap: the round Doolittle Scuba seal embroidered on the front of a navy Flexfit 6277 fitted cap, DS mark on the side.",
@@ -59,6 +92,8 @@ ONE_OFF = {
     'do-a-little-scuba-visor-embroidered': "Do A Little Scuba visor: a Flexfit visor embroidered with the DS mark and DO A LITTLE arced over SCUBA. Adjustable, for sun on the boat.",
     'the-mark-champion-packable-anorak': "The Mark anorak: a Champion packable quarter-zip with hood and kangaroo pocket, the Doolittle Scuba DS mark embroidered on the left chest.",
     'the-mark-basic-windbreaker': "The Mark windbreaker: a SOL'S lightweight windbreaker with the Doolittle Scuba DS mark embroidered on the left chest. Nothing else on it.",
+    'the-mark-under-armour-womens-tech-polo': "The Mark women's polo: the Doolittle Scuba DS mark, about 1¼ in, embroidered on the left chest of an Under Armour women's tech polo. Nothing else on it.",
+    'make-it-yours-custom-swim-shirt': "Make it yours: a custom swim shirt (rash guard). Pick one of 28 colour sets, any Signature Series dive-site plate across the chest, and your cut.",
     'doolittle-scuba-embroidered-under-armour-backpack': "Doolittle Scuba Under Armour backpack: the DS mark, DOOLITTLE SCUBA and the Do-A-Little Scuba tagline embroidered on the front.",
 }
 
@@ -150,6 +185,47 @@ def describe(p):
     if 'sticker' in tags:
         name = t.split(' — ')[0]
         return fit(f"{name} sticker from Doolittle Scuba, die-cut vinyl for the tank, the dive box or the laptop.")
+    # ---- newer lines (Dec 2026): built from the product's own opening lines ----
+    name, hook = lead(d, re.sub(r'\s+(Woven (Blanket|Pillow [AB]|Set \(Blanket \+ 2 Pillows\))|Body Pillow)$', '', t))
+    if 'woven-set' in tags:
+        return fit(f"The {name} woven set: the 50 × 60 in {name} blanket and both of its pillows. {hook} Woven in the USA.",
+                   f"The {name} woven set: the 50 × 60 in blanket and both of its pillows. {hook}",
+                   f"The {name} woven set: the 50 × 60 in {name} blanket and both of its woven pillows, woven in the USA.")
+    if 'woven-blanket' in tags:
+        return fit(f"{name} woven blanket. {hook} 50 × 60 in, 100% cotton, woven in the USA with the design in coloured yarn.",
+                   f"{name} woven blanket. {hook} 50 × 60 in, 100% cotton, woven in the USA.",
+                   f"{name} woven blanket from Doolittle Scuba: 50 × 60 in, 100% cotton, woven in the USA with the design in coloured yarn.")
+    if 'woven-pillow' in tags:
+        ab = t.rsplit(' ', 1)[-1]
+        nm = name
+        return fit(f"{nm} woven pillow {ab}. {hook} 17 × 18 in tapestry, same design front and back, cover made in the USA.",
+                   f"{nm} woven pillow {ab}. {hook} 17 × 18 in, same design front and back.",
+                   f"{nm} woven pillow {ab} from Doolittle Scuba: 17 × 18 in tapestry, same design front and back, cover made in the USA.")
+    if 'body-pillow' in tags:
+        return fit(f"{name} body pillow. {hook} 20 × 54 in, printed edge to edge on both sides.",
+                   f"{name} body pillow from Doolittle Scuba: 20 × 54 in, printed edge to edge on both sides.")
+    if 'beach-towel' in tags and 'series:ds-oi' in tags:
+        kind = 'illusion beach towel' if 'illusion-towels' in tags else 'beach towel'
+        m = re.search(r'Size: (\d+)″ × (\d+)″', d)
+        size = f"{m.group(1)} × {m.group(2)} in " if m else ''
+        first = re.split(r'(?<=[.!?])\s*(?=[A-Z])', d)
+        one, two = first[0], (first[1] if len(first) > 1 and not first[1].startswith('Part of') else '')
+        return fit(f"{one} {two} A {size}Doolittle Scuba {kind}, printed edge to edge.",
+                   f"{one} A {size}Doolittle Scuba {kind}, printed edge to edge.",
+                   f"{t}: a {size}Doolittle Scuba {kind}, printed edge to edge.")
+    if 'his-and-hers' in tags:
+        m = re.search(r'Part of the (.+?) his-and-hers swim pair by Doolittle Scuba\. Hers: (?:the )?(.+?)(?: print)?(?: on [^.]+?)?(?:, also on a one-piece)?\. His: (.+?)\.', d)
+        style = re.sub(r'^.*? (?=(High-Waisted|String|Bandeau|One-Piece|Swim Trunks|Board Shorts))', '', t).lower()
+        style = style.replace('one-piece swimsuit', 'one-piece')
+        if m:
+            pair, hers, his = m.group(1), m.group(2).replace(' one-piece', ''), m.group(3)
+            prt = t[:len(t) - len(style)].strip() if t.lower().endswith(style) else t
+            if style in ('swim trunks', 'board shorts'):
+                return fit(f"{prt} {style}: his half of the {pair} his-and-hers swim pair by Doolittle Scuba, with {hers} for her. Printed edge to edge.",
+                           f"{prt} {style}: his half of the {pair} his-and-hers swim pair by Doolittle Scuba, with {hers} for her.")
+            short_his = his.replace(' swim trunks and board shorts', '')
+            return fit(f"{prt} {style}: her half of the {pair} his-and-hers swim pair by Doolittle Scuba, with {short_his} for him. Printed edge to edge.",
+                       f"{prt} {style}: her half of the {pair} his-and-hers swim pair by Doolittle Scuba, with {short_his} for him.")
     return None
 
 
@@ -167,10 +243,14 @@ def short_title(p):
 
 def plan(p):
     out = {'id': p['id'], 'handle': p['handle']}
-    if not _c(p['seo']['description']):
+    cur = _c(p['seo']['description'])
+    if not cur:
         d = describe(p)
         if d:
             out['description'] = d
+    elif len(cur) > MAX_D:
+        out['description'] = shorten(cur)
+        out['was'] = cur
     st = short_title(p)
     if st:
         out['title'] = st
