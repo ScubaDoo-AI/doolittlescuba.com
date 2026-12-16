@@ -1,3 +1,67 @@
-media amelia-island-night-lights-beach-towel 3 new, 3 old removed 
-media amelia-island-night-lights-beach-towel-30x60 3 new, 0 old removed 
-done media 2
+media outer-banks-satellite-beach-towel 3 new, 3 old removed 
+media outer-banks-satellite-beach-towel-30x60 3 new, 0 old removed 
+media crystal-coast-satellite-beach-towel 3 new, 3 old removed 
+media crystal-coast-satellite-beach-towel-30x60 3 new, 0 old removed 
+media cape-fear-coast-satellite-beach-towel 3 new, 3 old removed 
+media cape-fear-coast-satellite-beach-towel-30x60 3 new, 0 old removed 
+media brunswick-islands-satellite-beach-towel 3 new, 3 old removed 
+media brunswick-islands-satellite-beach-towel-30x60 3 new, 0 old removed 
+media myrtle-beach-satellite-beach-towel 3 new, 3 old removed 
+media myrtle-beach-satellite-beach-towel-30x60 3 new, 0 old removed 
+media charleston-satellite-beach-towel 3 new, 3 old removed 
+media charleston-satellite-beach-towel-30x60 3 new, 0 old removed 
+media hilton-head-satellite-beach-towel 3 new, 3 old removed 
+media hilton-head-satellite-beach-towel-30x60 3 new, 0 old removed 
+media tybee-island-satellite-beach-towel 3 new, 3 old removed 
+media tybee-island-satellite-beach-towel-30x60 3 new, 0 old removed 
+media golden-isles-satellite-beach-towel 3 new, 3 old removed 
+media golden-isles-satellite-beach-towel-30x60 3 new, 0 old removed 
+media amelia-island-satellite-beach-towel 3 new, 3 old removed 
+media amelia-island-satellite-beach-towel-30x60 3 new, 0 old removed 
+media st-augustine-satellite-beach-towel 3 new, 3 old removed 
+media st-augustine-satellite-beach-towel-30x60 3 new, 0 old removed 
+media daytona-beach-satellite-beach-towel 3 new, 3 old removed 
+media daytona-beach-satellite-beach-towel-30x60 3 new, 0 old removed 
+Traceback (most recent call last):
+  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/ctw_shop.py", line 96, in <module>
+    st = gql('mutation($i:[StagedUploadInput!]!){stagedUploadsCreate(input:$i){stagedTargets{url resourceUrl parameters{name value}} userErrors{message}}}',
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/ctw_shop.py", line 38, in gql
+    try: r = json.load(urllib.request.urlopen(req, timeout=90))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 515, in open
+    response = self._open(req, data)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 532, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1405, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/urllib/request.py", line 1361, in do_open
+    r = h.getresponse()
+        ^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 1478, in getresponse
+    response.begin()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 343, in begin
+    version, status, reason = self._read_status()
+                              ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/http/client.py", line 304, in _read_status
+    line = str(self.fp.readline(_MAXLINE + 1), "iso-8859-1")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/socket.py", line 720, in readinto
+    return self._sock.recv_into(b)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1264, in recv_into
+    return self.read(nbytes, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/ssl.py", line 1116, in read
+    return self._sslobj.read(len, buffer)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TimeoutError: The read operation timed out
