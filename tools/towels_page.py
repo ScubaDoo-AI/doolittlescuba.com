@@ -84,6 +84,31 @@ def beach_card(b):
             f'<button type="button" data-side="back" aria-pressed="false">Hanging</button></span></figcaption></figure>')
 
 
+# Signature Series beach towels (16 Dec 2026, Eric: "Add these to the shop as coming soon and website"): the 14 painted
+# Signature Series plates on the standard 30 x 60 in Printful beach towel (DS-SSC-1, Shopify tag series:ds-ssc, $49,
+# active with hold:coming-soon). The list is tools/signature_towels.json: code, title, site (the /sites/ guide), handle,
+# live, place, and the Shopify image file names for the flat and the hanging mockup. Set "live": true when the sample
+# passes and the hold tag comes off, then re-run.
+SIG = json.load(open(os.path.join(ROOT, 'tools', 'signature_towels.json'), encoding='utf-8'))
+SIG_PRICE = '$49'
+
+
+def sig_card(b):
+    slug = b['handle']
+    flat, hang, thumb = f'{CDN}{b["flat"]}&width=1400', f'{CDN}{b["hang"]}&width=1400', f'{CDN}{b["flat"]}&width=600'
+    buy = (f'<a class="txt" href="{SHOP}/products/{b["handle"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}">In the shop &rarr;</a>'
+           if b['live'] else '<span class="bt-soon">Coming soon</span>')
+    return (f'<figure class="sh tw bt" id="s-{b["site"]}" data-kind="towel" data-line="signature-beach" data-slug="{slug}" data-code="{b["code"]}" data-price="{SIG_PRICE}">'
+            f'<button type="button" class="sh-img" data-front="{flat}" data-back="{hang}" '
+            f'data-cap="{E(b["title"])} — Signature Series beach towel · 30 × 60 in · {SIG_PRICE}" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
+            f'<img src="{thumb}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(b["title"])} Signature Series beach towel laid flat: Printful mockup"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["title"])}</span><span class="mono tw-code">{b["code"]}</span></span>'
+            f'<span class="dz-s">{E(b["place"])} &middot; <a href="/sites/{b["site"]}/">site guide</a></span>'
+            f'<span class="tw-buy"><span class="price">{SIG_PRICE}</span>{buy}</span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the towel flat or hanging"><button type="button" class="on" data-side="front" aria-pressed="true">Flat</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Hanging</button></span></figcaption></figure>')
+
+
 def ver(rel):
     """the ?v= hash bust.py would give; bust.py rewrites it anyway"""
     import hashlib
@@ -148,6 +173,7 @@ def main_block():
         <div class="cta">
           <a class="btn" data-umami-event="hero-towels" href="#towels">Water Hazard</a>
           <a class="btn ghost" data-umami-event="hero-towels-house" href="#house-colors">House Colors</a>
+          <a class="btn ghost" data-umami-event="hero-towels-signature" href="#signature-beach-towels">Signature beach towels</a>
           <a class="btn ghost" data-umami-event="hero-towels-beach" href="#beach-blanket-towels">Beach blanket towels</a>
         </div>
       </div>
@@ -176,6 +202,21 @@ def main_block():
       <div class="sh-grid tw-grid">{"".join(card(h, 'house-colors', 'House Colors') for h in HOUSE)}</div>
       <p class="tw-shopset"><a class="btn" href="{SHOP}/collections/house-colors" data-umami-event="towels-shop-house-colors">Shop the set</a></p>
       <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
+    </section>
+
+    <section id="signature-beach-towels" aria-labelledby="sig-h">
+      <div class="head">
+        <h2 id="sig-h">Signature Series beach towels</h2>
+        <p>All fourteen Signature Series dive sites on a standard 30 &times; 60 in beach towel: Eric&rsquo;s hand-drawn plate with loose brushed colour behind it, the site name, coordinates and dive flag down one side. {len(SIG)} designs, {SIG_PRICE} each{"" if any(b["live"] for b in SIG) else "; coming soon, while the samples are checked"}. Tap a towel to see it large; switch a card to <em>Hanging</em> for the other view.</p>
+      </div>
+      <div class="sh-grid tw-grid">{"".join(sig_card(b) for b in SIG)}</div>
+      <dl class="tw-specs" style="margin-top:18px">
+        <dt>Size</dt><dd>30 &times; 60 in</dd>
+        <dt>Fabric</dt><dd>Soft, smooth polyester face over a cotton terry back</dd>
+        <dt>Print</dt><dd>Edge to edge on the face; the back stays white</dd>
+        <dt>Made</dt><dd>Made to order by Printful</dd>
+        <dt>Price</dt><dd>{SIG_PRICE}</dd>
+      </dl>
     </section>
 
     <section id="beach-blanket-towels" aria-labelledby="beach-h">
@@ -249,7 +290,7 @@ def build():
     out = head + main_block() + tail
     os.makedirs(f'{ROOT}/towels', exist_ok=True)
     open(f'{ROOT}/towels/index.html', 'w', encoding='utf-8').write(out)
-    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(BEACH), 'beach blanket towels')
+    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(SIG), 'Signature beach towels +', len(BEACH), 'beach blanket towels')
 
 
 if __name__ == '__main__':

@@ -109,6 +109,10 @@ def main():
             add(attr(f, 'data-slug'), name, 'Beach blanket towel', 'Beach blanket towels', '/towels/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'beach blanket towel illusion']), None)
             continue
+        if attr(f, 'data-line') == 'signature-beach':  # 16 Dec 2026: Signature Series beach towels on /towels/ (coming soon)
+            add(attr(f, 'data-slug'), name + ' beach towel', 'Signature Series beach towel · coming soon', 'Signature Series beach towels', '/towels/#signature-beach-towels', attr(f, 'src'),
+                ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'signature series beach towel dive site map']), None)
+            continue
         series = 'House Colors' if attr(f, 'data-line') == 'house-colors' else 'Water Hazard'  # 3 Dec 2026: House Colors on /towels/
         add(attr(f, 'data-slug'), name, series + ' hand towel', 'Hand towels', '/towels/', attr(f, 'src'),
             ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), series, 'towel']), find_product(attr(f, 'data-buy')))
