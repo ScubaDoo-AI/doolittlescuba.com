@@ -146,6 +146,13 @@ def main():
     # 8 Dec 2026: the bags (/bags/), one card per colour
     if os.path.exists(f'{SITE}/bags/index.html'):
         for f in figures('bags'):
+            code = attr(f, 'data-code')
+            if code.startswith(('DS-GB-', 'DS-CD-')):  # 16 Dec 2026: printed gym bags and cylinder duffles (coming soon)
+                gym = code.startswith('DS-GB-')
+                name = inner(f, 'dz-t') + (' gym bag' if gym else ' cylinder duffle')
+                add(attr(f, 'data-slug'), name, 'Bag · ' + ('gym bag, $48' if gym else 'cylinder duffle, $44'), 'Bags', '/bags/', attr(f, 'src'),
+                    ' '.join([inner(f, 'dz-s'), attr(f, 'alt'), attr(f, 'data-cap'), code, 'bag duffel duffle gym bag barrel travel coming soon']), None)
+                continue
             colour, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
             name = attr(f, 'data-cap').split(' · ')[0]
             add(attr(f, 'data-slug'), f'{name} · {colour}', 'Bag · embroidered', 'Bags', '/bags/', attr(f, 'src'),

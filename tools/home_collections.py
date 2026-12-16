@@ -121,8 +121,8 @@ NEW.update({
                              'The West Indian Manatee body pillow, front above back (preview)', 'Body pillows', '20 × 54 in, two-sided'),
 })
 # 8 Dec 2026 (Eric: the backpack "should be Storage ... maybe just a bags tab"): Bags, after the body pillows
-NEW['bags'] = cdn_tile('bags', 'backpack · 3 colours', '#122A55', '/bags/',
-                       'Bags, embroidered to order. First in: an Under Armour backpack with the DS mark, name and tagline stitched on the front.',
+NEW['bags'] = cdn_tile('bags', '74 bags · backpack, gym, cylinder', '#122A55', '/bags/',
+                       'Bags: the embroidered Under Armour backpack, plus printed gym bags and cylinder duffles, coming soon.',
                        'under-armour-backpack-black-front-6b07a133544ab.jpg?v=1795753854', 'under-armour-backpack-black-right-front-6b07a13354522.jpg?v=1795753795',
                        'under-armour-backpack-black-back-6b07a13352822.jpg?v=1795753514',
                        'Bags · the collection', 'Open the bags',

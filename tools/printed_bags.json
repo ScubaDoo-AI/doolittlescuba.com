@@ -1,0 +1,673 @@
+[
+ {
+  "code": "DS-GB-01",
+  "kind": "gym",
+  "design": "Live Specimen",
+  "blurb": "A military crate with something looking back through the vent. Do not tap. It taps back.",
+  "back": "IT TAPPED BACK.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-02",
+  "kind": "gym",
+  "design": "Top Secret",
+  "blurb": "A redacted dive-trip file. Eyes only, mask on, defogged.",
+  "back": "THE REST IS CLASSIFIED.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-03",
+  "kind": "gym",
+  "design": "Sea Cucumber Crate",
+  "blurb": "Doolittle's Extra Fancy sea cucumbers, hand-picked at 60 feet. Not actually cucumbers.",
+  "back": "ONE GOT AWAY.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-06",
+  "kind": "gym",
+  "design": "Wet Neoprene",
+  "blurb": "Hazard placard for the wetsuit you packed damp. Do not open indoors.",
+  "back": "STILL DAMP.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-08",
+  "kind": "gym",
+  "design": "Diver Down",
+  "blurb": "The diver-down flag on weathered planks. Keep clear, bag surfacing.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-09",
+  "kind": "gym",
+  "design": "Security Scan",
+  "blurb": "A security scan of the bag: fins, mask, regulator, one undeclared octopus and a rubber duck.",
+  "back": "ALSO ONE RUBBER DUCK.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-10",
+  "kind": "gym",
+  "design": "Ocean Freight",
+  "blurb": "A shipping container door for a bag that is mostly dive gear.",
+  "back": "ARRIVING EVENTUALLY.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-11",
+  "kind": "gym",
+  "design": "Coral Garden",
+  "blurb": "A coral reef wrap. Please don't touch the coral (or the bag).",
+  "back": "LOOK. DON'T TOUCH.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-12",
+  "kind": "gym",
+  "design": "Brain Coral",
+  "blurb": "Brain coral, edge to edge. Because one of us should have one.",
+  "back": "THINKING ABOUT THE NEXT DIVE.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-14",
+  "kind": "gym",
+  "design": "Lost Bag Poster",
+  "blurb": "A lost-bag poster that answers to \"that's mine!\"",
+  "back": "FOUND IT.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-15",
+  "kind": "gym",
+  "design": "Hyperbaric Laundry",
+  "blurb": "Hyperbaric Chamber No. 2, currently treating one sock.",
+  "back": "SAFETY STOP: SPIN CYCLE.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-18",
+  "kind": "gym",
+  "design": "Do Not Tap the Glass",
+  "blurb": "An aquarium wrap. Please do not tap the glass, the fish are on vacation too.",
+  "back": "ON VACATION TOO.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-19",
+  "kind": "gym",
+  "design": "It Followed Me Home",
+  "blurb": "An octopus climbing out of the zipper. It followed me home.",
+  "back": "AND IT BROUGHT FRIENDS.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-20",
+  "kind": "gym",
+  "design": "Dive Visas",
+  "blurb": "A passport page of dive-site visa stamps from the Signature Series sites.",
+  "back": "STAMPED. SOAKED. APPROVED.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-21",
+  "kind": "gym",
+  "design": "Here Be Luggage",
+  "blurb": "An old chart where X marks the wetsuit. Here be luggage.",
+  "back": "X MARKS THE BAG.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-22",
+  "kind": "gym",
+  "design": "Nitrox Fill",
+  "blurb": "A nitrox cylinder wrap with a contents sticker for the bag.",
+  "back": "TRUST ME.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-23",
+  "kind": "gym",
+  "design": "Boarding Pass",
+  "blurb": "A boarding pass from Dry to Wet. Seat: giant stride.",
+  "back": "NOW BOARDING: ZONE WET.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-24",
+  "kind": "gym",
+  "design": "Will Bring It Up",
+  "blurb": "Warning sign: owner is a scuba diver and will bring it up.",
+  "back": "ASK ME ABOUT MY LAST DIVE.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-25",
+  "kind": "gym",
+  "design": "Shark Bite",
+  "blurb": "A hard-shell case with a shark bite taken out of it.",
+  "back": "WITNESS STATEMENT: NONE.",
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-26",
+  "kind": "gym",
+  "design": "Certified-ish: Search and Recovery",
+  "blurb": "The Certified-ish Search and Recovery drawing, lost luggage division.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-27",
+  "kind": "gym",
+  "design": "Certified-ish: Drift Diver",
+  "blurb": "The Certified-ish Drift Diver drawing, last seen on carousel 3.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-28",
+  "kind": "gym",
+  "design": "Certified-ish: Nitrox",
+  "blurb": "The Certified-ish Nitrox drawing, analyzed at check-in.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-29",
+  "kind": "gym",
+  "design": "Certified-ish: Tech Diver",
+  "blurb": "The Certified-ish Tech Diver drawing. Overweight, obviously.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-30",
+  "kind": "gym",
+  "design": "Certified-ish: Open Water Diver",
+  "blurb": "The Certified-ish Open Water Diver drawing. First checked bag.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-31",
+  "kind": "gym",
+  "design": "Certified-ish: Advanced Open Water Diver",
+  "blurb": "The Certified-ish Advanced Open Water Diver drawing. Advanced packer.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-32",
+  "kind": "gym",
+  "design": "Certified-ish C-Card",
+  "blurb": "A giant Certified-ish C-card issued to the bag. Depth limit: bottom of the pile.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-33",
+  "kind": "gym",
+  "design": "Certificate of Certified-ish",
+  "blurb": "A framed-style certificate declaring the bag Certified-ish.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-34",
+  "kind": "gym",
+  "design": "Inspection-ish Notice",
+  "blurb": "A baggage inspection notice for whoever opens it. The sand stays.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-35",
+  "kind": "gym",
+  "design": "Red-Eye Specialty Patch",
+  "blurb": "An embroidered-look Night Diver patch: Red-Eye Flight Specialty.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-36",
+  "kind": "gym",
+  "design": "Certified-ish: Deep Diver",
+  "blurb": "The Certified-ish Deep Diver drawing on deep blue water. Bottom of the pile.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-37",
+  "kind": "gym",
+  "design": "Certified-ish Collage",
+  "blurb": "Six Certified-ish drawings on a field notebook with a navy strap.",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-GB-39",
+  "kind": "gym",
+  "design": "Bag ID Field Guide",
+  "blurb": "A fish ID field guide for spotting your bag. \"The blue one.\"",
+  "back": null,
+  "price": 48,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-101",
+  "kind": "cylinder",
+  "design": "Live Specimen",
+  "blurb": "A military crate with something looking back through the vent. Do not tap. It taps back.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-102",
+  "kind": "cylinder",
+  "design": "Top Secret",
+  "blurb": "A redacted dive-trip file. Eyes only, mask on, defogged.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-103",
+  "kind": "cylinder",
+  "design": "Sea Cucumber Crate",
+  "blurb": "Doolittle's Extra Fancy sea cucumbers, hand-picked at 60 feet. Not actually cucumbers.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-105",
+  "kind": "cylinder",
+  "design": "Fragile Ego",
+  "blurb": "Fragile. Contents: one diver's ego. Handle like a rental regulator.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-106",
+  "kind": "cylinder",
+  "design": "Wet Neoprene",
+  "blurb": "Hazard placard for the wetsuit you packed damp. Do not open indoors.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-108",
+  "kind": "cylinder",
+  "design": "Diver Down",
+  "blurb": "The diver-down flag on weathered planks. Keep clear, bag surfacing.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-109",
+  "kind": "cylinder",
+  "design": "Security Scan",
+  "blurb": "A security scan of the bag: fins, mask, regulator, one undeclared octopus and a rubber duck.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-110",
+  "kind": "cylinder",
+  "design": "Ocean Freight",
+  "blurb": "A shipping container door for a bag that is mostly dive gear.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-111",
+  "kind": "cylinder",
+  "design": "Coral Garden",
+  "blurb": "A coral reef wrap. Please don't touch the coral (or the bag).",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-112",
+  "kind": "cylinder",
+  "design": "Brain Coral",
+  "blurb": "Brain coral, edge to edge. Because one of us should have one.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-113",
+  "kind": "cylinder",
+  "design": "Dive Log: Carousel 3",
+  "blurb": "A dive log page for the dive nobody wants: baggage claim, carousel 3.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-114",
+  "kind": "cylinder",
+  "design": "Lost Bag Poster",
+  "blurb": "A lost-bag poster that answers to \"that's mine!\"",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-115",
+  "kind": "cylinder",
+  "design": "Hyperbaric Laundry",
+  "blurb": "Hyperbaric Chamber No. 2, currently treating one sock.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-118",
+  "kind": "cylinder",
+  "design": "Do Not Tap the Glass",
+  "blurb": "An aquarium wrap. Please do not tap the glass, the fish are on vacation too.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-119",
+  "kind": "cylinder",
+  "design": "It Followed Me Home",
+  "blurb": "An octopus climbing out of the zipper. It followed me home.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-120",
+  "kind": "cylinder",
+  "design": "Dive Visas",
+  "blurb": "A passport page of dive-site visa stamps from the Signature Series sites.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-121",
+  "kind": "cylinder",
+  "design": "Here Be Luggage",
+  "blurb": "An old chart where X marks the wetsuit. Here be luggage.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-122",
+  "kind": "cylinder",
+  "design": "Nitrox Fill",
+  "blurb": "A nitrox cylinder wrap with a contents sticker for the bag.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-123",
+  "kind": "cylinder",
+  "design": "Boarding Pass",
+  "blurb": "A boarding pass from Dry to Wet. Seat: giant stride.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-124",
+  "kind": "cylinder",
+  "design": "Will Bring It Up",
+  "blurb": "Warning sign: owner is a scuba diver and will bring it up.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-125",
+  "kind": "cylinder",
+  "design": "Shark Bite",
+  "blurb": "A hard-shell case with a shark bite taken out of it.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-126",
+  "kind": "cylinder",
+  "design": "Certified-ish: Search and Recovery",
+  "blurb": "The Certified-ish Search and Recovery drawing, lost luggage division.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-127",
+  "kind": "cylinder",
+  "design": "Certified-ish: Drift Diver",
+  "blurb": "The Certified-ish Drift Diver drawing, last seen on carousel 3.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-128",
+  "kind": "cylinder",
+  "design": "Certified-ish: Nitrox",
+  "blurb": "The Certified-ish Nitrox drawing, analyzed at check-in.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-129",
+  "kind": "cylinder",
+  "design": "Certified-ish: Tech Diver",
+  "blurb": "The Certified-ish Tech Diver drawing. Overweight, obviously.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-130",
+  "kind": "cylinder",
+  "design": "Certified-ish: Open Water Diver",
+  "blurb": "The Certified-ish Open Water Diver drawing. First checked bag.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-131",
+  "kind": "cylinder",
+  "design": "Certified-ish: Advanced Open Water Diver",
+  "blurb": "The Certified-ish Advanced Open Water Diver drawing. Advanced packer.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-132",
+  "kind": "cylinder",
+  "design": "Certified-ish C-Card",
+  "blurb": "A giant Certified-ish C-card issued to the bag. Depth limit: bottom of the pile.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-133",
+  "kind": "cylinder",
+  "design": "Certificate of Certified-ish",
+  "blurb": "A framed-style certificate declaring the bag Certified-ish.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-134",
+  "kind": "cylinder",
+  "design": "Inspection-ish Notice",
+  "blurb": "A baggage inspection notice for whoever opens it. The sand stays.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-135",
+  "kind": "cylinder",
+  "design": "Red-Eye Specialty Patch",
+  "blurb": "An embroidered-look Night Diver patch: Red-Eye Flight Specialty.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-136",
+  "kind": "cylinder",
+  "design": "Certified-ish: Deep Diver",
+  "blurb": "The Certified-ish Deep Diver drawing on deep blue water. Bottom of the pile.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-137",
+  "kind": "cylinder",
+  "design": "Certified-ish Collage",
+  "blurb": "Six Certified-ish drawings on a field notebook with a navy strap.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-139",
+  "kind": "cylinder",
+  "design": "Bag ID Field Guide",
+  "blurb": "A fish ID field guide for spotting your bag. \"The blue one.\"",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-01",
+  "kind": "cylinder",
+  "design": "Pirate Rum Barrel",
+  "blurb": "Dark oak planks and iron hoops, stencilled Doolittle’s Pirate XXX Rum, overproof, aged at 60 feet. For surface intervals only.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-02",
+  "kind": "cylinder",
+  "design": "Crab Pot",
+  "blurb": "A trap full of crabs, claws out through the wire. Trap No. 60. Caution: pinchy. Keep fingers out of the luggage.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-03",
+  "kind": "cylinder",
+  "design": "Bag of Water",
+  "blurb": "Fish in a knotted bag of water: live fish, they followed me home. Liquids: slightly over 3.4 oz.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-04",
+  "kind": "cylinder",
+  "design": "Catch of the Day",
+  "blurb": "A rope net full of the catch, with a manila tag: release at baggage claim. Contents may have shifted. Or swum off.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ },
+ {
+  "code": "DS-CD-05",
+  "kind": "cylinder",
+  "design": "Aquarium",
+  "blurb": "A planted tank with a brass plaque: please do not tap the glass. The fish are on vacation too.",
+  "price": 44,
+  "live": false,
+  "handle": null
+ }
+]

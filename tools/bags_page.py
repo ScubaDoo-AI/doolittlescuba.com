@@ -17,6 +17,16 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOP = 'https://shop.doolittlescuba.com'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 BAGS = json.load(open(os.path.join(ROOT, 'tools', 'bags.json'), encoding='utf-8'))
+# Printed bags (16 Dec 2026, Eric: "Add these to the shop, website as coming soon"): the PrintKK Gym Bag with Shoe
+# Compartment (DS-GB-NN, $48) and Cylinder Duffle (DS-CD-NN, $44). tools/printed_bags.json: code, kind, design, blurb,
+# back line (gym), price, live, handle. While "live" is false the card says Coming soon and has no shop link; set
+# "live": true and the Shopify handle when it goes on sale, and re-run. Images img/bags/ds-gb-NN-front-back(-t).webp
+# (PrintKK's front and back mockups side by side) and img/bags/ds-cd-NN(-t).webp (PrintKK's studio mockup).
+PRINTED = json.load(open(os.path.join(ROOT, 'tools', 'printed_bags.json'), encoding='utf-8'))
+KINDS = [('gym', 'gym-bags', 'Gym bags', 'Gym Bag with Shoe Compartment',
+          'A printed gym bag with a zipped shoe compartment at one end. Each one has a different picture on the front and the back: the front is the joke, the back is what happened next.'),
+         ('cylinder', 'cylinder-duffles', 'Cylinder duffles', 'Cylinder Duffle',
+          'A round barrel duffle printed edge to edge, the same picture on both sides from the zipper down, so the whole bag reads as the thing it is pretending to be.')]
 E = html.escape
 
 
@@ -26,6 +36,25 @@ def money(x):
 
 def img(f, w):
     return f'{CDN}{f}&width={w}' if '?' in f else f'{CDN}{f}?width={w}'
+
+
+def pcard(b):
+    n = b['code'].lower()
+    gym = b['kind'] == 'gym'
+    slug = re.sub(r'[^a-z0-9]+', '-', b['design'].lower()).strip('-') + ('-gym-bag' if gym else '-cylinder-duffle')
+    kind = 'gym bag' if gym else 'cylinder duffle'
+    pic = f'/img/bags/{n}-front-back' if gym else f'/img/bags/{n}'
+    w, h = (760, 298) if gym else (600, 600)
+    buy = (f'<a class="txt" href="{SHOP}/products/{b["handle"]}" data-umami-event="bag-shop" data-umami-event-bag="{b["code"]}">In the shop &rarr;</a>'
+           if b.get('live') and b.get('handle') else '<span class="bp-soon">Coming soon</span>')
+    sub = E(b['blurb']) + (f' Back: <em>{E(b["back"].capitalize() if b["back"].isupper() else b["back"])}</em>' if gym and b.get('back') else '')
+    cap = f'{E(b["design"])} {kind} · {money(b["price"])}' + (' · front and back' if gym else '')
+    return (f'<figure class="sh pb pb-{b["kind"]}" id="d-{slug}" data-kind="bag" data-line="bags" data-slug="{slug}" data-code="{b["code"]}" data-price="{money(b["price"])}">'
+            f'<button type="button" class="sh-img" data-front="{pic}.webp" data-cap="{cap}" data-umami-event="bag-open" data-umami-event-bag="{b["code"]}">'
+            f'<img src="{pic}-t.webp" width="{w}" height="{h}" loading="lazy" decoding="async" draggable="false" alt="{E(b["design"])} {kind}' + (': front and back' if gym else '') + '"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["design"])}</span><span class="mono bg-code">{b["code"]}</span></span>'
+            f'<span class="dz-s">{sub}</span>'
+            f'<span class="bg-buy"><span class="price">{money(b["price"])}</span>{buy}</span></figcaption></figure>')
 
 
 def card(b, c):
@@ -58,6 +87,12 @@ STYLE = '''<style>
 .bg-set{margin-top:clamp(22px,3.5vw,36px)}
 .bg-set h3{font-size:var(--s2);color:var(--ink);display:flex;align-items:baseline;gap:10px}
 .bg-set h3 .mono{font-size:var(--s-1);color:var(--muted)}
+.pb .sh-img{border:1px solid #1B2C52;border-radius:8px;background:#fff;box-shadow:0 10px 22px -18px rgba(18,42,85,.5)}
+.pb-gym .sh-img{aspect-ratio:760/298}.pb-cylinder .sh-img{aspect-ratio:1}
+.pb .sh-img img{border-radius:7px;object-fit:contain}
+.pb-gymgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:820px){.pb-gymgrid{grid-template-columns:1fr}}
+.bp-soon{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
 .bg-set > p{color:var(--muted);max-width:72ch;margin:6px 0 14px}
 .bg-specs{margin:0;padding-left:1.1em;max-width:72ch}
 .bg-specs li{margin:4px 0}
@@ -74,6 +109,15 @@ def main_block():
         f'<h3>{E(b["title"])}</h3><ul class="bg-specs">{"".join(f"<li>{E(s)}</li>" for s in b["specs"])}</ul>' if n > 1 else
         f'<ul class="bg-specs">{"".join(f"<li>{E(s)}</li>" for s in b["specs"])}</ul>' for b in BAGS)
     count = 'One bag so far' if n == 1 else f'{n} bags'
+    printed = ''
+    for kind, sid, name, prod, blurb in KINDS:
+        items = [b for b in PRINTED if b['kind'] == kind]
+        if not items: continue
+        live = sum(1 for b in items if b.get('live'))
+        state = 'Coming soon: not on sale yet.' if not live else f'{live} of {len(items)} in the shop.'
+        printed += (f'<div class="bg-set" id="{sid}"><h3>{name} <span class="mono">{len(items)} designs &middot; {money(items[0]["price"])}</span></h3>'
+                    f'<p>{E(blurb)} {state}</p><div class="sh-grid bg-grid{" pb-gymgrid" if kind == "gym" else ""}">{"".join(pcard(b) for b in items)}</div></div>')
+    count = f'{n + len(PRINTED)} bags'
     return f'''<main>
   <div class="deep hero-band"><div class="wrap">
     <div class="hero">
@@ -97,9 +141,10 @@ def main_block():
     <section id="bags" aria-labelledby="bags-h">
       <div class="head">
         <h2 id="bags-h">The bags</h2>
-        <p>{count}, embroidered to order. Tap a picture to see it large, front, side and back.</p>
+        <p>{count}: the embroidered backpack, and the printed gym bags and cylinder duffles (coming soon). Tap a picture to see it large.</p>
       </div>
 {sets}
+{printed}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/bags" data-umami-event="bags-shop-collection">Shop the bags</a></p>
       <p class="dz-note">Photos are mockups. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
@@ -129,9 +174,9 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Bags: the Doolittle Scuba backpack · Doolittle Scuba'
-DESC = ('The Doolittle Scuba embroidered Under Armour backpack in Black, Midnight Navy and Castlerock: room for a '
-        'laptop, a logbook and a dry towel, with the DS mark, name and tagline stitched on the front.')
+HEAD_TITLE = 'Bags: backpack, gym bags and cylinder duffles · Doolittle Scuba'
+DESC = ('The Doolittle Scuba embroidered Under Armour backpack, plus printed gym bags and cylinder duffles (coming soon): '
+        'a crate with something looking back through the vent, a rum barrel, a crab pot, a security scan with one undeclared octopus.')
 
 
 def build():
@@ -154,7 +199,7 @@ def build():
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
     os.makedirs(f'{ROOT}/bags', exist_ok=True)
     open(f'{ROOT}/bags/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
-    print('bags/index.html:', len(BAGS), 'bag(s),', sum(len(b['colours']) for b in BAGS), 'cards')
+    print('bags/index.html:', len(BAGS), 'bag(s),', sum(len(b['colours']) for b in BAGS), 'cards +', len(PRINTED), 'printed bags')
 
 
 if __name__ == '__main__':
