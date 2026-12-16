@@ -126,7 +126,7 @@ def site():
     s = s[:k] + cards() + s[k:]
     s = s.replace('["aquatic-master-class", "Master Class"]]', '["aquatic-master-class", "Master Class"], ["aquatic-bubble-watcher", "Bubble Watcher"]]')
     old = 'The catalog print, your colour; $5 over the catalog shirt.</p>'
-    if old in s and 'The 18 Bubble' not in s: s = s.replace(old, old[:-4] + ' The 18 Bubble Watcher name shirts come in all sixteen colours as they are, $48 with your names.</p>')
+    if old in s and 'The 18 Bubble' not in s: s = s.replace(old, old[:-4] + ' The 18 Bubble Watcher name shirts come in all sixteen colours as they are, $45 with your names.</p>')
     old = 'Master Class, for the one who has heard it all.</p>'
     if old in s and 'stays dry: eighteen' not in s: s = s.replace(old, old[:-4] + ' And Bubble Watcher, for the one who comes on the dive trip and stays dry: eighteen name shirts in any of sixteen colours, the tagline on the chest.</p>')
     open(p, 'w', encoding='utf-8').write(s); print('18 Bubble Watcher cards on /surface-interval/')

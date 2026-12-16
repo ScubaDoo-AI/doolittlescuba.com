@@ -250,7 +250,7 @@ window.DS=(function(){
 
   // The shirts deck: one config for every line, so a collection page passes only the lines it holds.
   // Tee prices by line, S–XL (2XL and 3XL are $3 more). Final per-series prices, 15 Nov 2026; personalized Surface Interval tees are $45.
-  DS.TEE_PRICE={plates:42,dark:42,certifiedish:40,'certifiedish-dark':40,offworld:38,'offworld-dark':38,n73:36,'aquatic-boat-banter':38,'aquatic-bubble-watcher':48};
+  DS.TEE_PRICE={plates:42,dark:42,certifiedish:40,'certifiedish-dark':40,offworld:38,'offworld-dark':38,n73:36,'aquatic-boat-banter':38,'aquatic-bubble-watcher':45};
   DS.teePrice=function(line){ var p=DS.TEE_PRICE[line]; return p==null?45:p; };
   DS.teePriceLine=function(line){ var p=DS.teePrice(line); return '$'+p+' · $'+(p+3)+' in 2XL and 3XL'; };
   DS.SHIRT_LINES=[['plates','Signature Series'],['dark','Signature Series Dark'],['certifiedish','Certified-ish'],['certifiedish-dark','Certified-ish Dark'],['offworld','Off-World Hunt Club'],['offworld-dark','Off-World Hunt Club Dark'],['n73','1N73LL1G3NC3'],['aquatic-boat-banter','Surface Interval · Boat Banter'],['aquatic-self-logged','Surface Interval · Self-Logged'],['aquatic-buddy-check','Surface Interval · Buddy Check'],['aquatic-buddy-system','Surface Interval · Buddy System'],['aquatic-till-surface','Surface Interval · Till Surface Do Us Part'],['aquatic-master-class','Surface Interval · Master Class'],['aquatic-bubble-watcher','Surface Interval · Bubble Watcher']];

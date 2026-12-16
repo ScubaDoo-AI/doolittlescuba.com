@@ -10,7 +10,7 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
   Graphite), C white + navy (Red). The tagline's navy parts take the main ink, its red parts the accent.
 
 ## Files
-- `tools/bubble_watcher.json`: the 18 designs (N01–N18), the 16 colours with their schemes and SKU codes, price $48 / $51.
+- `tools/bubble_watcher.json`: the 18 designs (N01–N18), the 16 colours with their schemes and SKU codes, price $45 / $48 (matches the other Surface Interval name shirts).
   Kept apart from `tools/aquatic_designs.json` so the twelve tools that read that file are untouched.
 - `tools/aquatic_print.py`: ink schemes, the tagline head on the chest, the mark at the foot of the back;
   `bw <dir>` renders all 54 sample-name masters; `order N17 <dir> --name Sam --name2 Alex --colour red`.
@@ -23,7 +23,7 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
 
 ## Shop (done 16 Dec through the Admin API)
 - 18 products, ACTIVE with `coming-soon` + `hold:coming-soon` (no Add to cart), template `personalized`,
-  Colour (16) x Size (6) = 96 variants each, $48 S-XL / $51 2XL-3XL, category T-Shirts, published to Online Store
+  Colour (16) x Size (6) = 96 variants each, $45 S-XL / $48 2XL-3XL, category T-Shirts, published to Online Store
   and the headless channel. Six pictures each: Chalky Mint, True Navy and Red, back and front.
 - Product ids: N01 10548331184314 (the others were duplicated from it; `tag:'ac:bubble-watcher'` finds all 18).
 - N17 and N18 carry `personalize:watcher`; their name fields appear once the block below is on the live theme.
@@ -33,7 +33,7 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
 - `/custom/`: the deck cards and the builder mockup show the tagline on the chest and the mark on the back.
   The builder can add Bubble Watcher to the cart through its own listings (`bwOn()` in `js/ds-custom.js`), held behind
   `BW_LIVE=false` until the samples pass; until then it stays "send the request".
-- `js/deck.js`: the line, its price ($48) and its specs.
+- `js/deck.js`: the line, its price ($45) and its specs.
 
 ## Still to do
 - ~~The print-quality tagline~~ done 16 Dec: `tools/assets/DS_tagline_4B_flat_navy-red.png`, 3000 px, rendered from `Store\Branding\DS Mark\Tagline 4B Vector\DS_tagline_4B_flat_navy-red.svg`.
@@ -41,3 +41,9 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
 - Live theme: the `personalize:watcher` labels.
 - `custom/bw-variants.json` (`tools/bubble_watcher.py variants`) before `BW_LIVE=true`.
 - Samples, one per scheme; then remove `hold:coming-soon` / `coming-soon` and set `BW_LIVE=true`.
+
+## Matched to the existing series (later the same day)
+- Price lowered to $45 S-XL / $48 2XL-3XL on all 18 listings (1,728 variants), the site copy, `js/deck.js` and `tools/bubble_watcher.json`, to match the other Surface Interval name shirts.
+- All 18 descriptions rewritten to the series format: the front line, "On the back", "From Surface Interval · Bubble Watcher", Personalized, the Front/Back/Shirt list, and the mockup note.
+- `custom/bw-variants.json`: design → colour → size → Shopify variant id, used by the site builder's cart route.
+- Still to do: Printful-style front/back/side mockups on the navy wallpaper plus the watermarked preview sheet, to replace the flat-lay pictures.
