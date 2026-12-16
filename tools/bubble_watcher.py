@@ -96,20 +96,24 @@ def product(d):
                          for c in BW['colours'] for z in SIZES]}
 
 
+CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
+
+
 def cards():
     out = []
     for d in BW['designs']:
         fr = H.escape(words(d['front']).replace('[name]', 'Sam').replace('[diver]', 'Alex'))
         sub = 'your name on it' if d['names'] == 1 else 'two names, a pair'
-        b = '/' + url(f'img/aquatic/bw/{d["slug"]}-aqua-back.webp').split('/', 3)[3]
-        fpic = '/' + url(f'img/aquatic/bw/{d["slug"]}-aqua-front.webp').split('/', 3)[3]
+        hd = f'{CDN}hd-ac-{d["code"].lower()}-{d["slug"].split("-", 2)[2]}-bubble-watcher-aqua-'   # Printful 2000 px, navy wallpaper (16 Dec)
+        b, fpic, side = hd + 'back.webp', hd + 'front.webp', hd + 'side.webp'
+        art = f'{CDN}ac-{d["code"].lower()}-bubble-watcher-preview.webp'
         out.append(
             f'<figure class="sh" data-line="aquatic-bubble-watcher" data-slug="{d["slug"]}" data-code="AC{d["code"]}" data-colour="Chalky Mint, or any of 16" '
-            f'data-hex="#a1f2dc" data-text="Bubble Watcher · {fr}" data-custom="/custom/#tab=si&amp;back=si-{d["code"].lower()}&amp;colour=aqua" hidden>'
-            f'<button type="button" class="sh-img" data-front="{fpic}" data-back="{b}" data-side="back" '
+            f'data-hex="#a1f2dc" data-art="{art}" data-text="Bubble Watcher · {fr}" data-custom="/custom/#tab=si&amp;back=si-{d["code"].lower()}&amp;colour=aqua" hidden>'
+            f'<button type="button" class="sh-img" data-front="{fpic}" data-sleeve="{side}" data-back="{b}" data-side="back" '
             f'data-cap="{H.escape(d["name"])} · Bubble Watcher · Chalky Mint · Comfort Colors 1717 · mockup, sample names" data-umami-event="shirt-open" '
             f'data-umami-event-site="{d["slug"]}" aria-label="Open mockup: {H.escape(d["name"])} shirt, Bubble Watcher">'
-            f'<img src="{b}" width="1000" height="1000" loading="lazy" decoding="async" alt="{H.escape(d["name"])} Bubble Watcher shirt in Chalky Mint, mockup: '
+            f'<img src="{b}?width=600" width="600" height="600" loading="lazy" decoding="async" alt="{H.escape(d["name"])} Bubble Watcher shirt in Chalky Mint, mockup: '
             f'the joke on the back with the DS mark below; the Do A Little Scuba tagline and &ldquo;{fr}&rdquo; on the left chest"></button>'
             f'<figcaption><span class="dz-row"><span class="dz-t">{H.escape(d["name"].replace("’", "'"))}</span><span class="pill available">Coming soon</span></span>'
             f'<span class="dz-s">Any of 16 colours · Bubble Watcher · {sub} · Surface Interval</span><span class="sh-flip" role="group" aria-label="Show front or back">'

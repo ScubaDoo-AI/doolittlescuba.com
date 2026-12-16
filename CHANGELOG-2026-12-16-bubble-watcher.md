@@ -47,3 +47,10 @@ instead of the logo (moved to back) Use the Tagline" and, from the proof, the re
 - All 18 descriptions rewritten to the series format: the front line, "On the back", "From Surface Interval · Bubble Watcher", Personalized, the Front/Back/Shirt list, and the mockup note.
 - `custom/bw-variants.json`: design → colour → size → Shopify variant id, used by the site builder's cart route.
 - Still to do: Printful-style front/back/side mockups on the navy wallpaper plus the watermarked preview sheet, to replace the flat-lay pictures.
+
+## Shop pictures matched to the series (16 Dec, later)
+- `tools/bw_mockups.py`: one Printful mockup task per design and colour (1717, size M, sample-name masters at the full print area), front / back / right-sleeve side at 2000 px. Run on the `bw-mockups` branch (workflow `bw-mockups.yml`, push-triggered there only); 54 tasks, 0 failed.
+- The mockups are put on the store navy DS wallpaper with `tools/dark_bg.place`, plus a watermarked preview sheet per design (chest lockup + back on Chalky Mint, `aquatic_render.preview` layout).
+- Each of the 18 listings now has 10 photos: Chalky Mint front, back, side, the preview, then True Navy and Red front, back, side. The six flat-lays were unlinked. Alt text follows the series ("Surface Interval · Bubble Watcher — <design> in <colour>, front: …").
+- `/surface-interval/` cards use the same CDN images (front, sleeve, back, art preview), as the other Surface Interval cards do.
+- Images and the raw Printful renders are kept on the `bw-mockups` branch (`bw-mockups/hd/`, `bw-mockups/raw/`).
