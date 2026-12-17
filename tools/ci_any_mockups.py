@@ -13,7 +13,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import printful_read as PR, mockups_hd as MH, custom_tee as CT, printful_certifiedish as C
 
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-only = sys.argv[2].split(',') if len(sys.argv) > 2 and sys.argv[2] else None
+only = [x for x in (sys.argv[2].split(',') if len(sys.argv) > 2 else []) if x in {d['code'] for d in C.ANY['designs']}] or None   # unknown words = all
 COL = {c['slug']: c for c in C.ANY['colours']}
 V = CT._variants()
 lp = os.path.join(out, 'log.json'); log = json.load(open(lp)) if os.path.exists(lp) else {}
