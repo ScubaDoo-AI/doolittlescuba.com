@@ -10,7 +10,8 @@ archived, their links redirected).
 Each of the 20 "Certified-ish — <design> tee" listings keeps its id, handle, title, tags (colour:/tone: replaced) and its
 watermarked back-print preview, and gets Colour (16, the design's lead colour first) x Size (6) = 96 variants at
 $40 S-XL / $43 2XL-3XL, SKU DS-<code>-T-<colour code>-<size> (tools/printful_certifiedish.any_plan), new copy and seven
-pictures: lead colour back / front / side, the preview, second colour back / front / side.
+pictures: lead colour back / front / side, the preview, second colour back / front / side. The old listing pictures are
+taken off the listing but kept in Shopify Files (the site and the Make it yours builder still use some of them).
 Credentials as tools/aquatic_order.py (SHOPIFY_CLIENT_ID + SHOPIFY_CLIENT_SECRET, or SHOPIFY_TOKEN).
 """
 import os, sys, json, re, glob, html
@@ -91,21 +92,24 @@ def variants(d):
     return out
 
 
-def files(d, preview_id):
-    out = []
-    for slug, first in ((d['lead'], True), (d['second'], False)):
+def pictures(d):
+    """[(local webp path, alt)] in listing order: lead back / front / side, then second back / front / side."""
+    from PIL import Image
+    out = []; tmp = os.path.join(ROOT, 'ci-any', 'webp'); os.makedirs(tmp, exist_ok=True)
+    slug_name = C.handle(d['code'])[len('certified-ish-'):-len('-tee')]
+    for slug in (d['lead'], d['second']):
         for v in VIEWS:
-            fn = f"{d['code']}-{slug}-{v}.jpg"
-            out.append({'originalSource': RAW + fn, 'contentType': 'IMAGE', 'filename': f"certified-ish-{C.handle(d['code'])[14:-4]}-{slug}-{v}.jpg",
-                        'alt': f"Certified-ish {d['name']} tee in {name_of(slug)}, {VIEW_WORDS[v]} (Printful mockup)"})
-        if first and preview_id: out.append({'id': preview_id})
+            w = os.path.join(tmp, f"hd-cert-{slug_name}-ci-{slug}-{v}.webp")
+            if not os.path.exists(w):
+                Image.open(os.path.join(ROOT, 'ci-any', 'hd', f"{d['code']}-{slug}-{v}.jpg")).save(w, 'WEBP', quality=90, method=6)
+            out.append((w, f"Certified-ish {d['name']} tee in {name_of(slug)}, {VIEW_WORDS[v]} (Printful mockup)"))
     return out
 
 
 Q = '''query($h: String!) { productByIdentifier(identifier: {handle: $h}) { id handle title status tags descriptionHtml
   media(first: 20) { nodes { id alt } } } }'''
 SET = '''mutation($id: ID!, $input: ProductSetInput!) { productSet(identifier: {id: $id}, input: $input, synchronous: true) {
-  product { id handle variantsCount { count } media(first: 10) { nodes { id alt status } } }
+  product { id handle variantsCount { count } }
   userErrors { field message code } } }'''
 ARCH = 'mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id status } userErrors { field message } } }'
 RED = '''mutation($r: UrlRedirectInput!) { urlRedirectCreate(urlRedirect: $r) { urlRedirect { id path target } userErrors { field message code } } }'''
@@ -115,7 +119,7 @@ def main():
     mode = sys.argv[1]
     if mode == 'hd': return hd()
     import aquatic_order as AO
-    plan, log = [], []
+    plan, log, media = [], [], {}
     for d in ANY['designs']:
         h = C.handle(d['code']); dh = h.replace('certified-ish-', 'certified-ish-dark-', 1)
         p = AO.shopify(Q, {'h': h})['productByIdentifier'] or sys.exit(f'no listing {h}')
@@ -127,9 +131,10 @@ def main():
         inp = {'descriptionHtml': copy(p['descriptionHtml'], d), 'seo': {'description': seo(d)}, 'tags': tags(p['tags'], d),
                'productOptions': [{'name': 'Colour', 'position': 1, 'values': [{'name': name_of(s)} for s in colour_order(d)]},
                                   {'name': 'Size', 'position': 2, 'values': [{'name': z} for z in C.SIZES]}],
-               'variants': variants(d), 'files': files(d, prev)}
+               'variants': variants(d)}
         plan.append({'code': d['code'], 'id': p['id'], 'handle': h, 'preview': prev, 'dark': dk and {'id': dk['id'], 'handle': dk['handle'], 'status': dk['status']},
                      'input': {k: v for k, v in inp.items() if k != 'variants'}, 'variants': len(inp['variants']),
+                     'pictures': [os.path.basename(x) for x, _ in pictures(d)], 'old_media': [m['id'] for m in p['media']['nodes'] if m['id'] != prev],
                      'skus': [inp['variants'][0]['sku'], inp['variants'][-1]['sku']]})
         if mode == 'apply':
             r = AO.shopify(SET, {'id': p['id'], 'input': inp})['productSet']
@@ -137,6 +142,20 @@ def main():
             log.append({'code': d['code'], 'set': r['userErrors'] or r['product']['variantsCount']})
             print(d['code'], 'productSet', 'OK' if ok else 'FAILED', json.dumps(r['userErrors'] or r['product']['variantsCount']), flush=True)
             if not ok: continue
+            import mockups_hd as MH
+            pics = pictures(d)
+            up = MH.upload([x for x, _ in pics], [a for _, a in pics], with_ids=True)
+            new = [i for _, i in up]; media[d['code']] = {'handle': h, 'lead': d['lead'], 'second': d['second'],
+                                                          'urls': [u.split('?')[0] for u, _ in up]}
+            olds = [m['id'] for m in p['media']['nodes'] if m['id'] != prev]
+            r = AO.shopify(MH.UPD_M, {'files': [{'id': i, 'referencesToAdd': [p['id']]} for i in new]})['fileUpdate']
+            print(d['code'], 'pictures added', json.dumps(r['userErrors'] or len(new)), flush=True)
+            if olds:
+                r = AO.shopify(MH.UPD_M, {'files': [{'id': i, 'referencesToRemove': [p['id']]} for i in olds]})['fileUpdate']
+                print(d['code'], 'old pictures off the listing (kept in Files)', json.dumps(r['userErrors'] or len(olds)), flush=True)
+            order = new[:3] + ([prev] if prev else []) + new[3:]
+            r = AO.shopify(MH.REORDER_M, {'id': p['id'], 'moves': [{'id': i, 'newPosition': str(n)} for n, i in enumerate(order)]})['productReorderMedia']
+            print(d['code'], 'order', json.dumps(r['mediaUserErrors'] or 'ok'), flush=True)
             if dk and dk['status'] != 'ARCHIVED':
                 a = AO.shopify(ARCH, {'p': {'id': dk['id'], 'status': 'ARCHIVED'}})['productUpdate']
                 print(d['code'], 'dark archived', json.dumps(a['userErrors'] or a['product']['status']), flush=True)
@@ -145,6 +164,7 @@ def main():
                 print(d['code'], 'redirect', json.dumps(rr['userErrors'] or [rr['urlRedirect']['path'], rr['urlRedirect']['target']]), flush=True)
     os.makedirs(os.path.join(ROOT, 'ci-any'), exist_ok=True)
     json.dump(plan, open(os.path.join(ROOT, 'ci-any', 'shopify-plan.json'), 'w'), indent=1, ensure_ascii=False)
+    if media: json.dump(media, open(os.path.join(ROOT, 'ci-any', 'media.json'), 'w'), indent=1)
     print(mode, 'done:', len(plan), 'listings')
 
 
