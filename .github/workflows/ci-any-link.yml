@@ -1,0 +1,35 @@
+name: Certified-ish any colour — Printful link
+# tools/printful_link.py --only certifiedish (the 16-colour plan). First line of ci-any/LINK: "dry" or "apply",
+# optionally followed by SKU prefixes (e.g. "apply DS-DEE"). Runs on a push to ci-any-colour touching ci-any/LINK.
+on:
+  push:
+    branches: [ci-any-colour]
+    paths: ['ci-any/LINK']
+permissions:
+  contents: write
+concurrency: printful
+jobs:
+  link:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - run: pip install -q pillow numpy scipy scikit-image
+      - name: Link
+        env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+        run: |
+          set -o pipefail
+          MODE=$(head -1 ci-any/LINK | awk '{print $1}'); SKU=$(head -1 ci-any/LINK | awk '{print $2}' | tr -cd 'A-Za-z0-9,_-')
+          FLAG=; [ "$MODE" = "apply" ] && FLAG=--apply; [ -n "$SKU" ] && FLAG="$FLAG --sku $SKU"
+          echo "mode: $MODE sku=$SKU" | tee ci-any/link.log
+          python tools/printful_link.py --only certifiedish $FLAG 2>&1 | tee -a ci-any/link.log
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name 'ci-any bot'; git config user.email 'actions@users.noreply.github.com'
+          git add ci-any/link.log; git commit -qm "Certified-ish any colour: link log ($(head -1 ci-any/LINK))" || exit 0
+          git pull -q --rebase origin ci-any-colour || true
+          git push -q origin HEAD:ci-any-colour

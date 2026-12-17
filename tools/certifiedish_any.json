@@ -1,0 +1,277 @@
+{
+ "line": "Certified-ish",
+ "note": "Any Certified-ish design on any of the 16 shirt colours (Eric, 17 Dec 2026: \"varied colors in sales and catalog however when purchasing allow for any of the 16 colors\"; one listing per design, the Dark listings archived). Inks by colour: light = black back, black + red chest logo, navy + red DS sleeve mark; dark = white back, white + red logo and mark; red = white back, white + navy logo and mark. lead = the colour each listing, card and catalog tile shows first (chosen so the line reads varied); second = the contrasting colour also pictured.",
+ "price": [
+  "40.00",
+  "43.00"
+ ],
+ "inks": {
+  "light": {
+   "back": "BLACK",
+   "front": "BLACK",
+   "sleeve": "NAVYRED"
+  },
+  "dark": {
+   "back": "WHITE",
+   "front": "WHITE",
+   "sleeve": "WHITERED"
+  },
+  "red": {
+   "back": "WHITE",
+   "front": "WHITENAVY",
+   "sleeve": "WHITENAVY"
+  }
+ },
+ "colours": [
+  {
+   "slug": "aqua",
+   "name": "Chalky Mint",
+   "cc": "Chalky Mint",
+   "hex": "#a1f2dc",
+   "sku": "CMT",
+   "ink": "light"
+  },
+  {
+   "slug": "mustard",
+   "name": "Mustard",
+   "cc": "Mustard",
+   "hex": "#ffbc5a",
+   "sku": "MUS",
+   "ink": "light"
+  },
+  {
+   "slug": "lagoon-blue",
+   "name": "Lagoon Blue",
+   "cc": "Lagoon Blue",
+   "hex": "#92dedb",
+   "sku": "LAG",
+   "ink": "light"
+  },
+  {
+   "slug": "neon-lemon",
+   "name": "Neon Lemon",
+   "cc": "Neon Lemon",
+   "hex": "#efff99",
+   "sku": "NLM",
+   "ink": "light"
+  },
+  {
+   "slug": "mint",
+   "name": "Island Reef",
+   "cc": "Island Reef",
+   "hex": "#b8ffca",
+   "sku": "IRF",
+   "ink": "light"
+  },
+  {
+   "slug": "lavender",
+   "name": "Orchid",
+   "cc": "Orchid",
+   "hex": "#ead3f2",
+   "sku": "ORC",
+   "ink": "light"
+  },
+  {
+   "slug": "pink",
+   "name": "Blossom",
+   "cc": "Blossom",
+   "hex": "#ffd6e1",
+   "sku": "BLS",
+   "ink": "light"
+  },
+  {
+   "slug": "butter",
+   "name": "Butter",
+   "cc": "Butter",
+   "hex": "#ffe09e",
+   "sku": "BUT",
+   "ink": "light"
+  },
+  {
+   "slug": "light-blue",
+   "name": "Chambray",
+   "cc": "Chambray",
+   "hex": "#d9f3ff",
+   "sku": "CHM",
+   "ink": "light"
+  },
+  {
+   "slug": "ivory",
+   "name": "Ivory",
+   "cc": "Ivory",
+   "hex": "#fff4d9",
+   "sku": "IVY",
+   "ink": "light"
+  },
+  {
+   "slug": "sage",
+   "name": "Bay",
+   "cc": "Bay",
+   "hex": "#b8bfab",
+   "sku": "BAY",
+   "ink": "light"
+  },
+  {
+   "slug": "white",
+   "name": "White",
+   "cc": "White",
+   "hex": "#ffffff",
+   "sku": "WHT",
+   "ink": "light"
+  },
+  {
+   "slug": "red",
+   "name": "Red",
+   "cc": "Red",
+   "hex": "#bb1035",
+   "sku": "RED",
+   "ink": "red"
+  },
+  {
+   "slug": "black",
+   "name": "Black",
+   "cc": "Black",
+   "hex": "#1b1b1c",
+   "sku": "BLK",
+   "ink": "dark"
+  },
+  {
+   "slug": "true-navy",
+   "name": "True Navy",
+   "cc": "True Navy",
+   "hex": "#1e2c4a",
+   "sku": "TNV",
+   "ink": "dark"
+  },
+  {
+   "slug": "graphite",
+   "name": "Graphite",
+   "cc": "Graphite",
+   "hex": "#3e3737",
+   "sku": "GRA",
+   "ink": "dark"
+  }
+ ],
+ "designs": [
+  {
+   "code": "OWD",
+   "name": "Open Water Diver",
+   "lead": "pink",
+   "second": "red"
+  },
+  {
+   "code": "AOW",
+   "name": "Advanced Open Water Diver",
+   "lead": "red",
+   "second": "ivory"
+  },
+  {
+   "code": "ALT",
+   "name": "Altitude Diver",
+   "lead": "ivory",
+   "second": "true-navy"
+  },
+  {
+   "code": "BOA",
+   "name": "Boat Diver",
+   "lead": "lagoon-blue",
+   "second": "black"
+  },
+  {
+   "code": "BUO",
+   "name": "Buoyancy",
+   "lead": "aqua",
+   "second": "graphite"
+  },
+  {
+   "code": "CAV",
+   "name": "Cave Diver",
+   "lead": "graphite",
+   "second": "neon-lemon"
+  },
+  {
+   "code": "DEE",
+   "name": "Deep Diver",
+   "lead": "true-navy",
+   "second": "light-blue"
+  },
+  {
+   "code": "DPV",
+   "name": "DPV Diver",
+   "lead": "butter",
+   "second": "graphite"
+  },
+  {
+   "code": "DRI",
+   "name": "Drift Diver",
+   "lead": "mint",
+   "second": "true-navy"
+  },
+  {
+   "code": "FSH",
+   "name": "Fish ID",
+   "lead": "lavender",
+   "second": "black"
+  },
+  {
+   "code": "ICE",
+   "name": "Ice Diver",
+   "lead": "light-blue",
+   "second": "graphite"
+  },
+  {
+   "code": "NGT",
+   "name": "Night Diver",
+   "lead": "black",
+   "second": "butter"
+  },
+  {
+   "code": "NTX",
+   "name": "Nitrox",
+   "lead": "neon-lemon",
+   "second": "true-navy"
+  },
+  {
+   "code": "REB",
+   "name": "Rebreather Diver",
+   "lead": "sage",
+   "second": "black"
+  },
+  {
+   "code": "SAR",
+   "name": "Search and Recovery",
+   "lead": "true-navy",
+   "second": "mustard"
+  },
+  {
+   "code": "SRD",
+   "name": "Self-Reliant Diver",
+   "lead": "butter",
+   "second": "black"
+  },
+  {
+   "code": "SID",
+   "name": "Sidemount Diver",
+   "lead": "lagoon-blue",
+   "second": "graphite"
+  },
+  {
+   "code": "SMB",
+   "name": "Surface Marker Buoy",
+   "lead": "mustard",
+   "second": "true-navy"
+  },
+  {
+   "code": "TEC",
+   "name": "Tech Diver",
+   "lead": "black",
+   "second": "aqua"
+  },
+  {
+   "code": "UWP",
+   "name": "Underwater Photographer",
+   "lead": "white",
+   "second": "red"
+  }
+ ]
+}
