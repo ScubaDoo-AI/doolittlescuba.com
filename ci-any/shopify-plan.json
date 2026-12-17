@@ -1,0 +1,3122 @@
+[
+ {
+  "code": "OWD",
+  "id": "gid://shopify/Product/10398089609402",
+  "handle": "certified-ish-open-water-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010088255674",
+  "dark": {
+   "id": "gid://shopify/Product/10398558126266",
+   "handle": "certified-ish-dark-open-water-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Open Water Diver</strong></p><p>The first card in the wallet, and the one that started the whole habit. The Open Water Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Open Water Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Blossom and Red; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=pink&amp;back=cert-open-water&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Open Water Diver tee: the Open Water Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-open-water",
+    "certified-ish",
+    "colour:pink",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-pink-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-open-water-diver-pink-back.jpg",
+     "alt": "Certified-ish Open Water Diver tee in Blossom, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-pink-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-open-water-diver-pink-front.jpg",
+     "alt": "Certified-ish Open Water Diver tee in Blossom, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-pink-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-open-water-diver-pink-side.jpg",
+     "alt": "Certified-ish Open Water Diver tee in Blossom, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010088255674"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-red-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-open-water-diver-red-back.jpg",
+     "alt": "Certified-ish Open Water Diver tee in Red, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-red-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-open-water-diver-red-front.jpg",
+     "alt": "Certified-ish Open Water Diver tee in Red, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-red-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-open-water-diver-red-side.jpg",
+     "alt": "Certified-ish Open Water Diver tee in Red, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-OWD-T-BLS-S",
+   "DS-OWD-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "AOW",
+  "id": "gid://shopify/Product/10398089642170",
+  "handle": "certified-ish-advanced-open-water-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010088943802",
+  "dark": {
+   "id": "gid://shopify/Product/10398549475514",
+   "handle": "certified-ish-dark-advanced-open-water-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Advanced Open Water Diver</strong></p><p>Five more dives, one more card, and suddenly you have opinions about fin kicks. The Advanced Open Water Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. Drawn as a certification card with a wink. We don’t issue the real ones; your instructor does.</p><ul>\n<li>\n<strong>Back:</strong> the full Advanced Open Water Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Red and Ivory; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=red&amp;back=cert-advanced-open-water&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Advanced Open Water Diver tee: the Advanced Open Water Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-advanced-open-water",
+    "certified-ish",
+    "colour:red",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-red-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-advanced-open-water-diver-red-back.jpg",
+     "alt": "Certified-ish Advanced Open Water Diver tee in Red, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-red-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-advanced-open-water-diver-red-front.jpg",
+     "alt": "Certified-ish Advanced Open Water Diver tee in Red, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-red-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-advanced-open-water-diver-red-side.jpg",
+     "alt": "Certified-ish Advanced Open Water Diver tee in Red, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010088943802"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-ivory-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-advanced-open-water-diver-ivory-back.jpg",
+     "alt": "Certified-ish Advanced Open Water Diver tee in Ivory, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-ivory-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-advanced-open-water-diver-ivory-front.jpg",
+     "alt": "Certified-ish Advanced Open Water Diver tee in Ivory, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-ivory-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-advanced-open-water-diver-ivory-side.jpg",
+     "alt": "Certified-ish Advanced Open Water Diver tee in Ivory, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-AOW-T-RED-S",
+   "DS-AOW-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "ALT",
+  "id": "gid://shopify/Product/10398089707706",
+  "handle": "certified-ish-altitude-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010089664698",
+  "dark": {
+   "id": "gid://shopify/Product/10398549508282",
+   "handle": "certified-ish-dark-altitude-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Altitude Diver</strong></p><p>For the diver who goes looking for lakes high enough that the tables need adjusting. The Altitude Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. It reads like a card from across the deck. It isn’t one, and we’re not instructors, so earn the real one too.</p><ul>\n<li>\n<strong>Back:</strong> the full Altitude Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Ivory and True Navy; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=ivory&amp;back=cert-altitude&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Altitude Diver tee: the Altitude Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-altitude",
+    "certified-ish",
+    "colour:ivory",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-ivory-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-altitude-diver-ivory-back.jpg",
+     "alt": "Certified-ish Altitude Diver tee in Ivory, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-ivory-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-altitude-diver-ivory-front.jpg",
+     "alt": "Certified-ish Altitude Diver tee in Ivory, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-ivory-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-altitude-diver-ivory-side.jpg",
+     "alt": "Certified-ish Altitude Diver tee in Ivory, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010089664698"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-true-navy-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-altitude-diver-true-navy-back.jpg",
+     "alt": "Certified-ish Altitude Diver tee in True Navy, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-true-navy-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-altitude-diver-true-navy-front.jpg",
+     "alt": "Certified-ish Altitude Diver tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-true-navy-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-altitude-diver-true-navy-side.jpg",
+     "alt": "Certified-ish Altitude Diver tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-ALT-T-IVY-S",
+   "DS-ALT-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "BOA",
+  "id": "gid://shopify/Product/10398089740474",
+  "handle": "certified-ish-boat-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010090320058",
+  "dark": {
+   "id": "gid://shopify/Product/10398549573818",
+   "handle": "certified-ish-dark-boat-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Boat Diver</strong></p><p>Giant stride, ladder etiquette and remembering which end is the stern on the third try. The Boat Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Boat Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Lagoon Blue and Black; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=lagoon-blue&amp;back=cert-boat&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Boat Diver tee: the Boat Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-boat",
+    "certified-ish",
+    "colour:lagoon-blue",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-lagoon-blue-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-boat-diver-lagoon-blue-back.jpg",
+     "alt": "Certified-ish Boat Diver tee in Lagoon Blue, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-lagoon-blue-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-boat-diver-lagoon-blue-front.jpg",
+     "alt": "Certified-ish Boat Diver tee in Lagoon Blue, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-lagoon-blue-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-boat-diver-lagoon-blue-side.jpg",
+     "alt": "Certified-ish Boat Diver tee in Lagoon Blue, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010090320058"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-black-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-boat-diver-black-back.jpg",
+     "alt": "Certified-ish Boat Diver tee in Black, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-black-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-boat-diver-black-front.jpg",
+     "alt": "Certified-ish Boat Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-black-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-boat-diver-black-side.jpg",
+     "alt": "Certified-ish Boat Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-BOA-T-LAG-S",
+   "DS-BOA-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "BUO",
+  "id": "gid://shopify/Product/10398089806010",
+  "handle": "certified-ish-buoyancy-tee",
+  "preview": "gid://shopify/MediaImage/47010090746042",
+  "dark": {
+   "id": "gid://shopify/Product/10398549606586",
+   "handle": "certified-ish-dark-buoyancy-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Buoyancy</strong></p><p>For the diver who can hover like they mean it, and will tell you about it on the boat. The Buoyancy card, redrawn with a wink, full back, printed on the shirt colour you pick. Drawn as a certification card with a wink. We don’t issue the real ones; your instructor does.</p><ul>\n<li>\n<strong>Back:</strong> the full Buoyancy design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Chalky Mint and Graphite; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=aqua&amp;back=cert-buoyancy&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Buoyancy tee: the Buoyancy card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-buoyancy",
+    "certified-ish",
+    "colour:aqua",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-aqua-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-buoyancy-aqua-back.jpg",
+     "alt": "Certified-ish Buoyancy tee in Chalky Mint, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-aqua-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-buoyancy-aqua-front.jpg",
+     "alt": "Certified-ish Buoyancy tee in Chalky Mint, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-aqua-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-buoyancy-aqua-side.jpg",
+     "alt": "Certified-ish Buoyancy tee in Chalky Mint, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010090746042"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-graphite-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-buoyancy-graphite-back.jpg",
+     "alt": "Certified-ish Buoyancy tee in Graphite, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-graphite-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-buoyancy-graphite-front.jpg",
+     "alt": "Certified-ish Buoyancy tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-graphite-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-buoyancy-graphite-side.jpg",
+     "alt": "Certified-ish Buoyancy tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-BUO-T-CMT-S",
+   "DS-BUO-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "CAV",
+  "id": "gid://shopify/Product/10398090395834",
+  "handle": "certified-ish-cave-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010096021690",
+  "dark": {
+   "id": "gid://shopify/Product/10398549639354",
+   "handle": "certified-ish-dark-cave-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Cave Diver</strong></p><p>For the diver who reads “overhead environment” as an invitation, with a line, a light and two backups. The Cave Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. It reads like a card from across the deck. It isn’t one, and we’re not instructors, so earn the real one too.</p><ul>\n<li>\n<strong>Back:</strong> the full Cave Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Graphite and Neon Lemon; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=graphite&amp;back=cert-cave&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Cave Diver tee: the Cave Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-cave",
+    "certified-ish",
+    "colour:graphite",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Graphite"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-graphite-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-cave-diver-graphite-back.jpg",
+     "alt": "Certified-ish Cave Diver tee in Graphite, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-graphite-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-cave-diver-graphite-front.jpg",
+     "alt": "Certified-ish Cave Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-graphite-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-cave-diver-graphite-side.jpg",
+     "alt": "Certified-ish Cave Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010096021690"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-neon-lemon-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-cave-diver-neon-lemon-back.jpg",
+     "alt": "Certified-ish Cave Diver tee in Neon Lemon, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-neon-lemon-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-cave-diver-neon-lemon-front.jpg",
+     "alt": "Certified-ish Cave Diver tee in Neon Lemon, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-neon-lemon-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-cave-diver-neon-lemon-side.jpg",
+     "alt": "Certified-ish Cave Diver tee in Neon Lemon, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-CAV-T-GRA-S",
+   "DS-CAV-T-TNV-3XL"
+  ]
+ },
+ {
+  "code": "DEE",
+  "id": "gid://shopify/Product/10398090461370",
+  "handle": "certified-ish-deep-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010096119994",
+  "dark": {
+   "id": "gid://shopify/Product/10398552031418",
+   "handle": "certified-ish-dark-deep-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Deep Diver</strong></p><p>For the diver whose favourite number lives on the depth gauge. The Deep Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Deep Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on True Navy and Chambray; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=true-navy&amp;back=cert-deep&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Deep Diver tee: the Deep Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-deep",
+    "certified-ish",
+    "colour:true-navy",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-true-navy-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-deep-diver-true-navy-back.jpg",
+     "alt": "Certified-ish Deep Diver tee in True Navy, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-true-navy-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-deep-diver-true-navy-front.jpg",
+     "alt": "Certified-ish Deep Diver tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-true-navy-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-deep-diver-true-navy-side.jpg",
+     "alt": "Certified-ish Deep Diver tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010096119994"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-light-blue-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-deep-diver-light-blue-back.jpg",
+     "alt": "Certified-ish Deep Diver tee in Chambray, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-light-blue-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-deep-diver-light-blue-front.jpg",
+     "alt": "Certified-ish Deep Diver tee in Chambray, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-light-blue-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-deep-diver-light-blue-side.jpg",
+     "alt": "Certified-ish Deep Diver tee in Chambray, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-DEE-T-TNV-S",
+   "DS-DEE-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "DPV",
+  "id": "gid://shopify/Product/10398090494138",
+  "handle": "certified-ish-dpv-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010096382138",
+  "dark": {
+   "id": "gid://shopify/Product/10398552064186",
+   "handle": "certified-ish-dark-dpv-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — DPV Diver</strong></p><p>Underwater scooter. Top speed: faster than your buddy. The DPV Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. Drawn as a certification card with a wink. We don’t issue the real ones; your instructor does.</p><ul>\n<li>\n<strong>Back:</strong> the full DPV Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Butter and Graphite; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=butter&amp;back=cert-dpv&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish DPV Diver tee: the DPV Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-dpv",
+    "certified-ish",
+    "colour:butter",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-butter-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-dpv-diver-butter-back.jpg",
+     "alt": "Certified-ish DPV Diver tee in Butter, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-butter-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-dpv-diver-butter-front.jpg",
+     "alt": "Certified-ish DPV Diver tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-butter-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-dpv-diver-butter-side.jpg",
+     "alt": "Certified-ish DPV Diver tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010096382138"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-graphite-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-dpv-diver-graphite-back.jpg",
+     "alt": "Certified-ish DPV Diver tee in Graphite, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-graphite-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-dpv-diver-graphite-front.jpg",
+     "alt": "Certified-ish DPV Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-graphite-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-dpv-diver-graphite-side.jpg",
+     "alt": "Certified-ish DPV Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-DPV-T-BUT-S",
+   "DS-DPV-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "DRI",
+  "id": "gid://shopify/Product/10398090526906",
+  "handle": "certified-ish-drift-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010096480442",
+  "dark": {
+   "id": "gid://shopify/Product/10398552162490",
+   "handle": "certified-ish-dark-drift-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Drift Diver</strong></p><p>Let the current do the work. You just steer, mostly. The Drift Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. It reads like a card from across the deck. It isn’t one, and we’re not instructors, so earn the real one too.</p><ul>\n<li>\n<strong>Back:</strong> the full Drift Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Island Reef and True Navy; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=mint&amp;back=cert-drift&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Drift Diver tee: the Drift Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-drift",
+    "certified-ish",
+    "colour:mint",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-mint-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-drift-diver-mint-back.jpg",
+     "alt": "Certified-ish Drift Diver tee in Island Reef, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-mint-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-drift-diver-mint-front.jpg",
+     "alt": "Certified-ish Drift Diver tee in Island Reef, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-mint-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-drift-diver-mint-side.jpg",
+     "alt": "Certified-ish Drift Diver tee in Island Reef, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010096480442"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-true-navy-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-drift-diver-true-navy-back.jpg",
+     "alt": "Certified-ish Drift Diver tee in True Navy, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-true-navy-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-drift-diver-true-navy-front.jpg",
+     "alt": "Certified-ish Drift Diver tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-true-navy-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-drift-diver-true-navy-side.jpg",
+     "alt": "Certified-ish Drift Diver tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-DRI-T-IRF-S",
+   "DS-DRI-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "FSH",
+  "id": "gid://shopify/Product/10398090592442",
+  "handle": "certified-ish-fish-id-tee",
+  "preview": "gid://shopify/MediaImage/47010096775354",
+  "dark": {
+   "id": "gid://shopify/Product/10398552195258",
+   "handle": "certified-ish-dark-fish-id-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Fish ID</strong></p><p>For the diver who says “that’s a juvenile” before anyone else has seen the fish. The Fish ID card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Fish ID design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Orchid and Black; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=lavender&amp;back=cert-fish-id&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Fish ID tee: the Fish ID card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-fish-id",
+    "certified-ish",
+    "colour:lavender",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-lavender-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-fish-id-lavender-back.jpg",
+     "alt": "Certified-ish Fish ID tee in Orchid, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-lavender-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-fish-id-lavender-front.jpg",
+     "alt": "Certified-ish Fish ID tee in Orchid, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-lavender-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-fish-id-lavender-side.jpg",
+     "alt": "Certified-ish Fish ID tee in Orchid, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010096775354"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-black-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-fish-id-black-back.jpg",
+     "alt": "Certified-ish Fish ID tee in Black, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-black-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-fish-id-black-front.jpg",
+     "alt": "Certified-ish Fish ID tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-black-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-fish-id-black-side.jpg",
+     "alt": "Certified-ish Fish ID tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-FSH-T-ORC-S",
+   "DS-FSH-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "ICE",
+  "id": "gid://shopify/Product/10398091411642",
+  "handle": "certified-ish-ice-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010099003578",
+  "dark": {
+   "id": "gid://shopify/Product/10398552260794",
+   "handle": "certified-ish-dark-ice-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Ice Diver</strong></p><p>For the diver who likes the surface with a lid on it and a crew on the rope up top. The Ice Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. Drawn as a certification card with a wink. We don’t issue the real ones; your instructor does.</p><ul>\n<li>\n<strong>Back:</strong> the full Ice Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Chambray and Graphite; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=light-blue&amp;back=cert-ice&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Ice Diver tee: the Ice Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-ice",
+    "certified-ish",
+    "colour:light-blue",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-light-blue-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-ice-diver-light-blue-back.jpg",
+     "alt": "Certified-ish Ice Diver tee in Chambray, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-light-blue-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-ice-diver-light-blue-front.jpg",
+     "alt": "Certified-ish Ice Diver tee in Chambray, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-light-blue-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-ice-diver-light-blue-side.jpg",
+     "alt": "Certified-ish Ice Diver tee in Chambray, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010099003578"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-graphite-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-ice-diver-graphite-back.jpg",
+     "alt": "Certified-ish Ice Diver tee in Graphite, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-graphite-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-ice-diver-graphite-front.jpg",
+     "alt": "Certified-ish Ice Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-graphite-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-ice-diver-graphite-side.jpg",
+     "alt": "Certified-ish Ice Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-ICE-T-CHM-S",
+   "DS-ICE-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "NGT",
+  "id": "gid://shopify/Product/10398091444410",
+  "handle": "certified-ish-night-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010099232954",
+  "dark": {
+   "id": "gid://shopify/Product/10398558027962",
+   "handle": "certified-ish-dark-night-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Night Diver</strong></p><p>Same reef, different shift. Bring a torch and expect to be stared at. The Night Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. It reads like a card from across the deck. It isn’t one, and we’re not instructors, so earn the real one too.</p><ul>\n<li>\n<strong>Back:</strong> the full Night Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Black and Butter; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=black&amp;back=cert-night&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Night Diver tee: the Night Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-night",
+    "certified-ish",
+    "colour:black",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Black"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-black-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-night-diver-black-back.jpg",
+     "alt": "Certified-ish Night Diver tee in Black, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-black-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-night-diver-black-front.jpg",
+     "alt": "Certified-ish Night Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-black-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-night-diver-black-side.jpg",
+     "alt": "Certified-ish Night Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010099232954"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-butter-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-night-diver-butter-back.jpg",
+     "alt": "Certified-ish Night Diver tee in Butter, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-butter-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-night-diver-butter-front.jpg",
+     "alt": "Certified-ish Night Diver tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-butter-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-night-diver-butter-side.jpg",
+     "alt": "Certified-ish Night Diver tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-NGT-T-BLK-S",
+   "DS-NGT-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "NTX",
+  "id": "gid://shopify/Product/10398091509946",
+  "handle": "certified-ish-nitrox-tee",
+  "preview": "gid://shopify/MediaImage/47010099331258",
+  "dark": {
+   "id": "gid://shopify/Product/10398558093498",
+   "handle": "certified-ish-dark-nitrox-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Nitrox</strong></p><p>For the diver who analyzes their tank before anyone else is awake. The Nitrox card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Nitrox design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Neon Lemon and True Navy; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=neon-lemon&amp;back=cert-nitrox&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Nitrox tee: the Nitrox card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-nitrox",
+    "certified-ish",
+    "colour:neon-lemon",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-neon-lemon-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-nitrox-neon-lemon-back.jpg",
+     "alt": "Certified-ish Nitrox tee in Neon Lemon, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-neon-lemon-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-nitrox-neon-lemon-front.jpg",
+     "alt": "Certified-ish Nitrox tee in Neon Lemon, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-neon-lemon-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-nitrox-neon-lemon-side.jpg",
+     "alt": "Certified-ish Nitrox tee in Neon Lemon, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010099331258"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-true-navy-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-nitrox-true-navy-back.jpg",
+     "alt": "Certified-ish Nitrox tee in True Navy, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-true-navy-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-nitrox-true-navy-front.jpg",
+     "alt": "Certified-ish Nitrox tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-true-navy-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-nitrox-true-navy-side.jpg",
+     "alt": "Certified-ish Nitrox tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-NTX-T-NLM-S",
+   "DS-NTX-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "REB",
+  "id": "gid://shopify/Product/10398091542714",
+  "handle": "certified-ish-rebreather-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010099593402",
+  "dark": {
+   "id": "gid://shopify/Product/10398558191802",
+   "handle": "certified-ish-dark-rebreather-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Rebreather Diver</strong></p><p>No bubbles on the reef, plenty of opinions at the dinner table. The Rebreather Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. Drawn as a certification card with a wink. We don’t issue the real ones; your instructor does.</p><ul>\n<li>\n<strong>Back:</strong> the full Rebreather Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Bay and Black; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=sage&amp;back=cert-rebreather&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Rebreather Diver tee: the Rebreather Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-rebreather",
+    "certified-ish",
+    "colour:sage",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-sage-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-rebreather-diver-sage-back.jpg",
+     "alt": "Certified-ish Rebreather Diver tee in Bay, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-sage-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-rebreather-diver-sage-front.jpg",
+     "alt": "Certified-ish Rebreather Diver tee in Bay, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-sage-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-rebreather-diver-sage-side.jpg",
+     "alt": "Certified-ish Rebreather Diver tee in Bay, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010099593402"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-black-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-rebreather-diver-black-back.jpg",
+     "alt": "Certified-ish Rebreather Diver tee in Black, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-black-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-rebreather-diver-black-front.jpg",
+     "alt": "Certified-ish Rebreather Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-black-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-rebreather-diver-black-side.jpg",
+     "alt": "Certified-ish Rebreather Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-REB-T-BAY-S",
+   "DS-REB-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "SAR",
+  "id": "gid://shopify/Product/10398091575482",
+  "handle": "certified-ish-search-and-recovery-tee",
+  "preview": "gid://shopify/MediaImage/47010099691706",
+  "dark": {
+   "id": "gid://shopify/Product/10398558224570",
+   "handle": "certified-ish-dark-search-and-recovery-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Search and Recovery</strong></p><p>For the one who brings back what everyone else dropped over the side. The Search and Recovery card, redrawn with a wink, full back, printed on the shirt colour you pick. It reads like a card from across the deck. It isn’t one, and we’re not instructors, so earn the real one too.</p><ul>\n<li>\n<strong>Back:</strong> the full Search and Recovery design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on True Navy and Butter; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=true-navy&amp;back=cert-search-recovery&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Search and Recovery tee: the Search and Recovery card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-search-recovery",
+    "certified-ish",
+    "colour:true-navy",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-true-navy-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-search-and-recovery-true-navy-back.jpg",
+     "alt": "Certified-ish Search and Recovery tee in True Navy, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-true-navy-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-search-and-recovery-true-navy-front.jpg",
+     "alt": "Certified-ish Search and Recovery tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-true-navy-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-search-and-recovery-true-navy-side.jpg",
+     "alt": "Certified-ish Search and Recovery tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010099691706"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-butter-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-search-and-recovery-butter-back.jpg",
+     "alt": "Certified-ish Search and Recovery tee in Butter, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-butter-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-search-and-recovery-butter-front.jpg",
+     "alt": "Certified-ish Search and Recovery tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-butter-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-search-and-recovery-butter-side.jpg",
+     "alt": "Certified-ish Search and Recovery tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-SAR-T-TNV-S",
+   "DS-SAR-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "SRD",
+  "id": "gid://shopify/Product/10398092656826",
+  "handle": "certified-ish-self-reliant-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010103296186",
+  "dark": {
+   "id": "gid://shopify/Product/10398560682170",
+   "handle": "certified-ish-dark-self-reliant-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Self-Reliant Diver</strong></p><p>A redundant air source, a plan and the confidence to follow it alone. The Self-Reliant Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Self-Reliant Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Butter and Black; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=butter&amp;back=cert-self-reliant&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Self-Reliant Diver tee: the Self-Reliant Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-self-reliant",
+    "certified-ish",
+    "colour:butter",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-butter-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-self-reliant-diver-butter-back.jpg",
+     "alt": "Certified-ish Self-Reliant Diver tee in Butter, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-butter-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-self-reliant-diver-butter-front.jpg",
+     "alt": "Certified-ish Self-Reliant Diver tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-butter-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-self-reliant-diver-butter-side.jpg",
+     "alt": "Certified-ish Self-Reliant Diver tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010103296186"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-black-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-self-reliant-diver-black-back.jpg",
+     "alt": "Certified-ish Self-Reliant Diver tee in Black, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-black-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-self-reliant-diver-black-front.jpg",
+     "alt": "Certified-ish Self-Reliant Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-black-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-self-reliant-diver-black-side.jpg",
+     "alt": "Certified-ish Self-Reliant Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-SRD-T-BUT-S",
+   "DS-SRD-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "SID",
+  "id": "gid://shopify/Product/10398092689594",
+  "handle": "certified-ish-sidemount-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010103722170",
+  "dark": {
+   "id": "gid://shopify/Product/10398560747706",
+   "handle": "certified-ish-dark-sidemount-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Sidemount Diver</strong></p><p>One tank on each side, and a lot of strong feelings about trim. The Sidemount Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. Drawn as a certification card with a wink. We don’t issue the real ones; your instructor does.</p><ul>\n<li>\n<strong>Back:</strong> the full Sidemount Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Lagoon Blue and Graphite; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=lagoon-blue&amp;back=cert-sidemount&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Sidemount Diver tee: the Sidemount Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-sidemount",
+    "certified-ish",
+    "colour:lagoon-blue",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-lagoon-blue-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-sidemount-diver-lagoon-blue-back.jpg",
+     "alt": "Certified-ish Sidemount Diver tee in Lagoon Blue, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-lagoon-blue-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-sidemount-diver-lagoon-blue-front.jpg",
+     "alt": "Certified-ish Sidemount Diver tee in Lagoon Blue, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-lagoon-blue-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-sidemount-diver-lagoon-blue-side.jpg",
+     "alt": "Certified-ish Sidemount Diver tee in Lagoon Blue, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010103722170"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-graphite-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-sidemount-diver-graphite-back.jpg",
+     "alt": "Certified-ish Sidemount Diver tee in Graphite, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-graphite-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-sidemount-diver-graphite-front.jpg",
+     "alt": "Certified-ish Sidemount Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-graphite-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-sidemount-diver-graphite-side.jpg",
+     "alt": "Certified-ish Sidemount Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-SID-T-LAG-S",
+   "DS-SID-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "SMB",
+  "id": "gid://shopify/Product/10398092722362",
+  "handle": "certified-ish-surface-marker-buoy-tee",
+  "preview": "gid://shopify/MediaImage/47010103886010",
+  "dark": {
+   "id": "gid://shopify/Product/10398560780474",
+   "handle": "certified-ish-dark-surface-marker-buoy-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Surface Marker Buoy</strong></p><p>Up goes the sausage, and the boat finds you. That’s the whole trick. The Surface Marker Buoy card, redrawn with a wink, full back, printed on the shirt colour you pick. It reads like a card from across the deck. It isn’t one, and we’re not instructors, so earn the real one too.</p><ul>\n<li>\n<strong>Back:</strong> the full Surface Marker Buoy design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Ivory and True Navy; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=ivory&amp;back=cert-smb&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Surface Marker Buoy tee: the Surface Marker Buoy card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-smb",
+    "certified-ish",
+    "colour:ivory",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-ivory-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-surface-marker-buoy-ivory-back.jpg",
+     "alt": "Certified-ish Surface Marker Buoy tee in Ivory, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-ivory-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-surface-marker-buoy-ivory-front.jpg",
+     "alt": "Certified-ish Surface Marker Buoy tee in Ivory, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-ivory-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-surface-marker-buoy-ivory-side.jpg",
+     "alt": "Certified-ish Surface Marker Buoy tee in Ivory, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010103886010"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-true-navy-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-surface-marker-buoy-true-navy-back.jpg",
+     "alt": "Certified-ish Surface Marker Buoy tee in True Navy, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-true-navy-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-surface-marker-buoy-true-navy-front.jpg",
+     "alt": "Certified-ish Surface Marker Buoy tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-true-navy-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-surface-marker-buoy-true-navy-side.jpg",
+     "alt": "Certified-ish Surface Marker Buoy tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-SMB-T-IVY-S",
+   "DS-SMB-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "TEC",
+  "id": "gid://shopify/Product/10398092787898",
+  "handle": "certified-ish-tech-diver-tee",
+  "preview": "gid://shopify/MediaImage/47010104082618",
+  "dark": {
+   "id": "gid://shopify/Product/10398560813242",
+   "handle": "certified-ish-dark-tech-diver-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Tech Diver</strong></p><p>Gas plans, deco schedules and more regulators than most people own. The Tech Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Tech Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Black and Chalky Mint; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=black&amp;back=cert-tech&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Tech Diver tee: the Tech Diver card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-tech",
+    "certified-ish",
+    "colour:black",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "Black"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "White"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-black-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-tech-diver-black-back.jpg",
+     "alt": "Certified-ish Tech Diver tee in Black, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-black-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-tech-diver-black-front.jpg",
+     "alt": "Certified-ish Tech Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-black-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-tech-diver-black-side.jpg",
+     "alt": "Certified-ish Tech Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010104082618"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-aqua-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-tech-diver-aqua-back.jpg",
+     "alt": "Certified-ish Tech Diver tee in Chalky Mint, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-aqua-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-tech-diver-aqua-front.jpg",
+     "alt": "Certified-ish Tech Diver tee in Chalky Mint, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-aqua-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-tech-diver-aqua-side.jpg",
+     "alt": "Certified-ish Tech Diver tee in Chalky Mint, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-TEC-T-BLK-S",
+   "DS-TEC-T-GRA-3XL"
+  ]
+ },
+ {
+  "code": "UWP",
+  "id": "gid://shopify/Product/10398092853434",
+  "handle": "certified-ish-underwater-photographer-tee",
+  "preview": "gid://shopify/MediaImage/47010104475834",
+  "dark": {
+   "id": "gid://shopify/Product/10398560846010",
+   "handle": "certified-ish-dark-underwater-photographer-tee",
+   "status": "ACTIVE"
+  },
+  "input": {
+   "descriptionHtml": "<p><strong>Certified-ish — Underwater Photographer</strong></p><p>Four hundred photos of one seahorse. One of them is perfect. The Underwater Photographer card, redrawn with a wink, full back, printed on the shirt colour you pick. Drawn as a certification card with a wink. We don’t issue the real ones; your instructor does.</p><ul>\n<li>\n<strong>Back:</strong> the full Underwater Photographer design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on White and Red; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=white&amp;back=cert-uw-photo&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
+   "seo": {
+    "description": "Certified-ish Underwater Photographer tee: the Underwater Photographer card divers earn, redrawn with a wink, full back on any of 16 Comfort Colors 1717 shirt colours."
+   },
+   "tags": [
+    "any-colour",
+    "cat:tees",
+    "cert:cert-uw-photo",
+    "certified-ish",
+    "colour:white",
+    "coming-soon",
+    "line:certified-ish",
+    "tee",
+    "tone:dark",
+    "tone:light",
+    "type:tee"
+   ],
+   "productOptions": [
+    {
+     "name": "Colour",
+     "position": 1,
+     "values": [
+      {
+       "name": "White"
+      },
+      {
+       "name": "Chalky Mint"
+      },
+      {
+       "name": "Mustard"
+      },
+      {
+       "name": "Lagoon Blue"
+      },
+      {
+       "name": "Neon Lemon"
+      },
+      {
+       "name": "Island Reef"
+      },
+      {
+       "name": "Orchid"
+      },
+      {
+       "name": "Blossom"
+      },
+      {
+       "name": "Butter"
+      },
+      {
+       "name": "Chambray"
+      },
+      {
+       "name": "Ivory"
+      },
+      {
+       "name": "Bay"
+      },
+      {
+       "name": "Red"
+      },
+      {
+       "name": "Black"
+      },
+      {
+       "name": "True Navy"
+      },
+      {
+       "name": "Graphite"
+      }
+     ]
+    },
+    {
+     "name": "Size",
+     "position": 2,
+     "values": [
+      {
+       "name": "S"
+      },
+      {
+       "name": "M"
+      },
+      {
+       "name": "L"
+      },
+      {
+       "name": "XL"
+      },
+      {
+       "name": "2XL"
+      },
+      {
+       "name": "3XL"
+      }
+     ]
+    }
+   ],
+   "files": [
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-white-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-underwater-photographer-white-back.jpg",
+     "alt": "Certified-ish Underwater Photographer tee in White, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-white-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-underwater-photographer-white-front.jpg",
+     "alt": "Certified-ish Underwater Photographer tee in White, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-white-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-underwater-photographer-white-side.jpg",
+     "alt": "Certified-ish Underwater Photographer tee in White, side: the DS mark on the right sleeve (Printful mockup)"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47010104475834"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-red-back.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-underwater-photographer-red-back.jpg",
+     "alt": "Certified-ish Underwater Photographer tee in Red, back: the full design (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-red-front.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-underwater-photographer-red-front.jpg",
+     "alt": "Certified-ish Underwater Photographer tee in Red, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
+    },
+    {
+     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-red-side.jpg",
+     "contentType": "IMAGE",
+     "filename": "certified-ish-underwater-photographer-red-side.jpg",
+     "alt": "Certified-ish Underwater Photographer tee in Red, side: the DS mark on the right sleeve (Printful mockup)"
+    }
+   ]
+  },
+  "variants": 96,
+  "skus": [
+   "DS-UWP-T-WHT-S",
+   "DS-UWP-T-GRA-3XL"
+  ]
+ }
+]
