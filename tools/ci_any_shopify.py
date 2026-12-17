@@ -119,7 +119,7 @@ def main():
     mode = sys.argv[1]
     if mode == 'hd': return hd()
     import aquatic_order as AO
-    plan, log, media = [], [], {}
+    plan, log, media, redirects = [], [], {}, []
     for d in ANY['designs']:
         h = C.handle(d['code']); dh = h.replace('certified-ish-', 'certified-ish-dark-', 1)
         p = AO.shopify(Q, {'h': h})['productByIdentifier'] or sys.exit(f'no listing {h}')
@@ -136,7 +136,9 @@ def main():
                      'input': {k: v for k, v in inp.items() if k != 'variants'}, 'variants': len(inp['variants']),
                      'pictures': [os.path.basename(x) for x, _ in pictures(d)], 'old_media': [m['id'] for m in p['media']['nodes'] if m['id'] != prev],
                      'skus': [inp['variants'][0]['sku'], inp['variants'][-1]['sku']]})
-        if mode == 'apply':
+        if mode == 'apply' and 'any-colour' in p['tags']:
+            print(d['code'], 'already any-colour: listing left as it is', flush=True)
+        elif mode == 'apply':
             r = AO.shopify(SET, {'id': p['id'], 'input': inp})['productSet']
             ok = not r['userErrors']
             log.append({'code': d['code'], 'set': r['userErrors'] or r['product']['variantsCount']})
@@ -156,14 +158,13 @@ def main():
             order = new[:3] + ([prev] if prev else []) + new[3:]
             r = AO.shopify(MH.REORDER_M, {'id': p['id'], 'moves': [{'id': i, 'newPosition': str(n)} for n, i in enumerate(order)]})['productReorderMedia']
             print(d['code'], 'order', json.dumps(r['mediaUserErrors'] or 'ok'), flush=True)
-            if dk and dk['status'] != 'ARCHIVED':
-                a = AO.shopify(ARCH, {'p': {'id': dk['id'], 'status': 'ARCHIVED'}})['productUpdate']
-                print(d['code'], 'dark archived', json.dumps(a['userErrors'] or a['product']['status']), flush=True)
-            if dk:
-                rr = AO.shopify(RED, {'r': {'path': '/products/' + dk['handle'], 'target': '/products/' + h}})['urlRedirectCreate']
-                print(d['code'], 'redirect', json.dumps(rr['userErrors'] or [rr['urlRedirect']['path'], rr['urlRedirect']['target']]), flush=True)
+        if mode == 'apply' and dk and dk['status'] != 'ARCHIVED':
+            a = AO.shopify(ARCH, {'p': {'id': dk['id'], 'status': 'ARCHIVED'}})['productUpdate']
+            print(d['code'], 'dark archived', json.dumps(a['userErrors'] or a['product']['status']), flush=True)
+        if dk: redirects.append({'path': '/products/' + dk['handle'], 'target': '/products/' + h})   # made through the Shopify connector (the app has no navigation scope)
     os.makedirs(os.path.join(ROOT, 'ci-any'), exist_ok=True)
     json.dump(plan, open(os.path.join(ROOT, 'ci-any', 'shopify-plan.json'), 'w'), indent=1, ensure_ascii=False)
+    json.dump(redirects, open(os.path.join(ROOT, 'ci-any', 'redirects.json'), 'w'), indent=1)
     if media: json.dump(media, open(os.path.join(ROOT, 'ci-any', 'media.json'), 'w'), indent=1)
     print(mode, 'done:', len(plan), 'listings')
 
