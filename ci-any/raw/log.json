@@ -358,5 +358,23 @@
    "front",
    "side"
   ]
+ },
+ "SAR-butter": {
+  "ok": true,
+  "variant": 15167,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SMB-ivory": {
+  "ok": true,
+  "variant": 16524,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
  }
 }
