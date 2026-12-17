@@ -1,0 +1,362 @@
+{
+ "OWD-pink": {
+  "ok": true,
+  "variant": 16542,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "OWD-red": {
+  "ok": true,
+  "variant": 15120,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "AOW-red": {
+  "ok": true,
+  "variant": 15120,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "AOW-ivory": {
+  "ok": true,
+  "variant": 16524,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "ALT-ivory": {
+  "ok": true,
+  "variant": 16524,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "ALT-true-navy": {
+  "ok": true,
+  "variant": 15182,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "BOA-lagoon-blue": {
+  "ok": true,
+  "variant": 17681,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "BOA-black": {
+  "ok": true,
+  "variant": 15115,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "BUO-aqua": {
+  "ok": true,
+  "variant": 21514,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "BUO-graphite": {
+  "ok": true,
+  "variant": 21265,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "CAV-graphite": {
+  "ok": true,
+  "variant": 21265,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "CAV-neon-lemon": {
+  "ok": true,
+  "variant": 52218,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "DEE-true-navy": {
+  "ok": true,
+  "variant": 15182,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "DEE-light-blue": {
+  "ok": true,
+  "variant": 17649,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "DPV-butter": {
+  "ok": true,
+  "variant": 15167,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "DPV-graphite": {
+  "ok": true,
+  "variant": 21265,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "DRI-mint": {
+  "ok": true,
+  "variant": 21528,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "DRI-true-navy": {
+  "ok": true,
+  "variant": 15182,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "FSH-lavender": {
+  "ok": true,
+  "variant": 21258,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "FSH-black": {
+  "ok": true,
+  "variant": 15115,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "ICE-light-blue": {
+  "ok": true,
+  "variant": 17649,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "ICE-graphite": {
+  "ok": true,
+  "variant": 21265,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "NGT-black": {
+  "ok": true,
+  "variant": 15115,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "NGT-butter": {
+  "ok": true,
+  "variant": 15167,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "NTX-neon-lemon": {
+  "ok": true,
+  "variant": 52218,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "NTX-true-navy": {
+  "ok": true,
+  "variant": 15182,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "REB-sage": {
+  "ok": true,
+  "variant": 17708,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "REB-black": {
+  "ok": true,
+  "variant": 15115,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SAR-true-navy": {
+  "ok": true,
+  "variant": 15182,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SAR-mustard": {
+  "ok": true,
+  "variant": 21549,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SRD-butter": {
+  "ok": true,
+  "variant": 15167,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SRD-black": {
+  "ok": true,
+  "variant": 15115,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SID-lagoon-blue": {
+  "ok": true,
+  "variant": 17681,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SID-graphite": {
+  "ok": true,
+  "variant": 21265,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SMB-mustard": {
+  "ok": true,
+  "variant": 21549,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "SMB-true-navy": {
+  "ok": true,
+  "variant": 15182,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "TEC-black": {
+  "ok": true,
+  "variant": 15115,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "TEC-aqua": {
+  "ok": true,
+  "variant": 21514,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "UWP-white": {
+  "ok": true,
+  "variant": 15125,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ },
+ "UWP-red": {
+  "ok": true,
+  "variant": 15120,
+  "views": [
+   "back",
+   "front",
+   "side"
+  ]
+ }
+}
