@@ -1,6 +1,1 @@
-OWD productSet OK {"count": 96}
-OWD pictures added 6
-OWD old pictures off the listing (kept in Files) 3
-OWD order "ok"
-OWD dark archived "ARCHIVED"
-Shopify 200: {'errors': [{'message': 'Access denied for urlRedirectCreate field. Required access: `write_online_store_navigation` access scope.', 'locations': [{'line': 1, 'column': 35}], 'extensions': {'code': 'ACCESS_DENIED', 'documentation': 'https://shopify.dev/api/usage/access-scopes', 'requiredAccess': '`write_online_store_navigation` access scope.'}, 'path': ['urlRedirectCreate']}], 'data': {'urlRedirectCreate': None}, 'extensions': {'cost': {'requestedQueryCost': 10, 'actualQueryCost': 10, 'throttleStatus': {'maximumAvailable': 2000.0, 'currentlyAvailable': 1990, 'restoreRate': 100.0}}}}
+OWD: colour sentence not found in 'The first card in the wallet, and the one that started the whole habit. The Open Water Diver card, redrawn with a wink, '
