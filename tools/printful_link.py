@@ -52,8 +52,8 @@ def targets(only):
         for p in load('printful_n73').plan('dtg'):
             for v in p['variants']:
                 out[v['sku']] = dict(line='n73', ext=str(v['shopify_variant']), variant_id=v['variant_id'], files=fix(p['files']))
-    if 'certifiedish' in only:   # 20 designs x light + dark, front logo + back
-        for p in load('printful_certifiedish').plan('dtg'):
+    if 'certifiedish' in only:   # 17 Dec 2026: 20 listings x 16 colours (any_plan), front logo + back + sleeve, inks by colour
+        for p in load('printful_certifiedish').any_plan():
             for v in p['variants']:
                 out[v['sku']] = dict(line='certifiedish', ext='sku:' + v['sku'], variant_id=v['variant_id'], files=p['files'])
     if 'signature' in only:   # 14 designs x light + dark, front + back + right sleeve

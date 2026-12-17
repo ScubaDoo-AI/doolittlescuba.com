@@ -67,7 +67,53 @@ def plan(route='dtg'):
     return out
 
 
+# ---------- 17 Dec 2026: any design on any of the 16 shirt colours (tools/certifiedish_any.json) ----------
+# Eric: "Certified-ish varied colors in sales and catalog however when purchasing allow for any of the 16 colors", and one
+# listing per design (the 20 Dark listings archived). SKU DS-<code>-T-<colour code>-<size> on the 20 listings
+# (handles certified-ish-<name>-tee). Inks follow the colour: light = black back + black/red logo + navy/red sleeve mark;
+# dark (Black, True Navy, Graphite) = white + white/red; red = white back + white/navy logo and mark (red on red vanishes).
+# plan() above stays: the per-line light/dark files are still what custom_tee.py, organic.py and series_custom.py read.
+import json as _json
+ANY = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'certifiedish_any.json'), encoding='utf-8'))
+ANY_PRICE = dict(zip(SIZES, [float(ANY['price'][0])] * 4 + [float(ANY['price'][1])] * 2))
+_ANY_HANDLE = {'SAR': 'certified-ish-search-and-recovery-tee'}
+
+
+def handle(code):
+    d = next(x for x in ANY['designs'] if x['code'] == code)
+    return _ANY_HANDLE.get(code) or 'certified-ish-' + d['name'].lower().replace(' ', '-') + '-tee'
+
+
+def any_files(code, ink):
+    k = ANY['inks'][ink]
+    return [{'type': 'front', 'url': f"{CDN}CI-front-leftchest_Certified-ish_12x16in_{k['front']}_top2in.png", 'position': AREA},
+            {'type': 'back', 'url': BP.url(f"{CDN}CI-{code}_back_12x16in_{k['back']}.png"), 'position': AREA},
+            {'type': 'sleeve_right', 'url': CDN + SLEEVE_FILE.format(ink=k['sleeve']), 'position': SLEEVE_POS}]
+
+
+def any_plan():
+    """20 designs x 16 colours: one entry per design and colour, six sizes each (1,920 variants)."""
+    import custom_tee as T
+    V = T._variants(); out = []
+    for d in ANY['designs']:
+        for c in ANY['colours']:
+            vs = []
+            for z in SIZES:
+                vid = V.get((c['cc'], z)) or _sys.exit(f"Comfort Colors 1717 {c['cc']} {z} not in Printful's catalog")
+                vs.append(dict(sku=f"DS-{d['code']}-T-{c['sku']}-{z}", size=z, variant_id=vid, cost=round(GARMENT[z] + BACK, 2),
+                               price=ANY_PRICE[z], margin=round(ANY_PRICE[z] - GARMENT[z] - BACK, 2)))
+            out.append(dict(code=d['code'], name=d['name'], handle=handle(d['code']), colour=c['cc'], colour_slug=c['slug'],
+                            ink=c['ink'], lead=c['slug'] == d['lead'], files=any_files(d['code'], c['ink']), variants=vs))
+    return out
+
+
 if __name__ == '__main__':
+    if 'any' in _sys.argv[1:]:
+        P = any_plan(); G = {}
+        for p in P: G.setdefault(p['code'], []).append(p)
+        for code, ps in G.items():
+            print(code, handle(code), len(ps), 'colours', sum(len(p['variants']) for p in ps), 'variants', 'lead', next(p['colour'] for p in ps if p['lead']))
+        print(f"\n{len(G)} listings · {sum(len(p['variants']) for p in P)} variants"); _sys.exit()
     P = plan()
     for p in P:
         v = p['variants']
