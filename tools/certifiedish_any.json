@@ -1,6 +1,6 @@
 {
  "line": "Certified-ish",
- "note": "Any Certified-ish design on any of the 16 shirt colours (Eric, 17 Dec 2026: \"varied colors in sales and catalog however when purchasing allow for any of the 16 colors\"; one listing per design, the Dark listings archived). Inks by colour: light = black back, black + red chest logo, navy + red DS sleeve mark; dark = white back, white + red logo and mark; red = white back, white + navy logo and mark. lead = the colour each listing, card and catalog tile shows first (chosen so the line reads varied); second = the contrasting colour also pictured.",
+ "note": "Any Certified-ish design on any of the 16 shirt colours (Eric, 17 Dec 2026: \"varied colors in sales and catalog however when purchasing allow for any of the 16 colors\"; one listing per design, the Dark listings archived). Inks by colour: light = black back, black + red chest logo, navy + red DS sleeve mark; dark = white back, white + red logo and mark; red = white back, white + navy logo and mark. lead = the colour each listing, card and catalog tile shows first (chosen so the line reads varied); second = the contrasting colour also pictured. Mustard is offered but not used as a lead or second colour (Eric called it dirty for Certified-ish, 25 Oct).",
  "price": [
   "40.00",
   "43.00"
@@ -241,7 +241,7 @@
    "code": "SAR",
    "name": "Search and Recovery",
    "lead": "true-navy",
-   "second": "mustard"
+   "second": "butter"
   },
   {
    "code": "SRD",
@@ -258,7 +258,7 @@
   {
    "code": "SMB",
    "name": "Surface Marker Buoy",
-   "lead": "mustard",
+   "lead": "ivory",
    "second": "true-navy"
   },
   {
