@@ -49,7 +49,7 @@ def copy(cur_html, d):
     lead, second = name_of(d['lead']), name_of(d['second'])
     ps = re.findall(r'<p>(.*?)</p>', cur_html, re.S)
     intro = re.sub(r', full back on an? [^.]+? tee\.', ', full back, printed on the shirt colour you pick.', ps[1])
-    if intro == ps[1]: raise SystemExit(f"{d['code']}: colour sentence not found in {ps[1][:120]!r}")
+    if intro == ps[1] and 'the shirt colour you pick' not in intro: raise SystemExit(f"{d['code']}: colour sentence not found in {ps[1][:120]!r}")
     back = re.search(r'<li>\s*<strong>Back:</strong>(.*?)</li>', cur_html, re.S).group(1).strip()
     cert = re.search(r'back=(cert-[a-z-]+)', cur_html).group(1)
     mk = ('https://doolittlescuba.com/custom/#colour=' + d['lead'] + '&amp;back=' + cert
