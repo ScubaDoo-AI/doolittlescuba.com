@@ -7,7 +7,7 @@
   "dark": {
    "id": "gid://shopify/Product/10398558126266",
    "handle": "certified-ish-dark-open-water-diver-tee",
-   "status": "ACTIVE"
+   "status": "ARCHIVED"
   },
   "input": {
    "descriptionHtml": "<p><strong>Certified-ish — Open Water Diver</strong></p><p>The first card in the wallet, and the one that started the whole habit. The Open Water Diver card, redrawn with a wink, full back, printed on the shirt colour you pick. We’re not instructors and this isn’t a real card; it just looks like one from across the boat.</p><ul>\n<li>\n<strong>Back:</strong> the full Open Water Diver design, drawn by hand.</li>\n<li>\n<strong>Front:</strong> the Certified Diver ~ish logo on the left chest.</li>\n<li>\n<strong>Sleeve:</strong> the DS mark, along the arm hole.</li>\n<li>\n<strong>Shirt:</strong> Comfort Colors 1717, garment-dyed, in any of 16 colours. Water-based ink, printed to order: black on the light colours; white on Black, True Navy and Graphite; white with a navy accent on Red.</li>\n</ul><p>Photos are mockups on Blossom and Red; the design preview is watermarked. <a href=\"https://doolittlescuba.com/custom/#colour=pink&amp;back=cert-open-water&amp;bsize=full&amp;chest=none&amp;sleeve=dsmark&amp;spos=right\">Make it yours</a>: the design full front, your own line.</p>",
@@ -106,50 +106,25 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-pink-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-open-water-diver-pink-back.jpg",
-     "alt": "Certified-ish Open Water Diver tee in Blossom, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-pink-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-open-water-diver-pink-front.jpg",
-     "alt": "Certified-ish Open Water Diver tee in Blossom, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-pink-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-open-water-diver-pink-side.jpg",
-     "alt": "Certified-ish Open Water Diver tee in Blossom, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010088255674"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-red-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-open-water-diver-red-back.jpg",
-     "alt": "Certified-ish Open Water Diver tee in Red, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-red-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-open-water-diver-red-front.jpg",
-     "alt": "Certified-ish Open Water Diver tee in Red, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/OWD-red-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-open-water-diver-red-side.jpg",
-     "alt": "Certified-ish Open Water Diver tee in Red, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-open-water-diver-ci-pink-back.webp",
+   "hd-cert-open-water-diver-ci-pink-front.webp",
+   "hd-cert-open-water-diver-ci-pink-side.webp",
+   "hd-cert-open-water-diver-ci-red-back.webp",
+   "hd-cert-open-water-diver-ci-red-front.webp",
+   "hd-cert-open-water-diver-ci-red-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/48370717425850",
+   "gid://shopify/MediaImage/48370717458618",
+   "gid://shopify/MediaImage/48370717491386",
+   "gid://shopify/MediaImage/48370717524154",
+   "gid://shopify/MediaImage/48370717556922",
+   "gid://shopify/MediaImage/48370717589690"
+  ],
   "skus": [
    "DS-OWD-T-BLS-S",
    "DS-OWD-T-GRA-3XL"
@@ -262,50 +237,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-red-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-advanced-open-water-diver-red-back.jpg",
-     "alt": "Certified-ish Advanced Open Water Diver tee in Red, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-red-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-advanced-open-water-diver-red-front.jpg",
-     "alt": "Certified-ish Advanced Open Water Diver tee in Red, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-red-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-advanced-open-water-diver-red-side.jpg",
-     "alt": "Certified-ish Advanced Open Water Diver tee in Red, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010088943802"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-ivory-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-advanced-open-water-diver-ivory-back.jpg",
-     "alt": "Certified-ish Advanced Open Water Diver tee in Ivory, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-ivory-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-advanced-open-water-diver-ivory-front.jpg",
-     "alt": "Certified-ish Advanced Open Water Diver tee in Ivory, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/AOW-ivory-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-advanced-open-water-diver-ivory-side.jpg",
-     "alt": "Certified-ish Advanced Open Water Diver tee in Ivory, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-advanced-open-water-diver-ci-red-back.webp",
+   "hd-cert-advanced-open-water-diver-ci-red-front.webp",
+   "hd-cert-advanced-open-water-diver-ci-red-side.webp",
+   "hd-cert-advanced-open-water-diver-ci-ivory-back.webp",
+   "hd-cert-advanced-open-water-diver-ci-ivory-front.webp",
+   "hd-cert-advanced-open-water-diver-ci-ivory-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623275839674",
+   "gid://shopify/MediaImage/47623275806906",
+   "gid://shopify/MediaImage/47623275872442"
+  ],
   "skus": [
    "DS-AOW-T-RED-S",
    "DS-AOW-T-GRA-3XL"
@@ -418,50 +365,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-ivory-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-altitude-diver-ivory-back.jpg",
-     "alt": "Certified-ish Altitude Diver tee in Ivory, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-ivory-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-altitude-diver-ivory-front.jpg",
-     "alt": "Certified-ish Altitude Diver tee in Ivory, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-ivory-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-altitude-diver-ivory-side.jpg",
-     "alt": "Certified-ish Altitude Diver tee in Ivory, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010089664698"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-true-navy-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-altitude-diver-true-navy-back.jpg",
-     "alt": "Certified-ish Altitude Diver tee in True Navy, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-true-navy-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-altitude-diver-true-navy-front.jpg",
-     "alt": "Certified-ish Altitude Diver tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ALT-true-navy-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-altitude-diver-true-navy-side.jpg",
-     "alt": "Certified-ish Altitude Diver tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-altitude-diver-ci-ivory-back.webp",
+   "hd-cert-altitude-diver-ci-ivory-front.webp",
+   "hd-cert-altitude-diver-ci-ivory-side.webp",
+   "hd-cert-altitude-diver-ci-true-navy-back.webp",
+   "hd-cert-altitude-diver-ci-true-navy-front.webp",
+   "hd-cert-altitude-diver-ci-true-navy-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623282720954",
+   "gid://shopify/MediaImage/47623282688186",
+   "gid://shopify/MediaImage/47623282753722"
+  ],
   "skus": [
    "DS-ALT-T-IVY-S",
    "DS-ALT-T-GRA-3XL"
@@ -574,50 +493,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-lagoon-blue-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-boat-diver-lagoon-blue-back.jpg",
-     "alt": "Certified-ish Boat Diver tee in Lagoon Blue, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-lagoon-blue-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-boat-diver-lagoon-blue-front.jpg",
-     "alt": "Certified-ish Boat Diver tee in Lagoon Blue, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-lagoon-blue-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-boat-diver-lagoon-blue-side.jpg",
-     "alt": "Certified-ish Boat Diver tee in Lagoon Blue, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010090320058"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-black-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-boat-diver-black-back.jpg",
-     "alt": "Certified-ish Boat Diver tee in Black, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-black-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-boat-diver-black-front.jpg",
-     "alt": "Certified-ish Boat Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BOA-black-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-boat-diver-black-side.jpg",
-     "alt": "Certified-ish Boat Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-boat-diver-ci-lagoon-blue-back.webp",
+   "hd-cert-boat-diver-ci-lagoon-blue-front.webp",
+   "hd-cert-boat-diver-ci-lagoon-blue-side.webp",
+   "hd-cert-boat-diver-ci-black-back.webp",
+   "hd-cert-boat-diver-ci-black-front.webp",
+   "hd-cert-boat-diver-ci-black-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623288684730",
+   "gid://shopify/MediaImage/47623288651962",
+   "gid://shopify/MediaImage/47623288717498"
+  ],
   "skus": [
    "DS-BOA-T-LAG-S",
    "DS-BOA-T-GRA-3XL"
@@ -730,50 +621,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-aqua-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-buoyancy-aqua-back.jpg",
-     "alt": "Certified-ish Buoyancy tee in Chalky Mint, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-aqua-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-buoyancy-aqua-front.jpg",
-     "alt": "Certified-ish Buoyancy tee in Chalky Mint, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-aqua-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-buoyancy-aqua-side.jpg",
-     "alt": "Certified-ish Buoyancy tee in Chalky Mint, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010090746042"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-graphite-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-buoyancy-graphite-back.jpg",
-     "alt": "Certified-ish Buoyancy tee in Graphite, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-graphite-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-buoyancy-graphite-front.jpg",
-     "alt": "Certified-ish Buoyancy tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/BUO-graphite-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-buoyancy-graphite-side.jpg",
-     "alt": "Certified-ish Buoyancy tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-buoyancy-ci-aqua-back.webp",
+   "hd-cert-buoyancy-ci-aqua-front.webp",
+   "hd-cert-buoyancy-ci-aqua-side.webp",
+   "hd-cert-buoyancy-ci-graphite-back.webp",
+   "hd-cert-buoyancy-ci-graphite-front.webp",
+   "hd-cert-buoyancy-ci-graphite-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623294943418",
+   "gid://shopify/MediaImage/47623294910650",
+   "gid://shopify/MediaImage/47623294976186"
+  ],
   "skus": [
    "DS-BUO-T-CMT-S",
    "DS-BUO-T-GRA-3XL"
@@ -886,50 +749,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-graphite-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-cave-diver-graphite-back.jpg",
-     "alt": "Certified-ish Cave Diver tee in Graphite, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-graphite-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-cave-diver-graphite-front.jpg",
-     "alt": "Certified-ish Cave Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-graphite-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-cave-diver-graphite-side.jpg",
-     "alt": "Certified-ish Cave Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010096021690"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-neon-lemon-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-cave-diver-neon-lemon-back.jpg",
-     "alt": "Certified-ish Cave Diver tee in Neon Lemon, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-neon-lemon-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-cave-diver-neon-lemon-front.jpg",
-     "alt": "Certified-ish Cave Diver tee in Neon Lemon, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/CAV-neon-lemon-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-cave-diver-neon-lemon-side.jpg",
-     "alt": "Certified-ish Cave Diver tee in Neon Lemon, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-cave-diver-ci-graphite-back.webp",
+   "hd-cert-cave-diver-ci-graphite-front.webp",
+   "hd-cert-cave-diver-ci-graphite-side.webp",
+   "hd-cert-cave-diver-ci-neon-lemon-back.webp",
+   "hd-cert-cave-diver-ci-neon-lemon-front.webp",
+   "hd-cert-cave-diver-ci-neon-lemon-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623300415674",
+   "gid://shopify/MediaImage/47623300382906",
+   "gid://shopify/MediaImage/47623300448442"
+  ],
   "skus": [
    "DS-CAV-T-GRA-S",
    "DS-CAV-T-TNV-3XL"
@@ -1042,50 +877,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-true-navy-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-deep-diver-true-navy-back.jpg",
-     "alt": "Certified-ish Deep Diver tee in True Navy, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-true-navy-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-deep-diver-true-navy-front.jpg",
-     "alt": "Certified-ish Deep Diver tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-true-navy-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-deep-diver-true-navy-side.jpg",
-     "alt": "Certified-ish Deep Diver tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010096119994"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-light-blue-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-deep-diver-light-blue-back.jpg",
-     "alt": "Certified-ish Deep Diver tee in Chambray, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-light-blue-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-deep-diver-light-blue-front.jpg",
-     "alt": "Certified-ish Deep Diver tee in Chambray, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DEE-light-blue-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-deep-diver-light-blue-side.jpg",
-     "alt": "Certified-ish Deep Diver tee in Chambray, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-deep-diver-ci-true-navy-back.webp",
+   "hd-cert-deep-diver-ci-true-navy-front.webp",
+   "hd-cert-deep-diver-ci-true-navy-side.webp",
+   "hd-cert-deep-diver-ci-light-blue-back.webp",
+   "hd-cert-deep-diver-ci-light-blue-front.webp",
+   "hd-cert-deep-diver-ci-light-blue-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623304741050",
+   "gid://shopify/MediaImage/47623304708282",
+   "gid://shopify/MediaImage/47623304773818"
+  ],
   "skus": [
    "DS-DEE-T-TNV-S",
    "DS-DEE-T-GRA-3XL"
@@ -1198,50 +1005,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-butter-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-dpv-diver-butter-back.jpg",
-     "alt": "Certified-ish DPV Diver tee in Butter, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-butter-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-dpv-diver-butter-front.jpg",
-     "alt": "Certified-ish DPV Diver tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-butter-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-dpv-diver-butter-side.jpg",
-     "alt": "Certified-ish DPV Diver tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010096382138"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-graphite-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-dpv-diver-graphite-back.jpg",
-     "alt": "Certified-ish DPV Diver tee in Graphite, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-graphite-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-dpv-diver-graphite-front.jpg",
-     "alt": "Certified-ish DPV Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DPV-graphite-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-dpv-diver-graphite-side.jpg",
-     "alt": "Certified-ish DPV Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-dpv-diver-ci-butter-back.webp",
+   "hd-cert-dpv-diver-ci-butter-front.webp",
+   "hd-cert-dpv-diver-ci-butter-side.webp",
+   "hd-cert-dpv-diver-ci-graphite-back.webp",
+   "hd-cert-dpv-diver-ci-graphite-front.webp",
+   "hd-cert-dpv-diver-ci-graphite-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623308968122",
+   "gid://shopify/MediaImage/47623308935354",
+   "gid://shopify/MediaImage/47623309000890"
+  ],
   "skus": [
    "DS-DPV-T-BUT-S",
    "DS-DPV-T-GRA-3XL"
@@ -1354,50 +1133,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-mint-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-drift-diver-mint-back.jpg",
-     "alt": "Certified-ish Drift Diver tee in Island Reef, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-mint-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-drift-diver-mint-front.jpg",
-     "alt": "Certified-ish Drift Diver tee in Island Reef, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-mint-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-drift-diver-mint-side.jpg",
-     "alt": "Certified-ish Drift Diver tee in Island Reef, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010096480442"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-true-navy-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-drift-diver-true-navy-back.jpg",
-     "alt": "Certified-ish Drift Diver tee in True Navy, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-true-navy-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-drift-diver-true-navy-front.jpg",
-     "alt": "Certified-ish Drift Diver tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/DRI-true-navy-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-drift-diver-true-navy-side.jpg",
-     "alt": "Certified-ish Drift Diver tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-drift-diver-ci-mint-back.webp",
+   "hd-cert-drift-diver-ci-mint-front.webp",
+   "hd-cert-drift-diver-ci-mint-side.webp",
+   "hd-cert-drift-diver-ci-true-navy-back.webp",
+   "hd-cert-drift-diver-ci-true-navy-front.webp",
+   "hd-cert-drift-diver-ci-true-navy-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623314407610",
+   "gid://shopify/MediaImage/47623314374842",
+   "gid://shopify/MediaImage/47623314440378"
+  ],
   "skus": [
    "DS-DRI-T-IRF-S",
    "DS-DRI-T-GRA-3XL"
@@ -1510,50 +1261,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-lavender-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-fish-id-lavender-back.jpg",
-     "alt": "Certified-ish Fish ID tee in Orchid, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-lavender-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-fish-id-lavender-front.jpg",
-     "alt": "Certified-ish Fish ID tee in Orchid, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-lavender-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-fish-id-lavender-side.jpg",
-     "alt": "Certified-ish Fish ID tee in Orchid, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010096775354"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-black-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-fish-id-black-back.jpg",
-     "alt": "Certified-ish Fish ID tee in Black, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-black-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-fish-id-black-front.jpg",
-     "alt": "Certified-ish Fish ID tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/FSH-black-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-fish-id-black-side.jpg",
-     "alt": "Certified-ish Fish ID tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-fish-id-ci-lavender-back.webp",
+   "hd-cert-fish-id-ci-lavender-front.webp",
+   "hd-cert-fish-id-ci-lavender-side.webp",
+   "hd-cert-fish-id-ci-black-back.webp",
+   "hd-cert-fish-id-ci-black-front.webp",
+   "hd-cert-fish-id-ci-black-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623319027898",
+   "gid://shopify/MediaImage/47623318995130",
+   "gid://shopify/MediaImage/47623319060666"
+  ],
   "skus": [
    "DS-FSH-T-ORC-S",
    "DS-FSH-T-GRA-3XL"
@@ -1666,50 +1389,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-light-blue-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-ice-diver-light-blue-back.jpg",
-     "alt": "Certified-ish Ice Diver tee in Chambray, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-light-blue-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-ice-diver-light-blue-front.jpg",
-     "alt": "Certified-ish Ice Diver tee in Chambray, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-light-blue-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-ice-diver-light-blue-side.jpg",
-     "alt": "Certified-ish Ice Diver tee in Chambray, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010099003578"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-graphite-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-ice-diver-graphite-back.jpg",
-     "alt": "Certified-ish Ice Diver tee in Graphite, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-graphite-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-ice-diver-graphite-front.jpg",
-     "alt": "Certified-ish Ice Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/ICE-graphite-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-ice-diver-graphite-side.jpg",
-     "alt": "Certified-ish Ice Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-ice-diver-ci-light-blue-back.webp",
+   "hd-cert-ice-diver-ci-light-blue-front.webp",
+   "hd-cert-ice-diver-ci-light-blue-side.webp",
+   "hd-cert-ice-diver-ci-graphite-back.webp",
+   "hd-cert-ice-diver-ci-graphite-front.webp",
+   "hd-cert-ice-diver-ci-graphite-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623324238010",
+   "gid://shopify/MediaImage/47623324205242",
+   "gid://shopify/MediaImage/47623324270778"
+  ],
   "skus": [
    "DS-ICE-T-CHM-S",
    "DS-ICE-T-GRA-3XL"
@@ -1822,50 +1517,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-black-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-night-diver-black-back.jpg",
-     "alt": "Certified-ish Night Diver tee in Black, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-black-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-night-diver-black-front.jpg",
-     "alt": "Certified-ish Night Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-black-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-night-diver-black-side.jpg",
-     "alt": "Certified-ish Night Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010099232954"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-butter-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-night-diver-butter-back.jpg",
-     "alt": "Certified-ish Night Diver tee in Butter, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-butter-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-night-diver-butter-front.jpg",
-     "alt": "Certified-ish Night Diver tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NGT-butter-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-night-diver-butter-side.jpg",
-     "alt": "Certified-ish Night Diver tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-night-diver-ci-black-back.webp",
+   "hd-cert-night-diver-ci-black-front.webp",
+   "hd-cert-night-diver-ci-black-side.webp",
+   "hd-cert-night-diver-ci-butter-back.webp",
+   "hd-cert-night-diver-ci-butter-front.webp",
+   "hd-cert-night-diver-ci-butter-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623329448122",
+   "gid://shopify/MediaImage/47623329415354",
+   "gid://shopify/MediaImage/47623329480890"
+  ],
   "skus": [
    "DS-NGT-T-BLK-S",
    "DS-NGT-T-GRA-3XL"
@@ -1978,50 +1645,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-neon-lemon-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-nitrox-neon-lemon-back.jpg",
-     "alt": "Certified-ish Nitrox tee in Neon Lemon, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-neon-lemon-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-nitrox-neon-lemon-front.jpg",
-     "alt": "Certified-ish Nitrox tee in Neon Lemon, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-neon-lemon-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-nitrox-neon-lemon-side.jpg",
-     "alt": "Certified-ish Nitrox tee in Neon Lemon, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010099331258"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-true-navy-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-nitrox-true-navy-back.jpg",
-     "alt": "Certified-ish Nitrox tee in True Navy, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-true-navy-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-nitrox-true-navy-front.jpg",
-     "alt": "Certified-ish Nitrox tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/NTX-true-navy-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-nitrox-true-navy-side.jpg",
-     "alt": "Certified-ish Nitrox tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-nitrox-ci-neon-lemon-back.webp",
+   "hd-cert-nitrox-ci-neon-lemon-front.webp",
+   "hd-cert-nitrox-ci-neon-lemon-side.webp",
+   "hd-cert-nitrox-ci-true-navy-back.webp",
+   "hd-cert-nitrox-ci-true-navy-front.webp",
+   "hd-cert-nitrox-ci-true-navy-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623334691002",
+   "gid://shopify/MediaImage/47623334658234",
+   "gid://shopify/MediaImage/47623334723770"
+  ],
   "skus": [
    "DS-NTX-T-NLM-S",
    "DS-NTX-T-GRA-3XL"
@@ -2134,50 +1773,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-sage-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-rebreather-diver-sage-back.jpg",
-     "alt": "Certified-ish Rebreather Diver tee in Bay, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-sage-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-rebreather-diver-sage-front.jpg",
-     "alt": "Certified-ish Rebreather Diver tee in Bay, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-sage-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-rebreather-diver-sage-side.jpg",
-     "alt": "Certified-ish Rebreather Diver tee in Bay, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010099593402"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-black-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-rebreather-diver-black-back.jpg",
-     "alt": "Certified-ish Rebreather Diver tee in Black, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-black-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-rebreather-diver-black-front.jpg",
-     "alt": "Certified-ish Rebreather Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/REB-black-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-rebreather-diver-black-side.jpg",
-     "alt": "Certified-ish Rebreather Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-rebreather-diver-ci-sage-back.webp",
+   "hd-cert-rebreather-diver-ci-sage-front.webp",
+   "hd-cert-rebreather-diver-ci-sage-side.webp",
+   "hd-cert-rebreather-diver-ci-black-back.webp",
+   "hd-cert-rebreather-diver-ci-black-front.webp",
+   "hd-cert-rebreather-diver-ci-black-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623340196026",
+   "gid://shopify/MediaImage/47623340163258",
+   "gid://shopify/MediaImage/47623340228794"
+  ],
   "skus": [
    "DS-REB-T-BAY-S",
    "DS-REB-T-GRA-3XL"
@@ -2290,50 +1901,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-true-navy-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-search-and-recovery-true-navy-back.jpg",
-     "alt": "Certified-ish Search and Recovery tee in True Navy, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-true-navy-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-search-and-recovery-true-navy-front.jpg",
-     "alt": "Certified-ish Search and Recovery tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-true-navy-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-search-and-recovery-true-navy-side.jpg",
-     "alt": "Certified-ish Search and Recovery tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010099691706"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-butter-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-search-and-recovery-butter-back.jpg",
-     "alt": "Certified-ish Search and Recovery tee in Butter, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-butter-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-search-and-recovery-butter-front.jpg",
-     "alt": "Certified-ish Search and Recovery tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SAR-butter-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-search-and-recovery-butter-side.jpg",
-     "alt": "Certified-ish Search and Recovery tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-search-and-recovery-ci-true-navy-back.webp",
+   "hd-cert-search-and-recovery-ci-true-navy-front.webp",
+   "hd-cert-search-and-recovery-ci-true-navy-side.webp",
+   "hd-cert-search-and-recovery-ci-butter-back.webp",
+   "hd-cert-search-and-recovery-ci-butter-front.webp",
+   "hd-cert-search-and-recovery-ci-butter-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623344980154",
+   "gid://shopify/MediaImage/47623344947386",
+   "gid://shopify/MediaImage/47623345012922"
+  ],
   "skus": [
    "DS-SAR-T-TNV-S",
    "DS-SAR-T-GRA-3XL"
@@ -2446,50 +2029,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-butter-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-self-reliant-diver-butter-back.jpg",
-     "alt": "Certified-ish Self-Reliant Diver tee in Butter, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-butter-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-self-reliant-diver-butter-front.jpg",
-     "alt": "Certified-ish Self-Reliant Diver tee in Butter, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-butter-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-self-reliant-diver-butter-side.jpg",
-     "alt": "Certified-ish Self-Reliant Diver tee in Butter, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010103296186"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-black-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-self-reliant-diver-black-back.jpg",
-     "alt": "Certified-ish Self-Reliant Diver tee in Black, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-black-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-self-reliant-diver-black-front.jpg",
-     "alt": "Certified-ish Self-Reliant Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SRD-black-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-self-reliant-diver-black-side.jpg",
-     "alt": "Certified-ish Self-Reliant Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-self-reliant-diver-ci-butter-back.webp",
+   "hd-cert-self-reliant-diver-ci-butter-front.webp",
+   "hd-cert-self-reliant-diver-ci-butter-side.webp",
+   "hd-cert-self-reliant-diver-ci-black-back.webp",
+   "hd-cert-self-reliant-diver-ci-black-front.webp",
+   "hd-cert-self-reliant-diver-ci-black-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623349633210",
+   "gid://shopify/MediaImage/47623349600442",
+   "gid://shopify/MediaImage/47623349665978"
+  ],
   "skus": [
    "DS-SRD-T-BUT-S",
    "DS-SRD-T-GRA-3XL"
@@ -2602,50 +2157,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-lagoon-blue-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-sidemount-diver-lagoon-blue-back.jpg",
-     "alt": "Certified-ish Sidemount Diver tee in Lagoon Blue, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-lagoon-blue-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-sidemount-diver-lagoon-blue-front.jpg",
-     "alt": "Certified-ish Sidemount Diver tee in Lagoon Blue, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-lagoon-blue-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-sidemount-diver-lagoon-blue-side.jpg",
-     "alt": "Certified-ish Sidemount Diver tee in Lagoon Blue, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010103722170"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-graphite-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-sidemount-diver-graphite-back.jpg",
-     "alt": "Certified-ish Sidemount Diver tee in Graphite, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-graphite-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-sidemount-diver-graphite-front.jpg",
-     "alt": "Certified-ish Sidemount Diver tee in Graphite, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SID-graphite-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-sidemount-diver-graphite-side.jpg",
-     "alt": "Certified-ish Sidemount Diver tee in Graphite, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-sidemount-diver-ci-lagoon-blue-back.webp",
+   "hd-cert-sidemount-diver-ci-lagoon-blue-front.webp",
+   "hd-cert-sidemount-diver-ci-lagoon-blue-side.webp",
+   "hd-cert-sidemount-diver-ci-graphite-back.webp",
+   "hd-cert-sidemount-diver-ci-graphite-front.webp",
+   "hd-cert-sidemount-diver-ci-graphite-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623355433146",
+   "gid://shopify/MediaImage/47623355400378",
+   "gid://shopify/MediaImage/47623355465914"
+  ],
   "skus": [
    "DS-SID-T-LAG-S",
    "DS-SID-T-GRA-3XL"
@@ -2758,50 +2285,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-ivory-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-surface-marker-buoy-ivory-back.jpg",
-     "alt": "Certified-ish Surface Marker Buoy tee in Ivory, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-ivory-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-surface-marker-buoy-ivory-front.jpg",
-     "alt": "Certified-ish Surface Marker Buoy tee in Ivory, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-ivory-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-surface-marker-buoy-ivory-side.jpg",
-     "alt": "Certified-ish Surface Marker Buoy tee in Ivory, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010103886010"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-true-navy-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-surface-marker-buoy-true-navy-back.jpg",
-     "alt": "Certified-ish Surface Marker Buoy tee in True Navy, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-true-navy-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-surface-marker-buoy-true-navy-front.jpg",
-     "alt": "Certified-ish Surface Marker Buoy tee in True Navy, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/SMB-true-navy-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-surface-marker-buoy-true-navy-side.jpg",
-     "alt": "Certified-ish Surface Marker Buoy tee in True Navy, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-surface-marker-buoy-ci-ivory-back.webp",
+   "hd-cert-surface-marker-buoy-ci-ivory-front.webp",
+   "hd-cert-surface-marker-buoy-ci-ivory-side.webp",
+   "hd-cert-surface-marker-buoy-ci-true-navy-back.webp",
+   "hd-cert-surface-marker-buoy-ci-true-navy-front.webp",
+   "hd-cert-surface-marker-buoy-ci-true-navy-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623360282810",
+   "gid://shopify/MediaImage/47623360250042",
+   "gid://shopify/MediaImage/47623360315578"
+  ],
   "skus": [
    "DS-SMB-T-IVY-S",
    "DS-SMB-T-GRA-3XL"
@@ -2914,50 +2413,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-black-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-tech-diver-black-back.jpg",
-     "alt": "Certified-ish Tech Diver tee in Black, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-black-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-tech-diver-black-front.jpg",
-     "alt": "Certified-ish Tech Diver tee in Black, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-black-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-tech-diver-black-side.jpg",
-     "alt": "Certified-ish Tech Diver tee in Black, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010104082618"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-aqua-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-tech-diver-aqua-back.jpg",
-     "alt": "Certified-ish Tech Diver tee in Chalky Mint, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-aqua-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-tech-diver-aqua-front.jpg",
-     "alt": "Certified-ish Tech Diver tee in Chalky Mint, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/TEC-aqua-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-tech-diver-aqua-side.jpg",
-     "alt": "Certified-ish Tech Diver tee in Chalky Mint, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-tech-diver-ci-black-back.webp",
+   "hd-cert-tech-diver-ci-black-front.webp",
+   "hd-cert-tech-diver-ci-black-side.webp",
+   "hd-cert-tech-diver-ci-aqua-back.webp",
+   "hd-cert-tech-diver-ci-aqua-front.webp",
+   "hd-cert-tech-diver-ci-aqua-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623366901946",
+   "gid://shopify/MediaImage/47623366869178",
+   "gid://shopify/MediaImage/47623366934714"
+  ],
   "skus": [
    "DS-TEC-T-BLK-S",
    "DS-TEC-T-GRA-3XL"
@@ -3070,50 +2541,22 @@
       }
      ]
     }
-   ],
-   "files": [
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-white-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-underwater-photographer-white-back.jpg",
-     "alt": "Certified-ish Underwater Photographer tee in White, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-white-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-underwater-photographer-white-front.jpg",
-     "alt": "Certified-ish Underwater Photographer tee in White, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-white-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-underwater-photographer-white-side.jpg",
-     "alt": "Certified-ish Underwater Photographer tee in White, side: the DS mark on the right sleeve (Printful mockup)"
-    },
-    {
-     "id": "gid://shopify/MediaImage/47010104475834"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-red-back.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-underwater-photographer-red-back.jpg",
-     "alt": "Certified-ish Underwater Photographer tee in Red, back: the full design (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-red-front.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-underwater-photographer-red-front.jpg",
-     "alt": "Certified-ish Underwater Photographer tee in Red, front: the Certified Diver ~ish logo on the left chest (Printful mockup)"
-    },
-    {
-     "originalSource": "https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/ci-any-colour/ci-any/hd/UWP-red-side.jpg",
-     "contentType": "IMAGE",
-     "filename": "certified-ish-underwater-photographer-red-side.jpg",
-     "alt": "Certified-ish Underwater Photographer tee in Red, side: the DS mark on the right sleeve (Printful mockup)"
-    }
    ]
   },
   "variants": 96,
+  "pictures": [
+   "hd-cert-underwater-photographer-ci-white-back.webp",
+   "hd-cert-underwater-photographer-ci-white-front.webp",
+   "hd-cert-underwater-photographer-ci-white-side.webp",
+   "hd-cert-underwater-photographer-ci-red-back.webp",
+   "hd-cert-underwater-photographer-ci-red-front.webp",
+   "hd-cert-underwater-photographer-ci-red-side.webp"
+  ],
+  "old_media": [
+   "gid://shopify/MediaImage/47623372275898",
+   "gid://shopify/MediaImage/47623372243130",
+   "gid://shopify/MediaImage/47623372308666"
+  ],
   "skus": [
    "DS-UWP-T-WHT-S",
    "DS-UWP-T-GRA-3XL"
