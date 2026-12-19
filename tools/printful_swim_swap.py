@@ -4,7 +4,7 @@
   PRINTFUL_TOKEN=… tools/printful_swim_swap.py            # dry run: current files per variant and what would be sent
   PRINTFUL_TOKEN=… tools/printful_swim_swap.py --apply    # send
 
-Plan: tools/data/swim_swaps.json, {sync_product_id: {placement type: file URL}}. Placements not in the plan keep their
+Plan: tools/data/swim_swaps.json, {sync_product_id or "@<shopify variant id>": {placement type: file URL}}. Placements not in the plan keep their
 current file (sent back by id); options (stitch colour etc.) are sent back unchanged. Previews and mockups are left alone.
 Added 19 Dec 2026 for the cleaned DS-SWIM-35 lobster repeat (Lobster Swim Trunks, Lobster Board Shorts).
 """
@@ -28,6 +28,10 @@ def call(path, method='GET', body=None):
 
 done = fail = 0
 for pid, plan in PLAN.items():
+    if pid.startswith('@'):   # a Shopify variant id: resolve its Printful sync product
+        r = call(f'/sync/variant/{pid}')
+        if 'result' not in r: print('cannot resolve', pid, r); fail += 1; continue
+        pid = str(r['result']['sync_variant']['sync_product_id'])
     det = call(f'/sync/products/{pid}')['result']
     print(f"\n== {det['sync_product']['name']} ({pid}) ==")
     for v in det['sync_variants']:
