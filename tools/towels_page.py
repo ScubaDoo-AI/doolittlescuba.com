@@ -145,8 +145,12 @@ COAST_PRICE = '$49 · $59'
 def coast_card(b):
     img = lambda n: f'/img/towels/coastal/{n}.webp?v={ver(f"img/towels/coastal/{n}.webp")}'
     if b['live']:
-        buy = (f'<a class="txt" href="{SHOP}/products/{b["handle_sat"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-SAT">Satellite &rarr;</a> '
-               f'<a class="txt" href="{SHOP}/products/{b["handle_night"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-NIGHT">Night Lights &rarr;</a>')
+        # 19 Dec 2026: on sale. Each look is two products (36 x 72 in handle, 30 x 60 in handle + "-30x60"), so link both sizes.
+        def look(name, h, tag):
+            return (f'<span class="ct-look">{name}: '
+                    f'<a class="txt" href="{SHOP}/products/{h}-30x60" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-{tag}-30">30&times;60</a> &middot; '
+                    f'<a class="txt" href="{SHOP}/products/{h}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-{tag}-36">36&times;72 &rarr;</a></span> ')
+        buy = look('Satellite', b['handle_sat'], 'SAT') + look('Night Lights', b['handle_night'], 'NIGHT')
     else:
         buy = '<span class="bt-soon">Coming soon</span>'
     return (f'<figure class="sh tw bt" id="c-{b["img"]}" data-kind="towel" data-line="coastal-map" data-slug="{b["handle_sat"]}" data-code="{b["code"]}" data-price="$49">'
@@ -199,6 +203,8 @@ STYLE = '''<style>
 .tw-code{font-size:var(--s-1);color:var(--muted);margin-left:auto}
 .tw-buy{display:flex;align-items:baseline;gap:12px;margin-top:4px}
 .tw-buy .price{font-weight:700;color:#B8862B}
+.tw-buy:has(.ct-look){flex-wrap:wrap;gap:2px 12px}
+.ct-look{flex:1 0 100%;font-size:.92em;color:#4A5A6E}
 .tw-specs{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;max-width:72ch}
 .tw-specs dt{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .tw-specs dd{margin:0}
