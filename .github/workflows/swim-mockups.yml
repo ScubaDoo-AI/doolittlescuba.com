@@ -8,6 +8,14 @@ on:
         description: 'list | render'
         required: true
         default: 'render'
+      only:
+        description: 'optional: Shopify variant keys (@id,@id) to render'
+        required: false
+        default: ''
+      allgroups:
+        description: '1 = every option group'
+        required: false
+        default: '0'
 permissions:
   contents: read
 jobs:
@@ -22,8 +30,11 @@ jobs:
         env:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           M: ${{ inputs.mode }}
+          ONLY: ${{ inputs.only }}
+          ALLGROUPS: ${{ inputs.allgroups }}
         run: |
           [[ "$M" == list || "$M" == render ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$ONLY" =~ ^[@0-9,]*$ && "$ALLGROUPS" =~ ^[01]$ ]] || { echo "::error::bad input"; exit 1; }
           set -o pipefail
           if [ "$M" = list ]; then python -u tools/swim_mockups.py list | tee mockups.log; mkdir -p mockups; cp mockups.log mockups/; else python -u tools/swim_mockups.py render mockups | tee mockups.log; fi
       - uses: actions/upload-artifact@v4

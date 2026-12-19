@@ -58,7 +58,10 @@ if sys.argv[1] == 'list':
 
 out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 index = {}
+ONLY = [x for x in os.environ.get('ONLY', '').split(',') if x]          # Shopify variant keys to render (default: all)
+ALLGROUPS = os.environ.get('ALLGROUPS') == '1'                          # every option group (to pick views)
 for key, plan in PLAN.items():
+    if ONLY and key not in ONLY: continue
     sv = call(f'/sync/variant/{key}')['result']['sync_variant']
     det = call(f"/sync/products/{sv['sync_product_id']}")['result']
     title = det['sync_product']['name']
@@ -76,6 +79,7 @@ for key, plan in PLAN.items():
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])
     body = {'variant_ids': [vid], 'format': 'jpg', 'width': 2000, 'files': files, 'option_groups': groups}
+    if ALLGROUPS: body.pop('option_groups')
     r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
     if 'result' not in r:   # group names differ: fall back to everything the generator offers
         body.pop('option_groups'); r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
