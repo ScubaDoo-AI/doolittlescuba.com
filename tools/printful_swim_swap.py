@@ -31,7 +31,8 @@ for pid, plan in PLAN.items():
     det = call(f'/sync/products/{pid}')['result']
     print(f"\n== {det['sync_product']['name']} ({pid}) ==")
     for v in det['sync_variants']:
-        files = [f for f in (v.get('files') or []) if f.get('type') not in ('preview', 'mockup')]
+        # the sync API reports the front placement as 'default' but only accepts 'front' on write
+        files = [dict(f, type='front' if f.get('type') == 'default' else f.get('type')) for f in (v.get('files') or []) if f.get('type') not in ('preview', 'mockup')]
         new = [{'type': f['type'], 'url': plan[f['type']]} if f['type'] in plan else {'type': f['type'], 'id': f['id']} for f in files]
         missing = set(plan) - {f['type'] for f in files}
         print(f"  {v['name']}: " + ', '.join(f"{f['type']}={f.get('filename')}" for f in files) + (f'  (plan has extra {missing})' if missing else ''))
