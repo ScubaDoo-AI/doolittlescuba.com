@@ -79,7 +79,10 @@ for key, plan in PLAN.items():
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])
     body = {'variant_ids': [vid], 'format': 'jpg', 'width': 2000, 'files': files, 'option_groups': groups}
-    if ALLGROUPS: body.pop('option_groups')
+    if ALLGROUPS:   # every view of the non-model groups, to pick the ones the listings use
+        t = call(f'/mockup-generator/templates/{pid}')['result']
+        body['option_groups'] = [g for g in t.get('option_groups', []) if g in ('Flat', 'Ghost', 'Default', 'Template', 'Templates', 'templates')]
+        body['options'] = t.get('options', [])
     r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
     if 'result' not in r:   # group names differ: fall back to everything the generator offers
         body.pop('option_groups'); r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
