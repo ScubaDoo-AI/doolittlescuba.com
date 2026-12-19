@@ -10,5 +10,6 @@ Eric, 19 Dec 12:42: "Coastal map beach blankets should go live"
 - No physical sample of a coastal towel has been checked; Eric's call to go live. The Printful 36 x 72 and 30 x 60 blanks are the ones the Dive & Seek and Signature towels use.
 
 ## Site
-- `tools/coastal_towels.json`: `"live": true` on all 28. `tools/towels_page.py`: each live card now links both looks in both sizes ("Satellite: 30×60 · 36×72 →", "Night Lights: 30×60 · 36×72 →"; the 30 x 60 product is the 36 x 72 handle + `-30x60`, all 112 handles checked against Shopify). Two CSS lines let those links wrap under the price.
+- `tools/coastal_towels.json`: `"live": true` on all 28. `tools/towels_page.py`: each live card now links both looks in both sizes ("Satellite: 30×60 · 36×72 →", "Night Lights: 30×60 · 36×72 →"; the 30 x 60 product is the 36 x 72 handle + `-30x60`, all 112 handles checked against Shopify). Two CSS lines let those links wrap under the price, in the page's light text colour (first push used a dark grey that was hard to read on navy; fixed in the next commit).
 - Intro now reads "28 coasts." with no coming-soon clause. search_extra, site_nav, bust re-run; catalog map job dispatched.
+- Checked live: product pages for both sizes show Add to cart and no "coming soon"; /towels/ has 56 size-link rows (28 cards x 2 looks).
