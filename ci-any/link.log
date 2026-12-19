@@ -1,6 +1,27 @@
-mode: apply sku=finish
---sku finish: 0 planned variants
+mode: apply sku=
 opening 115 of 1633 sync products (name match: certified-ish)
+linked DS-OWD-T-RED-L → 15121
+linked DS-OWD-T-RED-XL → 15123
+linked DS-OWD-T-RED-2XL → 15122
+linked DS-OWD-T-RED-3XL → 16331
+linked DS-OWD-T-BLK-S → 15114
+linked DS-OWD-T-BLK-M → 15115
+linked DS-OWD-T-BLK-L → 15116
+linked DS-OWD-T-BLK-XL → 15117
+linked DS-OWD-T-BLK-2XL → 15118
+linked DS-OWD-T-BLK-3XL → 16326
+linked DS-OWD-T-TNV-S → 15181
+linked DS-OWD-T-TNV-M → 15182
+linked DS-OWD-T-TNV-L → 15183
+linked DS-OWD-T-TNV-XL → 15184
+linked DS-OWD-T-TNV-2XL → 15185
+linked DS-OWD-T-TNV-3XL → 16332
+linked DS-OWD-T-GRA-S → 21264
+linked DS-OWD-T-GRA-M → 21265
+linked DS-OWD-T-GRA-L → 21266
+linked DS-OWD-T-GRA-XL → 21267
+linked DS-OWD-T-GRA-2XL → 21268
+linked DS-OWD-T-GRA-3XL → 21269
 
-Printful sync products: 115 · planned variants: 0 · matched: 0 {}
-linked 0 · failed 0
+Printful sync products: 115 · planned variants: 1920 · matched: 1920 {'certifiedish': 1920}
+linked 22 · failed 0
