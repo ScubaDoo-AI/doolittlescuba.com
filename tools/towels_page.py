@@ -204,7 +204,7 @@ STYLE = '''<style>
 .tw-buy{display:flex;align-items:baseline;gap:12px;margin-top:4px}
 .tw-buy .price{font-weight:700;color:#B8862B}
 .tw-buy:has(.ct-look){flex-wrap:wrap;gap:2px 12px}
-.ct-look{flex:1 0 100%;font-size:.92em;color:#4A5A6E}
+.ct-look{flex:1 0 100%;font-size:.92em;opacity:.9}
 .tw-specs{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;max-width:72ch}
 .tw-specs dt{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .tw-specs dd{margin:0}
