@@ -1,0 +1,13 @@
+{
+ "_note": "19 Dec 2026, Eric: cleaned DS-SWIM-35 lobster repeat. sync_product_id -> placement type -> new file URL (Shopify generic files, PDFs at 1 pt per px).",
+ "503663311": {
+  "default": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-35_TR_front_clean-v2.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-35_TR_back_clean-v2.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-35_TR_pocket_clean-v2.pdf"
+ },
+ "503663708": {
+  "default": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-35_BS_front_clean-v2.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-35_BS_back_clean-v2.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-35_BS_pocket_clean-v2.pdf"
+ }
+}
