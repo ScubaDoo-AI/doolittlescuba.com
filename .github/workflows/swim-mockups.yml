@@ -1,0 +1,33 @@
+name: Swim mockups
+# Printful Mockup Generator for the swim pieces in tools/data/swim_swaps.json (tools/swim_mockups.py).
+# Read-only on the store: mockup tasks only. Images come back as the run's artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'list | render'
+        required: true
+        default: 'render'
+permissions:
+  contents: read
+jobs:
+  mockups:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Mockups
+        env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          M: ${{ inputs.mode }}
+        run: |
+          [[ "$M" == list || "$M" == render ]] || { echo "::error::bad mode"; exit 1; }
+          set -o pipefail
+          if [ "$M" = list ]; then python -u tools/swim_mockups.py list | tee mockups.log; mkdir -p mockups; cp mockups.log mockups/; else python -u tools/swim_mockups.py render mockups | tee mockups.log; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: swim-mockups
+          path: mockups/
+          retention-days: 14
