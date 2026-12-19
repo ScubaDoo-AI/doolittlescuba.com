@@ -153,6 +153,7 @@ def main_block(D, S):
         <dt>Back</dt><dd>The Doolittle Scuba lockup between the shoulders</dd>
         <dt>Tones</dt><dd>Light: pastel body, deeper sleeves in the same hue &middot; Dark: deep body, pastel sleeves</dd>
         <dt>Made</dt><dd>All-over print, printed to order by Printful</dd>
+        <dt>Fit</dt><dd>Runs about one size small. Eric is 6 ft, 210 lb, 33&ndash;34 in waist: his usual XL fits close like the photos, and a 2XL is comfortable in the torso and under the arms. Allie usually wears a small and was comfortable in a medium. For a relaxed fit, size up one.</dd>
         <dt>Prices</dt><dd>Men&rsquo;s and women&rsquo;s long sleeve $69 &middot; men&rsquo;s short sleeve $62 &middot; youth $45 &middot; kids $39 (larger adult sizes cost a little more)</dd>
       </dl>
     </section>
