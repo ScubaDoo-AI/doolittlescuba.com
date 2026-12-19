@@ -4,7 +4,7 @@
   "title": "The Original",
   "kind": "portrait",
   "handle": "dive-seek-beach-towel",
-  "live": false,
+  "live": true,
   "line": "The first one: a reef wall, a wreck and a hundred divers, with a mermaid, a pirate skeleton and a lost penguin among the forty finds.",
   "img": "oi31"
  },
@@ -13,7 +13,7 @@
   "title": "The Reef",
   "kind": "portrait",
   "handle": "dive-and-seek-the-reef-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A coral reef from the dive boat down to the sand: ledges, caves and a hundred divers in buddy pairs.",
   "img": "oi32"
  },
@@ -22,7 +22,7 @@
   "title": "The Cave",
   "kind": "portrait",
   "handle": "dive-and-seek-the-cave-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A cenote cave system: stalactites, a halocline, guide lines and tie-offs, divers in torchlight.",
   "img": "oi33"
  },
@@ -31,7 +31,7 @@
   "title": "The Wreck",
   "kind": "portrait",
   "handle": "dive-and-seek-the-wreck-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A sunken liner cut open room by room: the piano, the ballroom chandelier, the galley and the engine room.",
   "img": "oi34"
  },
@@ -40,7 +40,7 @@
   "title": "Kelp Forest",
   "kind": "portrait",
   "handle": "dive-and-seek-kelp-forest-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A California kelp forest, surface to rocky floor, with sea lions, otters and garibaldi.",
   "img": "oi35"
  },
@@ -49,7 +49,7 @@
   "title": "Night Dive",
   "kind": "portrait",
   "handle": "dive-and-seek-night-dive-beach-towel",
-  "live": false,
+  "live": true,
   "line": "The reef after dark: moonlight, glowing jellies, torch beams and divers watching mantas feed.",
   "img": "oi36"
  },
@@ -58,7 +58,7 @@
   "title": "Under the Ice",
   "kind": "portrait",
   "handle": "dive-and-seek-under-the-ice-beach-towel",
-  "live": false,
+  "live": true,
   "line": "Diving below the sea ice: the hole, the tent and sled on top, belugas, seals and penguins below.",
   "img": "oi37"
  },
@@ -67,7 +67,7 @@
   "title": "Sunken City",
   "kind": "portrait",
   "handle": "dive-and-seek-sunken-city-beach-towel",
-  "live": false,
+  "live": true,
   "line": "Temples, arches, a giant stone head and a tower, all lost under the sea.",
   "img": "oi38"
  },
@@ -76,7 +76,7 @@
   "title": "The Quarry",
   "kind": "portrait",
   "handle": "dive-and-seek-the-quarry-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A flooded quarry dive park: the school bus, the plane, the platforms and the freshwater fish.",
   "img": "oi39"
  },
@@ -85,7 +85,7 @@
   "title": "The Deep",
   "kind": "portrait",
   "handle": "dive-and-seek-the-deep-beach-towel",
-  "live": false,
+  "live": true,
   "line": "Down the wall into the deep: depth markers, a submarine, an ROV, anglerfish and the black-smoker vents.",
   "img": "oi40"
  },
@@ -94,7 +94,7 @@
   "title": "Dive Boat & Dock",
   "kind": "portrait",
   "handle": "dive-and-seek-dive-boat-and-dock-beach-towel",
-  "live": false,
+  "live": true,
   "line": "The harbor town, the dive shop and the dock above; the divers and the reef below.",
   "img": "oi41"
  },
@@ -103,7 +103,7 @@
   "title": "The Long View",
   "kind": "landscape",
   "handle": "dive-and-seek-the-long-view-beach-towel",
-  "live": false,
+  "live": true,
   "line": "One long shore dive, left to right: the beach, the reef slope, the wreck and the deep water.",
   "img": "oi42"
  },
@@ -112,7 +112,7 @@
   "title": "Reef Garden",
   "kind": "landscape",
   "handle": "dive-and-seek-reef-garden-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A wide coral garden with nursery frames, a whale shark and a humpback. Word box across the top.",
   "img": "oi43"
  },
@@ -121,7 +121,7 @@
   "title": "Wreck Alley",
   "kind": "landscape",
   "handle": "dive-and-seek-wreck-alley-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A cutaway liner in the middle, a car and a plane on the reef beside it. Word box across the top.",
   "img": "oi44"
  },
@@ -130,7 +130,7 @@
   "title": "Kelp Coast",
   "kind": "landscape",
   "handle": "dive-and-seek-kelp-coast-beach-towel",
-  "live": false,
+  "live": true,
   "line": "Kelp from the sand to the surface, otters on top, sea lions and seals below. Word box across the top.",
   "img": "oi45"
  },
@@ -139,7 +139,7 @@
   "title": "Night Reef",
   "kind": "landscape",
   "handle": "dive-and-seek-night-reef-beach-towel",
-  "live": false,
+  "live": true,
   "line": "Moon and stars above, divers lighting up mantas below. Word box across the top.",
   "img": "oi46"
  },
@@ -148,7 +148,7 @@
   "title": "Reef Garden · Photo Edition",
   "kind": "photo",
   "handle": "dive-and-seek-reef-garden-photo-edition-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A real-looking coral garden with forty things hiding in it. Word box across the top.",
   "img": "oi47"
  },
@@ -157,7 +157,7 @@
   "title": "Wreck Alley · Photo Edition",
   "kind": "photo",
   "handle": "dive-and-seek-wreck-alley-photo-edition-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A rusted wreck on white sand with forty things hiding on it. Word box across the top.",
   "img": "oi48"
  },
@@ -166,7 +166,7 @@
   "title": "Kelp Coast · Photo Edition",
   "kind": "photo",
   "handle": "dive-and-seek-kelp-coast-photo-edition-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A kelp forest with a sea lion and forty things hiding in it. Word box across the top.",
   "img": "oi49"
  },
@@ -175,7 +175,7 @@
   "title": "Night Reef · Photo Edition",
   "kind": "photo",
   "handle": "dive-and-seek-night-reef-photo-edition-beach-towel",
-  "live": false,
+  "live": true,
   "line": "A reef lit by a dive light, a manta overhead, and forty things out after dark. Word box across the top.",
   "img": "oi50"
  }
