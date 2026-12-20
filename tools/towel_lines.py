@@ -68,7 +68,7 @@ def gql(q, v=None):
 
 
 def find(handle):
-    d = gql('query($q:String!){products(first:2, query:$q){nodes{id legacyResourceId handle title status tags resourcePublicationsCount{count} '
+    d = gql('query($q:String!){products(first:2, query:$q){nodes{id legacyResourceId handle title status tags '
             'media(first:20){nodes{id alt}} variants(first:3){nodes{id legacyResourceId sku}}}}}', {'q': f'handle:{handle}'})
     n = [p for p in d['products']['nodes'] if p['handle'] == handle]
     return n[0] if n else None
@@ -201,7 +201,7 @@ if mode == 'check':
     for x in L:
         p = find(x['handle'])
         sp = p and sync.get(str(p['legacyResourceId']))
-        line = [x['sku'], p and p['status'], p and p['resourcePublicationsCount']['count'], p and len(p['media']['nodes'])]
+        line = [x['sku'], p and p['status'], p and len(p['media']['nodes'])]
         if sp:
             det = pf('GET', f"/sync/products/{sp['id']}")['result']; time.sleep(0.3)
             for sv in det['sync_variants']:
