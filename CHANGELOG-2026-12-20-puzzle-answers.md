@@ -15,5 +15,9 @@ Checks: the 24 blanket solutions match their print files and cross no wall; 160 
 all right; Hyper Maze (4,877 squares) and Sea Turtle Maze (1,151) had no answer on file and were solved from the print files, one
 possible route each.
 
-Known: the Hyper Maze print has a one-square gap in the wall at the bottom right, beside the DS seal. It leads out of the maze, not
+Hyper Maze: the print has a one-square gap in the wall at the bottom right, beside the DS seal (Eric, 20 Dec: fine as is). It leads out of the maze, not
 to a second route inside it.
+
+## Shop links (Eric, 20 Dec: "Yes")
+A line "Stuck? The answers are here, hidden until you tap." on the 30 puzzle products' Shopify descriptions (20 Dive & Seek, 8 maze
+blankets, Hyper Maze, Sea Turtle Maze), each linking to its own puzzle. Applied with `tools/desc/plan.json` + the Description apply job.

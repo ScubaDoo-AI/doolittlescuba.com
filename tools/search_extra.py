@@ -38,7 +38,7 @@ def snapshot():
         for p in d['nodes']:
             h = re.sub(r'<a [^>]*>(.*?)</a>', r'\1', p['descriptionHtml'])
             lines = [clean(x) for x in re.split(r'</(?:p|li)>', h)]
-            lines = [x for x in lines if x and not re.match(r'^(Site guide|Make it yours|Photos are mockups)', x)]
+            lines = [x for x in lines if x and not re.match(r'^(Site guide|Stuck\?|Make it yours|Photos are mockups)', x)]
             out[p['handle']] = dict(title=p['title'], type=p['productType'],
                                     skus=sorted({v['sku'] for v in p['variants']['nodes'] if v['sku']}), text=' '.join(lines))
         if not d['pageInfo']['hasNextPage']:
