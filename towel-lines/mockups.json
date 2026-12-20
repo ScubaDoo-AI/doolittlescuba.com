@@ -1,0 +1,1133 @@
+{
+ "DS-CL-CL01-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b63acd287cc098c6f075544f9f0e9e80/beach-towel-white-30x60-flat-6b28683cc6398.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/4cc09f29f0b38862b9b0bccd8ce95759/beach-towel-white-30x60-beach-6b28683cc6421.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/dcaa3b482a1a11490a836a738ff9ce55/beach-towel-white-30x60-lifestyle-6b28683cc6460.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/adf1ba43aefc6167fc43a994286a795b/beach-towel-white-30x60-front-6b28683cc6491.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/1e5c6005334cc64764ec62df00445d41/beach-towel-white-30x60-product-details-6b28683cc64be.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL02-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/46ef00b46be59021fdba5df4e0ba8ec4/beach-towel-white-30x60-flat-6b2868437b6dd.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/cc00b8d37030114d20a486bde556a01e/beach-towel-white-30x60-beach-6b2868437b83a.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8a2cf3c467777dc9908261fee9e514b4/beach-towel-white-30x60-lifestyle-6b2868437b87a.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/260a205e804f7fc914e9b26231eeb9b0/beach-towel-white-30x60-front-6b2868437b8ac.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/94e53a81386e4ae618858cec71f0b593/beach-towel-white-30x60-product-details-6b2868437b8cb.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL03-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/c2e73565261a399bf52386b769449e94/beach-towel-white-30x60-flat-6b28684ca3622.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ab616b0f4ca64a9e2af67b0409f635c9/beach-towel-white-30x60-beach-6b28684ca3777.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7f45d022d0762cd8abe68805ef4f8e94/beach-towel-white-30x60-lifestyle-6b28684ca37b8.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/03f64f9527e79445885bbe0215cf47e1/beach-towel-white-30x60-front-6b28684ca37e9.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6a58362655993e328f304f9c2837a98b/beach-towel-white-30x60-product-details-6b28684ca380e.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL04-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e977a4ba858a80abf20d7b15dd6d4fa9/beach-towel-white-30x60-flat-6b28685575438.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/33647c6c4c039fea17da8826ba5df1a8/beach-towel-white-30x60-beach-6b2868557549f.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b97191609d9faec3e28f60dd143b592a/beach-towel-white-30x60-lifestyle-6b286855754c7.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e89087476096997bc7db399d34d5302b/beach-towel-white-30x60-front-6b286855754e6.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/4311a233fbc082d132efcd5bd67ffd15/beach-towel-white-30x60-product-details-6b28685575502.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL05-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8d75a690cdfb6ed24635c9adf5a57bb6/beach-towel-white-30x60-flat-6b28685d01d62.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/fe5f8dd8e87bbf74a18c31ca67207fc2/beach-towel-white-30x60-beach-6b28685d01ddd.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/0787a16300edbc7077fe50223b1e333c/beach-towel-white-30x60-lifestyle-6b28685d01e14.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/559d7a959dc055cf9acd130177a5b09d/beach-towel-white-30x60-front-6b28685d01e3d.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/1904cf8e691ecd04ec71d920ff2b2572/beach-towel-white-30x60-product-details-6b28685d01e63.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL06-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/a7347c7940db8361e997a02ca20f413d/beach-towel-white-30x60-flat-6b28686662a59.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8ef5dce926852116684d61263854d245/beach-towel-white-30x60-beach-6b28686662adb.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/753aaee77e078b52ee94527b5883556b/beach-towel-white-30x60-lifestyle-6b28686662b0f.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/a21a74c9905834d8908a6659120c2064/beach-towel-white-30x60-front-6b28686662b2d.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5e95f2e06d8da20f0ec3e70c4a9f5f2c/beach-towel-white-30x60-product-details-6b28686662b4a.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL07-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/2e96bfc9762b9477501962c6e12bbafe/beach-towel-white-30x60-flat-6b28686dea809.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5bf746226e65e9539e5098971e92320d/beach-towel-white-30x60-beach-6b28686dea982.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d8d7daa0d31c4ed4db048af11cee3c71/beach-towel-white-30x60-lifestyle-6b28686dea9c3.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/857c0fb63b2d0f81912d2ad8fd0cf533/beach-towel-white-30x60-front-6b28686dea9f4.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/44b4d4cf5da2d03b0aba99d1a062e183/beach-towel-white-30x60-product-details-6b28686deaa11.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL08-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b1fbdb0a37f537ee0e7944d9f6fb56b3/beach-towel-white-30x60-flat-6b28687643211.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/47dd5301492432f87ea068ff93c0fa38/beach-towel-white-30x60-beach-6b28687643272.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7c56debc964f59a6c5f5308434d8fa4f/beach-towel-white-30x60-lifestyle-6b2868764329f.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/db903f9dfcec17b0e346b3bfeeb67c28/beach-towel-white-30x60-front-6b286876432bf.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/3d32e168c2f3be8b2a974f789c1d15c5/beach-towel-white-30x60-product-details-6b286876432da.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL09-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/761b15d303a272adc9d94df2f20a5008/beach-towel-white-30x60-flat-6b28687e8a88c.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/f97e556412dfe3ae4236255e41919fb2/beach-towel-white-30x60-beach-6b28687e8a8f2.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/a378e412d913b34d620aa76ed3e8f73a/beach-towel-white-30x60-lifestyle-6b28687e8a91e.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/cb20d98a58423dbb88e7445096e4ee83/beach-towel-white-30x60-front-6b28687e8a93d.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/334c4b3be4f6e69fe82ffc00ab7fe095/beach-towel-white-30x60-product-details-6b28687e8a963.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL10-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/74eced7f3aec209da7077d3542939825/beach-towel-white-30x60-flat-6b286889e3077.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e8eb09db5c9c8c91b96b73de641cb041/beach-towel-white-30x60-beach-6b286889e30cb.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/dff9fe6ba34dacf0da414dc979788e40/beach-towel-white-30x60-lifestyle-6b286889e3128.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/41785331cb9e7591372830c1bd6a009c/beach-towel-white-30x60-front-6b286889e315d.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/c2a96e49d2957d91b0b0ef2aebf90f35/beach-towel-white-30x60-product-details-6b286889e3178.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL11-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8628531ca5c09c9e6566ce4441a7dd37/beach-towel-white-30x60-flat-6b286897a7a09.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/edeea4d7781814b0e66cec7d5f50c208/beach-towel-white-30x60-beach-6b286897a7a6b.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b70cfa5874c59cb6736fa0a0aa0b3999/beach-towel-white-30x60-lifestyle-6b286897a7a95.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/bc0ae00c1732d2bc98635f95d0810fcf/beach-towel-white-30x60-front-6b286897a7ab4.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/595387df304f7399db139ef48a29db59/beach-towel-white-30x60-product-details-6b286897a7ad0.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL12-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/579f850257466c822436bf65a08da636/beach-towel-white-30x60-flat-6b2868a0af662.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/c8455bd2f2e5198684893887862d7dbd/beach-towel-white-30x60-beach-6b2868a0af7f6.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/c879823a42a0ad30980043b9e5e9f105/beach-towel-white-30x60-lifestyle-6b2868a0af83d.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7bc2a701e41bf74b792cbd839bdaa68d/beach-towel-white-30x60-front-6b2868a0af86f.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6fbfd8b8515e1b8815072d87460c1f34/beach-towel-white-30x60-product-details-6b2868a0af88e.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL13-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e46873353dd6d7e493ef87e68bbfd73b/beach-towel-white-30x60-flat-6b2868a996fc5.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/03b2bdea8ab15c89d7df1b9ed006d973/beach-towel-white-30x60-beach-6b2868a997171.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8cc75f79514b8add3f5e0aec6a607174/beach-towel-white-30x60-lifestyle-6b2868a9971b6.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8f902b5a24fcabc53b1aa440bd5ef2ca/beach-towel-white-30x60-front-6b2868a9971e8.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/a946bd0b4314b9d99c6915a2f5c9c2cf/beach-towel-white-30x60-product-details-6b2868a997206.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL14-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/f57e882f00ab9e4f61476274c2ce4b34/beach-towel-white-30x60-flat-6b2868b1e3aa5.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/1b178345f95801282c0c264b5c8fcdae/beach-towel-white-30x60-beach-6b2868b1e3b0d.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d636d68a0cee5ec751db1df80180add7/beach-towel-white-30x60-lifestyle-6b2868b1e3b37.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/beaf9566891da0d28adb3397a2613716/beach-towel-white-30x60-front-6b2868b1e3b56.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b71b5f8f38ca2caf792b59eefd61e0eb/beach-towel-white-30x60-product-details-6b2868b1e3b72.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL15-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/3169428e594189e73bc9123ba4705668/beach-towel-white-30x60-flat-6b2868bc2052f.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/beace5e2b1aaf7d0917978becdde3ec9/beach-towel-white-30x60-beach-6b2868bc20597.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5c29d9e4ace9564ebb42ca71cc385d14/beach-towel-white-30x60-lifestyle-6b2868bc2060a.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/805319174ea17370e27af9b0d442dd6b/beach-towel-white-30x60-front-6b2868bc20642.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8b26cbbf24f2654c5e80eb6d99c4d26e/beach-towel-white-30x60-product-details-6b2868bc2065f.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL16-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/9959a85a3b0f921b1b2c7f056b8bd754/beach-towel-white-30x60-flat-6b2868ccd7c86.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/041e0eb74a27ba803715e7c5815fa0d0/beach-towel-white-30x60-beach-6b2868ccd7ced.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8ead6cea21858dbf36cc44e6a0486064/beach-towel-white-30x60-lifestyle-6b2868ccd7d16.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/cb83e2c9e39674b5d1fbf1542f09febd/beach-towel-white-30x60-front-6b2868ccd7d38.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6a46688b7aeca3bc91657cdf89cc6e3e/beach-towel-white-30x60-product-details-6b2868ccd7d63.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL17-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b8fe580a20a01ecfcbb844760eb665d6/beach-towel-white-30x60-flat-6b2868db59725.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5d21e6bd65964a0e1311bca34b6940a5/beach-towel-white-30x60-beach-6b2868db5977f.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/46c063cb0007c227e1cae816299627e3/beach-towel-white-30x60-lifestyle-6b2868db597b9.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/fdaa1eb4c0f2abb3b208c1679d4f8015/beach-towel-white-30x60-front-6b2868db597da.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/9777395f7c9b13be3f368e60f07700c8/beach-towel-white-30x60-product-details-6b2868db5980f.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL18-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/74154106d73f6721065517da6636ab7c/beach-towel-white-30x60-flat-6b2868e338de5.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/216c16682ac232fb3494c191cefbca24/beach-towel-white-30x60-beach-6b2868e338f5b.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/255d168cfe2bbd80d4fd8ac7a7f26e9a/beach-towel-white-30x60-lifestyle-6b2868e338f9e.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/3740ad156cd81ab616b8e7a5ad770082/beach-towel-white-30x60-front-6b2868e338fce.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ec09dcd1e1f4c93b27bd5039308594f7/beach-towel-white-30x60-product-details-6b2868e338fec.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL19-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ac57ae26e2c3c95a9764fe18a198f35d/beach-towel-white-30x60-flat-6b2868eb8d39d.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b284c2c459d273d5cca88347f6b342e7/beach-towel-white-30x60-beach-6b2868eb8d403.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8a1e60038839924ccc3cfb0f3b5f9512/beach-towel-white-30x60-lifestyle-6b2868eb8d42c.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/f0c49f9db7c7dd5d76623d6487ac014d/beach-towel-white-30x60-front-6b2868eb8d451.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/2253a68338a6fe4d50c398d17d2ffdb8/beach-towel-white-30x60-product-details-6b2868eb8d48a.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL20-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/1009e262b7c28939e899b64a8f4d4089/beach-towel-white-30x60-flat-6b2868f447577.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/10ba2d7382eb4f697e5c986e0d7a7404/beach-towel-white-30x60-beach-6b2868f447600.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6540f30bb8c12a60deae7ededd2e343c/beach-towel-white-30x60-lifestyle-6b2868f44763d.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/08bd8aef9a0d4e2483894fec3eced032/beach-towel-white-30x60-front-6b2868f44766a.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d6cd580bf797dff4f717da91812b33f5/beach-towel-white-30x60-product-details-6b2868f447697.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL21-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7a508603eceac50e75a0a3673dd5c71f/beach-towel-white-30x60-flat-6b2868fea07d0.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ae71572fc4308e668628ddb9755d915e/beach-towel-white-30x60-beach-6b2868fea0837.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/2eef7ba0c2c05da63b3d76788379fac0/beach-towel-white-30x60-lifestyle-6b2868fea0861.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e578436f8e7b30a1e8d8fd5dbbbfc9fc/beach-towel-white-30x60-front-6b2868fea0880.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/091bb23848b2f6062a1538fd8ce70c72/beach-towel-white-30x60-product-details-6b2868fea089d.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL22-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/993c9fcaaec3117818a83a6d18121772/beach-towel-white-30x60-flat-6b28690e55030.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/de8dee830417078de75e418badc91cf2/beach-towel-white-30x60-beach-6b28690e5507e.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/961f28df96ff08350c1de584a31286a7/beach-towel-white-30x60-lifestyle-6b28690e550a3.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/0bf3a8b7b78356eefa805110b7771b91/beach-towel-white-30x60-front-6b28690e550c1.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7fe6e959b68018b6de32bd4eba84dc7d/beach-towel-white-30x60-product-details-6b28690e550dc.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL23-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/52852f823c97ba7e320b21d4e3065e1d/beach-towel-white-30x60-flat-6b28691705c63.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/fb880ae399bb73ae05e1d412b81b0905/beach-towel-white-30x60-beach-6b28691705cc3.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6140415c0f966f8bce364cbfb770b511/beach-towel-white-30x60-lifestyle-6b28691705ceb.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/80f2fc4b05fb06626f028b32381f4b6e/beach-towel-white-30x60-front-6b28691705d0a.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/41763d2511fd673bb92feaa22512d369/beach-towel-white-30x60-product-details-6b28691705d25.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL24-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/22abde5037830ade3c45da4c0aa8aca1/beach-towel-white-30x60-flat-6b28691eddfff.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b108741fcc5eabf905de6d4a2483e803/beach-towel-white-30x60-beach-6b28691ede15b.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/139cfa4e2f5dbf944dd664e5eb4bcc4c/beach-towel-white-30x60-lifestyle-6b28691ede19a.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/0365b046fc7ed9bada778db4bcd9dffe/beach-towel-white-30x60-front-6b28691ede1e3.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/9aeaddc493c31202b12913d6e2cf155f/beach-towel-white-30x60-product-details-6b28691ede202.jpg"
+   }
+  ]
+ },
+ "DS-CL-CL25-BT30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7170a130524908f948a80ddb0b7f9daf/beach-towel-white-30x60-flat-6b286927c9fda.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/a4b73359b1aa656ae061a2dc8bf7337b/beach-towel-white-30x60-beach-6b286927ca044.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/de5396bada24c27f4458da1016f275b3/beach-towel-white-30x60-lifestyle-6b286927ca06e.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d84a70a41f5979dbb0eb0f2ca8bf26de/beach-towel-white-30x60-front-6b286927ca08e.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/9c5fea244e13f5b2b4f4176ac9803e9e/beach-towel-white-30x60-product-details-6b286927ca0ab.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL40-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/cc87d7b0bb23d1e516c86a0b7790103c/beach-towel-white-36x72-flat-6b286931510a8.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/3fd0d51851f438115baebf5803647306/beach-towel-white-36x72-lifestyle-6b286931510fd.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5be97974215ce48ab7e61780fc6ee434/beach-towel-white-36x72-product-details-6b28693151120.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/f4f62a268bd717b04c859177f4d3b5fa/beach-towel-white-36x72-front-6b28693151140.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL40-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b9dc30caac162334b91776e47557b40c/beach-towel-white-30x60-flat-6b286942967eb.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/2f8b4a3095bce7764654aebdad734076/beach-towel-white-30x60-beach-6b28694296868.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/151aed21780f903878390be3c999912f/beach-towel-white-30x60-lifestyle-6b28694296893.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/f81c0da97cef17de2e54ef793a12b5a9/beach-towel-white-30x60-front-6b286942968b9.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e60407d3b31bec787e61f5dc6678b7c9/beach-towel-white-30x60-product-details-6b286942968d6.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL42-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/3e8360d1ad28105b284c954a6f9ddd54/beach-towel-white-36x72-flat-6b2869526192e.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/35f6c62c57f06e09c3ff5094d347165d/beach-towel-white-36x72-lifestyle-6b2869526199d.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/9958b8825d7a83651384a9b5b46acd44/beach-towel-white-36x72-product-details-6b286952619d1.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ffec645c5d2945784da73904125fd3aa/beach-towel-white-36x72-front-6b286952619f4.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL42-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/85fe354604904f76f100bd3f4b5f2202/beach-towel-white-30x60-flat-6b28696310bdf.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7a49015036b9c9ec0ddb2c64f8fce9dc/beach-towel-white-30x60-beach-6b28696310c4d.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/673e3491aabcd2ab5f726b320926d27a/beach-towel-white-30x60-lifestyle-6b28696310c76.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b3b54ddfc8876caf6d45d392918be6fc/beach-towel-white-30x60-front-6b28696310c96.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ab0e647cdc6a15f543b3201baa59d290/beach-towel-white-30x60-product-details-6b28696310cb2.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL43-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5fcb8933b2eaf950291895f1a5617229/beach-towel-white-36x72-flat-6b28697301bfd.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/18136eaa1c84d9b25064c70dcb17d69f/beach-towel-white-36x72-lifestyle-6b28697301c85.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d41328c951d123d0991198acb7abffbe/beach-towel-white-36x72-product-details-6b28697301d2b.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/14427d18023dc5d5ae05ce1f27e92a05/beach-towel-white-36x72-front-6b28697301d65.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL43-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/f681f1c5d3d7d63236c67587349e3c24/beach-towel-white-30x60-flat-6b2869844003e.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b3a30e88fd78724e737d73fe33f17859/beach-towel-white-30x60-beach-6b28698440091.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/0f5aee16c67fb00c7ae75c772d0b8185/beach-towel-white-30x60-lifestyle-6b286984400b7.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/17fe9b03ff65d6d1b185e9b32dfd67e2/beach-towel-white-30x60-front-6b286984400d5.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/1372a9d9d2c1256ec95f871bd0d040ab/beach-towel-white-30x60-product-details-6b286984400f0.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL44-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/da5be4faeef7824180c56f19f7bc96b7/beach-towel-white-36x72-flat-6b286994e553e.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8f79bde685e0a2f3dd2c84fa427129c5/beach-towel-white-36x72-lifestyle-6b286994e55a2.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/c0113156a0b2b15d12103f09859641c6/beach-towel-white-36x72-product-details-6b286994e5620.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/535016cdc55fe5f7922dc8f1b3693c76/beach-towel-white-36x72-front-6b286994e5644.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL44-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/a6069f01b9c97dce043ce2d46a442be9/beach-towel-white-30x60-flat-6b2869a6038ac.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/2649dd078fea402a5e9642725d90dd86/beach-towel-white-30x60-beach-6b2869a603908.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/90523c7588ab1bdb7fe0ace9f142a950/beach-towel-white-30x60-lifestyle-6b2869a603930.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5f1b6ae6ac9ec1750df767d56c9ab321/beach-towel-white-30x60-front-6b2869a60394e.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/9320b961829b2d3dfa619d9e63183a01/beach-towel-white-30x60-product-details-6b2869a603969.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL45-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/73ce7e4cdfc14eb3d33880f7fb4b66d5/beach-towel-white-36x72-flat-6b2869b66c567.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/bc917c325cc52864e223b7e0166d101f/beach-towel-white-36x72-lifestyle-6b2869b66c6fe.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/119927fa90683884df3ce799a1a2c1d6/beach-towel-white-36x72-product-details-6b2869b66c759.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/375897104b0ccb8fb8cdac82e084552a/beach-towel-white-36x72-front-6b2869b66c77c.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL45-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6355bc37ecfe10747a3bc4cc71d95ed2/beach-towel-white-30x60-flat-6b2869c61b229.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/cbae07f5016deef0e9a55ab9c41adbd4/beach-towel-white-30x60-beach-6b2869c61b28b.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/14bee685a5244d69f6bea425adcd14c7/beach-towel-white-30x60-lifestyle-6b2869c61b2b3.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/29305f728a511da9b11737a6c0a9246a/beach-towel-white-30x60-front-6b2869c61b2d1.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/63e883e22ec1dfbf8a08c0a36d42c522/beach-towel-white-30x60-product-details-6b2869c61b2ed.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL46-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/1cd019e0e7db466c38a49ebee519a6ec/beach-towel-white-36x72-flat-6b2869d049c12.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5cdf255cf9250608726f3db2a417141f/beach-towel-white-36x72-lifestyle-6b2869d049c75.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/20a28f0e9897d16f0494514f461e31b7/beach-towel-white-36x72-product-details-6b2869d049cad.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6eb9925085eba739de0ad3edd8f23302/beach-towel-white-36x72-front-6b2869d049ce2.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL46-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/31277a8091b73457836e2ea9f14d6fc7/beach-towel-white-30x60-flat-6b2869dfbf355.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/adfbc1e0acb546b1c1765ee98caba8fd/beach-towel-white-30x60-beach-6b2869dfbf3bd.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b088181f462a7822a6736a005cdad908/beach-towel-white-30x60-lifestyle-6b2869dfbf441.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/df813586105d289765a3e319a0c9b69f/beach-towel-white-30x60-front-6b2869dfbf493.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/c10fb5f67eed266f4654651d88996460/beach-towel-white-30x60-product-details-6b2869dfbf4b2.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL47-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d6e31d7fdc27bb73c2a246b834557696/beach-towel-white-36x72-flat-6b2869f135f24.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8c4ba1829947346d426f3d9777050d90/beach-towel-white-36x72-lifestyle-6b2869f135f87.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/6a811f76a543c2055cdb29aa7e3ae495/beach-towel-white-36x72-product-details-6b2869f135fad.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/865c871398542ad6b4fa883f29734444/beach-towel-white-36x72-front-6b2869f135fce.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL47-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/01c5163c4ac8568d0d1357db21b92b0b/beach-towel-white-30x60-flat-6b286a00f423f.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/aab4e448cd516c5cea3f9e4d55d2021c/beach-towel-white-30x60-beach-6b286a010005a.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8c073f5d5121b32ded1cf070b9717de3/beach-towel-white-30x60-lifestyle-6b286a01000ce.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/ecb790c672475d76c8c00d63dce23603/beach-towel-white-30x60-front-6b286a0100110.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7b1fe2ac45dc1b6dbc40319049e5d33b/beach-towel-white-30x60-product-details-6b286a0100135.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL48-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/7eec49f93204f35047d8471df2f5fa5d/beach-towel-white-36x72-flat-6b286a11c3bde.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/aa5302108729d22bfc50f6598064ded0/beach-towel-white-36x72-lifestyle-6b286a11c3c34.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/0880134226e1ae37f99a0ae0dc7cce27/beach-towel-white-36x72-product-details-6b286a11c3cb2.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/559272253bafda2be47b403a43715b2b/beach-towel-white-36x72-front-6b286a11c3cd7.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL48-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/24235e97507744b0d95a08d6a0746851/beach-towel-white-30x60-flat-6b286a222f9f5.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/bfd8fb3b95d9d6571b31ee7ebd2e8bca/beach-towel-white-30x60-beach-6b286a222fb71.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/37956d6aeefdf63386380c6652c1f7a1/beach-towel-white-30x60-lifestyle-6b286a222fbb4.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d6292552f6c9d3e12dc47b29dfde8b4c/beach-towel-white-30x60-front-6b286a222fbe6.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/98ea1452c82f2a0115097fec872db42f/beach-towel-white-30x60-product-details-6b286a222fc04.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL49-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/3a44292bd9672f00dd4bce324b98cdaf/beach-towel-white-36x72-flat-6b286a32ef0a8.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5e21d7823f9ebb09d4386900929cd6e6/beach-towel-white-36x72-lifestyle-6b286a32ef104.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/775e328c368040448f46647f16657584/beach-towel-white-36x72-product-details-6b286a32ef12a.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b9efd4a48925f73aae301dc5026491af/beach-towel-white-36x72-front-6b286a32ef14b.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL49-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/65d4f9e4a05f927becebb409fe3b9a15/beach-towel-white-30x60-flat-6b286a43a8ac3.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8dab7706f1d18096099c53876f7c19bc/beach-towel-white-30x60-beach-6b286a43a8c2d.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/4d998a64e6eecc0dcee724eb9707683f/beach-towel-white-30x60-lifestyle-6b286a43a8c71.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8c66e252a96c62047a8f7f2e5d060afd/beach-towel-white-30x60-front-6b286a43a8ca3.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/5796eb1843b2641d8635047407969c81/beach-towel-white-30x60-product-details-6b286a43a8cc2.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL50-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/cf1aee1efde480a5561511233e359ac0/beach-towel-white-36x72-flat-6b286a5404b12.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/be959b528fe5905c0e65fd0a9d245bf1/beach-towel-white-36x72-lifestyle-6b286a5404b7a.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8cfb8fe11ea9c0a563f3341a6228587b/beach-towel-white-36x72-product-details-6b286a5404b9f.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/30e7ccc17056ffdee191b6faa0a4c7d6/beach-towel-white-36x72-front-6b286a5404bc0.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL50-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b1105b75991be73cf2a1f9971bf4719f/beach-towel-white-30x60-flat-6b286a6493cef.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/3f9360f91ddc1501b26499bd0406af64/beach-towel-white-30x60-beach-6b286a6493d54.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/dcf9bf3e9d344f004c218b135c4d7250/beach-towel-white-30x60-lifestyle-6b286a6493d7d.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/f9f924c652090a2e5a9b840e688d799f/beach-towel-white-30x60-front-6b286a6493d9c.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/a7d8be9f41ce14d5e1cd076e6ab8ed5d/beach-towel-white-30x60-product-details-6b286a6493dbf.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL51-BT36": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e193fbf006c744675f5a7c105a232f61/beach-towel-white-36x72-flat-6b286a75e6c98.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8407fbfde43f66e49e5519d82a8dd893/beach-towel-white-36x72-lifestyle-6b286a75e6d0b.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e3fdd80f3fb7c234a659ef1bae6f802c/beach-towel-white-36x72-product-details-6b286a75e6dbf.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/8f490c74d75d97fd7db93860e883be7e/beach-towel-white-36x72-front-6b286a75e6de4.jpg"
+   }
+  ]
+ },
+ "DS-GLT-GL51-WR30": {
+  "landscape": true,
+  "urls": [
+   {
+    "name": "default",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/e4ffa824bf47b1ddbacb62ac826cf749/beach-towel-white-30x60-flat-6b286a8587062.jpg"
+   },
+   {
+    "name": "Beach",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/79392f9c22651b6a2e659f1a5d9ea1f4/beach-towel-white-30x60-beach-6b286a85871dd.jpg"
+   },
+   {
+    "name": "Lifestyle",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/b0a1dcad9e9f1acb9f4a3e2d0b3dab40/beach-towel-white-30x60-lifestyle-6b286a858721f.jpg"
+   },
+   {
+    "name": "Front",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/d5b04d0e762a758f8eb6e3d780add627/beach-towel-white-30x60-front-6b286a8587251.jpg"
+   },
+   {
+    "name": "Product details",
+    "url": "https://printful-upload.s3-accelerate.amazonaws.com/tmp/cf606a2d9b30197aa6a9060028ba3918/beach-towel-white-30x60-product-details-6b286a858727a.jpg"
+   }
+  ]
+ }
+}
