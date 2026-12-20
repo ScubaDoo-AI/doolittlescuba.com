@@ -145,26 +145,22 @@
    "bottom": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-23_ST_bottom_clean.pdf"
   }
  },
- "_note_b2": "19 Dec 2026 20:07, Eric marked batch 2 sheet: 03 hers (Guiding Light) and 05 hers (Pilot Fish) approved. Keys @<Shopify variant id>.",
+ "_note_b2": "19 Dec 2026: 05 hers (Pilot Fish) approved 20:07. 03 hers (Guiding Light) REJECTED 20:10 - its one-piece, high-waisted and bandeau were part-swapped by a cancelled run, so they are set back to the original package files here.",
  "@51339084529850": {
-  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-03_OP_front_clean.pdf",
-  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-03_OP_back_clean.pdf"
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-03_OP_front.jpg",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-03_OP_back.jpg"
  },
  "@51360460243130": {
-  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_plain_clean.pdf",
-  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_plain_clean.pdf",
-  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_plain_clean.pdf",
-  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_bottom_front_clean.pdf"
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_plain.jpg",
+  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_plain.jpg",
+  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_plain.jpg",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_HW_bottom_front.jpg"
  },
  "@51360478789818": {
-  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_plain_clean.pdf",
-  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_plain_clean.pdf",
-  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_plain_clean.pdf",
-  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_bottom_front_clean.pdf"
- },
- "@51360469385402": {
-  "top": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_ST_top_clean.pdf",
-  "bottom": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_ST_bottom_clean.pdf"
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_plain.jpg",
+  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_plain.jpg",
+  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_plain.jpg",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-03_BD_bottom_front.jpg"
  },
  "@51339102257338": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-05_OP_front_clean.pdf",
