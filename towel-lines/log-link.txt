@@ -1,51 +1,51 @@
 1680 sync products
-would PUT 5730028482 DS-CL-CL01-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL01_Cabana-Stripe_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028523 DS-CL-CL02-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL02_Breton_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028594 DS-CL-CL03-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL03_Deck-Chair_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028635 DS-CL-CL04-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL04_Awning-Stripe_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028735 DS-CL-CL05-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL05_Rugby-Stripe_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028849 DS-CL-CL06-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL06_Club-Pool_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028872 DS-CL-CL07-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL07_Peshtemal_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028916 DS-CL-CL08-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL08_Greek-Key_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028921 DS-CL-CL09-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL09_Surf-Stripe_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028955 DS-CL-CL10-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL10_Shoreline_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028969 DS-CL-CL11-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL11_Checkerboard_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028970 DS-CL-CL12-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL12_Gingham_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730028974 DS-CL-CL13-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL13_Chevron_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029065 DS-CL-CL14-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL14_Polka-Dot_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029120 DS-CL-CL15-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL15_Riviera-Tile_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029182 DS-CL-CL16-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL16_Wave-Scales_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029194 DS-CL-CL17-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL17_Sunburst_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029291 DS-CL-CL18-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL18_Sunset-Lane_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029341 DS-CL-CL19-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL19_Diver-Down_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029345 DS-CL-CL20-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL20_Signal-Flags_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029348 DS-CL-CL21-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL21_Hibiscus_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029509 DS-CL-CL22-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL22_Palm-Frond_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029663 DS-CL-CL23-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL23_Anchors-Aweigh_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029742 DS-CL-CL24-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL24_Starfish-and-Shells_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029772 DS-CL-CL25-BT30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-CL_CL25_Against-the-Current_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029800 DS-GLT-GL40-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL40_Maison-Doolittle_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029815 DS-GLT-GL40-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL40_Maison-Doolittle_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029842 DS-GLT-GL42-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL42_First-Class-Liveaboard_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029894 DS-GLT-GL42-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL42_First-Class-Liveaboard_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029902 DS-GLT-GL43-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL43_Surface-Interval-Reserve_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029929 DS-GLT-GL43-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL43_Surface-Interval-Reserve_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730029966 DS-GLT-GL44-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL44_Private-Island_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030004 DS-GLT-GL44-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL44_Private-Island_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030021 DS-GLT-GL45-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL45_Doolittle-Black_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030048 DS-GLT-GL45-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL45_Doolittle-Black_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030096 DS-GLT-GL46-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL46_Do-A-Little-Luxury_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030158 DS-GLT-GL46-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL46_Do-A-Little-Luxury_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030287 DS-GLT-GL47-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL47_Do-A-Little-Nothing_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030297 DS-GLT-GL47-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL47_Do-A-Little-Nothing_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030349 DS-GLT-GL48-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL48_Do-A-Little-Sailing_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030423 DS-GLT-GL48-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL48_Do-A-Little-Sailing_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030446 DS-GLT-GL49-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL49_Do-A-Lot-of-Living_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030466 DS-GLT-GL49-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL49_Do-A-Lot-of-Living_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030479 DS-GLT-GL50-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL50_Do-A-Little-First-Class_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030519 DS-GLT-GL50-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL50_Do-A-Little-First-Class_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030522 DS-GLT-GL51-BT36 {"variant_id": 22610, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL51_Do-A-Little-Shine_Beach-Blanket_PF-beach-towel-36x72in_150dpi_print.pdf"}], "is_ignored": false}
-would PUT 5730030525 DS-GLT-GL51-WR30 {"variant_id": 8874, "files": [{"type": "default", "url": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-GLT_GL51_Do-A-Little-Shine_Wrap-Towel_PF-beach-towel-30x60in_150dpi_print.pdf"}], "is_ignored": false}
+ok DS-CL-CL01-BT30 5730028482 []
+ok DS-CL-CL02-BT30 5730028523 []
+ok DS-CL-CL03-BT30 5730028594 []
+ok DS-CL-CL04-BT30 5730028635 []
+ok DS-CL-CL05-BT30 5730028735 []
+ok DS-CL-CL06-BT30 5730028849 []
+ok DS-CL-CL07-BT30 5730028872 []
+ok DS-CL-CL08-BT30 5730028916 []
+ok DS-CL-CL09-BT30 5730028921 []
+ok DS-CL-CL10-BT30 5730028955 []
+ok DS-CL-CL11-BT30 5730028969 []
+ok DS-CL-CL12-BT30 5730028970 []
+ok DS-CL-CL13-BT30 5730028974 []
+ok DS-CL-CL14-BT30 5730029065 []
+ok DS-CL-CL15-BT30 5730029120 []
+ok DS-CL-CL16-BT30 5730029182 []
+ok DS-CL-CL17-BT30 5730029194 []
+ok DS-CL-CL18-BT30 5730029291 []
+ok DS-CL-CL19-BT30 5730029341 []
+ok DS-CL-CL20-BT30 5730029345 []
+ok DS-CL-CL21-BT30 5730029348 []
+ok DS-CL-CL22-BT30 5730029509 []
+ok DS-CL-CL23-BT30 5730029663 []
+ok DS-CL-CL24-BT30 5730029742 []
+ok DS-CL-CL25-BT30 5730029772 []
+ok DS-GLT-GL40-BT36 5730029800 []
+ok DS-GLT-GL40-WR30 5730029815 []
+ok DS-GLT-GL42-BT36 5730029842 []
+ok DS-GLT-GL42-WR30 5730029894 []
+ok DS-GLT-GL43-BT36 5730029902 []
+ok DS-GLT-GL43-WR30 5730029929 []
+ok DS-GLT-GL44-BT36 5730029966 []
+ok DS-GLT-GL44-WR30 5730030004 []
+ok DS-GLT-GL45-BT36 5730030021 []
+ok DS-GLT-GL45-WR30 5730030048 []
+ok DS-GLT-GL46-BT36 5730030096 []
+ok DS-GLT-GL46-WR30 5730030158 []
+ok DS-GLT-GL47-BT36 5730030287 []
+ok DS-GLT-GL47-WR30 5730030297 []
+ok DS-GLT-GL48-BT36 5730030349 []
+ok DS-GLT-GL48-WR30 5730030423 []
+ok DS-GLT-GL49-BT36 5730030446 []
+ok DS-GLT-GL49-WR30 5730030466 []
+ok DS-GLT-GL50-BT36 5730030479 []
+ok DS-GLT-GL50-WR30 5730030519 []
+ok DS-GLT-GL51-BT36 5730030522 []
+ok DS-GLT-GL51-WR30 5730030525 []
 
-link: updated 0 · not imported 0 · failed 0 [] []
-done link 0
+link: updated 47 · not imported 0 · failed 0 [] []
+done link 47

@@ -1,1 +1,237 @@
-{}
+{
+ "DS-CL-CL01-BT30": {
+  "sync_product": 511055199,
+  "sync_variant": 5730028482,
+  "shopify": "gid://shopify/Product/10561233125562"
+ },
+ "DS-CL-CL02-BT30": {
+  "sync_product": 511055202,
+  "sync_variant": 5730028523,
+  "shopify": "gid://shopify/Product/10561233191098"
+ },
+ "DS-CL-CL03-BT30": {
+  "sync_product": 511055207,
+  "sync_variant": 5730028594,
+  "shopify": "gid://shopify/Product/10561233223866"
+ },
+ "DS-CL-CL04-BT30": {
+  "sync_product": 511055211,
+  "sync_variant": 5730028635,
+  "shopify": "gid://shopify/Product/10561233256634"
+ },
+ "DS-CL-CL05-BT30": {
+  "sync_product": 511055215,
+  "sync_variant": 5730028735,
+  "shopify": "gid://shopify/Product/10561233289402"
+ },
+ "DS-CL-CL06-BT30": {
+  "sync_product": 511055253,
+  "sync_variant": 5730028849,
+  "shopify": "gid://shopify/Product/10561233354938"
+ },
+ "DS-CL-CL07-BT30": {
+  "sync_product": 511055257,
+  "sync_variant": 5730028872,
+  "shopify": "gid://shopify/Product/10561233387706"
+ },
+ "DS-CL-CL08-BT30": {
+  "sync_product": 511055261,
+  "sync_variant": 5730028916,
+  "shopify": "gid://shopify/Product/10561233453242"
+ },
+ "DS-CL-CL09-BT30": {
+  "sync_product": 511055265,
+  "sync_variant": 5730028921,
+  "shopify": "gid://shopify/Product/10561233486010"
+ },
+ "DS-CL-CL10-BT30": {
+  "sync_product": 511055286,
+  "sync_variant": 5730028955,
+  "shopify": "gid://shopify/Product/10561233551546"
+ },
+ "DS-CL-CL11-BT30": {
+  "sync_product": 511055290,
+  "sync_variant": 5730028969,
+  "shopify": "gid://shopify/Product/10561233584314"
+ },
+ "DS-CL-CL12-BT30": {
+  "sync_product": 511055291,
+  "sync_variant": 5730028970,
+  "shopify": "gid://shopify/Product/10561233617082"
+ },
+ "DS-CL-CL13-BT30": {
+  "sync_product": 511055295,
+  "sync_variant": 5730028974,
+  "shopify": "gid://shopify/Product/10561233649850"
+ },
+ "DS-CL-CL14-BT30": {
+  "sync_product": 511055308,
+  "sync_variant": 5730029065,
+  "shopify": "gid://shopify/Product/10561233682618"
+ },
+ "DS-CL-CL15-BT30": {
+  "sync_product": 511055330,
+  "sync_variant": 5730029120,
+  "shopify": "gid://shopify/Product/10561233715386"
+ },
+ "DS-CL-CL16-BT30": {
+  "sync_product": 511055353,
+  "sync_variant": 5730029182,
+  "shopify": "gid://shopify/Product/10561233748154"
+ },
+ "DS-CL-CL17-BT30": {
+  "sync_product": 511055356,
+  "sync_variant": 5730029194,
+  "shopify": "gid://shopify/Product/10561233813690"
+ },
+ "DS-CL-CL18-BT30": {
+  "sync_product": 511055368,
+  "sync_variant": 5730029291,
+  "shopify": "gid://shopify/Product/10561233846458"
+ },
+ "DS-CL-CL19-BT30": {
+  "sync_product": 511055384,
+  "sync_variant": 5730029341,
+  "shopify": "gid://shopify/Product/10561233911994"
+ },
+ "DS-CL-CL20-BT30": {
+  "sync_product": 511055387,
+  "sync_variant": 5730029345,
+  "shopify": "gid://shopify/Product/10561233977530"
+ },
+ "DS-CL-CL21-BT30": {
+  "sync_product": 511055389,
+  "sync_variant": 5730029348,
+  "shopify": "gid://shopify/Product/10561234010298"
+ },
+ "DS-CL-CL22-BT30": {
+  "sync_product": 511055398,
+  "sync_variant": 5730029509,
+  "shopify": "gid://shopify/Product/10561234043066"
+ },
+ "DS-CL-CL23-BT30": {
+  "sync_product": 511055402,
+  "sync_variant": 5730029663,
+  "shopify": "gid://shopify/Product/10561234075834"
+ },
+ "DS-CL-CL24-BT30": {
+  "sync_product": 511055415,
+  "sync_variant": 5730029742,
+  "shopify": "gid://shopify/Product/10561234141370"
+ },
+ "DS-CL-CL25-BT30": {
+  "sync_product": 511055430,
+  "sync_variant": 5730029772,
+  "shopify": "gid://shopify/Product/10561234206906"
+ },
+ "DS-GLT-GL40-BT36": {
+  "sync_product": 511055442,
+  "sync_variant": 5730029800,
+  "shopify": "gid://shopify/Product/10561234239674"
+ },
+ "DS-GLT-GL40-WR30": {
+  "sync_product": 511055450,
+  "sync_variant": 5730029815,
+  "shopify": "gid://shopify/Product/10561234272442"
+ },
+ "DS-GLT-GL42-BT36": {
+  "sync_product": 511055454,
+  "sync_variant": 5730029842,
+  "shopify": "gid://shopify/Product/10561234305210"
+ },
+ "DS-GLT-GL42-WR30": {
+  "sync_product": 511055457,
+  "sync_variant": 5730029894,
+  "shopify": "gid://shopify/Product/10561234370746"
+ },
+ "DS-GLT-GL43-BT36": {
+  "sync_product": 511055465,
+  "sync_variant": 5730029902,
+  "shopify": "gid://shopify/Product/10561234403514"
+ },
+ "DS-GLT-GL43-WR30": {
+  "sync_product": 511055492,
+  "sync_variant": 5730029929,
+  "shopify": "gid://shopify/Product/10561234436282"
+ },
+ "DS-GLT-GL44-BT36": {
+  "sync_product": 511055515,
+  "sync_variant": 5730029966,
+  "shopify": "gid://shopify/Product/10561234501818"
+ },
+ "DS-GLT-GL44-WR30": {
+  "sync_product": 511055525,
+  "sync_variant": 5730030004,
+  "shopify": "gid://shopify/Product/10561234534586"
+ },
+ "DS-GLT-GL45-BT36": {
+  "sync_product": 511055542,
+  "sync_variant": 5730030021,
+  "shopify": "gid://shopify/Product/10561234567354"
+ },
+ "DS-GLT-GL45-WR30": {
+  "sync_product": 511055549,
+  "sync_variant": 5730030048,
+  "shopify": "gid://shopify/Product/10561234600122"
+ },
+ "DS-GLT-GL46-BT36": {
+  "sync_product": 511055557,
+  "sync_variant": 5730030096,
+  "shopify": "gid://shopify/Product/10561234665658"
+ },
+ "DS-GLT-GL46-WR30": {
+  "sync_product": 511055561,
+  "sync_variant": 5730030158,
+  "shopify": "gid://shopify/Product/10561234698426"
+ },
+ "DS-GLT-GL47-BT36": {
+  "sync_product": 511055566,
+  "sync_variant": 5730030287,
+  "shopify": "gid://shopify/Product/10561234796730"
+ },
+ "DS-GLT-GL47-WR30": {
+  "sync_product": 511055570,
+  "sync_variant": 5730030297,
+  "shopify": "gid://shopify/Product/10561234829498"
+ },
+ "DS-GLT-GL48-BT36": {
+  "sync_product": 511055578,
+  "sync_variant": 5730030349,
+  "shopify": "gid://shopify/Product/10561234862266"
+ },
+ "DS-GLT-GL48-WR30": {
+  "sync_product": 511055580,
+  "sync_variant": 5730030423,
+  "shopify": "gid://shopify/Product/10561234895034"
+ },
+ "DS-GLT-GL49-BT36": {
+  "sync_product": 511055586,
+  "sync_variant": 5730030446,
+  "shopify": "gid://shopify/Product/10561234927802"
+ },
+ "DS-GLT-GL49-WR30": {
+  "sync_product": 511055600,
+  "sync_variant": 5730030466,
+  "shopify": "gid://shopify/Product/10561234960570"
+ },
+ "DS-GLT-GL50-BT36": {
+  "sync_product": 511055612,
+  "sync_variant": 5730030479,
+  "shopify": "gid://shopify/Product/10561235058874"
+ },
+ "DS-GLT-GL50-WR30": {
+  "sync_product": 511055616,
+  "sync_variant": 5730030519,
+  "shopify": "gid://shopify/Product/10561235091642"
+ },
+ "DS-GLT-GL51-BT36": {
+  "sync_product": 511055619,
+  "sync_variant": 5730030522,
+  "shopify": "gid://shopify/Product/10561235124410"
+ },
+ "DS-GLT-GL51-WR30": {
+  "sync_product": 511055621,
+  "sync_variant": 5730030525,
+  "shopify": "gid://shopify/Product/10561235189946"
+ }
+}
