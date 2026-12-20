@@ -1,0 +1,10 @@
+1680 sync products
+GraphQL error [{'message': 'Access denied for resourcePublicationsCount field. Required access: `read_publications` access scope.', 'locations': [{'line': 1, 'column': 98}], 'extensions': {'code': 'ACCESS_DENIED', 'documentation': 'https://shopify.dev/api/usage/access-scopes', 'requiredAccess': '`read_publications` access scope.'}, 'path': ['products', 'nodes', 0, 'resourcePublicationsCount']}]
+Traceback (most recent call last):
+  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/towel_lines.py", line 114, in <module>
+    p = find(x['handle'])
+        ^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/doolittlescuba.com/doolittlescuba.com/tools/towel_lines.py", line 73, in find
+    n = [p for p in d['products']['nodes'] if p['handle'] == handle]
+                    ~^^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
