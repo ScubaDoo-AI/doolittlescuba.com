@@ -141,6 +141,10 @@ def main():
         for f in figures('blankets-pillows'):
             piece, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
             design = attr(f, 'data-cap').split(' woven ')[0]
+            if attr(f, 'data-line') == 'woven-mazes':  # 20 Dec 2026: the maze blankets (live); the card title is the maze's name
+                add(attr(f, 'data-slug'), f'{design} maze woven blanket', 'Woven · Maze blanket', 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
+                    ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket throw home maze puzzle labyrinth octopus']), find_product(attr(f, 'data-buy')))
+                continue
             if attr(f, 'data-line') == 'woven-maps':  # 11 Dec 2026: the map blankets (coming soon); the card title is the map's name
                 add(attr(f, 'data-slug'), f'{design} woven blanket', 'Woven · Map blanket', 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
                     ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket throw home pirate treasure map coming soon']), None)

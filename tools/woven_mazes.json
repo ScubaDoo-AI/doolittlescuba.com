@@ -1,0 +1,98 @@
+[
+ {
+  "code": "DS-MAZE-01",
+  "name": "Classic",
+  "kind": "maze",
+  "handle": "classic-maze-woven-blanket",
+  "stem": "H-classic-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "A classic square-corridor maze woven into a cotton throw.",
+  "img": "ds-maze-01"
+ },
+ {
+  "code": "DS-MAZE-02",
+  "name": "Honeycomb",
+  "kind": "maze",
+  "handle": "honeycomb-maze-woven-blanket",
+  "stem": "H-honeycomb-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "Whole hexagon cells in deep honey gold, with bees resting on amber honey cells along the way.",
+  "img": "ds-maze-02"
+ },
+ {
+  "code": "DS-MAZE-03",
+  "name": "Delta",
+  "kind": "maze",
+  "handle": "delta-maze-woven-blanket",
+  "stem": "H-delta-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "A triangle-cell maze with sharp zigzag corridors.",
+  "img": "ds-maze-03"
+ },
+ {
+  "code": "DS-MAZE-04",
+  "name": "Diamond",
+  "kind": "maze",
+  "handle": "diamond-maze-woven-blanket",
+  "stem": "H-diamond-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "A diamond-grid maze of diagonal corridors.",
+  "img": "ds-maze-04"
+ },
+ {
+  "code": "DS-MAZE-05",
+  "name": "Orbit",
+  "kind": "maze",
+  "handle": "orbit-maze-woven-blanket",
+  "stem": "H-orbit-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "An oval ring maze floating among planets, a crescent moon and stars.",
+  "img": "ds-maze-05"
+ },
+ {
+  "code": "DS-MAZE-06",
+  "name": "Deep Dive",
+  "kind": "maze",
+  "handle": "deep-dive-maze-woven-blanket",
+  "stem": "H-deep-dive-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "Roll off the dive boat, swim past framed sea life (shark, sea turtle, manta and more) to the octopus on the bottom, then find the route back up to the boat for pick up.",
+  "img": "ds-maze-06"
+ },
+ {
+  "code": "DS-MAZE-07",
+  "name": "Brickwork",
+  "kind": "maze",
+  "handle": "brickwork-maze-woven-blanket",
+  "stem": "H-brickwork-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "An offset-brick maze of staggered corridors.",
+  "img": "ds-maze-07"
+ },
+ {
+  "code": "DS-MAZE-08",
+  "name": "Rooms",
+  "kind": "maze",
+  "handle": "rooms-maze-woven-blanket",
+  "stem": "H-rooms-maze-woven-blanket",
+  "live": true,
+  "min": 64.99,
+  "max": 119.99,
+  "blurb": "A maze of mixed-size rooms and corridors.",
+  "img": "ds-maze-08"
+ }
+]

@@ -25,6 +25,11 @@ WOVEN = json.load(open(os.path.join(ROOT, 'tools', 'woven.json'), encoding='utf-
 # sizes, seven yarn colours. Held in the shop (tag hold:coming-soon), so the card says "Coming soon" and has no cart
 # picker; set "live": true per blanket when its sample passes and re-run. Images img/woven/maps/<img>-woven|-art(-t).webp.
 MAPS = json.load(open(os.path.join(ROOT, 'tools', 'woven_maps.json'), encoding='utf-8'))
+# 20 Dec 2026 (Eric, 19 Dec: "Then move all to active for sale"; 20 Dec: "Next 5" = add the mazes to the site): the maze
+# blankets, tools/woven_mazes.json, DS-MAZE-01 to 08. Live in the shop (Online Store + Headless), so each card carries
+# data-buy = its cart stem (H-<handle>, js/catalog.json) for the size picker. Images img/woven/mazes/<img>-woven|-art(-t).webp:
+# the 50 x 60 in print file on a navy card, the woven one at 12 threads per inch in the file's yarn colours.
+MAZES = json.load(open(os.path.join(ROOT, 'tools', 'woven_mazes.json'), encoding='utf-8'))
 E = html.escape
 
 
@@ -77,6 +82,38 @@ def map_card(c):
             f'<span class="wv-buy"><span class="price">{pr}</span>{buy}</span>'
             '<span class="sh-flip" role="group" aria-label="Show the woven preview or the artwork"><button type="button" class="on" data-side="front" aria-pressed="true">Woven</button>'
             '<button type="button" data-side="back" aria-pressed="false">Artwork</button></span></figcaption></figure>')
+
+
+def maze_card(c):
+    slug = re.sub(r'[^a-z0-9]+', '-', f'{c["name"]} maze blanket'.lower()).strip('-')
+    pr = 'from ' + money(c['min'])
+    base = f'/img/woven/mazes/{c["img"]}'
+    live = c.get('live')
+    buy = (f'<a class="txt" href="{SHOP}/products/{c["handle"]}" data-umami-event="woven-shop" data-umami-event-woven="{c["code"]}">In the shop &rarr;</a>'
+           if live else '<span class="bp-soon">Coming soon</span>')
+    stem = f' data-buy="{E(c["stem"])}"' if live else ''
+    return (f'<figure class="sh wv" id="d-{slug}" data-kind="woven" data-line="woven-mazes" data-slug="{slug}" data-code="{c["code"]}" data-price="{money(c["min"])}"{stem}>'
+            f'<button type="button" class="sh-img" data-front="{base}-woven.webp" data-back="{base}-art.webp" '
+            f'data-cap="{E(c["name"])} maze woven blanket · 37 × 52, 50 × 60 or 60 × 80 in · {pr}" '
+            f'data-umami-event="woven-open" data-umami-event-woven="{c["code"]}">'
+            f'<img src="{base}-woven-t.webp" width="700" height="700" loading="lazy" decoding="async" draggable="false" alt="{E(c["name"])} maze woven blanket, woven preview at 50 x 60 in"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(c["name"])}</span><span class="mono wv-code">{c["code"][-2:]} · 3 sizes</span></span>'
+            f'<span class="dz-s">{E(c["blurb"])}</span>'
+            f'<span class="wv-buy"><span class="price">{pr}</span>{buy}</span>'
+            '<span class="sh-flip" role="group" aria-label="Show the woven preview or the artwork"><button type="button" class="on" data-side="front" aria-pressed="true">Woven</button>'
+            '<button type="button" data-side="back" aria-pressed="false">Artwork</button></span></figcaption></figure>')
+
+
+def mazes_block():
+    if not MAZES:
+        return ''
+    live = sum(1 for c in MAZES if c.get('live'))
+    state = 'In the shop now.' if live == len(MAZES) else 'Marked Coming soon until each one is released.'
+    return (f'<div class="wv-set" id="wv-mazes"><h3>Maze blankets <span class="mono">{len(MAZES)} blankets</span></h3>'
+            f'<p>A maze you can lie on. Enter at the top, find the one path down to the Doolittle Scuba octopus, then take the separate way back out: '
+            f'no shortcuts, the exit only opens once you reach the octopus. Each size is its own maze, not a scaled copy, with bold lines and wide corridors '
+            f'so it stays crisp in the weave. Blanket only, in the same three sizes. {state}</p>'
+            f'<div class="sh-grid wv-grid">{"".join(maze_card(c) for c in MAZES)}</div></div>')
 
 
 def maps_block():
@@ -133,7 +170,8 @@ def main_block():
         f'<div class="wv-set" id="wv-{d[0]["design"]}"><h3>{E(d[0]["name"])} <span class="mono">{len(d)} pieces</span></h3>'
         f'<p>{E(next(p for p in d if p["kind"] == "blanket")["hook"])}</p>'
         f'<div class="sh-grid wv-grid">{"".join(card(p) for p in d)}</div></div>' for d in ds)
-    maps_jump = '<li><a href="#wv-maps" data-umami-event="woven-jump" data-umami-event-woven="maps">Map blankets</a></li>' if MAPS else ''
+    maps_jump = ('<li><a href="#wv-mazes" data-umami-event="woven-jump" data-umami-event-woven="mazes">Maze blankets</a></li>' if MAZES else '') + \
+                ('<li><a href="#wv-maps" data-umami-event="woven-jump" data-umami-event-woven="maps">Map blankets</a></li>' if MAPS else '')
     return f'''<main>
   <div class="deep hero-band"><div class="wrap">
     <div class="hero">
@@ -161,6 +199,7 @@ def main_block():
         <ul class="wv-jump" aria-label="Jump to a design">{jump}{maps_jump}</ul>
       </div>
 {sets}
+{mazes_block()}
 {maps_block()}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/woven-home" data-umami-event="woven-shop-collection">Shop the blankets and pillows</a></p>
       <figure class="wv-real" style="margin:34px 0 0">
@@ -206,7 +245,7 @@ def main_block():
 
 HEAD_TITLE = 'Blankets & pillows: woven, not printed · Doolittle Scuba'
 DESC = ('Twelve house designs in navy, white and red, woven in coloured yarn: a cotton blanket in three sizes, two '
-        '17 × 18 in pillows, or the set of all three. From Argyle and Breton Stripe to Diver Down.')
+        '17 × 18 in pillows, or the set of all three. From Argyle and Breton Stripe to Diver Down, plus eight maze blankets.')
 
 
 def build():
@@ -229,7 +268,7 @@ def build():
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
     os.makedirs(f'{ROOT}/blankets-pillows', exist_ok=True)
     open(f'{ROOT}/blankets-pillows/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
-    print('blankets-pillows/index.html:', len(WOVEN), 'products,', len(designs()), 'designs,', len(MAPS), 'map blankets')
+    print('blankets-pillows/index.html:', len(WOVEN), 'products,', len(designs()), 'designs,', len(MAZES), 'maze blankets,', len(MAPS), 'map blankets')
 
 
 if __name__ == '__main__':
