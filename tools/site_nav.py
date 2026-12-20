@@ -9,7 +9,7 @@ Shop and Our story open a drop-down (<details>, so it works without JavaScript):
              Swim:          His & hers sets, by style (11 Dec: ruffle one-pieces, long sleeve two-pieces, coverups, coming soon), Rash guards
              Boat & home:   Towels, Blankets & pillows, Body pillows, Bags (8 Dec), Stickers
              Organic and Everything left the menu (8 Dec 2026); /organic/ stays reachable from the home deck.
-  Our story  About us, Logbook, Workshop, Contact
+  Our story  About us, Logbook, Workshop, Puzzle answers (20 Dec), Contact
 
 The inner links keep their old Umami event names (nav-collections, nav-hats, ...) so the numbers carry on.
 Styles: css/nav.css. Behaviour (one open at a time, close on outside click / Escape / link): js/nav.js.
@@ -56,6 +56,7 @@ HOME = [('/towels/', 'Towels', 'nav-towels'),
 STORY = [('/about/', 'About us', 'nav-about'),
          ('/#logbook', 'Logbook', 'nav-logbook'),
          ('/workshop/', 'Workshop', 'nav-workshop'),
+         ('/answers/', 'Puzzle answers', 'nav-answers'),   # 20 Dec 2026: Dive & Seek and maze spoilers
          ('/#contact', 'Contact', 'nav-contact')]
 CART = 'https://shop.doolittlescuba.com/cart'
 # Shop (N): items the shop carries, bundles excluded (js/counts.json, tools/site_counts.py; Eric 4 Dec 2026)

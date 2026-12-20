@@ -281,7 +281,7 @@ def main_block():
     <section id="dive-and-seek" aria-labelledby="seek-h">
       <div class="head">
         <h2 id="seek-h">Dive &amp; Seek beach towels</h2>
-        <p>Seek-and-find on a 36 &times; 72 in beach towel: a crowded dive scene with forty things hiding in it, and the list of what to find printed right on the towel. Twenty-four things, from a teapot to a garden gnome, and sixteen sea creatures in hats or holding something. {len(SEEK)} scenes, {SEEK_PRICE} each{"" if any(b["live"] for b in SEEK) else "; coming soon, while the samples are checked"}. Tap a towel to see it large; switch a card to <em>Close-up</em> to see how small the hiding gets.</p>
+        <p>Seek-and-find on a 36 &times; 72 in beach towel: a crowded dive scene with forty things hiding in it, and the list of what to find printed right on the towel. Twenty-four things, from a teapot to a garden gnome, and sixteen sea creatures in hats or holding something. {len(SEEK)} scenes, {SEEK_PRICE} each{"" if any(b["live"] for b in SEEK) else "; coming soon, while the samples are checked"}. Tap a towel to see it large; switch a card to <em>Close-up</em> to see how small the hiding gets. Stuck on the last one? <a href="/answers/#dive-and-seek" data-umami-event="towels-answers">The answers are here</a>, hidden until you tap.</p>
       </div>
       <h3 style="margin:26px 0 10px">Lengthwise</h3>
       <div class="sh-grid tw-grid">{"".join(seek_card(b) for b in SEEK if b["kind"] == "portrait")}</div>

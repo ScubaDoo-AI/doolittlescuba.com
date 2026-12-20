@@ -112,7 +112,7 @@ def mazes_block():
     return (f'<div class="wv-set" id="wv-mazes"><h3>Maze blankets <span class="mono">{len(MAZES)} blankets</span></h3>'
             f'<p>A maze you can lie on. Enter at the top, find the one path down to the Doolittle Scuba octopus, then take the separate way back out: '
             f'no shortcuts, the exit only opens once you reach the octopus. Each size is its own maze, not a scaled copy, with bold lines and wide corridors '
-            f'so it stays crisp in the weave. Blanket only, in the same three sizes. {state}</p>'
+            f'so it stays crisp in the weave. Blanket only, in the same three sizes. {state} Lost? <a href="/answers/#mazes" data-umami-event="woven-answers">The routes are here</a>, hidden until you tap.</p>'
             f'<div class="sh-grid wv-grid">{"".join(maze_card(c) for c in MAZES)}</div></div>')
 
 

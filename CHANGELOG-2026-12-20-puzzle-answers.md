@@ -1,0 +1,19 @@
+# 20 Dec 2026: puzzle answers page, /answers/ (live)
+
+Eric, 20 Dec: "Add a section on the mazes and Diveland seek for spoilers, the answers to the puzzles" (read as Dive & Seek).
+
+- **/answers/**: 20 Dive & Seek towels and 10 mazes, each closed until opened. Dive & Seek: tap one find for a close-up and its
+  spot on the towel, or "Show all 40 at once". Mazes: tap a size to see the route (each blanket size is its own maze).
+  No answer image is requested before a tap. `/answers/#oi32`, `#ds-maze-02`, `#hyper-maze`, `#sea-turtle-maze` open one puzzle.
+- Links: Our story menu > Puzzle answers; the Dive & Seek intro on /towels/; the Maze blankets intro on /blankets-pillows/; sitemap.
+- Built by `tools/answers_page.py` from `tools/puzzle_answers.json` (finds, from each print package's Source/*_finds.json),
+  `seek_towels.json` and `woven_mazes.json`. Images `img/answers/`.
+- The /towels/ and /blankets-pillows/ lines were patched in the HTML and in their generators. Do not simply re-run
+  `towels_page.py`: it drops the `data-buy` attributes other tools add to the page.
+
+Checks: the 24 blanket solutions match their print files and cross no wall; 160 of 800 finds checked by eye against their labels,
+all right; Hyper Maze (4,877 squares) and Sea Turtle Maze (1,151) had no answer on file and were solved from the print files, one
+possible route each.
+
+Known: the Hyper Maze print has a one-square gap in the wall at the bottom right, beside the DS seal. It leads out of the maze, not
+to a second route inside it.
