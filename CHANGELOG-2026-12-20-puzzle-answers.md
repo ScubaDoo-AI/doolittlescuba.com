@@ -21,3 +21,8 @@ to a second route inside it.
 ## Shop links (Eric, 20 Dec: "Yes")
 A line "Stuck? The answers are here, hidden until you tap." on the 30 puzzle products' Shopify descriptions (20 Dive & Seek, 8 maze
 blankets, Hyper Maze, Sea Turtle Maze), each linking to its own puzzle. Applied with `tools/desc/plan.json` + the Description apply job.
+
+## Description fixes (Eric 18:17: "Yes for the 12 however on the blankets use my no same description design and add a dry joke")
+- 12 Dive & Seek towels (OI31 to OI42): "word list at the bottom" corrected to "across the top", as printed.
+- 8 maze blankets: the supplier's stock paragraph is gone. Each now has its own dry joke (the unique-description rule of 8 Dec),
+  then a short fact list (woven, 100% cotton, fringed edges, three sizes each its own maze, throw / picnic / wall), then the answers link.
