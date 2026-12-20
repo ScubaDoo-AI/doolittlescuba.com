@@ -1,48 +1,48 @@
-would create Cabana Stripe — Classics Beach Towel cabana-stripe-classics-beach-towel DS-CL-CL01-BT30 49.00
-would create Breton — Classics Beach Towel breton-classics-beach-towel DS-CL-CL02-BT30 49.00
-would create Deck Chair — Classics Beach Towel deck-chair-classics-beach-towel DS-CL-CL03-BT30 49.00
-would create Awning Stripe — Classics Beach Towel awning-stripe-classics-beach-towel DS-CL-CL04-BT30 49.00
-would create Rugby Stripe — Classics Beach Towel rugby-stripe-classics-beach-towel DS-CL-CL05-BT30 49.00
-would create Club Pool — Classics Beach Towel club-pool-classics-beach-towel DS-CL-CL06-BT30 49.00
-would create Peshtemal — Classics Beach Towel peshtemal-classics-beach-towel DS-CL-CL07-BT30 49.00
-would create Greek Key — Classics Beach Towel greek-key-classics-beach-towel DS-CL-CL08-BT30 49.00
-would create Surf Stripe — Classics Beach Towel surf-stripe-classics-beach-towel DS-CL-CL09-BT30 49.00
-would create Shoreline — Classics Beach Towel shoreline-classics-beach-towel DS-CL-CL10-BT30 49.00
-would create Checkerboard — Classics Beach Towel checkerboard-classics-beach-towel DS-CL-CL11-BT30 49.00
-would create Gingham — Classics Beach Towel gingham-classics-beach-towel DS-CL-CL12-BT30 49.00
-would create Chevron — Classics Beach Towel chevron-classics-beach-towel DS-CL-CL13-BT30 49.00
-would create Polka Dot — Classics Beach Towel polka-dot-classics-beach-towel DS-CL-CL14-BT30 49.00
-would create Riviera Tile — Classics Beach Towel riviera-tile-classics-beach-towel DS-CL-CL15-BT30 49.00
-would create Wave Scales — Classics Beach Towel wave-scales-classics-beach-towel DS-CL-CL16-BT30 49.00
-would create Sunburst — Classics Beach Towel sunburst-classics-beach-towel DS-CL-CL17-BT30 49.00
-would create Sunset Lane — Classics Beach Towel sunset-lane-classics-beach-towel DS-CL-CL18-BT30 49.00
-would create Diver Down — Classics Beach Towel diver-down-classics-beach-towel DS-CL-CL19-BT30 49.00
-would create Signal Flags — Classics Beach Towel signal-flags-classics-beach-towel DS-CL-CL20-BT30 49.00
-would create Hibiscus — Classics Beach Towel hibiscus-classics-beach-towel DS-CL-CL21-BT30 49.00
-would create Palm Frond — Classics Beach Towel palm-frond-classics-beach-towel DS-CL-CL22-BT30 49.00
-would create Anchors Aweigh — Classics Beach Towel anchors-aweigh-classics-beach-towel DS-CL-CL23-BT30 49.00
-would create Starfish and Shells — Classics Beach Towel starfish-and-shells-classics-beach-towel DS-CL-CL24-BT30 49.00
-would create Against the Current — Classics Beach Towel against-the-current-classics-beach-towel DS-CL-CL25-BT30 49.00
-would create Maison Doolittle — The Good Life Beach Blanket Towel maison-doolittle-good-life-beach-blanket-towel DS-GLT-GL40-BT36 59.00
-would create Maison Doolittle — The Good Life Wrap Towel maison-doolittle-good-life-wrap-towel DS-GLT-GL40-WR30 49.00
-would create First Class Liveaboard — The Good Life Beach Blanket Towel first-class-liveaboard-good-life-beach-blanket-towel DS-GLT-GL42-BT36 59.00
-would create First Class Liveaboard — The Good Life Wrap Towel first-class-liveaboard-good-life-wrap-towel DS-GLT-GL42-WR30 49.00
-would create Surface Interval Reserve — The Good Life Beach Blanket Towel surface-interval-reserve-good-life-beach-blanket-towel DS-GLT-GL43-BT36 59.00
-would create Surface Interval Reserve — The Good Life Wrap Towel surface-interval-reserve-good-life-wrap-towel DS-GLT-GL43-WR30 49.00
-would create Private Island — The Good Life Beach Blanket Towel private-island-good-life-beach-blanket-towel DS-GLT-GL44-BT36 59.00
-would create Private Island — The Good Life Wrap Towel private-island-good-life-wrap-towel DS-GLT-GL44-WR30 49.00
-would create Doolittle Black — The Good Life Beach Blanket Towel doolittle-black-good-life-beach-blanket-towel DS-GLT-GL45-BT36 59.00
-would create Doolittle Black — The Good Life Wrap Towel doolittle-black-good-life-wrap-towel DS-GLT-GL45-WR30 49.00
-would create Do A Little Luxury — The Good Life Beach Blanket Towel do-a-little-luxury-good-life-beach-blanket-towel DS-GLT-GL46-BT36 59.00
-would create Do A Little Luxury — The Good Life Wrap Towel do-a-little-luxury-good-life-wrap-towel DS-GLT-GL46-WR30 49.00
-would create Do A Little Nothing — The Good Life Beach Blanket Towel do-a-little-nothing-good-life-beach-blanket-towel DS-GLT-GL47-BT36 59.00
-would create Do A Little Nothing — The Good Life Wrap Towel do-a-little-nothing-good-life-wrap-towel DS-GLT-GL47-WR30 49.00
-would create Do A Little Sailing — The Good Life Beach Blanket Towel do-a-little-sailing-good-life-beach-blanket-towel DS-GLT-GL48-BT36 59.00
-would create Do A Little Sailing — The Good Life Wrap Towel do-a-little-sailing-good-life-wrap-towel DS-GLT-GL48-WR30 49.00
-would create Do A Lot of Living — The Good Life Beach Blanket Towel do-a-lot-of-living-good-life-beach-blanket-towel DS-GLT-GL49-BT36 59.00
-would create Do A Lot of Living — The Good Life Wrap Towel do-a-lot-of-living-good-life-wrap-towel DS-GLT-GL49-WR30 49.00
-would create Do A Little First Class — The Good Life Beach Blanket Towel do-a-little-first-class-good-life-beach-blanket-towel DS-GLT-GL50-BT36 59.00
-would create Do A Little First Class — The Good Life Wrap Towel do-a-little-first-class-good-life-wrap-towel DS-GLT-GL50-WR30 49.00
-would create Do A Little Shine — The Good Life Beach Blanket Towel do-a-little-shine-good-life-beach-blanket-towel DS-GLT-GL51-BT36 59.00
-would create Do A Little Shine — The Good Life Wrap Towel do-a-little-shine-good-life-wrap-towel DS-GLT-GL51-WR30 49.00
-done create 0
+created cabana-stripe-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233125562', 'handle': 'cabana-stripe-classics-beach-towel'}, 'userErrors': []}
+created breton-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233191098', 'handle': 'breton-classics-beach-towel'}, 'userErrors': []}
+created deck-chair-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233223866', 'handle': 'deck-chair-classics-beach-towel'}, 'userErrors': []}
+created awning-stripe-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233256634', 'handle': 'awning-stripe-classics-beach-towel'}, 'userErrors': []}
+created rugby-stripe-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233289402', 'handle': 'rugby-stripe-classics-beach-towel'}, 'userErrors': []}
+created club-pool-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233354938', 'handle': 'club-pool-classics-beach-towel'}, 'userErrors': []}
+created peshtemal-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233387706', 'handle': 'peshtemal-classics-beach-towel'}, 'userErrors': []}
+created greek-key-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233453242', 'handle': 'greek-key-classics-beach-towel'}, 'userErrors': []}
+created surf-stripe-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233486010', 'handle': 'surf-stripe-classics-beach-towel'}, 'userErrors': []}
+created shoreline-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233551546', 'handle': 'shoreline-classics-beach-towel'}, 'userErrors': []}
+created checkerboard-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233584314', 'handle': 'checkerboard-classics-beach-towel'}, 'userErrors': []}
+created gingham-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233617082', 'handle': 'gingham-classics-beach-towel'}, 'userErrors': []}
+created chevron-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233649850', 'handle': 'chevron-classics-beach-towel'}, 'userErrors': []}
+created polka-dot-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233682618', 'handle': 'polka-dot-classics-beach-towel'}, 'userErrors': []}
+created riviera-tile-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233715386', 'handle': 'riviera-tile-classics-beach-towel'}, 'userErrors': []}
+created wave-scales-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233748154', 'handle': 'wave-scales-classics-beach-towel'}, 'userErrors': []}
+created sunburst-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233813690', 'handle': 'sunburst-classics-beach-towel'}, 'userErrors': []}
+created sunset-lane-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233846458', 'handle': 'sunset-lane-classics-beach-towel'}, 'userErrors': []}
+created diver-down-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233911994', 'handle': 'diver-down-classics-beach-towel'}, 'userErrors': []}
+created signal-flags-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561233977530', 'handle': 'signal-flags-classics-beach-towel'}, 'userErrors': []}
+created hibiscus-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561234010298', 'handle': 'hibiscus-classics-beach-towel'}, 'userErrors': []}
+created palm-frond-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561234043066', 'handle': 'palm-frond-classics-beach-towel'}, 'userErrors': []}
+created anchors-aweigh-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561234075834', 'handle': 'anchors-aweigh-classics-beach-towel'}, 'userErrors': []}
+created starfish-and-shells-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561234141370', 'handle': 'starfish-and-shells-classics-beach-towel'}, 'userErrors': []}
+created against-the-current-classics-beach-towel {'product': {'id': 'gid://shopify/Product/10561234206906', 'handle': 'against-the-current-classics-beach-towel'}, 'userErrors': []}
+created maison-doolittle-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234239674', 'handle': 'maison-doolittle-good-life-beach-blanket-towel'}, 'userErrors': []}
+created maison-doolittle-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234272442', 'handle': 'maison-doolittle-good-life-wrap-towel'}, 'userErrors': []}
+created first-class-liveaboard-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234305210', 'handle': 'first-class-liveaboard-good-life-beach-blanket-towel'}, 'userErrors': []}
+created first-class-liveaboard-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234370746', 'handle': 'first-class-liveaboard-good-life-wrap-towel'}, 'userErrors': []}
+created surface-interval-reserve-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234403514', 'handle': 'surface-interval-reserve-good-life-beach-blanket-towel'}, 'userErrors': []}
+created surface-interval-reserve-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234436282', 'handle': 'surface-interval-reserve-good-life-wrap-towel'}, 'userErrors': []}
+created private-island-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234501818', 'handle': 'private-island-good-life-beach-blanket-towel'}, 'userErrors': []}
+created private-island-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234534586', 'handle': 'private-island-good-life-wrap-towel'}, 'userErrors': []}
+created doolittle-black-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234567354', 'handle': 'doolittle-black-good-life-beach-blanket-towel'}, 'userErrors': []}
+created doolittle-black-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234600122', 'handle': 'doolittle-black-good-life-wrap-towel'}, 'userErrors': []}
+created do-a-little-luxury-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234665658', 'handle': 'do-a-little-luxury-good-life-beach-blanket-towel'}, 'userErrors': []}
+created do-a-little-luxury-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234698426', 'handle': 'do-a-little-luxury-good-life-wrap-towel'}, 'userErrors': []}
+created do-a-little-nothing-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234796730', 'handle': 'do-a-little-nothing-good-life-beach-blanket-towel'}, 'userErrors': []}
+created do-a-little-nothing-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234829498', 'handle': 'do-a-little-nothing-good-life-wrap-towel'}, 'userErrors': []}
+created do-a-little-sailing-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234862266', 'handle': 'do-a-little-sailing-good-life-beach-blanket-towel'}, 'userErrors': []}
+created do-a-little-sailing-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234895034', 'handle': 'do-a-little-sailing-good-life-wrap-towel'}, 'userErrors': []}
+created do-a-lot-of-living-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561234927802', 'handle': 'do-a-lot-of-living-good-life-beach-blanket-towel'}, 'userErrors': []}
+created do-a-lot-of-living-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561234960570', 'handle': 'do-a-lot-of-living-good-life-wrap-towel'}, 'userErrors': []}
+created do-a-little-first-class-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561235058874', 'handle': 'do-a-little-first-class-good-life-beach-blanket-towel'}, 'userErrors': []}
+created do-a-little-first-class-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561235091642', 'handle': 'do-a-little-first-class-good-life-wrap-towel'}, 'userErrors': []}
+created do-a-little-shine-good-life-beach-blanket-towel {'product': {'id': 'gid://shopify/Product/10561235124410', 'handle': 'do-a-little-shine-good-life-beach-blanket-towel'}, 'userErrors': []}
+created do-a-little-shine-good-life-wrap-towel {'product': {'id': 'gid://shopify/Product/10561235189946', 'handle': 'do-a-little-shine-good-life-wrap-towel'}, 'userErrors': []}
+done create 47
