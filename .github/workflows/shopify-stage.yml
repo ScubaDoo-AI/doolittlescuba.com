@@ -1,0 +1,38 @@
+# Bulk Shopify Files uploads for files built outside Actions (tools/shopify_stage.py). By hand only.
+# stage: signed upload targets, encrypted to tools/data/stage_pub.pem (the repo is public). create: fileCreate + CDN URLs.
+name: Shopify stage files
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: 'stage | create', default: 'stage' }
+      list: { description: 'JSON list in the repo, e.g. tools/data/stage/swim_rb_list.json', required: true }
+permissions:
+  contents: read
+concurrency: shopify-stage
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with: { python-version: '3.12' }
+      - name: Run
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          MODE: ${{ inputs.mode }}
+          LIST: ${{ inputs.list }}
+        run: |
+          [[ "$MODE" =~ ^(stage|create)$ ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$LIST" =~ ^tools/data/[A-Za-z0-9_/.-]+\.json$ ]] || { echo "::error::bad list"; exit 1; }
+          mkdir -p stage-out
+          python -u tools/shopify_stage.py "$MODE" "$LIST" stage-out/out.json
+          if [ "$MODE" = "stage" ]; then
+            KEY=$(openssl rand -hex 32)
+            openssl enc -aes-256-cbc -pbkdf2 -salt -pass "pass:$KEY" -in stage-out/out.json -out stage-out/out.json.enc
+            printf '%s' "$KEY" | openssl pkeyutl -encrypt -pubin -inkey tools/data/stage_pub.pem -out stage-out/key.enc
+            rm stage-out/out.json
+          fi
+      - uses: actions/upload-artifact@v4
+        with: { name: shopify-stage, path: stage-out, retention-days: 3 }
