@@ -1,0 +1,2449 @@
+[
+ {
+  "key": "RBSWIM3-17-OPS-B",
+  "src": "ops-17",
+  "name": "Ruffle One-Piece DS-SWIM-17 Koi & Peony (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-17-OPS-B",
+  "tags": [
+   "DS-SWIM-17",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-17-OPS-G",
+  "src": "ops-17",
+  "name": "Ruffle One-Piece DS-SWIM-17 Koi & Peony (Ghost Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-17-OPS-G",
+  "tags": [
+   "DS-SWIM-17",
+   "ruffle-one-piece",
+   "ghost-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-01-OPS-D",
+  "src": "ops-01",
+  "name": "Ruffle One-Piece DS-SWIM-01 Mermaid Treasury (Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-01-OPS-D",
+  "tags": [
+   "DS-SWIM-01",
+   "ruffle-one-piece",
+   "ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-02-OPS-C",
+  "src": "ops-02",
+  "name": "Ruffle One-Piece DS-SWIM-02 Hold Fast (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-02-OPS-C",
+  "tags": [
+   "DS-SWIM-02",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-03-OPS-B",
+  "src": "ops-03",
+  "name": "Ruffle One-Piece DS-SWIM-03 Guiding Light (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-03-OPS-B",
+  "tags": [
+   "DS-SWIM-03",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-04-OPS-B",
+  "src": "ops-04",
+  "name": "Ruffle One-Piece DS-SWIM-04 Jelly Bloom (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-04-OPS-B",
+  "tags": [
+   "DS-SWIM-04",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-05-OPS-F",
+  "src": "ops-05",
+  "name": "Ruffle One-Piece DS-SWIM-05 Pilot Fish (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-05-OPS-F",
+  "tags": [
+   "DS-SWIM-05",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-06-OPS-F",
+  "src": "ops-06",
+  "name": "Ruffle One-Piece DS-SWIM-06 Anemone (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-06-OPS-F",
+  "tags": [
+   "DS-SWIM-06",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-08-OPS-B",
+  "src": "ops-08",
+  "name": "Ruffle One-Piece DS-SWIM-08 The Loot (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-08-OPS-B",
+  "tags": [
+   "DS-SWIM-08",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-09-OPS-H",
+  "src": "ops-09",
+  "name": "Ruffle One-Piece DS-SWIM-09 Moon Phases (Solid Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-09-OPS-H",
+  "tags": [
+   "DS-SWIM-09",
+   "ruffle-one-piece",
+   "solid-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-10-OPS-A",
+  "src": "ops-10",
+  "name": "Ruffle One-Piece DS-SWIM-10 Coral Garden (All-Over)",
+  "product": "19CGMB",
+  "gen": "SWIM3-10-OPS-A",
+  "tags": [
+   "DS-SWIM-10",
+   "ruffle-one-piece",
+   "all-over",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-11-OPS-F",
+  "src": "ops-11",
+  "name": "Ruffle One-Piece DS-SWIM-11 Hibiscus (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-11-OPS-F",
+  "tags": [
+   "DS-SWIM-11",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-12-OPS-D",
+  "src": "ops-12",
+  "name": "Ruffle One-Piece DS-SWIM-12 Plankton (Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-12-OPS-D",
+  "tags": [
+   "DS-SWIM-12",
+   "ruffle-one-piece",
+   "ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-13-OPS-C",
+  "src": "ops-13",
+  "name": "Ruffle One-Piece DS-SWIM-13 Selkie (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-13-OPS-C",
+  "tags": [
+   "DS-SWIM-13",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-14-OPS-B",
+  "src": "ops-14",
+  "name": "Ruffle One-Piece DS-SWIM-14 Nile Lotus (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-14-OPS-B",
+  "tags": [
+   "DS-SWIM-14",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-14-OPS-F",
+  "src": "ops-14",
+  "name": "Ruffle One-Piece DS-SWIM-14 Nile Lotus (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-14-OPS-F",
+  "tags": [
+   "DS-SWIM-14",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-16-OPS-B",
+  "src": "ops-16",
+  "name": "Ruffle One-Piece DS-SWIM-16 Nebula Jelly (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-16-OPS-B",
+  "tags": [
+   "DS-SWIM-16",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-16-OPS-H",
+  "src": "ops-16",
+  "name": "Ruffle One-Piece DS-SWIM-16 Nebula Jelly (Solid Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-16-OPS-H",
+  "tags": [
+   "DS-SWIM-16",
+   "ruffle-one-piece",
+   "solid-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-18-OPS-B",
+  "src": "ops-18",
+  "name": "Ruffle One-Piece DS-SWIM-18 La Sirena (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-18-OPS-B",
+  "tags": [
+   "DS-SWIM-18",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-18-OPS-C",
+  "src": "ops-18",
+  "name": "Ruffle One-Piece DS-SWIM-18 La Sirena (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-18-OPS-C",
+  "tags": [
+   "DS-SWIM-18",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-18-OPS-E",
+  "src": "ops-18",
+  "name": "Ruffle One-Piece DS-SWIM-18 La Sirena (His-Print Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-18-OPS-E",
+  "tags": [
+   "DS-SWIM-18",
+   "ruffle-one-piece",
+   "his-print-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-19-OPS-C",
+  "src": "ops-19",
+  "name": "Ruffle One-Piece DS-SWIM-19 The Reef (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-19-OPS-C",
+  "tags": [
+   "DS-SWIM-19",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-19-OPS-G",
+  "src": "ops-19",
+  "name": "Ruffle One-Piece DS-SWIM-19 The Reef (Ghost Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-19-OPS-G",
+  "tags": [
+   "DS-SWIM-19",
+   "ruffle-one-piece",
+   "ghost-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-20-OPS-C",
+  "src": "ops-20",
+  "name": "Ruffle One-Piece DS-SWIM-20 Aurora (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-20-OPS-C",
+  "tags": [
+   "DS-SWIM-20",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-20-OPS-G",
+  "src": "ops-20",
+  "name": "Ruffle One-Piece DS-SWIM-20 Aurora (Ghost Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-20-OPS-G",
+  "tags": [
+   "DS-SWIM-20",
+   "ruffle-one-piece",
+   "ghost-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-21-OPS-F",
+  "src": "ops-21",
+  "name": "Ruffle One-Piece DS-SWIM-21 Clockwork Reef (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-21-OPS-F",
+  "tags": [
+   "DS-SWIM-21",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-22-OPS-C",
+  "src": "ops-22",
+  "name": "Ruffle One-Piece DS-SWIM-22 Got Away (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-22-OPS-C",
+  "tags": [
+   "DS-SWIM-22",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-22-OPS-F",
+  "src": "ops-22",
+  "name": "Ruffle One-Piece DS-SWIM-22 Got Away (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-22-OPS-F",
+  "tags": [
+   "DS-SWIM-22",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-23-OPS-C",
+  "src": "ops-23",
+  "name": "Ruffle One-Piece DS-SWIM-23 The Letter (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-23-OPS-C",
+  "tags": [
+   "DS-SWIM-23",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-23-OPS-F",
+  "src": "ops-23",
+  "name": "Ruffle One-Piece DS-SWIM-23 The Letter (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-23-OPS-F",
+  "tags": [
+   "DS-SWIM-23",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-26-OPS-D",
+  "src": "ops-26",
+  "name": "Ruffle One-Piece DS-SWIM-26 Sea Fan (Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-26-OPS-D",
+  "tags": [
+   "DS-SWIM-26",
+   "ruffle-one-piece",
+   "ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-26-OPS-F",
+  "src": "ops-26",
+  "name": "Ruffle One-Piece DS-SWIM-26 Sea Fan (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-26-OPS-F",
+  "tags": [
+   "DS-SWIM-26",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-27-OPS-B",
+  "src": "ops-27",
+  "name": "Ruffle One-Piece DS-SWIM-27 Star Chart (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-27-OPS-B",
+  "tags": [
+   "DS-SWIM-27",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-27-OPS-F",
+  "src": "ops-27",
+  "name": "Ruffle One-Piece DS-SWIM-27 Star Chart (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-27-OPS-F",
+  "tags": [
+   "DS-SWIM-27",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-29-OPS-E",
+  "src": "ops-29",
+  "name": "Ruffle One-Piece DS-SWIM-29 Bait Ball (His-Print Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-29-OPS-E",
+  "tags": [
+   "DS-SWIM-29",
+   "ruffle-one-piece",
+   "his-print-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-29-OPS-F",
+  "src": "ops-29",
+  "name": "Ruffle One-Piece DS-SWIM-29 Bait Ball (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-29-OPS-F",
+  "tags": [
+   "DS-SWIM-29",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-30-OPS-C",
+  "src": "ops-30",
+  "name": "Ruffle One-Piece DS-SWIM-30 Caustics (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-30-OPS-C",
+  "tags": [
+   "DS-SWIM-30",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-31-OPS-C",
+  "src": "ops-31",
+  "name": "Ruffle One-Piece DS-SWIM-31 Seagrass (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-31-OPS-C",
+  "tags": [
+   "DS-SWIM-31",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-31-OPS-F",
+  "src": "ops-31",
+  "name": "Ruffle One-Piece DS-SWIM-31 Seagrass (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-31-OPS-F",
+  "tags": [
+   "DS-SWIM-31",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-35-OPS-C",
+  "src": "ops-35",
+  "name": "Ruffle One-Piece DS-SWIM-35 Lemon (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-35-OPS-C",
+  "tags": [
+   "DS-SWIM-35",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-35-OPS-F",
+  "src": "ops-35",
+  "name": "Ruffle One-Piece DS-SWIM-35 Lemon (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-35-OPS-F",
+  "tags": [
+   "DS-SWIM-35",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-35-OPS-G",
+  "src": "ops-35",
+  "name": "Ruffle One-Piece DS-SWIM-35 Lemon (Ghost Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-35-OPS-G",
+  "tags": [
+   "DS-SWIM-35",
+   "ruffle-one-piece",
+   "ghost-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-36-OPS-B",
+  "src": "ops-36",
+  "name": "Ruffle One-Piece DS-SWIM-36 Pearl (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-36-OPS-B",
+  "tags": [
+   "DS-SWIM-36",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-36-OPS-C",
+  "src": "ops-36",
+  "name": "Ruffle One-Piece DS-SWIM-36 Pearl (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-36-OPS-C",
+  "tags": [
+   "DS-SWIM-36",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-36-OPS-H",
+  "src": "ops-36",
+  "name": "Ruffle One-Piece DS-SWIM-36 Pearl (Solid Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-36-OPS-H",
+  "tags": [
+   "DS-SWIM-36",
+   "ruffle-one-piece",
+   "solid-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-39-OPS-C",
+  "src": "ops-39",
+  "name": "Ruffle One-Piece DS-SWIM-39 Flamingo (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-39-OPS-C",
+  "tags": [
+   "DS-SWIM-39",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-39-OPS-F",
+  "src": "ops-39",
+  "name": "Ruffle One-Piece DS-SWIM-39 Flamingo (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-39-OPS-F",
+  "tags": [
+   "DS-SWIM-39",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-39-OPS-H",
+  "src": "ops-39",
+  "name": "Ruffle One-Piece DS-SWIM-39 Flamingo (Solid Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-39-OPS-H",
+  "tags": [
+   "DS-SWIM-39",
+   "ruffle-one-piece",
+   "solid-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-41-OPS-C",
+  "src": "ops-41",
+  "name": "Ruffle One-Piece DS-SWIM-41 Ink (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-41-OPS-C",
+  "tags": [
+   "DS-SWIM-41",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-41-OPS-E",
+  "src": "ops-41",
+  "name": "Ruffle One-Piece DS-SWIM-41 Ink (His-Print Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-41-OPS-E",
+  "tags": [
+   "DS-SWIM-41",
+   "ruffle-one-piece",
+   "his-print-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-41-OPS-F",
+  "src": "ops-41",
+  "name": "Ruffle One-Piece DS-SWIM-41 Ink (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-41-OPS-F",
+  "tags": [
+   "DS-SWIM-41",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-42-OPS-C",
+  "src": "ops-42",
+  "name": "Ruffle One-Piece DS-SWIM-42 Kelp (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-42-OPS-C",
+  "tags": [
+   "DS-SWIM-42",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-42-OPS-F",
+  "src": "ops-42",
+  "name": "Ruffle One-Piece DS-SWIM-42 Kelp (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-42-OPS-F",
+  "tags": [
+   "DS-SWIM-42",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-43-OPS-B",
+  "src": "ops-43",
+  "name": "Ruffle One-Piece DS-SWIM-43 Sailor Knots (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-43-OPS-B",
+  "tags": [
+   "DS-SWIM-43",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-43-OPS-C",
+  "src": "ops-43",
+  "name": "Ruffle One-Piece DS-SWIM-43 Sailor Knots (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-43-OPS-C",
+  "tags": [
+   "DS-SWIM-43",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-43-OPS-F",
+  "src": "ops-43",
+  "name": "Ruffle One-Piece DS-SWIM-43 Sailor Knots (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-43-OPS-F",
+  "tags": [
+   "DS-SWIM-43",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-44-OPS-B",
+  "src": "ops-44",
+  "name": "Ruffle One-Piece DS-SWIM-44 Signal Flags (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-44-OPS-B",
+  "tags": [
+   "DS-SWIM-44",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-44-OPS-G",
+  "src": "ops-44",
+  "name": "Ruffle One-Piece DS-SWIM-44 Signal Flags (Ghost Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-44-OPS-G",
+  "tags": [
+   "DS-SWIM-44",
+   "ruffle-one-piece",
+   "ghost-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-44-OPS-H",
+  "src": "ops-44",
+  "name": "Ruffle One-Piece DS-SWIM-44 Signal Flags (Solid Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-44-OPS-H",
+  "tags": [
+   "DS-SWIM-44",
+   "ruffle-one-piece",
+   "solid-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-45-OPS-B",
+  "src": "ops-45",
+  "name": "Ruffle One-Piece DS-SWIM-45 Bubbles (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-45-OPS-B",
+  "tags": [
+   "DS-SWIM-45",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-45-OPS-C",
+  "src": "ops-45",
+  "name": "Ruffle One-Piece DS-SWIM-45 Bubbles (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-45-OPS-C",
+  "tags": [
+   "DS-SWIM-45",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-46-OPS-B",
+  "src": "ops-46",
+  "name": "Ruffle One-Piece DS-SWIM-46 Sea Glass (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-46-OPS-B",
+  "tags": [
+   "DS-SWIM-46",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-46-OPS-C",
+  "src": "ops-46",
+  "name": "Ruffle One-Piece DS-SWIM-46 Sea Glass (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-46-OPS-C",
+  "tags": [
+   "DS-SWIM-46",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-47-OPS-B",
+  "src": "ops-47",
+  "name": "Ruffle One-Piece DS-SWIM-47 Batik Bloom (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-47-OPS-B",
+  "tags": [
+   "DS-SWIM-47",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-47-OPS-F",
+  "src": "ops-47",
+  "name": "Ruffle One-Piece DS-SWIM-47 Batik Bloom (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-47-OPS-F",
+  "tags": [
+   "DS-SWIM-47",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-48-OPS-B",
+  "src": "ops-48",
+  "name": "Ruffle One-Piece DS-SWIM-48 Fan (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-48-OPS-B",
+  "tags": [
+   "DS-SWIM-48",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-49-OPS-B",
+  "src": "ops-49",
+  "name": "Ruffle One-Piece DS-SWIM-49 Cleaner Shrimp (Pinstripe Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-49-OPS-B",
+  "tags": [
+   "DS-SWIM-49",
+   "ruffle-one-piece",
+   "pinstripe-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-49-OPS-C",
+  "src": "ops-49",
+  "name": "Ruffle One-Piece DS-SWIM-49 Cleaner Shrimp (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-49-OPS-C",
+  "tags": [
+   "DS-SWIM-49",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-02-COV",
+  "src": "swim3-02",
+  "name": "Coverup DS-SWIM-02 Hold Fast",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-02-COV",
+  "tags": [
+   "DS-SWIM-02",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-27-TWO",
+  "src": "swim3-27",
+  "name": "Long Sleeve Two Piece DS-SWIM-27 Star Chart",
+  "product": "WJMRN",
+  "gen": "SWIM3-27-TWO",
+  "tags": [
+   "DS-SWIM-27",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-48-COV",
+  "src": "swim3-48",
+  "name": "Coverup DS-SWIM-48 Fan",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-48-COV",
+  "tags": [
+   "DS-SWIM-48",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-01-TWO",
+  "src": "swim3-01",
+  "name": "Long Sleeve Two Piece DS-SWIM-01 Mermaid Treasury",
+  "product": "WJMRN",
+  "gen": "SWIM3-01-TWO",
+  "tags": [
+   "DS-SWIM-01",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-01-COV",
+  "src": "swim3-01",
+  "name": "Coverup DS-SWIM-01 Mermaid Treasury",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-01-COV",
+  "tags": [
+   "DS-SWIM-01",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-02-TWO",
+  "src": "swim3-02",
+  "name": "Long Sleeve Two Piece DS-SWIM-02 Hold Fast",
+  "product": "WJMRN",
+  "gen": "SWIM3-02-TWO",
+  "tags": [
+   "DS-SWIM-02",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-03-TWO",
+  "src": "swim3-03",
+  "name": "Long Sleeve Two Piece DS-SWIM-03 Guiding Light",
+  "product": "WJMRN",
+  "gen": "SWIM3-03-TWO",
+  "tags": [
+   "DS-SWIM-03",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-03-COV",
+  "src": "swim3-03",
+  "name": "Coverup DS-SWIM-03 Guiding Light",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-03-COV",
+  "tags": [
+   "DS-SWIM-03",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-04-TWO",
+  "src": "swim3-04",
+  "name": "Long Sleeve Two Piece DS-SWIM-04 Jelly Bloom",
+  "product": "WJMRN",
+  "gen": "SWIM3-04-TWO",
+  "tags": [
+   "DS-SWIM-04",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-04-COV",
+  "src": "swim3-04",
+  "name": "Coverup DS-SWIM-04 Jelly Bloom",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-04-COV",
+  "tags": [
+   "DS-SWIM-04",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-05-TWO",
+  "src": "swim3-05",
+  "name": "Long Sleeve Two Piece DS-SWIM-05 Pilot Fish",
+  "product": "WJMRN",
+  "gen": "SWIM3-05-TWO",
+  "tags": [
+   "DS-SWIM-05",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-05-COV",
+  "src": "swim3-05",
+  "name": "Coverup DS-SWIM-05 Pilot Fish",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-05-COV",
+  "tags": [
+   "DS-SWIM-05",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-06-TWO",
+  "src": "swim3-06",
+  "name": "Long Sleeve Two Piece DS-SWIM-06 Anemone",
+  "product": "WJMRN",
+  "gen": "SWIM3-06-TWO",
+  "tags": [
+   "DS-SWIM-06",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-06-COV",
+  "src": "swim3-06",
+  "name": "Coverup DS-SWIM-06 Anemone",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-06-COV",
+  "tags": [
+   "DS-SWIM-06",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-08-TWO",
+  "src": "swim3-08",
+  "name": "Long Sleeve Two Piece DS-SWIM-08 The Loot",
+  "product": "WJMRN",
+  "gen": "SWIM3-08-TWO",
+  "tags": [
+   "DS-SWIM-08",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-08-COV",
+  "src": "swim3-08",
+  "name": "Coverup DS-SWIM-08 The Loot",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-08-COV",
+  "tags": [
+   "DS-SWIM-08",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-09-TWO",
+  "src": "swim3-09",
+  "name": "Long Sleeve Two Piece DS-SWIM-09 Moon Phases",
+  "product": "WJMRN",
+  "gen": "SWIM3-09-TWO",
+  "tags": [
+   "DS-SWIM-09",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-09-COV",
+  "src": "swim3-09",
+  "name": "Coverup DS-SWIM-09 Moon Phases",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-09-COV",
+  "tags": [
+   "DS-SWIM-09",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-10-TWO",
+  "src": "swim3-10",
+  "name": "Long Sleeve Two Piece DS-SWIM-10 Coral Garden",
+  "product": "WJMRN",
+  "gen": "SWIM3-10-TWO",
+  "tags": [
+   "DS-SWIM-10",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-10-COV",
+  "src": "swim3-10",
+  "name": "Coverup DS-SWIM-10 Coral Garden",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-10-COV",
+  "tags": [
+   "DS-SWIM-10",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-11-TWO",
+  "src": "swim3-11",
+  "name": "Long Sleeve Two Piece DS-SWIM-11 Hibiscus",
+  "product": "WJMRN",
+  "gen": "SWIM3-11-TWO",
+  "tags": [
+   "DS-SWIM-11",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-11-COV",
+  "src": "swim3-11",
+  "name": "Coverup DS-SWIM-11 Hibiscus",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-11-COV",
+  "tags": [
+   "DS-SWIM-11",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-12-TWO",
+  "src": "swim3-12",
+  "name": "Long Sleeve Two Piece DS-SWIM-12 Plankton",
+  "product": "WJMRN",
+  "gen": "SWIM3-12-TWO",
+  "tags": [
+   "DS-SWIM-12",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-12-COV",
+  "src": "swim3-12",
+  "name": "Coverup DS-SWIM-12 Plankton",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-12-COV",
+  "tags": [
+   "DS-SWIM-12",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-13-TWO",
+  "src": "swim3-13",
+  "name": "Long Sleeve Two Piece DS-SWIM-13 Selkie",
+  "product": "WJMRN",
+  "gen": "SWIM3-13-TWO",
+  "tags": [
+   "DS-SWIM-13",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-13-COV",
+  "src": "swim3-13",
+  "name": "Coverup DS-SWIM-13 Selkie",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-13-COV",
+  "tags": [
+   "DS-SWIM-13",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-14-TWO",
+  "src": "swim3-14",
+  "name": "Long Sleeve Two Piece DS-SWIM-14 Nile Lotus",
+  "product": "WJMRN",
+  "gen": "SWIM3-14-TWO",
+  "tags": [
+   "DS-SWIM-14",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-14-COV",
+  "src": "swim3-14",
+  "name": "Coverup DS-SWIM-14 Nile Lotus",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-14-COV",
+  "tags": [
+   "DS-SWIM-14",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-16-TWO",
+  "src": "swim3-16",
+  "name": "Long Sleeve Two Piece DS-SWIM-16 Nebula Jelly",
+  "product": "WJMRN",
+  "gen": "SWIM3-16-TWO",
+  "tags": [
+   "DS-SWIM-16",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-16-COV",
+  "src": "swim3-16",
+  "name": "Coverup DS-SWIM-16 Nebula Jelly",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-16-COV",
+  "tags": [
+   "DS-SWIM-16",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-17-TWO",
+  "src": "swim3-17",
+  "name": "Long Sleeve Two Piece DS-SWIM-17 Koi & Peony",
+  "product": "WJMRN",
+  "gen": "SWIM3-17-TWO",
+  "tags": [
+   "DS-SWIM-17",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-17-COV",
+  "src": "swim3-17",
+  "name": "Coverup DS-SWIM-17 Koi & Peony",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-17-COV",
+  "tags": [
+   "DS-SWIM-17",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-18-TWO",
+  "src": "swim3-18",
+  "name": "Long Sleeve Two Piece DS-SWIM-18 La Sirena",
+  "product": "WJMRN",
+  "gen": "SWIM3-18-TWO",
+  "tags": [
+   "DS-SWIM-18",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-18-COV",
+  "src": "swim3-18",
+  "name": "Coverup DS-SWIM-18 La Sirena",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-18-COV",
+  "tags": [
+   "DS-SWIM-18",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-19-TWO",
+  "src": "swim3-19",
+  "name": "Long Sleeve Two Piece DS-SWIM-19 The Reef",
+  "product": "WJMRN",
+  "gen": "SWIM3-19-TWO",
+  "tags": [
+   "DS-SWIM-19",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-19-COV",
+  "src": "swim3-19",
+  "name": "Coverup DS-SWIM-19 The Reef",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-19-COV",
+  "tags": [
+   "DS-SWIM-19",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-20-TWO",
+  "src": "swim3-20",
+  "name": "Long Sleeve Two Piece DS-SWIM-20 Aurora",
+  "product": "WJMRN",
+  "gen": "SWIM3-20-TWO",
+  "tags": [
+   "DS-SWIM-20",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-20-COV",
+  "src": "swim3-20",
+  "name": "Coverup DS-SWIM-20 Aurora",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-20-COV",
+  "tags": [
+   "DS-SWIM-20",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-21-TWO",
+  "src": "swim3-21",
+  "name": "Long Sleeve Two Piece DS-SWIM-21 Clockwork Reef",
+  "product": "WJMRN",
+  "gen": "SWIM3-21-TWO",
+  "tags": [
+   "DS-SWIM-21",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-21-COV",
+  "src": "swim3-21",
+  "name": "Coverup DS-SWIM-21 Clockwork Reef",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-21-COV",
+  "tags": [
+   "DS-SWIM-21",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-22-TWO",
+  "src": "swim3-22",
+  "name": "Long Sleeve Two Piece DS-SWIM-22 Got Away",
+  "product": "WJMRN",
+  "gen": "SWIM3-22-TWO",
+  "tags": [
+   "DS-SWIM-22",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-22-COV",
+  "src": "swim3-22",
+  "name": "Coverup DS-SWIM-22 Got Away",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-22-COV",
+  "tags": [
+   "DS-SWIM-22",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-23-TWO",
+  "src": "swim3-23",
+  "name": "Long Sleeve Two Piece DS-SWIM-23 The Letter",
+  "product": "WJMRN",
+  "gen": "SWIM3-23-TWO",
+  "tags": [
+   "DS-SWIM-23",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-23-COV",
+  "src": "swim3-23",
+  "name": "Coverup DS-SWIM-23 The Letter",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-23-COV",
+  "tags": [
+   "DS-SWIM-23",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-26-TWO",
+  "src": "swim3-26",
+  "name": "Long Sleeve Two Piece DS-SWIM-26 Sea Fan",
+  "product": "WJMRN",
+  "gen": "SWIM3-26-TWO",
+  "tags": [
+   "DS-SWIM-26",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-26-COV",
+  "src": "swim3-26",
+  "name": "Coverup DS-SWIM-26 Sea Fan",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-26-COV",
+  "tags": [
+   "DS-SWIM-26",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-27-COV",
+  "src": "swim3-27",
+  "name": "Coverup DS-SWIM-27 Star Chart",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-27-COV",
+  "tags": [
+   "DS-SWIM-27",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-29-TWO",
+  "src": "swim3-29",
+  "name": "Long Sleeve Two Piece DS-SWIM-29 Bait Ball",
+  "product": "WJMRN",
+  "gen": "SWIM3-29-TWO",
+  "tags": [
+   "DS-SWIM-29",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-29-COV",
+  "src": "swim3-29",
+  "name": "Coverup DS-SWIM-29 Bait Ball",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-29-COV",
+  "tags": [
+   "DS-SWIM-29",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-29-COV6",
+  "src": "swim3-29@6",
+  "gen": "SWIM3-29-COV",
+  "name": "Coverup DS-SWIM-29 Bait Ball (his print)",
+  "product": "VCKPQ1",
+  "tags": [
+   "DS-SWIM-29",
+   "coverup-his-print",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-30-TWO",
+  "src": "swim3-30",
+  "name": "Long Sleeve Two Piece DS-SWIM-30 Caustics",
+  "product": "WJMRN",
+  "gen": "SWIM3-30-TWO",
+  "tags": [
+   "DS-SWIM-30",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-30-COV",
+  "src": "swim3-30",
+  "name": "Coverup DS-SWIM-30 Caustics",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-30-COV",
+  "tags": [
+   "DS-SWIM-30",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-31-TWO",
+  "src": "swim3-31",
+  "name": "Long Sleeve Two Piece DS-SWIM-31 Seagrass",
+  "product": "WJMRN",
+  "gen": "SWIM3-31-TWO",
+  "tags": [
+   "DS-SWIM-31",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-31-COV",
+  "src": "swim3-31",
+  "name": "Coverup DS-SWIM-31 Seagrass",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-31-COV",
+  "tags": [
+   "DS-SWIM-31",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-35-TWO",
+  "src": "swim3-35",
+  "name": "Long Sleeve Two Piece DS-SWIM-35 Lemon",
+  "product": "WJMRN",
+  "gen": "SWIM3-35-TWO",
+  "tags": [
+   "DS-SWIM-35",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-35-COV",
+  "src": "swim3-35",
+  "name": "Coverup DS-SWIM-35 Lemon",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-35-COV",
+  "tags": [
+   "DS-SWIM-35",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-36-TWO",
+  "src": "swim3-36",
+  "name": "Long Sleeve Two Piece DS-SWIM-36 Pearl",
+  "product": "WJMRN",
+  "gen": "SWIM3-36-TWO",
+  "tags": [
+   "DS-SWIM-36",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-36-COV",
+  "src": "swim3-36",
+  "name": "Coverup DS-SWIM-36 Pearl",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-36-COV",
+  "tags": [
+   "DS-SWIM-36",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-39-TWO",
+  "src": "swim3-39",
+  "name": "Long Sleeve Two Piece DS-SWIM-39 Flamingo",
+  "product": "WJMRN",
+  "gen": "SWIM3-39-TWO",
+  "tags": [
+   "DS-SWIM-39",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-39-COV",
+  "src": "swim3-39",
+  "name": "Coverup DS-SWIM-39 Flamingo",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-39-COV",
+  "tags": [
+   "DS-SWIM-39",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-41-TWO",
+  "src": "swim3-41",
+  "name": "Long Sleeve Two Piece DS-SWIM-41 Ink",
+  "product": "WJMRN",
+  "gen": "SWIM3-41-TWO",
+  "tags": [
+   "DS-SWIM-41",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-41-COV",
+  "src": "swim3-41",
+  "name": "Coverup DS-SWIM-41 Ink",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-41-COV",
+  "tags": [
+   "DS-SWIM-41",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-42-TWO",
+  "src": "swim3-42",
+  "name": "Long Sleeve Two Piece DS-SWIM-42 Kelp",
+  "product": "WJMRN",
+  "gen": "SWIM3-42-TWO",
+  "tags": [
+   "DS-SWIM-42",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-42-COV",
+  "src": "swim3-42",
+  "name": "Coverup DS-SWIM-42 Kelp",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-42-COV",
+  "tags": [
+   "DS-SWIM-42",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-43-TWO",
+  "src": "swim3-43",
+  "name": "Long Sleeve Two Piece DS-SWIM-43 Sailor Knots",
+  "product": "WJMRN",
+  "gen": "SWIM3-43-TWO",
+  "tags": [
+   "DS-SWIM-43",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-43-COV",
+  "src": "swim3-43",
+  "name": "Coverup DS-SWIM-43 Sailor Knots",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-43-COV",
+  "tags": [
+   "DS-SWIM-43",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-44-TWO",
+  "src": "swim3-44",
+  "name": "Long Sleeve Two Piece DS-SWIM-44 Signal Flags",
+  "product": "WJMRN",
+  "gen": "SWIM3-44-TWO",
+  "tags": [
+   "DS-SWIM-44",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-44-COV",
+  "src": "swim3-44",
+  "name": "Coverup DS-SWIM-44 Signal Flags",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-44-COV",
+  "tags": [
+   "DS-SWIM-44",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-45-TWO",
+  "src": "swim3-45",
+  "name": "Long Sleeve Two Piece DS-SWIM-45 Bubbles",
+  "product": "WJMRN",
+  "gen": "SWIM3-45-TWO",
+  "tags": [
+   "DS-SWIM-45",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-45-COV",
+  "src": "swim3-45",
+  "name": "Coverup DS-SWIM-45 Bubbles",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-45-COV",
+  "tags": [
+   "DS-SWIM-45",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-46-TWO",
+  "src": "swim3-46",
+  "name": "Long Sleeve Two Piece DS-SWIM-46 Sea Glass",
+  "product": "WJMRN",
+  "gen": "SWIM3-46-TWO",
+  "tags": [
+   "DS-SWIM-46",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-46-COV",
+  "src": "swim3-46",
+  "name": "Coverup DS-SWIM-46 Sea Glass",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-46-COV",
+  "tags": [
+   "DS-SWIM-46",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-47-TWO",
+  "src": "swim3-47",
+  "name": "Long Sleeve Two Piece DS-SWIM-47 Batik Bloom",
+  "product": "WJMRN",
+  "gen": "SWIM3-47-TWO",
+  "tags": [
+   "DS-SWIM-47",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-47-COV",
+  "src": "swim3-47",
+  "name": "Coverup DS-SWIM-47 Batik Bloom",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-47-COV",
+  "tags": [
+   "DS-SWIM-47",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-48-TWO",
+  "src": "swim3-48",
+  "name": "Long Sleeve Two Piece DS-SWIM-48 Fan",
+  "product": "WJMRN",
+  "gen": "SWIM3-48-TWO",
+  "tags": [
+   "DS-SWIM-48",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-49-TWO",
+  "src": "swim3-49",
+  "name": "Long Sleeve Two Piece DS-SWIM-49 Cleaner Shrimp",
+  "product": "WJMRN",
+  "gen": "SWIM3-49-TWO",
+  "tags": [
+   "DS-SWIM-49",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-49-COV",
+  "src": "swim3-49",
+  "name": "Coverup DS-SWIM-49 Cleaner Shrimp",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-49-COV",
+  "tags": [
+   "DS-SWIM-49",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-01-DRESS",
+  "src": "swim-01",
+  "name": "Swim Dress DS-SWIM-01 Mermaid Treasury",
+  "product": "35SGJT",
+  "gen": "SWIM5-01-DRESS",
+  "tags": [
+   "DS-SWIM-01",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-02-DRESS",
+  "src": "swim-02",
+  "name": "Swim Dress DS-SWIM-02 Hold Fast",
+  "product": "35SGJT",
+  "gen": "SWIM5-02-DRESS",
+  "tags": [
+   "DS-SWIM-02",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-03-DRESS",
+  "src": "swim-03",
+  "name": "Swim Dress DS-SWIM-03 Guiding Light",
+  "product": "35SGJT",
+  "gen": "SWIM5-03-DRESS",
+  "tags": [
+   "DS-SWIM-03",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-04-DRESS",
+  "src": "swim-04",
+  "name": "Swim Dress DS-SWIM-04 Jelly Bloom",
+  "product": "35SGJT",
+  "gen": "SWIM5-04-DRESS",
+  "tags": [
+   "DS-SWIM-04",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-05-DRESS",
+  "src": "swim-05",
+  "name": "Swim Dress DS-SWIM-05 Pilot Fish",
+  "product": "35SGJT",
+  "gen": "SWIM5-05-DRESS",
+  "tags": [
+   "DS-SWIM-05",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-06-DRESS",
+  "src": "swim-06",
+  "name": "Swim Dress DS-SWIM-06 Anemone",
+  "product": "35SGJT",
+  "gen": "SWIM5-06-DRESS",
+  "tags": [
+   "DS-SWIM-06",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-08-DRESS",
+  "src": "swim-08",
+  "name": "Swim Dress DS-SWIM-08 The Loot",
+  "product": "35SGJT",
+  "gen": "SWIM5-08-DRESS",
+  "tags": [
+   "DS-SWIM-08",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-09-DRESS",
+  "src": "swim-09",
+  "name": "Swim Dress DS-SWIM-09 Moon Phases",
+  "product": "35SGJT",
+  "gen": "SWIM5-09-DRESS",
+  "tags": [
+   "DS-SWIM-09",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-10-DRESS",
+  "src": "swim-10",
+  "name": "Swim Dress DS-SWIM-10 Coral Garden",
+  "product": "35SGJT",
+  "gen": "SWIM5-10-DRESS",
+  "tags": [
+   "DS-SWIM-10",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-11-DRESS",
+  "src": "swim-11",
+  "name": "Swim Dress DS-SWIM-11 Hibiscus",
+  "product": "35SGJT",
+  "gen": "SWIM5-11-DRESS",
+  "tags": [
+   "DS-SWIM-11",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-12-DRESS",
+  "src": "swim-12",
+  "name": "Swim Dress DS-SWIM-12 Plankton",
+  "product": "35SGJT",
+  "gen": "SWIM5-12-DRESS",
+  "tags": [
+   "DS-SWIM-12",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-13-DRESS",
+  "src": "swim-13",
+  "name": "Swim Dress DS-SWIM-13 Selkie",
+  "product": "35SGJT",
+  "gen": "SWIM5-13-DRESS",
+  "tags": [
+   "DS-SWIM-13",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-14-DRESS",
+  "src": "swim-14",
+  "name": "Swim Dress DS-SWIM-14 Nile Lotus",
+  "product": "35SGJT",
+  "gen": "SWIM5-14-DRESS",
+  "tags": [
+   "DS-SWIM-14",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-16-DRESS",
+  "src": "swim-16",
+  "name": "Swim Dress DS-SWIM-16 Nebula Jelly",
+  "product": "35SGJT",
+  "gen": "SWIM5-16-DRESS",
+  "tags": [
+   "DS-SWIM-16",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-17-DRESS",
+  "src": "swim-17",
+  "name": "Swim Dress DS-SWIM-17 Koi & Peony",
+  "product": "35SGJT",
+  "gen": "SWIM5-17-DRESS",
+  "tags": [
+   "DS-SWIM-17",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-18-DRESS",
+  "src": "swim-18",
+  "name": "Swim Dress DS-SWIM-18 La Sirena",
+  "product": "35SGJT",
+  "gen": "SWIM5-18-DRESS",
+  "tags": [
+   "DS-SWIM-18",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-19-DRESS",
+  "src": "swim-19",
+  "name": "Swim Dress DS-SWIM-19 The Reef",
+  "product": "35SGJT",
+  "gen": "SWIM5-19-DRESS",
+  "tags": [
+   "DS-SWIM-19",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-20-DRESS",
+  "src": "swim-20",
+  "name": "Swim Dress DS-SWIM-20 Aurora",
+  "product": "35SGJT",
+  "gen": "SWIM5-20-DRESS",
+  "tags": [
+   "DS-SWIM-20",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-21-DRESS",
+  "src": "swim-21",
+  "name": "Swim Dress DS-SWIM-21 Clockwork Reef",
+  "product": "35SGJT",
+  "gen": "SWIM5-21-DRESS",
+  "tags": [
+   "DS-SWIM-21",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-22-DRESS",
+  "src": "swim-22",
+  "name": "Swim Dress DS-SWIM-22 Got Away",
+  "product": "35SGJT",
+  "gen": "SWIM5-22-DRESS",
+  "tags": [
+   "DS-SWIM-22",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-23-DRESS",
+  "src": "swim-23",
+  "name": "Swim Dress DS-SWIM-23 The Letter",
+  "product": "35SGJT",
+  "gen": "SWIM5-23-DRESS",
+  "tags": [
+   "DS-SWIM-23",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-26-DRESS",
+  "src": "swim-26",
+  "name": "Swim Dress DS-SWIM-26 Sea Fan",
+  "product": "35SGJT",
+  "gen": "SWIM5-26-DRESS",
+  "tags": [
+   "DS-SWIM-26",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-27-DRESS",
+  "src": "swim-27",
+  "name": "Swim Dress DS-SWIM-27 Star Chart",
+  "product": "35SGJT",
+  "gen": "SWIM5-27-DRESS",
+  "tags": [
+   "DS-SWIM-27",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-29-DRESS",
+  "src": "swim-29",
+  "name": "Swim Dress DS-SWIM-29 Bait Ball",
+  "product": "35SGJT",
+  "gen": "SWIM5-29-DRESS",
+  "tags": [
+   "DS-SWIM-29",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-30-DRESS",
+  "src": "swim-30",
+  "name": "Swim Dress DS-SWIM-30 Caustics",
+  "product": "35SGJT",
+  "gen": "SWIM5-30-DRESS",
+  "tags": [
+   "DS-SWIM-30",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-31-DRESS",
+  "src": "swim-31",
+  "name": "Swim Dress DS-SWIM-31 Seagrass",
+  "product": "35SGJT",
+  "gen": "SWIM5-31-DRESS",
+  "tags": [
+   "DS-SWIM-31",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-35-DRESS",
+  "src": "swim-35",
+  "name": "Swim Dress DS-SWIM-35 Lemon",
+  "product": "35SGJT",
+  "gen": "SWIM5-35-DRESS",
+  "tags": [
+   "DS-SWIM-35",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-36-DRESS",
+  "src": "swim-36",
+  "name": "Swim Dress DS-SWIM-36 Pearl",
+  "product": "35SGJT",
+  "gen": "SWIM5-36-DRESS",
+  "tags": [
+   "DS-SWIM-36",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-39-DRESS",
+  "src": "swim-39",
+  "name": "Swim Dress DS-SWIM-39 Flamingo",
+  "product": "35SGJT",
+  "gen": "SWIM5-39-DRESS",
+  "tags": [
+   "DS-SWIM-39",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-41-DRESS",
+  "src": "swim-41",
+  "name": "Swim Dress DS-SWIM-41 Ink",
+  "product": "35SGJT",
+  "gen": "SWIM5-41-DRESS",
+  "tags": [
+   "DS-SWIM-41",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-42-DRESS",
+  "src": "swim-42",
+  "name": "Swim Dress DS-SWIM-42 Kelp",
+  "product": "35SGJT",
+  "gen": "SWIM5-42-DRESS",
+  "tags": [
+   "DS-SWIM-42",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-43-DRESS",
+  "src": "swim-43",
+  "name": "Swim Dress DS-SWIM-43 Sailor Knots",
+  "product": "35SGJT",
+  "gen": "SWIM5-43-DRESS",
+  "tags": [
+   "DS-SWIM-43",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-44-DRESS",
+  "src": "swim-44",
+  "name": "Swim Dress DS-SWIM-44 Signal Flags",
+  "product": "35SGJT",
+  "gen": "SWIM5-44-DRESS",
+  "tags": [
+   "DS-SWIM-44",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-45-DRESS",
+  "src": "swim-45",
+  "name": "Swim Dress DS-SWIM-45 Bubbles",
+  "product": "35SGJT",
+  "gen": "SWIM5-45-DRESS",
+  "tags": [
+   "DS-SWIM-45",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-46-DRESS",
+  "src": "swim-46",
+  "name": "Swim Dress DS-SWIM-46 Sea Glass",
+  "product": "35SGJT",
+  "gen": "SWIM5-46-DRESS",
+  "tags": [
+   "DS-SWIM-46",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-47-DRESS",
+  "src": "swim-47",
+  "name": "Swim Dress DS-SWIM-47 Batik Bloom",
+  "product": "35SGJT",
+  "gen": "SWIM5-47-DRESS",
+  "tags": [
+   "DS-SWIM-47",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-48-DRESS",
+  "src": "swim-48",
+  "name": "Swim Dress DS-SWIM-48 Fan",
+  "product": "35SGJT",
+  "gen": "SWIM5-48-DRESS",
+  "tags": [
+   "DS-SWIM-48",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-49-DRESS",
+  "src": "swim-49",
+  "name": "Swim Dress DS-SWIM-49 Cleaner Shrimp",
+  "product": "35SGJT",
+  "gen": "SWIM5-49-DRESS",
+  "tags": [
+   "DS-SWIM-49",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ }
+]
