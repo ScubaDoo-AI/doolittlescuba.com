@@ -1,11 +1,15 @@
-# Bulk Shopify Files uploads for files built outside Actions (tools/shopify_stage.py). By hand only.
-# stage: signed upload targets, encrypted to tools/data/stage_pub.pem (the repo is public). create: fileCreate + CDN URLs.
+# Bulk Shopify Files uploads for files built outside Actions. By hand only; run it through tools/shopify_upload.py.
+# No saved key: each caller makes a throwaway key pair and passes the public half in. The result (signed upload targets or
+# CDN URLs) is encrypted to it and printed in the log, because the repo and its logs are public.
 name: Shopify stage files
+run-name: "Shopify stage files · ${{ inputs.mode }} ${{ inputs.tag }}"
 on:
   workflow_dispatch:
     inputs:
       mode: { description: 'stage | create', default: 'stage' }
-      list: { description: 'JSON list in the repo, e.g. tools/data/stage/swim_rb_list.json', required: true }
+      list_b64: { description: 'JSON list, gzip + base64', required: true }
+      pubkey_b64: { description: 'Throwaway RSA public key (PEM), base64', required: true }
+      tag: { description: 'Any id, so the caller can find its run', default: '' }
 permissions:
   contents: read
 concurrency: shopify-stage
@@ -17,23 +21,22 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
+      - run: pip install -q pillow numpy scipy
       - name: Run
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           MODE: ${{ inputs.mode }}
-          LIST: ${{ inputs.list }}
+          LIST_B64: ${{ inputs.list_b64 }}
+          PUBKEY_B64: ${{ inputs.pubkey_b64 }}
         run: |
           [[ "$MODE" =~ ^(stage|create)$ ]] || { echo "::error::bad mode"; exit 1; }
-          [[ "$LIST" =~ ^tools/data/[A-Za-z0-9_/.-]+\.json$ ]] || { echo "::error::bad list"; exit 1; }
-          pip install -q pillow numpy scipy
-          mkdir -p stage-out
-          python -u tools/shopify_stage.py "$MODE" "$LIST" stage-out/out.json
-          if [ "$MODE" = "stage" ]; then
-            KEY=$(openssl rand -hex 32)
-            openssl enc -aes-256-cbc -pbkdf2 -salt -pass "pass:$KEY" -in stage-out/out.json -out stage-out/out.json.enc
-            printf '%s' "$KEY" | openssl pkeyutl -encrypt -pubin -inkey tools/data/stage_pub.pem -out stage-out/key.enc
-            rm stage-out/out.json
-          fi
-      - uses: actions/upload-artifact@v4
-        with: { name: shopify-stage, path: stage-out, retention-days: 3 }
+          cd "$RUNNER_TEMP"
+          printf '%s' "$PUBKEY_B64" | base64 -d > pub.pem
+          openssl pkey -pubin -in pub.pem -noout || { echo "::error::bad public key"; exit 1; }
+          printf '%s' "$LIST_B64" | base64 -d | gunzip > list.json
+          python -u "$GITHUB_WORKSPACE/tools/shopify_stage.py" "$MODE" list.json out.json
+          KEY=$(openssl rand -hex 32)
+          echo "STAGE-KEY $(printf '%s' "$KEY" | openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep | base64 -w0)"
+          gzip -c out.json | openssl enc -aes-256-cbc -pbkdf2 -salt -pass "pass:$KEY" | base64 -w4000 | sed 's/^/STAGE-DATA /'
+          echo "STAGE-END"
