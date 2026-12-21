@@ -22,10 +22,17 @@ Source: "Website handoff: About page and towels page (21 Dec)" from the Merchand
 
 Check: `/about/` has "Sr. Engineering Meter Specialist" twice and "engineer at a utility" nowhere; the Beach blanket section has 23 cards, 23 shop links and 0 "Coming soon".
 
-## Not changed (needs Eric's decision, handoff §6)
-- About facts "15 dive-site plates" (shop and catalog carry 14 Signature Series sites).
-- About "a small print setup at home" (standing rule is "printed to order").
-- `/masks/` page: live, 24 × "Coming soon", linked from home and `/towels/`, while the sea characters were pulled from the catalog on 17 Dec.
+## Handoff §6, decided (Eric, 08:10: "1. yes for now, 2. yes, 3. remove all trace")
+- About facts: "15 dive-site plates" → "14 dive-site plates". The home page's Signature Series eyebrow still counts 15 designs (`js/counts.json`); not touched.
+- About: "We are two divers with a drawing table and a small print setup at home." removed; the paragraph now ends "We are not instructors and we are not a dive shop.", as in the catalog.
+- Masks page removed from the website:
+  - Deleted `masks/` and its images `img/masks/`, the generator `tools/masks_page.py` and `tools/masks.json`, and the 11 Dec masks changelog.
+  - Menu: the Masks link is gone from `tools/site_nav.py` and from the header on all 39 pages.
+  - Home page: the Masks card is out of the collections deck and out of `tools/home_collections.py`, so a rebuild does not bring it back.
+  - Search: the masks block is gone from `tools/search_extra.py`; `js/designs.json` drops 19 mask entries (1286 → 1267).
+  - Sitemap: the `/masks/` entry is removed.
+  - Repo check: no file links to `/masks/`, `img/masks` or the balaclavas any more.
+  - The mask products in Shopify are untouched. Archiving them is a separate step; the shop count in the menu (1318) still includes them.
 
 ## Noticed
 - The ten towels' current listing pictures sit on white; the other 13 beach blanket cards use the dark DS-background mockups. Mixed backgrounds in one grid until the ten are redone on the dark background.
