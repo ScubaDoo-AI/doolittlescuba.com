@@ -1,0 +1,202 @@
+[
+{
+"code": "CL01",
+"title": "Cabana Stripe",
+"family": "stripes",
+"img": "cl01",
+"handle": "cabana-stripe-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL02",
+"title": "Breton",
+"family": "stripes",
+"img": "cl02",
+"handle": "breton-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL03",
+"title": "Deck Chair",
+"family": "stripes",
+"img": "cl03",
+"handle": "deck-chair-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL04",
+"title": "Awning Stripe",
+"family": "stripes",
+"img": "cl04",
+"handle": "awning-stripe-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL05",
+"title": "Rugby Stripe",
+"family": "stripes",
+"img": "cl05",
+"handle": "rugby-stripe-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL06",
+"title": "Club Pool",
+"family": "resort",
+"img": "cl06",
+"handle": "club-pool-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL07",
+"title": "Peshtemal",
+"family": "resort",
+"img": "cl07",
+"handle": "peshtemal-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL08",
+"title": "Greek Key",
+"family": "resort",
+"img": "cl08",
+"handle": "greek-key-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL09",
+"title": "Surf Stripe",
+"family": "resort",
+"img": "cl09",
+"handle": "surf-stripe-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL10",
+"title": "Shoreline",
+"family": "resort",
+"img": "cl10",
+"handle": "shoreline-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL11",
+"title": "Checkerboard",
+"family": "geometric",
+"img": "cl11",
+"handle": "checkerboard-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL12",
+"title": "Gingham",
+"family": "geometric",
+"img": "cl12",
+"handle": "gingham-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL13",
+"title": "Chevron",
+"family": "geometric",
+"img": "cl13",
+"handle": "chevron-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL14",
+"title": "Polka Dot",
+"family": "geometric",
+"img": "cl14",
+"handle": "polka-dot-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL15",
+"title": "Riviera Tile",
+"family": "geometric",
+"img": "cl15",
+"handle": "riviera-tile-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL16",
+"title": "Wave Scales",
+"family": "sea and retro",
+"img": "cl16",
+"handle": "wave-scales-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL17",
+"title": "Sunburst",
+"family": "sea and retro",
+"img": "cl17",
+"handle": "sunburst-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL18",
+"title": "Sunset Lane",
+"family": "sea and retro",
+"img": "cl18",
+"handle": "sunset-lane-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL19",
+"title": "Diver Down",
+"family": "sea and retro",
+"img": "cl19",
+"handle": "diver-down-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL20",
+"title": "Signal Flags",
+"family": "sea and retro",
+"img": "cl20",
+"handle": "signal-flags-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL21",
+"title": "Hibiscus",
+"family": "motifs",
+"img": "cl21",
+"handle": "hibiscus-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL22",
+"title": "Palm Frond",
+"family": "motifs",
+"img": "cl22",
+"handle": "palm-frond-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL23",
+"title": "Anchors Aweigh",
+"family": "motifs",
+"img": "cl23",
+"handle": "anchors-aweigh-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL24",
+"title": "Starfish and Shells",
+"family": "motifs",
+"img": "cl24",
+"handle": "starfish-and-shells-classics-beach-towel",
+"live": true
+},
+{
+"code": "CL25",
+"title": "Against the Current",
+"family": "motifs",
+"img": "cl25",
+"handle": "against-the-current-classics-beach-towel",
+"live": true
+}
+]

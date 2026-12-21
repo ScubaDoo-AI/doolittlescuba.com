@@ -1,0 +1,90 @@
+[
+{
+"code": "GL40",
+"title": "Maison Doolittle",
+"img": "gl40",
+"live": true,
+"handle_blanket": "maison-doolittle-good-life-beach-blanket-towel",
+"handle_wrap": "maison-doolittle-good-life-wrap-towel"
+},
+{
+"code": "GL42",
+"title": "First Class Liveaboard",
+"img": "gl42",
+"live": true,
+"handle_blanket": "first-class-liveaboard-good-life-beach-blanket-towel",
+"handle_wrap": "first-class-liveaboard-good-life-wrap-towel"
+},
+{
+"code": "GL43",
+"title": "Surface Interval Reserve",
+"img": "gl43",
+"live": true,
+"handle_blanket": "surface-interval-reserve-good-life-beach-blanket-towel",
+"handle_wrap": "surface-interval-reserve-good-life-wrap-towel"
+},
+{
+"code": "GL44",
+"title": "Private Island",
+"img": "gl44",
+"live": true,
+"handle_blanket": "private-island-good-life-beach-blanket-towel",
+"handle_wrap": "private-island-good-life-wrap-towel"
+},
+{
+"code": "GL45",
+"title": "Doolittle Black",
+"img": "gl45",
+"live": true,
+"handle_blanket": "doolittle-black-good-life-beach-blanket-towel",
+"handle_wrap": "doolittle-black-good-life-wrap-towel"
+},
+{
+"code": "GL46",
+"title": "Do A Little Luxury",
+"img": "gl46",
+"live": true,
+"handle_blanket": "do-a-little-luxury-good-life-beach-blanket-towel",
+"handle_wrap": "do-a-little-luxury-good-life-wrap-towel"
+},
+{
+"code": "GL47",
+"title": "Do A Little Nothing",
+"img": "gl47",
+"live": true,
+"handle_blanket": "do-a-little-nothing-good-life-beach-blanket-towel",
+"handle_wrap": "do-a-little-nothing-good-life-wrap-towel"
+},
+{
+"code": "GL48",
+"title": "Do A Little Sailing",
+"img": "gl48",
+"live": true,
+"handle_blanket": "do-a-little-sailing-good-life-beach-blanket-towel",
+"handle_wrap": "do-a-little-sailing-good-life-wrap-towel"
+},
+{
+"code": "GL49",
+"title": "Do A Lot of Living",
+"img": "gl49",
+"live": true,
+"handle_blanket": "do-a-lot-of-living-good-life-beach-blanket-towel",
+"handle_wrap": "do-a-lot-of-living-good-life-wrap-towel"
+},
+{
+"code": "GL50",
+"title": "Do A Little First Class",
+"img": "gl50",
+"live": true,
+"handle_blanket": "do-a-little-first-class-good-life-beach-blanket-towel",
+"handle_wrap": "do-a-little-first-class-good-life-wrap-towel"
+},
+{
+"code": "GL51",
+"title": "Do A Little Shine",
+"img": "gl51",
+"live": true,
+"handle_blanket": "do-a-little-shine-good-life-beach-blanket-towel",
+"handle_wrap": "do-a-little-shine-good-life-wrap-towel"
+}
+]

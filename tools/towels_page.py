@@ -164,6 +164,53 @@ def coast_card(b):
             f'<button type="button" data-side="back" aria-pressed="false">Night Lights</button></span></figcaption></figure>')
 
 
+# Classics beach towels (20 Dec 2026, Eric: page 84 towels to active): 25 designs on the standard 30 x 60 in Printful
+# beach towel (Shopify tag series:ds-cl, $49), five families of five. tools/classic_towels.json: code, title, family,
+# img (stem in img/towels/classics/: <img>.webp the whole towel, <img>-detail.webp a close-up, -t.webp thumbnail), handle, live.
+CLASSIC = json.load(open(os.path.join(ROOT, 'tools', 'classic_towels.json'), encoding='utf-8'))
+CLASSIC_PRICE = '$49'
+
+
+def classic_card(b):
+    img = lambda n: f'/img/towels/classics/{n}.webp?v={ver(f"img/towels/classics/{n}.webp")}'
+    buy = (f'<a class="txt" href="{SHOP}/products/{b["handle"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}">In the shop &rarr;</a>'
+           if b['live'] else '<span class="bt-soon">Coming soon</span>')
+    return (f'<figure class="sh tw bt" id="cl-{b["img"]}" data-kind="towel" data-line="classics" data-slug="{b["handle"]}" data-code="{b["code"]}" data-price="{CLASSIC_PRICE}">'
+            f'<button type="button" class="sh-img" data-front="{img(b["img"])}" data-back="{img(b["img"] + "-detail")}" '
+            f'data-cap="{E(b["title"])} — Classics beach towel · 30 × 60 in · {CLASSIC_PRICE}" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
+            f'<img src="{img(b["img"] + "-t")}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(b["title"])} Classics beach towel artwork"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["title"])}</span><span class="mono tw-code">{b["code"]}</span></span>'
+            f'<span class="dz-s">Classics &middot; {E(b["family"])}</span>'
+            f'<span class="tw-buy"><span class="price">{CLASSIC_PRICE}</span>{buy}</span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the whole towel or a close-up"><button type="button" class="on" data-side="front" aria-pressed="true">Towel</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Close-up</button></span></figcaption></figure>')
+
+
+# The Good Life (20 Dec 2026): 11 designs, each a 36 x 72 in beach blanket towel ($59) and a 30 x 60 in wrap towel ($49)
+# on the Printful beach towels (series:ds-glt). tools/goodlife_towels.json: code, title, img (stem in img/towels/goodlife/:
+# <img>-bt.webp the blanket, <img>-wr.webp the wrap, -t.webp thumbnails), handle_blanket, handle_wrap, live.
+GOODLIFE = json.load(open(os.path.join(ROOT, 'tools', 'goodlife_towels.json'), encoding='utf-8'))
+GOODLIFE_PRICE = '$59 · $49'
+
+
+def goodlife_card(b):
+    img = lambda n: f'/img/towels/goodlife/{n}.webp?v={ver(f"img/towels/goodlife/{n}.webp")}'
+    if b['live']:
+        buy = (f'<span class="ct-look"><a class="txt" href="{SHOP}/products/{b["handle_blanket"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-BT">Beach blanket 36&times;72</a> &middot; '
+               f'<a class="txt" href="{SHOP}/products/{b["handle_wrap"]}" data-umami-event="towel-shop" data-umami-event-towel="{b["code"]}-WR">Wrap 30&times;60 &rarr;</a></span>')
+    else:
+        buy = '<span class="bt-soon">Coming soon</span>'
+    return (f'<figure class="sh tw bt" id="gl-{b["img"]}" data-kind="towel" data-line="good-life" data-slug="{b["handle_blanket"]}" data-code="{b["code"]}" data-price="$59">'
+            f'<button type="button" class="sh-img" data-front="{img(b["img"] + "-bt")}" data-back="{img(b["img"] + "-wr")}" '
+            f'data-cap="{E(b["title"])} — The Good Life · beach blanket towel 36 × 72 in $59 · wrap towel 30 × 60 in $49" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
+            f'<img src="{img(b["img"] + "-bt-t")}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="{E(b["title"])}, The Good Life beach blanket towel artwork"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["title"])}</span><span class="mono tw-code">{b["code"]}</span></span>'
+            f'<span class="dz-s">The Good Life</span>'
+            f'<span class="tw-buy"><span class="price">{GOODLIFE_PRICE}</span>{buy}</span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the beach blanket towel or the wrap towel"><button type="button" class="on" data-side="front" aria-pressed="true">Blanket</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Wrap</button></span></figcaption></figure>')
+
+
 def ver(rel):
     """the ?v= hash bust.py would give; bust.py rewrites it anyway"""
     import hashlib
@@ -234,6 +281,8 @@ def main_block():
           <a class="btn ghost" data-umami-event="hero-towels-beach" href="#beach-blanket-towels">Beach blanket towels</a>
           <a class="btn ghost" data-umami-event="hero-towels-seek" href="#dive-and-seek">Dive &amp; Seek</a>
           <a class="btn ghost" data-umami-event="hero-towels-coastal" href="#coastal-map-towels">Coastal map towels</a>
+          <a class="btn ghost" data-umami-event="hero-towels-goodlife" href="#good-life-towels">The Good Life</a>
+          <a class="btn ghost" data-umami-event="hero-towels-classics" href="#classics-towels">Classics</a>
         </div>
       </div>
       <figure class="sheet" style="margin:0">
@@ -315,6 +364,35 @@ def main_block():
       </dl>
     </section>
 
+    <section id="good-life-towels" aria-labelledby="gl-h">
+      <div class="head">
+        <h2 id="gl-h">The Good Life</h2>
+        <p>Luxury-house dive towels: a monogram trunk, a black card, a private island, a bottle of Surface Interval Brut R&eacute;serve. Each design comes as a 36 &times; 72 in beach blanket towel and a 30 &times; 60 in wrap towel laid out to read when it is tied on. {len(GOODLIFE)} designs, beach blanket $59, wrap $49. Tap a towel to see it large; switch a card to <em>Wrap</em> for the wrap towel.</p>
+      </div>
+      <div class="sh-grid tw-grid">{"".join(goodlife_card(b) for b in GOODLIFE)}</div>
+      <dl class="tw-specs" style="margin-top:18px">
+        <dt>Sizes</dt><dd>Beach blanket 36 &times; 72 in ($59), wrap 30 &times; 60 in ($49)</dd>
+        <dt>Fabric</dt><dd>Soft, smooth polyester face over a cotton terry back</dd>
+        <dt>Print</dt><dd>Edge to edge on the face</dd>
+        <dt>Made</dt><dd>Made to order by Printful</dd>
+      </dl>
+    </section>
+
+    <section id="classics-towels" aria-labelledby="cl-h">
+      <div class="head">
+        <h2 id="cl-h">Classics</h2>
+        <p>Beach and poolside classics on the standard 30 &times; 60 in towel, in five families: stripes, resort, geometric, sea and retro, and motifs. Cabana and Breton stripes, gingham, Greek key, the diver-down flag, one fish swimming against the current. {len(CLASSIC)} designs, {CLASSIC_PRICE} each. Tap a towel to see it large; switch a card to <em>Close-up</em> for the detail.</p>
+      </div>
+      <div class="sh-grid tw-grid">{"".join(classic_card(b) for b in CLASSIC)}</div>
+      <dl class="tw-specs" style="margin-top:18px">
+        <dt>Size</dt><dd>30 &times; 60 in</dd>
+        <dt>Fabric</dt><dd>Soft, smooth polyester face over a cotton terry back</dd>
+        <dt>Print</dt><dd>Edge to edge on the face; the back stays white</dd>
+        <dt>Made</dt><dd>Made to order by Printful</dd>
+        <dt>Price</dt><dd>{CLASSIC_PRICE}</dd>
+      </dl>
+    </section>
+
     <section id="beach-blanket-towels" aria-labelledby="beach-h">
       <div class="head">
         <h2 id="beach-h">Beach blanket towels</h2>
@@ -386,7 +464,7 @@ def build():
     out = head + main_block() + tail
     os.makedirs(f'{ROOT}/towels', exist_ok=True)
     open(f'{ROOT}/towels/index.html', 'w', encoding='utf-8').write(out)
-    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(SIG), 'Signature beach towels +', len(SEEK), 'Dive & Seek +', len(COAST), 'coastal map +', len(BEACH), 'beach blanket towels')
+    print('towels/index.html:', len(TOWELS), 'Water Hazard +', len(HOUSE), 'House Colors +', len(SIG), 'Signature beach towels +', len(SEEK), 'Dive & Seek +', len(COAST), 'coastal map +', len(BEACH), 'beach blanket towels +', len(GOODLIFE), 'Good Life +', len(CLASSIC), 'Classics')
 
 
 if __name__ == '__main__':
