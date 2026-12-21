@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """Bulk Shopify Files uploads for files built outside Actions (21 Dec 2026, swim rebuild print files).
 
-Two steps, both run in Actions (Shopify app credentials are repo secrets):
+Both steps run in Actions ("Shopify stage files"), where the Shopify app credentials are. Call them through
+tools/shopify_upload.py, which also does the upload in between:
 
   tools/shopify_stage.py stage LIST OUT     LIST = JSON [{filename, size, mime?}]. stagedUploadsCreate (POST, FILE) in chunks
                                             of 50 → OUT (JSON list of {filename, url, resourceUrl, parameters}).
-                                            The workflow encrypts OUT with tools/data/stage_pub.pem before it becomes an
-                                            artifact, because the targets are signed upload policies and the repo is public.
   tools/shopify_stage.py create LIST OUT    LIST = JSON [{filename, resourceUrl}] (the uploads done). fileCreate (FILE) in
                                             chunks of 50, waits for READY → OUT (JSON {filename: CDN url}). Names are kept;
                                             an existing name gets a suffix, so the URL is read back, not guessed.
