@@ -74,7 +74,7 @@ for key, plan in PLAN.items():
         t = 'front' if f['type'] == 'default' else f['type']
         if t in ('preview', 'mockup') or t not in plan: continue
         w, h = A[vid][t]
-        url = plan[t].replace('_clean.pdf', '_mk.jpg')
+        url = plan[t].replace('_clean.pdf', '_mk.jpg').replace('_rb.pdf', '_rb_mk.jpg')
         files.append({'placement': t, 'image_url': url,
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])
