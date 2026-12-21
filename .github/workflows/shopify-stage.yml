@@ -26,7 +26,7 @@ jobs:
         run: |
           [[ "$MODE" =~ ^(stage|create)$ ]] || { echo "::error::bad mode"; exit 1; }
           [[ "$LIST" =~ ^tools/data/[A-Za-z0-9_/.-]+\.json$ ]] || { echo "::error::bad list"; exit 1; }
-          pip install -q pillow numpy
+          pip install -q pillow numpy scipy
           mkdir -p stage-out
           python -u tools/shopify_stage.py "$MODE" "$LIST" stage-out/out.json
           if [ "$MODE" = "stage" ]; then
