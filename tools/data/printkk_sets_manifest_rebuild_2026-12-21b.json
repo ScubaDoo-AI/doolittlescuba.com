@@ -1,0 +1,203 @@
+[
+ {
+  "key": "RBSWIM3-07-OPS-C",
+  "src": "ops-07",
+  "name": "Ruffle One-Piece DS-SWIM-07 Deco Siren (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-07-OPS-C",
+  "tags": [
+   "DS-SWIM-07",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-28-OPS-C",
+  "src": "ops-28",
+  "name": "Ruffle One-Piece DS-SWIM-28 Moon Jelly (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-28-OPS-C",
+  "tags": [
+   "DS-SWIM-28",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-28-OPS-F",
+  "src": "ops-28",
+  "name": "Ruffle One-Piece DS-SWIM-28 Moon Jelly (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-28-OPS-F",
+  "tags": [
+   "DS-SWIM-28",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-38-OPS-C",
+  "src": "ops-38",
+  "name": "Ruffle One-Piece DS-SWIM-38 Sea Star (Accent Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-38-OPS-C",
+  "tags": [
+   "DS-SWIM-38",
+   "ruffle-one-piece",
+   "accent-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-38-OPS-F",
+  "src": "ops-38",
+  "name": "Ruffle One-Piece DS-SWIM-38 Sea Star (His Ghost Ruffle)",
+  "product": "19CGMB",
+  "gen": "SWIM3-38-OPS-F",
+  "tags": [
+   "DS-SWIM-38",
+   "ruffle-one-piece",
+   "his-ghost-ruffle",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-38-OPS-H",
+  "src": "ops-38",
+  "name": "Ruffle One-Piece DS-SWIM-38 Sea Star (Solid Body)",
+  "product": "19CGMB",
+  "gen": "SWIM3-38-OPS-H",
+  "tags": [
+   "DS-SWIM-38",
+   "ruffle-one-piece",
+   "solid-body",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-07-TWO",
+  "src": "swim3-07",
+  "name": "Long Sleeve Two Piece DS-SWIM-07 Deco Siren",
+  "product": "WJMRN",
+  "gen": "SWIM3-07-TWO",
+  "tags": [
+   "DS-SWIM-07",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-07-COV",
+  "src": "swim3-07",
+  "name": "Coverup DS-SWIM-07 Deco Siren",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-07-COV",
+  "tags": [
+   "DS-SWIM-07",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-28-TWO",
+  "src": "swim3-28",
+  "name": "Long Sleeve Two Piece DS-SWIM-28 Moon Jelly",
+  "product": "WJMRN",
+  "gen": "SWIM3-28-TWO",
+  "tags": [
+   "DS-SWIM-28",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-28-COV",
+  "src": "swim3-28",
+  "name": "Coverup DS-SWIM-28 Moon Jelly",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-28-COV",
+  "tags": [
+   "DS-SWIM-28",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-38-TWO",
+  "src": "swim3-38",
+  "name": "Long Sleeve Two Piece DS-SWIM-38 Sea Star",
+  "product": "WJMRN",
+  "gen": "SWIM3-38-TWO",
+  "tags": [
+   "DS-SWIM-38",
+   "ls-two-piece",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM3-38-COV",
+  "src": "swim3-38",
+  "name": "Coverup DS-SWIM-38 Sea Star",
+  "product": "VCKPQ1",
+  "gen": "SWIM3-38-COV",
+  "tags": [
+   "DS-SWIM-38",
+   "coverup",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-07-DRESS",
+  "src": "swim-07",
+  "name": "Swim Dress DS-SWIM-07 Deco Siren",
+  "product": "35SGJT",
+  "gen": "SWIM5-07-DRESS",
+  "tags": [
+   "DS-SWIM-07",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-28-DRESS",
+  "src": "swim-28",
+  "name": "Swim Dress DS-SWIM-28 Moon Jelly",
+  "product": "35SGJT",
+  "gen": "SWIM5-28-DRESS",
+  "tags": [
+   "DS-SWIM-28",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ },
+ {
+  "key": "RBSWIM5-38-DRESS",
+  "src": "swim-38",
+  "name": "Swim Dress DS-SWIM-38 Sea Star",
+  "product": "35SGJT",
+  "gen": "SWIM5-38-DRESS",
+  "tags": [
+   "DS-SWIM-38",
+   "swim-dress",
+   "womens-set",
+   "rb21"
+  ]
+ }
+]

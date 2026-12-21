@@ -82,7 +82,7 @@ COVER_PICKS = {'01': 'A', '02': '6G', '03': '6G', '04': '6G', '05': '6G', '06': 
                '42': '6G', '43': '6G', '44': '6G', '45': '6G', '46': '6G', '47': '6', '48': '6G', '49': '6G'}      # Eric's pick sheets v2, 9 Dec 2026 (29: 6 and 6G both circled)
 GHOST_K = {'04': .34, '29': .34}
 SLEEVE_MARK, SLEEVE_K = (1078, 305), .5                           # wearer's left sleeve, board units; patch scaled so the mark is about 1 in
-HIS_SCENE = {'03', '41', '46', '48'}   # 21 Dec rebuild: 41, 46, 48 his are cover-fit scenes too                                                   # his print is a single scene (cover-fit on the trunks)                                     # dark-on-dark sets read faint at the standard .26
+HIS_SCENE = {'03', '28', '41', '46', '48'}   # 21 Dec rebuild: 41, 46, 48 his are cover-fit scenes too                                                   # his print is a single scene (cover-fit on the trunks)                                     # dark-on-dark sets read faint at the standard .26
 
 
 def ghost_of(src, ground, lum, strength=.26):
