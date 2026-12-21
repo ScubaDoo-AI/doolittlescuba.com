@@ -26,7 +26,7 @@ def call(path, method='GET', body=None):
             return {'code': e.code, 'error': e.read().decode()[:600]}
     return {'code': 429, 'error': 'rate limited'}
 
-done = fail = 0
+done = fail = skipped = 0
 for pid, plan in PLAN.items():
     if pid.startswith('@'):   # a Shopify variant id: resolve its Printful sync product
         r = call(f'/sync/variant/{pid}')
@@ -40,6 +40,9 @@ for pid, plan in PLAN.items():
         new = [{'type': f['type'], 'url': plan[f['type']]} if f['type'] in plan else {'type': f['type'], 'id': f['id']} for f in files]
         missing = set(plan) - {f['type'] for f in files}
         print(f"  {v['name']}: " + ', '.join(f"{f['type']}={f.get('filename')}" for f in files) + (f'  (plan has extra {missing})' if missing else ''))
+        cur = {f['type']: (f.get('filename') or '') for f in files}
+        if all(t in cur and cur[t] == plan[t].rsplit('/', 1)[-1] for t in plan if t in cur):   # resumable: already on the planned files
+            print('    (already done)'); skipped += 1; continue
         if not APPLY: continue
         body = {'files': new, 'options': v.get('options') or []}
         res = call(f"/sync/variant/{v['id']}", 'PUT', body)
@@ -48,4 +51,4 @@ for pid, plan in PLAN.items():
             print('    -> ' + ', '.join(f"{f.get('type')}={f.get('filename')} {f.get('width')}x{f.get('height')} {f.get('status')}" for f in res['result'].get('files', []) if f.get('type') not in ('preview', 'mockup')))
         else:
             fail += 1; print('    -> ERROR', res)
-print('\nupdated variants:', done, 'failed:', fail) if APPLY else print('\n(dry run)')
+print('\nupdated variants:', done, 'failed:', fail, 'already done:', skipped) if APPLY else print('\n(dry run) already done:', skipped)
