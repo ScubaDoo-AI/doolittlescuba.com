@@ -100,7 +100,7 @@ def main():
     # 2. welcome card into the About page
     html = ABOUT.read_text(encoding="utf-8")
     html = re.sub(r"<!-- ALLIE-STAMP:START -->.*?<!-- ALLIE-STAMP:END -->\n?", "", html, flags=re.S)
-    anchor = re.search(r'<section class="person flip" id="allie"', html)
+    anchor = re.search(r'<section class="person(?: flip)?" id="allie"', html)
     if not anchor:
         sys.exit("Allie's section (id=\"allie\") not found in about/index.html")
     html = html[:anchor.start()] + BLOCK + html[anchor.start():]

@@ -396,7 +396,7 @@ def main_block():
     <section id="beach-blanket-towels" aria-labelledby="beach-h">
       <div class="head">
         <h2 id="beach-h">Beach blanket towels</h2>
-        <p>The big ones: 36 &times; 72 in, soft enough to stretch out on, with the art printed edge to edge. Lay one down and the sand turns into a sinkhole, a maze or a life-size sea turtle. {len(BEACH)} designs, {BEACH_PRICE} each; {sum(1 for b in BEACH if b["live"])} are in the shop now. Tap a towel to see it large; switch a card to <em>Hanging</em> for the other view.</p>
+        <p>The big ones: 36 &times; 72 in, soft enough to stretch out on, with the art printed edge to edge. Lay one down and the sand turns into a sinkhole, a maze or a life-size sea turtle. {len(BEACH)} designs, {BEACH_PRICE} each; {"all in the shop now" if all(b["live"] for b in BEACH) else str(sum(1 for b in BEACH if b["live"])) + " are in the shop now"}. Three of them, Mini Golf Holes 1&ndash;3, 4&ndash;6 and 7&ndash;9, lay out a full nine-hole course. Tap a towel to see it large; switch a card to <em>Hanging</em> for the other view.</p>
       </div>
       <div class="sh-grid tw-grid">{"".join(beach_card(b) for b in BEACH)}</div>
       <p class="tw-shopset"><a class="btn" href="{SHOP}/collections/beach-towels" data-umami-event="towels-shop-beach-blankets">Shop the beach blanket towels</a></p>
