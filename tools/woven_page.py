@@ -22,8 +22,9 @@ SHOP = 'https://shop.doolittlescuba.com'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 WOVEN = json.load(open(os.path.join(ROOT, 'tools', 'woven.json'), encoding='utf-8'))
 # 11 Dec 2026 (Eric: "Add to shop and site as coming soon"): the map blankets, tools/woven_maps.json. Blanket only, three
-# sizes, seven yarn colours. Held in the shop (tag hold:coming-soon), so the card says "Coming soon" and has no cart
-# picker; set "live": true per blanket when its sample passes and re-run. Images img/woven/maps/<img>-woven|-art(-t).webp.
+# sizes, seven yarn colours. On sale since 22 Dec 2026 (Eric: "All pirate woven maps should be live"): "live": true gives
+# the card its shop link and data-buy = its cart stem (H-<handle>, js/catalog.json) for the size picker; false = Coming soon.
+# Images img/woven/maps/<img>-woven|-art(-t).webp.
 MAPS = json.load(open(os.path.join(ROOT, 'tools', 'woven_maps.json'), encoding='utf-8'))
 # 20 Dec 2026 (Eric, 19 Dec: "Then move all to active for sale"; 20 Dec: "Next 5" = add the mazes to the site): the maze
 # blankets, tools/woven_mazes.json, DS-MAZE-01 to 08. Live in the shop (Online Store + Headless), so each card carries
@@ -72,7 +73,8 @@ def map_card(c):
     base = f'/img/woven/maps/{c["img"]}'
     buy = (f'<a class="txt" href="{SHOP}/products/{c["handle"]}" data-umami-event="woven-shop" data-umami-event-woven="{c["code"]}">In the shop &rarr;</a>'
            if c.get('live') else '<span class="bp-soon">Coming soon</span>')
-    return (f'<figure class="sh wv" id="d-{slug}" data-kind="woven" data-line="woven-maps" data-slug="{slug}" data-code="{c["code"]}" data-price="{money(c["min"])}">'
+    stem = f' data-buy="{E(c["stem"])}"' if c.get('live') else ''
+    return (f'<figure class="sh wv" id="d-{slug}" data-kind="woven" data-line="woven-maps" data-slug="{slug}" data-code="{c["code"]}" data-price="{money(c["min"])}"{stem}>'
             f'<button type="button" class="sh-img" data-front="{base}-woven.webp" data-back="{base}-art.webp" '
             f'data-cap="{E(c["name"])} {c["kind"]} woven blanket · 37 × 52, 50 × 60 or 60 × 80 in · {pr}" '
             f'data-umami-event="woven-open" data-umami-event-woven="{c["code"]}">'
@@ -245,7 +247,7 @@ def main_block():
 
 HEAD_TITLE = 'Blankets & pillows: woven, not printed · Doolittle Scuba'
 DESC = ('Twelve house designs in navy, white and red, woven in coloured yarn: a cotton blanket in three sizes, two '
-        '17 × 18 in pillows, or the set of all three. From Argyle and Breton Stripe to Diver Down, plus eight maze blankets.')
+        '17 × 18 in pillows, or the set of all three. From Argyle and Breton Stripe to Diver Down, plus eight maze blankets and two pirate maps.')
 
 
 def build():

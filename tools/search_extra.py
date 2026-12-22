@@ -145,9 +145,9 @@ def main():
                 add(attr(f, 'data-slug'), f'{design} maze woven blanket', 'Woven · Maze blanket', 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
                     ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket throw home maze puzzle labyrinth octopus']), find_product(attr(f, 'data-buy')))
                 continue
-            if attr(f, 'data-line') == 'woven-maps':  # 11 Dec 2026: the map blankets (coming soon); the card title is the map's name
+            if attr(f, 'data-line') == 'woven-maps':  # 11 Dec 2026: the map blankets (live since 22 Dec); the card title is the map's name
                 add(attr(f, 'data-slug'), f'{design} woven blanket', 'Woven · Map blanket', 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
-                    ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket throw home pirate treasure map coming soon']), None)
+                    ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket throw home pirate treasure map']), find_product(attr(f, 'data-buy')))
                 continue
             add(attr(f, 'data-slug'), f'{design} woven {piece.lower()}', 'Woven · ' + piece, 'Blankets & pillows', '/blankets-pillows/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'woven blanket pillow throw home']), find_product(attr(f, 'data-buy')))
