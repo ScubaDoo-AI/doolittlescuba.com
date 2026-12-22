@@ -303,10 +303,11 @@ def build(manifest, limit=1000, minutes=320, workers=12):
             with lock: st['images'][h] = img
             pa.append({'imageFillingMode': 'cover' if flat else m['fill'], 'imageId': img, 'printAreaCode': codes[a]})
         keep()
-        c, r = kk.call('POST', '/api/v1/design', {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa})
+        found = existing(kk, m) if 'rb21' in m['tags'] else None                      # made by an earlier run whose create timed out or whose list was not saved
+        if found: say('already in PrintKK', m['key'], found)
+        c, r = (200, {}) if found else kk.call('POST', '/api/v1/design', {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa})
         task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
         if isinstance(task, dict): task = task.get('taskId')
-        found = None
         if task:
             for i in range(40):
                 time.sleep(8); c, t = kk.call('GET', f'/api/v1/design/task/{task}')
