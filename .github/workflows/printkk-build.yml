@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v5
+        with: { ref: '${{ github.ref_name }}' }   # the branch as it is when the run starts, not when it was queued (queued runs were saving over newer state)
       - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
       - name: Build
