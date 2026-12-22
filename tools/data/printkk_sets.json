@@ -9642,6 +9642,61 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/RMD2tIWOzPV2ULWG3kBN.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/fTC_hQ3TBWfyyu-HrFWK.jpeg"
    ]
+  },
+  "PAT-09-TWO": {
+   "design_code": "nNhNvWjCyhq",
+   "name": "Long Sleeve Two Piece DS-PAT-09 Keyhole",
+   "product": "WJMRN",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/vRCkf5Uh2PcbxThg2ZCN.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/vRCkf5Uh2PcbxThg2ZCN.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/7I3Kq1Z71mFfBalOOUiZ.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/IvsOSZWy8nIiAviSoVRu.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/9qocVov0vWTHahM4DaKm.jpeg"
+   ]
+  },
+  "PAT-09-COV": {
+   "design_code": "nNhOZaiDFqm",
+   "name": "Coverup DS-PAT-09 Keyhole",
+   "product": "VCKPQ1",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/SRL161SbO9_vrN-bKP1x.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/SRL161SbO9_vrN-bKP1x.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/pyPu6-D84Mo3Axsmb7Kj.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/3GJ-5N3tDBD1uud_xbCG.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/h57o956HX5a7AJPnGK0l.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/XE_-NyDxXp5iVWc-PMul.jpeg"
+   ]
+  },
+  "PAT-09-DRESS": {
+   "design_code": "nNhQUTTCHZr",
+   "name": "Swim Dress DS-PAT-09 Keyhole",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/DIFaPThHS0zIOhlyJc0L.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/DIFaPThHS0zIOhlyJc0L.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/gM8AjaGJI55OS563hLTv.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/eSW0B_40NGMwnwaS_Ftm.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/oTafSSMg2g7N6OP-JNz-.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/HuVpYyNBl4sES7lc6DGM.jpeg"
+   ]
+  },
+  "PAT-09-OPS": {
+   "design_code": "nNhTsavxTjz",
+   "name": "Ruffle One-Piece DS-PAT-09 Keyhole",
+   "product": "19CGMB",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/BWCqSPemMfIgKbjpHwe5.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/BWCqSPemMfIgKbjpHwe5.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/UNcL61yg_8a2Sr3gbI3n.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/0ti-qhqsTcjrU7w2x_i9.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/LXFed3QTnQYx9w0QwtoA.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/ie6SMESg-FX_ahMSPPSS.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/IEsHdmz6d-KZq4RmCA27.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/cmRH5W-PyzUPs7Hr5llf.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/F4n1vxIibYkhVcNh_mWS.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261222/7hHMgitvvdSytK12Rl7t.jpeg"
+   ]
   }
  },
  "images": {
@@ -13146,6 +13201,32 @@
   "87600ab2bbf28241e05a1393bdaa5250": "2135428013150683138",
   "bea9b775a71c3786de9bb89310c7db2e": "2135428605008920577",
   "925417546aeacb248ef032ccac6a4877": "2135430420337164289",
-  "ae2868066efd6772726de6170c3cc133": "2135432238807023617"
+  "ae2868066efd6772726de6170c3cc133": "2135432238807023617",
+  "e2fe64d484f201e697421103fb7c95c9": "2135435782817824769",
+  "4febf790ab0bcf00a3e4eb6eb37d112f": "2135435783899955202",
+  "53f4e8757d5af05fb74000cea5491392": "2135435785737060353",
+  "3a1d6b64dce31ded99eda7dfaba522cd": "2135435792468918274",
+  "cf0e30fb83c8daa59670100620e17d29": "2135435798177366018",
+  "f175209256296ec0514c75ad579bd474": "2135435803126644737",
+  "5293ed38bf359784c3ff272523fe58c0": "2135435809111916545",
+  "85c8741e9a69dd15960527d4ab93d520": "2135436402543017986",
+  "3904d89a01ee0bfdd9d0cfe3055fefc1": "2135436409341984769",
+  "4f0e0d73fb39b4b974af2c11f178a180": "2135436972787924993",
+  "c4f259261897496314ba63461e1b6a96": "2135436980165705729",
+  "40ccda549105c2981d2ef3e041f9e5af": "2135436989804216321",
+  "bba7f30cac152a87141bf4a8a7d4b122": "2135436996204724226",
+  "256a65f34d6bf22d1e3cef3bb5acd898": "2135437587761053697",
+  "a09b601041b180223bf6992b2c82d3bd": "2135437594442579970",
+  "bbea1187ca9cab0a6d543492de9ea4a1": "2135437600767590402",
+  "5b6f8d9e16ae4efacd5ab7ad278b3b3b": "2135437604366303233",
+  "df78fe7912725dc17d3c66c75ab31c98": "2135437607595917313",
+  "ba9971328af02a6b85d41e4940854120": "2135437611190435842",
+  "c523ca2f6f83e574edf93e4bddd74034": "2135437614239694850",
+  "af5fafca3926157a2a36a8ce5fa7e7d0": "2135438204646703105",
+  "6a51355611573a010d7af7bc7efc87f3": "2135438908438249474",
+  "341592cf193e93ea71dad274bde63550": "2135439395053092866",
+  "33cb6399e54cf6ad0033603f534e5da2": "2135440104427339777",
+  "c4085b6fb95ba8ebdd1c0622e0b5b410": "2135440694205202434",
+  "311b03506dd2a2d54fee19b5297c6349": "2135440698110099458"
  }
 }
