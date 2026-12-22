@@ -13,6 +13,11 @@ Eric, 22 Dec: "All pirate woven maps should be live" (DS-PMAP-01 Barracuda Cay, 
   so it gets the size picker. `search_extra.py`: the map entries link to their products.
 - Re-run: catalog_map, site_counts, home_collections, search_extra, site_nav, bust. Shop total 1330.
 
+## Six maps
+- Eric, 22 Dec: "These are truly 6 different treasure maps one per size per design". The page showed the 50 x 60 in map for
+  every size. It now has six cards, one per map, each with its own picture, price and Add to cart locked to that size.
+- Still two shop listings with three sizes each; their photos already differ by size. A line saying so was added to both descriptions.
+
 ## Open
 - No sample has been recorded as passed for either map.
 - The 8 maze blankets still have 0 lb weights, so several in one order ship at the one-item rate.

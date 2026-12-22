@@ -24,7 +24,8 @@ WOVEN = json.load(open(os.path.join(ROOT, 'tools', 'woven.json'), encoding='utf-
 # 11 Dec 2026 (Eric: "Add to shop and site as coming soon"): the map blankets, tools/woven_maps.json. Blanket only, three
 # sizes, seven yarn colours. On sale since 22 Dec 2026 (Eric: "All pirate woven maps should be live"): "live": true gives
 # the card its shop link and data-buy = its cart stem (H-<handle>, js/catalog.json) for the size picker; false = Coming soon.
-# Images img/woven/maps/<img>-woven|-art(-t).webp.
+# Six maps, not two (Eric, 22 Dec 2026: "truly 6 different treasure maps one per size per design"): one card per size, locked to
+# it with data-buy-opt. Images img/woven/maps/<img>-woven|-bed(-t).webp, from the shop's own photos of each size.
 MAPS = json.load(open(os.path.join(ROOT, 'tools', 'woven_maps.json'), encoding='utf-8'))
 # 20 Dec 2026 (Eric, 19 Dec: "Then move all to active for sale"; 20 Dec: "Next 5" = add the mazes to the site): the maze
 # blankets, tools/woven_mazes.json, DS-MAZE-01 to 08. Live in the shop (Online Store + Headless), so each card carries
@@ -67,23 +68,24 @@ def card(p):
             f'{flip}</figcaption></figure>')
 
 
-def map_card(c):
-    slug = re.sub(r'[^a-z0-9]+', '-', f'{c["name"]} {c["kind"]} blanket'.lower()).strip('-')
-    pr = 'from ' + money(c['min'])
-    base = f'/img/woven/maps/{c["img"]}'
-    buy = (f'<a class="txt" href="{SHOP}/products/{c["handle"]}" data-umami-event="woven-shop" data-umami-event-woven="{c["code"]}">In the shop &rarr;</a>'
+def map_card(c, m):
+    size = m['size'] + ' in'
+    slug = re.sub(r'[^a-z0-9]+', '-', f'{c["name"]} {c["kind"]} blanket {m["size"].replace(" × ", "x")}'.lower()).strip('-')
+    pr, code = money(m['price']), f'{c["code"]}-{m["size"].replace(" × ", "x")}'
+    base = f'/img/woven/maps/{m["img"]}'
+    buy = (f'<a class="txt" href="{SHOP}/products/{c["handle"]}?variant={m["variant"]}" data-umami-event="woven-shop" data-umami-event-woven="{code}">In the shop &rarr;</a>'
            if c.get('live') else '<span class="bp-soon">Coming soon</span>')
-    stem = f' data-buy="{E(c["stem"])}"' if c.get('live') else ''
-    return (f'<figure class="sh wv" id="d-{slug}" data-kind="woven" data-line="woven-maps" data-slug="{slug}" data-code="{c["code"]}" data-price="{money(c["min"])}"{stem}>'
-            f'<button type="button" class="sh-img" data-front="{base}-woven.webp" data-back="{base}-art.webp" '
-            f'data-cap="{E(c["name"])} {c["kind"]} woven blanket · 37 × 52, 50 × 60 or 60 × 80 in · {pr}" '
-            f'data-umami-event="woven-open" data-umami-event-woven="{c["code"]}">'
-            f'<img src="{base}-woven-t.webp" width="700" height="700" loading="lazy" decoding="async" draggable="false" alt="{E(c["name"])} {c["kind"]} woven blanket, woven preview at 50 x 60 in"></button>'
-            f'<figcaption><span class="dz-row"><span class="dz-t">{E(c["name"])}</span><span class="mono wv-code">3 sizes</span></span>'
-            f'<span class="dz-s">{E(c["blurb"])}</span>'
+    stem = f' data-buy="{E(c["stem"])}" data-buy-opt="Sizes={E(m["opt"])}"' if c.get('live') else ''
+    return (f'<figure class="sh wv" id="d-{slug}" data-kind="woven" data-line="woven-maps" data-slug="{slug}" data-code="{code}" data-price="{pr}"{stem}>'
+            f'<button type="button" class="sh-img" data-front="{base}-woven.webp" data-back="{base}-bed.webp" '
+            f'data-cap="{E(c["name"])} {c["kind"]} woven blanket · {size} · {pr}" '
+            f'data-umami-event="woven-open" data-umami-event-woven="{code}">'
+            f'<img src="{base}-woven-t.webp" width="700" height="700" loading="lazy" decoding="async" draggable="false" alt="{E(c["name"])} {c["kind"]} woven blanket, the {size} map"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(c["name"])}</span><span class="mono wv-code">{size}</span></span>'
+            f'<span class="dz-s">{E(m["blurb"])}</span>'
             f'<span class="wv-buy"><span class="price">{pr}</span>{buy}</span>'
-            '<span class="sh-flip" role="group" aria-label="Show the woven preview or the artwork"><button type="button" class="on" data-side="front" aria-pressed="true">Woven</button>'
-            '<button type="button" data-side="back" aria-pressed="false">Artwork</button></span></figcaption></figure>')
+            '<span class="sh-flip" role="group" aria-label="Show the whole map or the blanket on a bed"><button type="button" class="on" data-side="front" aria-pressed="true">The map</button>'
+            '<button type="button" data-side="back" aria-pressed="false">On a bed</button></span></figcaption></figure>')
 
 
 def maze_card(c):
@@ -124,9 +126,9 @@ def maps_block():
     live = sum(1 for c in MAPS if c.get('live'))
     state = ('In the shop now.' if live == len(MAPS) else
              'The first samples are still to come, so they are marked Coming soon until one passes.')
-    return (f'<div class="wv-set" id="wv-maps"><h3>Map blankets <span class="mono">{len(MAPS)} blankets</span></h3>'
-            f'<p>Treasure maps drawn like old sea charts and woven in seven yarn colours, one for warm water and one for cold. Blanket only, in the same three sizes. {state}</p>'
-            f'<div class="sh-grid wv-grid">{"".join(map_card(c) for c in MAPS)}</div></div>')
+    return (f'<div class="wv-set" id="wv-maps"><h3>Map blankets <span class="mono">{sum(len(c["maps"]) for c in MAPS)} maps</span></h3>'
+            f'<p>Treasure maps drawn like old sea charts and woven in seven yarn colours, of one warm-water island and one cold. Each size is its own map, not a scaled copy: a different coastline and a different trail to the X, so there are six to choose from. Blanket only. {state}</p>'
+            f'<div class="sh-grid wv-grid wv-maps">{"".join(map_card(c, m) for c in MAPS for m in c["maps"])}</div></div>')
 
 
 STYLE = '''<style>
@@ -134,6 +136,7 @@ STYLE = '''<style>
 .hero .sheet img{width:100%;height:auto;display:block;border-radius:3px;border:1px solid rgba(255,255,255,.14)}
 .wv-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px;max-width:1120px}
 @media (max-width:900px){.wv-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
+@media (min-width:901px){.wv-grid.wv-maps{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .wv .sh-img{aspect-ratio:1;border:1px solid #1B2C52;border-radius:8px;background:#0E1B33;box-shadow:0 10px 22px -18px rgba(18,42,85,.5)}
 .wv .sh-img img{border-radius:7px;object-fit:cover}
 .wv-code{font-size:var(--s-1);color:var(--muted);margin-left:auto;white-space:nowrap}
@@ -247,7 +250,7 @@ def main_block():
 
 HEAD_TITLE = 'Blankets & pillows: woven, not printed · Doolittle Scuba'
 DESC = ('Twelve house designs in navy, white and red, woven in coloured yarn: a cotton blanket in three sizes, two '
-        '17 × 18 in pillows, or the set of all three. From Argyle and Breton Stripe to Diver Down, plus eight maze blankets and two pirate maps.')
+        '17 × 18 in pillows, or the set of all three. From Argyle and Breton Stripe to Diver Down, plus eight maze blankets and six pirate treasure maps.')
 
 
 def build():
@@ -270,7 +273,7 @@ def build():
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)
     os.makedirs(f'{ROOT}/blankets-pillows', exist_ok=True)
     open(f'{ROOT}/blankets-pillows/index.html', 'w', encoding='utf-8').write(head + main_block() + tail)
-    print('blankets-pillows/index.html:', len(WOVEN), 'products,', len(designs()), 'designs,', len(MAZES), 'maze blankets,', len(MAPS), 'map blankets')
+    print('blankets-pillows/index.html:', len(WOVEN), 'products,', len(designs()), 'designs,', len(MAZES), 'maze blankets,', len(MAPS), 'map designs')
 
 
 if __name__ == '__main__':
