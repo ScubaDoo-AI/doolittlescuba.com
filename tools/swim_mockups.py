@@ -32,7 +32,12 @@ def call(path, method='GET', body=None):
         try:
             with urllib.request.urlopen(req, timeout=120) as r: return json.load(r)
         except urllib.error.HTTPError as e:
-            if e.code == 429: time.sleep(65); continue
+            if e.code == 429:                                               # wait as long as Printful says, and say so in the log
+                txt = e.read().decode()[:300]; ra = e.headers.get('Retry-After'); m = re.search(r'after (\d+) (second|minute)', txt)
+                w = int(ra) if (ra or '').isdigit() else int(m[1]) * (60 if m and m[2] == 'minute' else 1) if m else 65
+                print(f'  429 on {path.split("?")[0]}: Retry-After {ra}: {txt}', flush=True)
+                if w > 3700: return {'code': 429, 'error': txt}
+                time.sleep(w + 2); continue
             return {'code': e.code, 'error': e.read().decode()[:600]}
         except Exception as e:
             time.sleep(10); err = str(e)
