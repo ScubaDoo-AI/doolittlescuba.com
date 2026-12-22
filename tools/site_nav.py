@@ -2,12 +2,13 @@
 """The site menu, in one place (26 Nov 2026: 13 links cut to five: Shop, Dive sites, Make it yours (was Custom until 8 Dec), Our story, Cart).
 
 Shop and Our story open a drop-down (<details>, so it works without JavaScript):
-  Shop       the shop's Main menu, group for group (8 Dec 2026: by product type, four columns; on the shop the same
+  Shop       the shop's Main menu, group for group (8 Dec 2026: by product type, five columns; on the shop the same
              groups are top-level items, here they stay under Shop so the header keeps its five links and the count):
              Tees:          All tees, Signature Series, Certified-ish, Surface Interval; Off topic: 1N73LL1G3NC3, Off-World Hunt Club
-             Caps & layers: Caps & beanies, Jackets, Cap & tee pairs (Masks removed 21 Dec)
+             Caps & layers: Caps & beanies, Cap & tee pairs (Masks removed 21 Dec; Polos and Jackets under The brand since 22 Dec)
              Swim:          His & hers sets, by style (11 Dec: ruffle one-pieces, long sleeve two-pieces, coverups, coming soon), Rash guards
-             Boat & home:   Towels, Blankets & pillows, Body pillows, Bags (8 Dec), Stickers
+             Boat & home:   Towels, Blankets, Body pillows, Bags (8 Dec), Stickers
+             The brand:     last (22 Dec): everything that carries only the marks, /brand/ (tools/brand_page.py)
              Organic and Everything left the menu (8 Dec 2026); /organic/ stays reachable from the home deck.
   Our story  About us, Logbook, Workshop, Puzzle answers (20 Dec), Contact
 
@@ -34,8 +35,6 @@ TEES = [(SHOP + 'tees', 'All tees', 'nav-tees'),
         ('/1n73ll1g3nc3/', '1N73LL1G3NC3', 'nav-n73'),
         ('/off-world/', 'Off-World Hunt Club', 'nav-off-world')]
 CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
-        ('/polos/', 'Polos', 'nav-polos'),   # 9 Dec 2026: the UA women's tech polo passed proofing
-        ('/jackets/', 'Jackets', 'nav-jackets'),   # 13 Dec 2026: back, windbreaker only (passed its sample)
         (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
 SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
         ('/swim/?style=op', 'One-piece swimsuits', 'nav-swim-one-piece'),   # 8 Dec 2026: swim by style
@@ -47,11 +46,18 @@ SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
         ('/swim/?style=bs', 'Board shorts', 'nav-swim-board-shorts'),
         ('/rash-guards/', 'Rash guards', 'nav-rashguards')]
 HOME = [('/towels/', 'Towels', 'nav-towels'),
-        ('/blankets-pillows/', 'Blankets &amp; pillows', 'nav-woven'),   # 8 Dec 2026: its own page
+        ('/blankets-pillows/', 'Blankets', 'nav-woven'),   # 22 Dec 2026: the mazes and maps; the house designs and pillows are in The brand
         ('/body-pillows/', 'Body pillows', 'nav-body-pillows'),
         ('/bags/', 'Bags', 'nav-bags'),   # 8 Dec 2026: the backpack, more bags to come
         ('/luggage-covers/', 'Luggage covers', 'nav-luggage'),   # 8 Dec 2026: the DS-LC luggage covers
         ('/stickers/', 'Stickers', 'nav-stickers')]
+# 22 Dec 2026 (Eric: "Combine all brand only products into a separate set at the end", "in all locations"): tools/brand_page.py
+BRAND = [('/brand/', 'Everything', 'nav-brand'),
+         ('/brand/#caps', 'Caps &amp; beanies', 'nav-brand-caps'),
+         ('/brand/#layers', 'Layers &amp; backpack', 'nav-brand-layers'),
+         ('/brand/#house-colors', 'Hand towels', 'nav-brand-towels'),
+         ('/brand/#woven', 'Blankets &amp; pillows', 'nav-brand-woven'),
+         ('/brand/#stickers', 'Stickers', 'nav-brand-stickers')]
 STORY = [('/about/', 'About us', 'nav-about'),
          ('/#logbook', 'Logbook', 'nav-logbook'),
          ('/workshop/', 'Workshop', 'nav-workshop'),
@@ -80,7 +86,7 @@ def _dd(name, ev, cols, cur, cls=''):
     body = ''.join((f'<div class="dd-col"><p class="dd-h">{head}</p>' if head else '<div class="dd-col">')
                    + ''.join(_a(*l, cur) if l[0] else f'<p class="dd-h dd-h2">{l[1]}</p>' for l in links)
                    + '</div>' for head, links in cols)
-    two = {2: ' dd-two', 3: ' dd-three', 4: ' dd-four'}.get(len(cols), '')
+    two = {2: ' dd-two', 3: ' dd-three', 4: ' dd-four', 5: ' dd-four dd-five'}.get(len(cols), '')
     return (f'<details class="dd{cls}"><summary{" class=\"cur\"" if hit else ""} data-umami-event="{ev}">{name}</summary>'
             f'<div class="dd-panel{two}">{body}</div></details>')
 
@@ -88,7 +94,7 @@ def _dd(name, ev, cols, cur, cls=''):
 def html(cur=''):
     """The menu for the page at path `cur` (e.g. '/signature/'; site guides pass '/#map')."""
     return ('<nav aria-label="Site">'
-            + _dd(SHOP_LABEL, 'nav-shop', [('Tees', TEES), ('Caps &amp; layers', CAPS), ('Swim', SWIM), ('Boat &amp; home', HOME)], cur)
+            + _dd(SHOP_LABEL, 'nav-shop', [('Tees', TEES), ('Caps &amp; layers', CAPS), ('Swim', SWIM), ('Boat &amp; home', HOME), ('The brand', BRAND)], cur)
             + _a('/#map', 'Dive sites', 'nav-map', cur)
             + _a('/custom/', 'Make it yours', 'nav-custom', cur)
             + _dd('Our story', 'nav-story', [('', STORY)], cur, ' dd-r')

@@ -1,7 +1,7 @@
 """Widen the site search (js/designs.json) to every item on the site, and give every result its product description.
 
 1. Adds the items that are not art designs: the caps, beanie and visor (/caps/), the sticker packs and singles
-   (/stickers/), the hand towels (/towels/), the jackets (/jackets/) and the organic editions (/organic/).
+   (/stickers/), the hand towels (/towels/), the brand page (/brand/) and the organic editions (/organic/).
    Each is read from the cards on its page; results link to <page>#d-<slug>, which opens or marks that card
    (js/deck.js: deck pages open the card; other pages scroll to it and outline it).
 2. Appends each result's Shopify product description (tools/search_descriptors.json, a snapshot of the store's
@@ -165,23 +165,39 @@ def main():
             name = attr(f, 'data-cap').split(' · ')[0]
             add(attr(f, 'data-slug'), f'{name} · {colour}', 'Bag · embroidered', 'Bags', '/bags/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'bag backpack rucksack pack storage luggage']), find_product(attr(f, 'data-buy')))
-    # 9 Dec 2026: the polos (/polos/)
-    if os.path.exists(f'{SITE}/polos/index.html'):
-        for f in figures('polos'):
-            name = inner(f, 'dz-t')
-            add(attr(f, 'data-slug'), "Under Armour women's tech polo · " + name, 'Polo · S to 2XL', 'Polos', '/polos/', attr(f, 'src'),
-                ' '.join([inner(f, 'dz-s'), attr(f, 'alt'), attr(f, 'data-cap'), 'polo shirt embroidered DS mark under armour womens golf']), None)
+    # 22 Dec 2026: the brand page (/brand/, tools/brand_page.py): everything that carries only the marks
+    for f in figures('brand'):
+        name, sub, slug, line = inner(f, 'dz-t'), inner(f, 'dz-s'), attr(f, 'data-slug'), attr(f, 'data-line')
+        cap, code, buy, kind = attr(f, 'data-cap'), attr(f, 'data-code'), attr(f, 'data-buy'), attr(f, 'data-kind')
+        words = ' '.join([sub, attr(f, 'alt'), cap, attr(f, 'data-colour'), 'brand DS mark'])
+        if line == 'org-hats':
+            entry = (f"{cap.split(' · ')[0]} · organic {kind or 'cap'}", 'Organic · ' + attr(f, 'data-colour'), 'hat cap organic')
+        elif line == 'house-colors':
+            entry = (name, 'House Colors hand towel', code + ' towel')
+        elif line == 'woven':
+            entry = (f"{cap.split(' woven ')[0]} woven {name.lower()}", 'Woven · ' + name, code + ' woven blanket pillow throw home')
+        elif line == 'bags':
+            entry = (f"{cap.split(' · ')[0]} · {name}", 'Bag · embroidered', code + ' bag backpack rucksack pack storage luggage')
+        elif line == 'polos':
+            entry = ("Under Armour women's tech polo · " + name, 'Polo · S to 2XL', 'polo shirt embroidered under armour womens golf')
+        elif slug.startswith('jacket-'):
+            entry = (name or cap.split(' · ')[0], sub or attr(f, 'data-colour'), 'jacket windbreaker')
+        elif 'data-sku="DS-PK' in f or code.startswith('DS-PK') or buy.startswith('DS-PK'):
+            entry = (name + ' sticker pack', sub, 'sticker pack')
+        else:
+            entry = (name, sub, 'hat cap beanie visor')
+        add(slug, entry[0], entry[1], 'The brand', '/brand/', attr(f, 'src'), words + ' ' + entry[2], find_product(buy))
+    for f in figures('brand', r'<figure class="sh sk"[^>]*>.*?</figure>'):
+        slug = attr(f, 'data-umami-event-sticker')
+        if slug:
+            add(slug, inner(f, 'dz-t') + ' sticker', inner(f, 'dz-s'), 'The brand', '/brand/', attr(f, 'src'),
+                ' '.join([attr(f, 'alt'), attr(f, 'data-cap'), 'sticker brand DS mark']), find_product(attr(f, 'data-buy')))
     # 8 Dec 2026: the luggage covers (/luggage-covers/)
     if os.path.exists(f'{SITE}/luggage-covers/index.html'):
         for f in figures('luggage-covers'):
             name, sub = inner(f, 'dz-t'), inner(f, 'dz-s')
             add(attr(f, 'data-slug'), name + ' luggage cover', 'Luggage cover · S to XL', 'Luggage covers', '/luggage-covers/', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'luggage cover suitcase bag travel']), None)
-    # jackets
-    for f in figures('jackets'):
-        name, sub = inner(f, 'dz-t') or attr(f, 'data-cap').split(' · ')[0], inner(f, 'dz-s')
-        add(attr(f, 'data-slug'), name, sub or attr(f, 'data-colour'), 'Jackets', '/jackets/', attr(f, 'src'),
-            ' '.join([attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-colour'), 'jacket']), find_product(attr(f, 'data-buy')))
     # organic editions
     for f in figures('organic'):
         cap = attr(f, 'data-cap')
