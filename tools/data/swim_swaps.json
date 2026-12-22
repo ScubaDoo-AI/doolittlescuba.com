@@ -1417,7 +1417,7 @@
    "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-07_OP_back_rb.pdf"
   }
  },
- "_note_v5": "22 Dec 2026, Eric 10:58 ET 'yes': repaired patterns and DS marks at the approved spots. Only the pieces that changed; other placements keep their _rb file. 26 sets with patterns repaired again use _v6 (Eric 11:46 ET 'Pass'). Undo: put _done_rb back as the plan.",
+ "_note_v5": "22 Dec 2026, Eric 10:58 ET 'yes': repaired patterns and DS marks at the approved spots. Only the pieces that changed; other placements keep their _rb file. 26 sets with patterns repaired again use _v6 (Eric 11:46 ET 'Pass'); 11, 18, 23, 43, 48 use _v7, navy S on the women's suits (Eric 12:07 ET 'Yes'). Undo: put _done_rb back as the plan.",
  "@51360957595834": {
   "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-49_BD_top_front_v5.pdf",
   "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-49_BD_plain_v5.pdf",
@@ -1433,6 +1433,18 @@
   "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-49_HW_plain_v5.pdf",
   "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-49_HW_plain_v5.pdf",
   "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-49_HW_bottom_front_v5.pdf"
+ },
+ "@51360953630906": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-48_BD_top_front_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-48_BD_bottom_front_v7.pdf"
+ },
+ "@51360946651322": {
+  "top": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-48_ST_top_v7.pdf",
+  "bottom": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-48_ST_bottom_v7.pdf"
+ },
+ "@51360941605050": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-48_HW_top_front_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-48_HW_bottom_front_v7.pdf"
  },
  "@51360936984762": {
   "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-47_BD_top_front_v6.pdf",
@@ -1493,6 +1505,18 @@
   "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-44_HW_plain_v6.pdf",
   "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-44_HW_plain_v6.pdf",
   "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-44_HW_bottom_front_v6.pdf"
+ },
+ "@51360915816634": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-43_BD_top_front_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-43_BD_bottom_front_v7.pdf"
+ },
+ "@51360914374842": {
+  "top": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-43_ST_top_v7.pdf",
+  "bottom": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-43_ST_bottom_v7.pdf"
+ },
+ "@51360912965818": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-43_HW_top_front_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-43_HW_bottom_front_v7.pdf"
  },
  "@51360911851706": {
   "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-42_BD_top_front_v6.pdf",
@@ -1642,6 +1666,18 @@
   "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-26_HW_plain_v6.pdf",
   "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-26_HW_bottom_front_v6.pdf"
  },
+ "@51360873840826": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-23_BD_top_front_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-23_BD_bottom_front_v7.pdf"
+ },
+ "@51360861323450": {
+  "top": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-23_ST_top_v7.pdf",
+  "bottom": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-23_ST_bottom_v7.pdf"
+ },
+ "@51360853852346": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-23_HW_top_front_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-23_HW_bottom_front_v7.pdf"
+ },
  "@51360845922490": {
   "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-22_BD_top_front_v6.pdf",
   "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-22_BD_bottom_front_v6.pdf"
@@ -1693,6 +1729,22 @@
  "@51360773177530": {
   "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-19_HW_top_front_v5.pdf",
   "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-19_HW_bottom_front_v5.pdf"
+ },
+ "@51360764821690": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_BD_top_front_v7.pdf",
+  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_BD_plain_v7.pdf",
+  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_BD_plain_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_BD_bottom_front_v7.pdf"
+ },
+ "@51360756433082": {
+  "top": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_ST_top_v7.pdf",
+  "bottom": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_ST_bottom_v7.pdf"
+ },
+ "@51360747552954": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_HW_top_front_v7.pdf",
+  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_HW_plain_v7.pdf",
+  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_HW_plain_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-18_HW_bottom_front_v7.pdf"
  },
  "@51360734970042": {
   "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-17_BD_top_front_v5.pdf",
@@ -1769,6 +1821,22 @@
   "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-12_HW_plain_v6.pdf",
   "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-12_HW_plain_v6.pdf",
   "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-12_HW_bottom_front_v6.pdf"
+ },
+ "@51360578732218": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_BD_top_front_v7.pdf",
+  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_BD_plain_v7.pdf",
+  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_BD_plain_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_BD_bottom_front_v7.pdf"
+ },
+ "@51360573030586": {
+  "top": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_ST_top_v7.pdf",
+  "bottom": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_ST_bottom_v7.pdf"
+ },
+ "@51360570343610": {
+  "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_HW_top_front_v7.pdf",
+  "top_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_HW_plain_v7.pdf",
+  "bottom_back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_HW_plain_v7.pdf",
+  "bottom_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-11_HW_bottom_front_v7.pdf"
  },
  "@51360569852090": {
   "top_front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DSBK-10_BD_top_front_v6.pdf",
@@ -1912,10 +1980,24 @@
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-49_OP_front_v5.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-49_OP_back_v5.pdf"
  },
+ "@51339943248058": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_BS_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_BS_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_BS_pocket_v7.pdf"
+ },
+ "@51339937972410": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_TR_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_TR_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_TR_pocket_v7.pdf"
+ },
  "@51339932795066": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-47_BS_front_v6.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-47_BS_back_v6.pdf",
   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-47_BS_pocket_v6.pdf"
+ },
+ "@51339924734138": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_OP_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-48_OP_back_v7.pdf"
  },
  "@51339908350138": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-47_TR_front_v6.pdf",
@@ -1960,12 +2042,22 @@
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-44_TR_back_v6.pdf",
   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-44_TR_pocket_v6.pdf"
  },
+ "@51339694473402": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-43_BS_front_v7.pdf"
+ },
  "@51339689951418": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-44_OP_front_v6.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-44_OP_back_v6.pdf"
  },
+ "@51339687821498": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-43_TR_front_v7.pdf"
+ },
  "@51339684806842": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-42_BS_front_v6.pdf"
+ },
+ "@51339676549306": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-43_OP_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-43_OP_back_v7.pdf"
  },
  "@51339674288314": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-42_TR_front_v6.pdf"
@@ -2106,6 +2198,11 @@
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-19_OP_front_v5.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-19_OP_back_v5.pdf"
  },
+ "@51339490132154": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_BS_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_BS_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_BS_pocket_v7.pdf"
+ },
  "@51339482693818": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-26_BS_front_v6.pdf"
  },
@@ -2113,8 +2210,22 @@
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-27_OP_front_v5.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-27_OP_back_v5.pdf"
  },
+ "@51339476598970": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_TR_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_TR_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_TR_pocket_v7.pdf"
+ },
  "@51339472175290": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-26_TR_front_v6.pdf"
+ },
+ "@51339469815994": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_OP_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-18_OP_back_v7.pdf"
+ },
+ "@51339467456698": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_BS_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_BS_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_BS_pocket_v7.pdf"
  },
  "@51339463852218": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-17_BS_front_v5.pdf",
@@ -2124,6 +2235,11 @@
  "@51339462148282": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-26_OP_front_v6.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-26_OP_back_v6.pdf"
+ },
+ "@51339459788986": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_TR_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_TR_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_TR_pocket_v7.pdf"
  },
  "@51339457659066": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-17_TR_front_v5.pdf",
@@ -2136,6 +2252,10 @@
  "@51339454021818": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-17_OP_front_v5.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-17_OP_back_v5.pdf"
+ },
+ "@51339452285114": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_OP_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-23_OP_back_v7.pdf"
  },
  "@51339451236538": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-16_TR_front_v6.pdf"
@@ -2178,14 +2298,28 @@
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-12_TR_back_v6.pdf",
   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-12_TR_pocket_v6.pdf"
  },
+ "@51339405394106": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_BS_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_BS_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_BS_pocket_v7.pdf"
+ },
  "@51339402870970": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-12_OP_front_v6.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-12_OP_back_v6.pdf"
+ },
+ "@51339402019002": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_TR_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_TR_back_v7.pdf",
+  "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_TR_pocket_v7.pdf"
  },
  "@51339394285754": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-10_BS_front_v6.pdf",
   "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-10_BS_back_v6.pdf",
   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-10_BS_pocket_v6.pdf"
+ },
+ "@51339385569466": {
+  "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_OP_front_v7.pdf",
+  "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-11_OP_back_v7.pdf"
  },
  "@51339383570618": {
   "front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-10_TR_front_v6.pdf",
