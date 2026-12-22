@@ -1,17 +1,23 @@
-# The PrintKK swim trio as Shopify listings, Coming soon (tools/kk_swim_shopify.py). By hand only.
+# Swim listings in Shopify. By hand only.
+#   dry | apply                      make missing PrintKK swim listings, Coming soon (tools/kk_swim_shopify.py)
+#   photos-kk                        build new photos for the 157 PrintKK listings (changes nothing)
+#   photos-pf  (sources = the Swim mockups run ids)   build new photos for the 246 Printful listings (changes nothing)
+#   photos-live (sources = the id of the photos-* run) put exactly those checked photos on the listings, old ones saved first
 name: PrintKK swim listings (Shopify)
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'dry | apply', default: 'dry' }
-      sets: { description: 'set numbers, e.g. "01 17 29" (blank = all 41)', default: '' }
+      mode: { description: 'dry | apply | photos-kk | photos-pf | photos-live', default: 'dry' }
+      sets: { description: 'set numbers, e.g. "01 17 29" (blank = all)', default: '' }
+      sources: { description: 'run ids, for photos-pf and photos-live', default: '' }
 permissions:
   contents: read
+  actions: read
 concurrency: kk-swim-shopify
 jobs:
   run:
     runs-on: ubuntu-24.04
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -22,13 +28,22 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           PRINTKK_KEY: ${{ secrets.PRINTKK_KEY }}
           PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
+          GH_TOKEN: ${{ github.token }}
           MODE: ${{ inputs.mode }}
           SETS: ${{ inputs.sets }}
+          SOURCES: ${{ inputs.sources }}
         run: |
-          [[ "$MODE" =~ ^(dry|apply)$ ]] || { echo "::error::bad mode"; exit 1; }
-          [[ "$SETS" =~ ^[0-9\ ]*$ ]] || { echo "::error::bad sets"; exit 1; }
-          pip install -q pillow numpy scipy
-          python -u tools/kk_swim_shopify.py "$MODE" $SETS
+          [[ "$MODE" =~ ^(dry|apply|photos-kk|photos-pf|photos-live)$ ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$SETS" =~ ^[0-9\ ]*$ && "$SOURCES" =~ ^[0-9\ ]*$ ]] || { echo "::error::bad input"; exit 1; }
+          pip install -q pillow numpy scipy opencv-python-headless
+          mkdir -p in kk-swim-out
+          for r in $SOURCES; do gh run download "$r" -R "$GITHUB_REPOSITORY" -D "in/$r"; done
+          case "$MODE" in
+            dry|apply) python -u tools/kk_swim_shopify.py "$MODE" $SETS ;;
+            photos-kk) python -u tools/swim_photos.py kk kk-swim-out ;;
+            photos-pf) python -u tools/swim_photos.py build in kk-swim-out ;;
+            photos-live) mv in/*/* kk-swim-out/; d=$(dirname "$(find kk-swim-out -name plan.json | head -1)"); python -u tools/swim_photos.py apply "$d" $SETS ;;
+          esac
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: kk-swim-shopify, path: kk-swim-out, retention-days: 30 }
+        with: { name: kk-swim-shopify, path: kk-swim-out, retention-days: 90 }
