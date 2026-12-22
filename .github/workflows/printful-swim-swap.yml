@@ -7,6 +7,10 @@ on:
         description: 'Apply (send the new files). Off = dry run'
         type: boolean
         default: false
+      link:
+        description: 'Link new listings instead: a plan in tools/data (e.g. pat09_link.json)'
+        required: false
+        default: ''
 permissions:
   contents: read
 concurrency: printful
@@ -21,8 +25,12 @@ jobs:
       - env:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           APPLY: ${{ inputs.apply }}
+          LINK: ${{ inputs.link }}
         run: |
           set -o pipefail
           if [ "$APPLY" = "true" ]; then FLAG=--apply; else FLAG=; fi
-          python tools/printful_swim_swap.py $FLAG | tee swap.log
+          if [ -n "$LINK" ]; then
+            [[ "$LINK" =~ ^[a-z0-9_]+\.json$ ]] || { echo "::error::bad plan name"; exit 1; }
+            python tools/printful_link_like.py "tools/data/$LINK" $FLAG | tee swap.log
+          else python tools/printful_swim_swap.py $FLAG | tee swap.log; fi
           { echo '## Printful swim swap'; echo; echo '```'; cat swap.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
