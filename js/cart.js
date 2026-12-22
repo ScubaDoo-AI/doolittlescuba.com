@@ -95,7 +95,7 @@
   document.addEventListener('click',function(e){ var a=e.target.closest('a[href*="shop.doolittlescuba.com/products/"],a[href*="doolittlescuba.myshopify.com/products/"]');
     if(!a||a.closest('#ds-cart')||e.defaultPrevented) return; var h=(a.getAttribute('href').match(/\/products\/([a-z0-9-]+)/)||[])[1]; if(!h) return;
     e.preventDefault(); catalog().then(function(cat){ var st=cat._h&&cat._h[h]; if(!st){ location.href=a.href; return; }
-      openCart(); var pk=dr.querySelector('.dsc-pick'); pk.innerHTML=''; var b=document.createElement('div'); b.className='ds-buy'; pk.appendChild(b); widget(b,st,'',cat[st].dsc-t,false); }); });
+      openCart(); var pk=dr.querySelector('.dsc-pick'); pk.innerHTML=''; var b=document.createElement('div'); b.className='ds-buy'; pk.appendChild(b); widget(b,st,'',cat[st].t,false); }); });
 
   function paint(){
     var n=cart?cart.totalQuantity:0; fab.hidden=!n; fab.textContent='Cart · '+n;

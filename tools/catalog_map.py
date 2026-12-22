@@ -83,6 +83,7 @@ def card_stem(a, cat, by_sku):
             if k in slug:
                 st = cat['_h'].get(h); on = 'Color' if st and 'Color' in cat[st]['o'] else 'Colour'   # Printful-made products name it Color
                 return st, on + '=' + a.get('colour', '')
+    if line == 'signature-beach': return cat['_h'].get(slug), None      # painted beach towels: Printful SKUs, so matched by handle
     if slug.startswith('beanie-'): return cat['_h'].get('the-mark-beanie'), 'Colour=' + a.get('colour', '')
     if kind in ('site', 'brand') and code:
         for c in (f'DS-{code}-CD', f'DS-{code}'):
