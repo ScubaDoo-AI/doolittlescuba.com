@@ -97,12 +97,11 @@ for at, (key, plan) in enumerate(PLAN.items()):
         body['option_groups'] = [g for g in t.get('option_groups', []) if not any(w in g for w in ("Women", "Men", "Couple", "Flat", "emplate"))]
         body['options'] = t.get('options', [])
     if PROBE:
-        for o in (None, OPTIONS[pid], ['Front'], ['Back']):
-            for g in (groups, groups[:1], groups[1:]):
-                b = dict(body, option_groups=g, **({'options': o} if o else {}))
-                if not g: continue
-                r = call(f'/mockup-generator/create-task/{pid}', 'POST', b); m = re.search(r'requested (\d+)', json.dumps(r))
-                print('PROBE', BLANKS[pid], len(files), 'placements', g, o, m[1] if m else json.dumps(r)[:200], flush=True)
+        for w in (2000, 1500, 1400, 1000, 0):
+            b = dict(body, options=OPTIONS[pid], width=w)
+            if not w: b.pop('width')
+            r = call(f'/mockup-generator/create-task/{pid}', 'POST', b); m = re.search(r'requested (\d+)', json.dumps(r))
+            print('PROBE', BLANKS[pid], len(files), 'placements, width', w, m[1] if m else json.dumps(r)[:200], flush=True)
         continue
     r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
     if 'result' not in r:   # group names differ: fall back to everything the generator offers
