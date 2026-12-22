@@ -193,7 +193,7 @@ def page(home_src, page_src):
       </div>
       <figure class="sheet" style="margin:0">
         <div class="coord mono" aria-label="{n} packs, three stickers each, kiss-cut, 4 by 6 inch sheet">{n} PACKS &nbsp;&middot;&nbsp; THREE STICKERS EACH &nbsp;&middot;&nbsp; KISS-CUT &nbsp;&middot;&nbsp; 4 &times; 6 IN</div>
-        <img src="/img/packs/hero-trio.webp" alt="Three sticker packs side by side: Reef Cuties, Retro Patches and the Navy Trio, three stickers on each sheet" width="1800" height="900">
+        <img src="/img/packs/hero-trio.webp" alt="Three sticker packs side by side: Reef Cuties, Retro Patches and Wreck Divers, three stickers on each sheet" width="1800" height="900">
       </figure>
     </div>
   </div></div>
