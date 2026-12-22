@@ -332,8 +332,15 @@ def build(manifest, limit=1000, minutes=320, workers=12):
         keep()
         found = existing(kk, m) if {'rb21', 'rb22'} & set(m['tags']) else None                      # made by an earlier run whose create timed out or whose list was not saved
         if found: say('already in PrintKK', m['key'], found)
-        c, r = (200, {}) if found else kk.call('POST', '/api/v1/design', {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa})
-        task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
+        body = {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa}
+        c, r, task = 200, {}, None
+        for i in range(8):                                                         # one send at a time, looking for the design before sending again: a refused
+            if found: break                                                         # or timed-out create can still have made it (two Keyhole copies, 22 Dec 2026)
+            try: c, r = kk.call('POST', '/api/v1/design', body, tries=1)
+            except Exception as e: c, r = 0, repr(e)
+            task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
+            if task: break
+            time.sleep(25); found = existing(kk, m)
         if isinstance(task, dict): task = task.get('taskId')
         if task:
             for i in range(40):
