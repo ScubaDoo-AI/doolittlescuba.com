@@ -11,7 +11,7 @@ model group the shop already uses for that blank (on-body photos, 12 Dec 2026): 
 Women's, string Women's, bandeau Women's, trunks Men's. Board shorts have no model group.
 Added 19 Dec 2026 (Eric: "Update images from printful, printkk, Shopify, the shop and the website") after batch 1.
 """
-import os, sys, json, time, urllib.request, urllib.error
+import os, re, sys, json, time, urllib.request, urllib.error
 
 TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
@@ -59,8 +59,10 @@ if sys.argv[1] == 'list':
 out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 index = {}
 ONLY = [x for x in os.environ.get('ONLY', '').split(',') if x]          # Shopify variant keys to render (default: all)
+SHARD = os.environ.get('SHARD', '1/1').split('/')                         # i/n: every n-th product, so runs can share the work
 ALLGROUPS = os.environ.get('ALLGROUPS') == '1'                          # every option group (to pick views)
-for key, plan in PLAN.items():
+for at, (key, plan) in enumerate(PLAN.items()):
+    if at % int(SHARD[1]) != int(SHARD[0]) - 1: continue
     if ONLY and key not in ONLY: continue
     sv = call(f'/sync/variant/{key}')['result']['sync_variant']
     det = call(f"/sync/products/{sv['sync_product_id']}")['result']
@@ -74,7 +76,8 @@ for key, plan in PLAN.items():
         t = 'front' if f['type'] == 'default' else f['type']
         if t in ('preview', 'mockup') or t not in plan: continue
         w, h = A[vid][t]
-        url = plan[t].replace('_clean.pdf', '_mk.jpg').replace('_v5.pdf', '_v5_mk.jpg')
+        url = plan[t].replace('_clean.pdf', '_mk.jpg')
+        url = re.sub(r'_(v[567])\.pdf$', r'_\1_mk.jpg', url)
         files.append({'placement': t, 'image_url': url,
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])

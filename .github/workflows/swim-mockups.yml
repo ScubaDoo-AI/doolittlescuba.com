@@ -12,6 +12,10 @@ on:
         description: 'optional: Shopify variant keys (@id,@id) to render'
         required: false
         default: ''
+      shard:
+        description: 'i/n: this run does every n-th product'
+        required: false
+        default: '1/1'
       allgroups:
         description: '1 = every option group'
         required: false
@@ -33,9 +37,10 @@ jobs:
           M: ${{ inputs.mode }}
           ONLY: ${{ inputs.only }}
           ALLGROUPS: ${{ inputs.allgroups }}
+          SHARD: ${{ inputs.shard }}
         run: |
           [[ "$M" == list || "$M" == render || "$M" == pattern ]] || { echo "::error::bad mode"; exit 1; }
-          [[ "$ONLY" =~ ^[@0-9,]*$ && "$ALLGROUPS" =~ ^[01]$ ]] || { echo "::error::bad input"; exit 1; }
+          [[ "$ONLY" =~ ^[@0-9,]*$ && "$ALLGROUPS" =~ ^[01]$ && "$SHARD" =~ ^[1-9]/[1-9]$ ]] || { echo "::error::bad input"; exit 1; }
           set -o pipefail
           if [ "$M" = pattern ]; then pip install -q cryptography; python -u tools/pat_printful.py tools/data/pat09_printful.json mockups | tee mockups.log; exit; fi
           if [ "$M" = list ]; then python -u tools/swim_mockups.py list | tee mockups.log; mkdir -p mockups; cp mockups.log mockups/; else python -u tools/swim_mockups.py render mockups | tee mockups.log; fi
