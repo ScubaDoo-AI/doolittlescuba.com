@@ -375,7 +375,7 @@ if __name__ == '__main__':
     elif c == 'ci':                        # ci <manifest> [N]: rebuild the panels from the kits in the repo, then build
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('ci needs the PrintKK build job (writes to PrintKK)')
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        want = json.load(open(sys.argv[2])); lim = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
+        import sealed; want = sealed.read(sys.argv[2]); lim = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
         if isinstance(want, dict):             # finished panels (22 Dec 2026): no kits, the boards come from the CDN
             build(fetch_panels(want, lim), lim); sys.exit()
         st = json.load(open(STATE)) if os.path.exists(STATE) else {'designs': {}}

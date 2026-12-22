@@ -30,7 +30,7 @@ jobs:
           set -o pipefail
           command -v pdftoppm >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null
           pip install -q pillow
-          pip install -q numpy
+          pip install -q numpy cryptography
           if [[ "$A" == sets* ]]; then python -u tools/printkk_sets.py ci ${A#sets } 2>&1 | tee out.log; else python -u tools/printkk.py $A 2>&1 | tee out.log; fi
       - name: Save the design list
         if: always()
