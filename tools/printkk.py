@@ -427,6 +427,14 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
+    elif sys.argv[1] == 'designs':         # read-only: every design in the account, one line each: code, made, status, tags, name
+        n = 1
+        while True:
+            c, r = call('GET', '/api/v1/design/page', {'current': n, 'size': 50}); d = (r.get('data') or {}) if isinstance(r, dict) else {}; rec = d.get('records') or []
+            for x in rec: print('D', '\t'.join([x['designCode'], x.get('createTime') or '', x.get('designStatus') or '', ','.join(x.get('designTags') or []), (x.get('designName') or '').replace('\n', ' ')]), sep='\t', flush=True)
+            print('page', n, len(rec), 'of', d.get('total'), flush=True)
+            if len(rec) < 50: break
+            n += 1
     elif sys.argv[1] == 'get':
         code, r = get(sys.argv[2], dict(a.split('=', 1) for a in sys.argv[3:]))
         print(code, json.dumps(r)[:20000] if not isinstance(r, str) else r)
