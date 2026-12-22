@@ -44,6 +44,9 @@ KINDS = [('op', 'One-piece swimsuit', '$49', '$53', 'XS–3XL'),
 # 11 Dec 2026: the Coming soon pieces. key, garment, price, sizes
 KK = json.load(open(os.path.join(ROOT, 'tools', 'kk_swim.json'), encoding='utf-8'))
 KKIMG = json.load(open(os.path.join(ROOT, 'tools', 'kk_swim_images.json'), encoding='utf-8'))
+# 22 Dec 2026: single patterns for her, outside the pairs. No file, no section. Written when their listings go live.
+PATF = os.path.join(ROOT, 'tools', 'pattern_swim.json')
+PAT = json.load(open(PATF, encoding='utf-8')) if os.path.exists(PATF) else []
 KK_KINDS = {'rop': ('Ruffle one-piece', '$49', 'XS–2XL'), 'ls2': ('Long sleeve two-piece', '$59', 'S–2XL'), 'cov': ('Swim coverup', '$39', 'One size')}
 STYLE_KEYS = [k[0] for k in KINDS] + list(KK_KINDS)
 E = html.escape
@@ -101,6 +104,30 @@ def kk_card(s, e):
             f'<span class="sw-buy"><span class="price">{price}</span><span class="sw-soon">Coming soon</span><a class="txt" href="{url}" data-umami-event="swim-shop" data-umami-event-swim="{ev}">In the shop &rarr;</a></span>'
             f'<span class="sh-flip" role="group" aria-label="Show the front or the back"><button type="button" class="on" data-side="front" aria-pressed="true">Front</button>'
             f'<button type="button" data-side="back" aria-pressed="false">Back</button></span></figcaption></figure>')
+
+
+def pat_card(t, e):
+    """One suit of a single-pattern set: the kk_card look, with the pattern's own name."""
+    front, back = (f'{CDN}{u}&width=1400' for u in e['img'])
+    price = e['price'] + (f'–{e["top"]}' if e.get('top') and e['top'] != e['price'] else '')
+    cid = f'{slug(t["name"])}-{e["kind"]}'
+    return (f'<figure class="sh sw" id="d-{cid}" data-kind="swim" data-line="swim" data-slug="{cid}" data-code="{t["code"]}" data-price="{e["price"]}">'
+            f'<button type="button" class="sh-img" data-front="{front}" data-back="{back}" data-cap="{E(t["name"])} — {E(e["garment"].lower())} · {price} · coming soon" '
+            f'data-umami-event="swim-open" data-umami-event-swim="{cid}"><img src="{CDN}{e["img"][0]}&width=600" width="600" height="600" loading="lazy" decoding="async" '
+            f'draggable="false" alt="{E(t["name"])} {E(e["garment"].lower())}: front"></button>'
+            f'<figcaption><span class="dz-row"><span class="dz-t">{E(t["name"])}</span><span class="mono sw-who">Hers</span></span><span class="dz-s">{E(e["garment"])} · {e["sizes"]}</span>'
+            f'<span class="sw-buy"><span class="price">{price}</span><span class="sw-soon">Coming soon</span><a class="txt" href="{SHOP}/products/{e["handle"]}" data-umami-event="swim-shop" data-umami-event-swim="{cid}">In the shop &rarr;</a></span>'
+            f'<span class="sh-flip" role="group" aria-label="Show the front or the back"><button type="button" class="on" data-side="front" aria-pressed="true">Front</button>'
+            f'<button type="button" data-side="back" aria-pressed="false">Back</button></span></figcaption></figure>')
+
+
+def patterns():
+    return ''.join(f'''    <section id="{slug(t["name"])}" aria-labelledby="{slug(t["name"])}-h">
+      <div class="head"><h2 id="{slug(t["name"])}-h">{E(t["name"])}, for her</h2><p>{E(t["line"])}</p></div>
+      <div class="sh-grid sw-grid">{"".join(pat_card(t, e) for e in t["pieces"])}</div>
+    </section>
+
+''' for t in PAT)
 
 
 def _each(suffix):
@@ -203,7 +230,7 @@ def main_block():
       <p class="dz-note">Printful&rsquo;s mockups of our print files, not photographs; the Coming soon pieces are shown worn, in their maker&rsquo;s mockups. Patterns made, compiled and edited by Eric Doolittle. All artwork &copy; 2026 Doolittle Scuba L.L.C. Copying, printing or reuse of any design without written permission is prohibited.</p>
     </section>
 
-    <section id="swim-specs" aria-labelledby="specs-h">
+{patterns()}    <section id="swim-specs" aria-labelledby="specs-h">
       <div class="head"><h2 id="specs-h">The six pieces</h2></div>
       <div class="sw-three">
         <div>
