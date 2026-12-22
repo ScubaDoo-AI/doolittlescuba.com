@@ -70,6 +70,8 @@ SHARD = os.environ.get('SHARD', '1/1').split('/')                         # i/n:
 PROBE = os.environ.get('ALLGROUPS') == '2'                              # only ask how many files each request counts for (use when the day's allowance is spent)
 # the views the listings use (VIEWS in swim_photos.py); Printful counts every view of every placement against a daily allowance
 OPTIONS = {272: ['Front', 'Back', 'Right'], 870: ['Front', 'Back'], 667: ['Front', 'Back', 'Left Front'], 468: ['Front', 'Back', 'Right Front'], 571: ['Front', 'Back', 'Right Front'], 1483: ['Front', 'Back']}
+# a request counts as placements x views x (width/1000)^2 against about 10,000 a day; 1750 lets all 246 suits fit in one day (measured 22 Dec 2026)
+WIDTH = int(os.environ.get('WIDTH') or 1750)
 ALLGROUPS = os.environ.get('ALLGROUPS') == '1'                          # every option group (to pick views)
 for at, (key, plan) in enumerate(PLAN.items()):
     if at % int(SHARD[1]) != int(SHARD[0]) - 1: continue
@@ -91,7 +93,7 @@ for at, (key, plan) in enumerate(PLAN.items()):
         files.append({'placement': t, 'image_url': url,
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])
-    body = {'variant_ids': [vid], 'format': 'jpg', 'width': 2000, 'files': files, 'option_groups': groups}
+    body = {'variant_ids': [vid], 'format': 'jpg', 'width': WIDTH, 'files': files, 'option_groups': groups, 'options': OPTIONS[pid]}
     if ALLGROUPS:   # every view of the non-model groups, to pick the ones the listings use
         t = call(f'/mockup-generator/templates/{pid}')['result']
         body['option_groups'] = [g for g in t.get('option_groups', []) if not any(w in g for w in ("Women", "Men", "Couple", "Flat", "emplate"))]
@@ -104,8 +106,9 @@ for at, (key, plan) in enumerate(PLAN.items()):
             print('PROBE', BLANKS[pid], len(files), 'placements, width', w, m[1] if m else json.dumps(r)[:200], flush=True)
         continue
     r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
+    if 'Daily allowance' in str(r): print('STOPPED at the daily allowance before', title, flush=True); break
     if 'result' not in r:   # group names differ: fall back to everything the generator offers
-        body.pop('option_groups'); r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
+        body.pop('option_groups'); body.pop('options'); r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
     if 'result' not in r: print('ERROR', title, r); continue
     tk = r['result']['task_key']
     for _ in range(60):

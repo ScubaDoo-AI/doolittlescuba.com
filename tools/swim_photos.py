@@ -37,12 +37,17 @@ SHADOWED = {1483}                      # mockups that carry their own soft grey 
 ALT = {'front': 'worn (on body), front', 'back': 'worn (on body), back', 'side': 'worn (on body), side', 'flat-front': 'front', 'flat-back': 'back'}
 
 
+def full(a):
+    """Mockups made smaller than 2000 px (to fit Printful's daily allowance) are brought to the size VIEWS is measured in."""
+    return a if a.shape[0] == 2000 else cv2.resize(a, (2000, 2000), interpolation=cv2.INTER_CUBIC)
+
+
 def matte(paths, shadowed=False):
     """0 on the ground, 255 on the product. Ground = near white in every sample, and joined to the edge or a sizeable gap
     (an arm, a strap loop) that is as white as the ground; lining is greyer (about 240) and stays."""
     white, total = None, None
     for p in paths:
-        a = cv2.imread(p); lo, hi = a.min(2), a.max(2)
+        a = full(cv2.imread(p)); lo, hi = a.min(2), a.max(2)
         w = (lo >= 150) & (hi - lo <= 9) if shadowed else lo >= 247
         white = w if white is None else white & w
         total = lo.astype(np.uint32) if total is None else total + lo
@@ -103,7 +108,7 @@ def view_of(name, alt):
 
 
 def render(job):
-    src, al, box, outs = job; im = Image.open(src).convert('RGB'); al = np.load(al)
+    src, al, box, outs = job; im = Image.fromarray(full(cv2.imread(src))[..., ::-1]); al = np.load(al)
     for mode, dst in outs:
         os.makedirs(os.path.dirname(dst), exist_ok=True); compose(im, al, box, mode).save(dst, 'JPEG', quality=90, optimize=True)
 
