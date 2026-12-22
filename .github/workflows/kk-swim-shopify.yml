@@ -3,11 +3,12 @@
 #   photos-kk                        build new photos for the 157 PrintKK listings (changes nothing)
 #   photos-pf  (sources = the Swim mockups run ids)   build new photos for the 246 Printful listings (changes nothing)
 #   photos-live (sources = the id of the photos-* run) put exactly those checked photos on the listings, old ones saved first
+#   old-files                        list swim files in Shopify Files that nothing uses any more (deletes nothing)
 name: PrintKK swim listings (Shopify)
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'dry | apply | photos-kk | photos-pf | photos-live', default: 'dry' }
+      mode: { description: 'dry | apply | photos-kk | photos-pf | photos-live | old-files', default: 'dry' }
       sets: { description: 'set numbers, e.g. "01 17 29" (blank = all)', default: '' }
       sources: { description: 'run ids, for photos-pf and photos-live', default: '' }
 permissions:
@@ -33,7 +34,7 @@ jobs:
           SETS: ${{ inputs.sets }}
           SOURCES: ${{ inputs.sources }}
         run: |
-          [[ "$MODE" =~ ^(dry|apply|photos-kk|photos-pf|photos-live)$ ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$MODE" =~ ^(dry|apply|photos-kk|photos-pf|photos-live|old-files)$ ]] || { echo "::error::bad mode"; exit 1; }
           [[ "$SETS" =~ ^[0-9\ ]*$ && "$SOURCES" =~ ^[0-9\ ]*$ ]] || { echo "::error::bad input"; exit 1; }
           pip install -q pillow numpy scipy opencv-python-headless
           mkdir -p in kk-swim-out
@@ -41,6 +42,7 @@ jobs:
           case "$MODE" in
             dry|apply) python -u tools/kk_swim_shopify.py "$MODE" $SETS ;;
             photos-kk) python -u tools/swim_photos.py kk kk-swim-out ;;
+            old-files) python -u tools/swim_old_files.py kk-swim-out ;;
             photos-pf) python -u tools/swim_photos.py build in kk-swim-out ;;
             photos-live) mv in/*/* kk-swim-out/; d=$(dirname "$(find kk-swim-out -name plan.json | head -1)"); python -u tools/swim_photos.py apply "$d" $SETS ;;
           esac
