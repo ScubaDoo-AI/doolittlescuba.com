@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'list | render'
+        description: 'list | render | pattern'
         required: true
         default: 'render'
       only:
@@ -29,13 +29,15 @@ jobs:
       - name: Mockups
         env:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}   # opens the sealed list (tools/sealed.py)
           M: ${{ inputs.mode }}
           ONLY: ${{ inputs.only }}
           ALLGROUPS: ${{ inputs.allgroups }}
         run: |
-          [[ "$M" == list || "$M" == render ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$M" == list || "$M" == render || "$M" == pattern ]] || { echo "::error::bad mode"; exit 1; }
           [[ "$ONLY" =~ ^[@0-9,]*$ && "$ALLGROUPS" =~ ^[01]$ ]] || { echo "::error::bad input"; exit 1; }
           set -o pipefail
+          if [ "$M" = pattern ]; then pip install -q cryptography; python -u tools/pat_printful.py tools/data/pat09_printful.json mockups | tee mockups.log; exit; fi
           if [ "$M" = list ]; then python -u tools/swim_mockups.py list | tee mockups.log; mkdir -p mockups; cp mockups.log mockups/; else python -u tools/swim_mockups.py render mockups | tee mockups.log; fi
       - uses: actions/upload-artifact@v4
         with:
