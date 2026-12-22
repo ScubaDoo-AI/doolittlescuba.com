@@ -107,4 +107,5 @@ for at, (key, plan) in enumerate(PLAN.items()):
             urllib.request.urlretrieve(u, os.path.join(d, fn)); got.append(fn)
     index[title] = {'key': key, 'variant': vid, 'product': pid, 'files': got}
     print(f'{title}: {len(got)} images ({", ".join(got)})', flush=True)
+    json.dump(index, open(os.path.join(out, 'index.json'), 'w'), indent=1)      # saved as it goes: a stopped run keeps what is done
 json.dump(index, open(os.path.join(out, 'index.json'), 'w'), indent=1)
