@@ -110,7 +110,7 @@ def render(job):
 
 def build(mock, out):
     os.makedirs(out, exist_ok=True); index = {}
-    for f in glob.glob(f'{mock}/**/index.json', recursive=True):
+    for f in sorted(glob.glob(f'{mock}/**/index.json', recursive=True)):   # a later run (higher id) wins
         for t, v in json.load(open(f)).items(): index[t] = dict(v, dir=os.path.join(os.path.dirname(f), ''.join(c if c.isalnum() else '-' for c in t).strip('-')))
     live = store('series:swim-pairs'); bad = []; plan = {}; jobs = []; mats = {}
     print('mockups', len(index), 'listings', len(live))

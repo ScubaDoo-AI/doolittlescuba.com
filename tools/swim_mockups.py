@@ -16,7 +16,9 @@ import os, re, sys, json, time, urllib.request, urllib.error
 TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
 HERE = os.path.dirname(os.path.abspath(__file__))
-PLAN = {k: v for k, v in json.load(open(os.path.join(HERE, 'data', 'swim_swaps.json'))).items() if not k.startswith('_')}
+_ALL = json.load(open(os.path.join(HERE, 'data', 'swim_swaps.json')))
+# a plan lists only the pieces that changed; the rest keep the file of the rebuild before it (_done_rb), and must be in the picture too
+PLAN = {k: {**_ALL.get('_done_rb', {}).get(k, {}), **v} for k, v in _ALL.items() if not k.startswith('_')}
 BLANKS = {571: 'trunks', 1483: 'board shorts', 272: 'one-piece', 468: 'high-waisted', 870: 'bandeau', 667: 'string'}
 MODEL = {571: "Men's", 272: "Women's 2", 468: "Women's", 870: "Women's", 667: "Women's"}
 
@@ -77,7 +79,7 @@ for at, (key, plan) in enumerate(PLAN.items()):
         if t in ('preview', 'mockup') or t not in plan: continue
         w, h = A[vid][t]
         url = plan[t].replace('_clean.pdf', '_mk.jpg')
-        url = re.sub(r'_(v[567])\.pdf$', r'_\1_mk.jpg', url)
+        url = re.sub(r'_(rb|v[567])\.pdf$', r'_\1_mk.jpg', url)
         files.append({'placement': t, 'image_url': url,
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])

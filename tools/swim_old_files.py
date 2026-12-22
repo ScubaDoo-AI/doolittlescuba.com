@@ -21,7 +21,8 @@ def every(q, key, query):
 
 
 out = sys.argv[1]; os.makedirs(out, exist_ok=True)
-plan = {k: v for k, v in json.load(open(f'{HERE}/data/swim_swaps.json')).items() if k[0] != '_'}
+P = json.load(open(f'{HERE}/data/swim_swaps.json'))
+plan = {k: {**P['_done_rb'].get(k, {}), **v} for k, v in P.items() if k[0] != '_'}   # unchanged pieces still use the 21 Dec file
 now = {u.rsplit('/', 1)[1] for v in plan.values() for u in v.values()}
 now |= {re.sub(r'\.pdf$', '_mk.jpg', n) for n in now}
 shown = {m['id'] for p in every(USED, 'products', None) for m in p['media']['nodes']}
