@@ -4,21 +4,71 @@
   "name": "Barracuda Cay",
   "kind": "pirate map",
   "handle": "barracuda-cay-pirate-map-woven-blanket",
-  "live": false,
+  "stem": "H-barracuda-cay-pirate-map-woven-blanket",
+  "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "A tropical treasure map. Drop anchor at Parrot Cove, follow the red trail past the palms and smoking Mt. Boom, and dig where X marks the spot. Skull Rock keeps a sea cave for a mouth.",
-  "img": "ds-pmap-01"
+  "maps": [
+   {
+    "size": "37 × 52",
+    "opt": "52x37 inch",
+    "img": "ds-pmap-01-37x52",
+    "price": 64.99,
+    "variant": 51458459795642,
+    "blurb": "The short way in. The trail runs nearly straight up from Parrot Cove, past smoking Mt. Boom, to the X."
+   },
+   {
+    "size": "50 × 60",
+    "opt": "50x60 inch",
+    "img": "ds-pmap-01-50x60",
+    "price": 84.99,
+    "variant": 51458459828410,
+    "blurb": "The trail loops round Mt. Boom and doubles back to an X in the north-west. Shark Tooth Reef lies off the top, Skull Rock to the east."
+   },
+   {
+    "size": "60 × 80",
+    "opt": "60x80 inch",
+    "img": "ds-pmap-01-60x80",
+    "price": 119.99,
+    "variant": 51458459861178,
+    "blurb": "The biggest cay and the most palms. The trail zigzags up from Parrot Cove to an X just below the northern point."
+   }
+  ]
  },
  {
   "code": "DS-PMAP-02",
   "name": "Fogbound Isle",
   "kind": "pirate map",
   "handle": "fogbound-isle-pirate-map-woven-blanket",
-  "live": false,
+  "stem": "H-fogbound-isle-pirate-map-woven-blanket",
+  "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "A cold-water treasure map. Drop anchor at Cold Harbor, follow the red trail through the pines and round snow-capped Old Greybeard, and dig where X marks the spot. Foghorn Light stands watch offshore.",
-  "img": "ds-pmap-02"
+  "maps": [
+   {
+    "size": "37 × 52",
+    "opt": "52x37 inch",
+    "img": "ds-pmap-02-37x52",
+    "price": 64.99,
+    "variant": 51458521759930,
+    "blurb": "From Cold Harbor the trail swings wide to the west of Old Greybeard and comes in to the X among the pines."
+   },
+   {
+    "size": "50 × 60",
+    "opt": "50x60 inch",
+    "img": "ds-pmap-02-50x60",
+    "price": 84.99,
+    "variant": 51458521792698,
+    "blurb": "Up the west side through the pines, a hard right above Old Greybeard, then north to the X. Kelp Forest sits off the top."
+   },
+   {
+    "size": "60 × 80",
+    "opt": "60x80 inch",
+    "img": "ds-pmap-02-60x80",
+    "price": 119.99,
+    "variant": 51458521825466,
+    "blurb": "The biggest island and the most pines. The trail passes west of Old Greybeard to an X up in the north-west, with a whale off the south-west shore."
+   }
+  ]
  }
 ]
