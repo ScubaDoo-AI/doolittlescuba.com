@@ -263,6 +263,33 @@ def gen_swim3(n, out, pick=None):
 STATE = 'tools/data/printkk_sets.json'
 
 
+def fetch_panels(want, limit, out='/tmp/kk/panels'):
+    """want = {files: {path: [bundle, offset, length, md5]}, urls: {bundle: url}, designs: [...]}. Each bundle is a PDF whose
+    pages are the panel JPGs, byte for byte. Unpacks what the designs still to build need → a manifest for build()."""
+    import hashlib, urllib.request
+    from concurrent.futures import ThreadPoolExecutor
+    st = json.load(open(STATE)) if os.path.exists(STATE) else {'designs': {}}
+    todo = [d for d in want['designs'] if not st['designs'].get(d['key'], {}).get('design_code')][:limit]
+    by = {}
+    for p in sorted({p for d in todo for p in d['areas'].values()}): by.setdefault(want['files'][p][0], []).append(p)
+
+    def one(b):
+        for k in range(5):
+            try:
+                raw = urllib.request.urlopen(want['urls'][b], timeout=300).read(); break
+            except Exception:
+                if k == 4: raise
+                time.sleep(5 * (k + 1))
+        for p in by[b]:
+            _, o, n, h = want['files'][p]; j = raw[o:o + n]
+            assert hashlib.md5(j).hexdigest() == h, ('panel does not match', p)
+            f = f'{out}/{p}'; os.makedirs(os.path.dirname(f), exist_ok=True); open(f, 'wb').write(j)
+    with ThreadPoolExecutor(8) as ex: list(ex.map(one, by))
+    man = [dict(d, areas={a: f'{out}/{p}' for a, p in d['areas'].items()}) for d in todo]
+    json.dump(man, open('/tmp/kk/manifest.json', 'w')); print('panels ready:', sum(map(len, by.values())), 'for', len(man), 'designs', flush=True)
+    return '/tmp/kk/manifest.json'
+
+
 def gen_ops(n, out):
     """Ruffle one-piece built by piece, ruffle and body as separate designs (tools/printkk_op_split.py): one design per picked direction."""
     import printkk_op_split as G
@@ -303,7 +330,7 @@ def build(manifest, limit=1000, minutes=320, workers=12):
             with lock: st['images'][h] = img
             pa.append({'imageFillingMode': 'cover' if flat else m['fill'], 'imageId': img, 'printAreaCode': codes[a]})
         keep()
-        found = existing(kk, m) if 'rb21' in m['tags'] else None                      # made by an earlier run whose create timed out or whose list was not saved
+        found = existing(kk, m) if {'rb21', 'rb22'} & set(m['tags']) else None                      # made by an earlier run whose create timed out or whose list was not saved
         if found: say('already in PrintKK', m['key'], found)
         c, r = (200, {}) if found else kk.call('POST', '/api/v1/design', {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa})
         task = r.get('data') if isinstance(r, dict) and r.get('code') == 200 else None
@@ -349,6 +376,8 @@ if __name__ == '__main__':
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('ci needs the PrintKK build job (writes to PrintKK)')
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         want = json.load(open(sys.argv[2])); lim = int(sys.argv[3]) if len(sys.argv) > 3 else 1000
+        if isinstance(want, dict):             # finished panels (22 Dec 2026): no kits, the boards come from the CDN
+            build(fetch_panels(want, lim), lim); sys.exit()
         st = json.load(open(STATE)) if os.path.exists(STATE) else {'designs': {}}
         todo = [w for w in want if not st['designs'].get(w['key'], {}).get('design_code')][:lim]; man, got = [], {}
         for w in todo:
