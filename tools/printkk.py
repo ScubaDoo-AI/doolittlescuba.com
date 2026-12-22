@@ -45,6 +45,14 @@ def docs(pages):
             print(f'\n===== {n} =====\n{t[:20000]}')
 
 
+# PrintKK's servers often drop the opening handshake. Left alone, Linux keeps trying the same address for about 130 s, by which time
+# the signed timestamp is out of its 60 s window and the call is refused ("Param validation error"). Give up on an address after 6 s.
+import socket
+_connect = socket.create_connection
+def _quick_connect(address, timeout=60, *a, **k):
+    s = _connect(address, 6, *a, **k); s.settimeout(timeout if isinstance(timeout, (int, float)) else 60); return s
+socket.create_connection = _quick_connect
+
 RECV = '60000'                                              # PrintKK's maximum; its servers answer slowly
 _SKEW = {}
 
@@ -78,7 +86,7 @@ def sign(method, path, params):
     return hmac.new(os.environ['PRINTKK_SECRET'].encode(), f'{method.upper()}\n{path}\n{s}'.encode(), hashlib.sha256).hexdigest()
 
 
-def call(method, path, params=None, tries=6):
+def call(method, path, params=None, tries=10):
     """Signed request. GET/DELETE: params in the query; POST/PUT: JSON body. → (status, json|text)"""
     for k in range(tries):
         p = dict(params or {}); p.update(timestamp=now_ms(), recvWindow=RECV)
@@ -234,7 +242,7 @@ def upload_raw(raw, name):
             return None
         except Exception as e:                                   # a hung connection: try again
             print('upload error', repr(e)[:200], flush=True)
-            if k < 13: time.sleep(10); continue
+            if k < 13: time.sleep(2); continue
             return None
 
 
