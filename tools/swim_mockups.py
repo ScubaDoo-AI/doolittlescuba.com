@@ -36,7 +36,7 @@ def call(path, method='GET', body=None):
                 txt = e.read().decode()[:300]; ra = e.headers.get('Retry-After'); m = re.search(r'after (\d+) (second|minute)', txt)
                 w = int(ra) if (ra or '').isdigit() else int(m[1]) * (60 if m and m[2] == 'minute' else 1) if m else 65
                 print(f'  429 on {path.split("?")[0]}: Retry-After {ra}: {txt}', flush=True)
-                if w > 3700: return {'code': 429, 'error': txt}
+                if w > 3700 or 'Daily allowance' in txt: return {'code': 429, 'error': txt}
                 time.sleep(w + 2); continue
             return {'code': e.code, 'error': e.read().decode()[:600]}
         except Exception as e:
@@ -67,6 +67,9 @@ out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 index = {}
 ONLY = [x for x in os.environ.get('ONLY', '').split(',') if x]          # Shopify variant keys to render (default: all)
 SHARD = os.environ.get('SHARD', '1/1').split('/')                         # i/n: every n-th product, so runs can share the work
+PROBE = os.environ.get('ALLGROUPS') == '2'                              # only ask how many files each request counts for (use when the day's allowance is spent)
+# the views the listings use (VIEWS in swim_photos.py); Printful counts every view of every placement against a daily allowance
+OPTIONS = {272: ['Front', 'Back', 'Right'], 870: ['Front', 'Back'], 667: ['Front', 'Back', 'Left Front'], 468: ['Front', 'Back', 'Right Front'], 571: ['Front', 'Back', 'Right Front'], 1483: ['Front', 'Back']}
 ALLGROUPS = os.environ.get('ALLGROUPS') == '1'                          # every option group (to pick views)
 for at, (key, plan) in enumerate(PLAN.items()):
     if at % int(SHARD[1]) != int(SHARD[0]) - 1: continue
@@ -93,6 +96,14 @@ for at, (key, plan) in enumerate(PLAN.items()):
         t = call(f'/mockup-generator/templates/{pid}')['result']
         body['option_groups'] = [g for g in t.get('option_groups', []) if not any(w in g for w in ("Women", "Men", "Couple", "Flat", "emplate"))]
         body['options'] = t.get('options', [])
+    if PROBE:
+        for o in (None, OPTIONS[pid], ['Front'], ['Back']):
+            for g in (groups, groups[:1], groups[1:]):
+                b = dict(body, option_groups=g, **({'options': o} if o else {}))
+                if not g: continue
+                r = call(f'/mockup-generator/create-task/{pid}', 'POST', b); m = re.search(r'requested (\d+)', json.dumps(r))
+                print('PROBE', BLANKS[pid], len(files), 'placements', g, o, m[1] if m else json.dumps(r)[:200], flush=True)
+        continue
     r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
     if 'result' not in r:   # group names differ: fall back to everything the generator offers
         body.pop('option_groups'); r = call(f'/mockup-generator/create-task/{pid}', 'POST', body)
