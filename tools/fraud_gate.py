@@ -38,7 +38,7 @@ Q = '''query($q:String!,$a:String){ orders(first:50, after:$a, query:$q, sortKey
   risk{ recommendation assessments{ riskLevel facts{ description sentiment } } }
   lineItems(first:50){ nodes{ product{ tags } } }
   fulfillmentOrders(first:20){ nodes{ id status requestStatus
-   assignedLocation{ name }
+   assignedLocation{ name location{ isFulfillmentService } }
    fulfillmentHolds{ reason } } } } } }'''
 M_CANCEL = '''mutation($id:ID!,$note:String){ orderCancel(orderId:$id, reason:FRAUD, restock:true, notifyCustomer:true,
  refundMethod:{originalPaymentMethodsRefund:true}, staffNote:$note){ job{ id } orderCancelUserErrors{ field message code } } }'''
@@ -89,12 +89,12 @@ def fos(o):
     return o['fulfillmentOrders']['nodes']
 
 
-MERCHANT = {'shop location'}   # our own location (custom lines, fees): never sent as a fulfillment request
 
 
 def service(fo):   # the supplier's location name (Printful, Gooten, PrintKK ...) or None for our own location
-    name = ((fo.get('assignedLocation') or {}).get('name') or '').strip()
-    return None if not name or name.lower() in MERCHANT else name
+    a = fo.get('assignedLocation') or {}      # our own location (custom lines, PrintKK swim, fees) is never sent a request,
+    if not (a.get('location') or {}).get('isFulfillmentService'): return None      # whatever its name in Shopify is
+    return (a.get('name') or '').strip() or None
 
 
 def pending(fo):   # not yet sent to a supplier and not finished
