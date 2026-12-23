@@ -2,7 +2,7 @@
 """Pattern Swim (DS-PAT-NN) at Printful before any listing exists: adds the print files to the Printful file library and
 renders supplier mockups. Makes no product and touches no order.
 
-  PRINTFUL_TOKEN=… tools/pat_printful.py <sealed list> OUT [mockups]      "mockups": the files are in the library already, only render
+  PRINTFUL_TOKEN=… tools/pat_printful.py <sealed list> OUT [mockups]      "mockups": the files are in the library already, check them there and only render
 Env ONLY=key,key: these suits. SHARD=i/n: every n-th suit, so runs can share the work.
 List: {"set", "suits": {key: {"like": "@<Shopify variant id>" of a live suit on the same blank, "files": {placement: [pdf url, jpg url, name]}}}}
 """
@@ -33,6 +33,20 @@ def blank(ref):
     return like[ref]
 
 
+def library():
+    """what Printful made of the files: they are fetched after the request that adds them, so look again later"""
+    want = {n + '.pdf' for s in lst['suits'].values() for _, _, n in s['files'].values()}; got = {}
+    for off in range(0, 6000, 100):
+        r = call(f'/files?limit=100&offset={off}').get('result') or []
+        for f in r:
+            if f.get('filename') in want: got.setdefault(f['filename'], (f.get('status'), f.get('width'), f.get('height')))
+        if len(r) < 100 or len(got) == len(want): break
+    wrong = {n: v for n, v in got.items() if v[0] != 'ok'}
+    print('library:', len(got), 'of', len(want), 'files,', len(wrong), 'not ok', wrong, 'missing', sorted(want - set(got))[:40], flush=True)
+    index['library'] = got; return len(wrong) + len(want - set(got))
+
+
+if not add: bad += library()
 for at, (key, s) in enumerate(lst['suits'].items()):
     if at % N != I - 1 or (ONLY and key not in ONLY): continue
     vid, pid, A = blank(s['like']); files = []
