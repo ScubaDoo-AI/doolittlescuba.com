@@ -42,11 +42,13 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           FRAUD_GATE: apply
           MODE: ${{ inputs.mode || 'run' }}
+          ORDER: ${{ inputs.order }}
         if: ${{ (inputs.mode || 'run') == 'run' || inputs.mode == 'dry' }}
         continue-on-error: true   # a gate error shows red but does not stop the custom orders below
         run: |
           set -o pipefail
           F=""; [ "$FRAUD_GATE" = "apply" ] && [ "$MODE" = "run" ] && F="--apply"
+          [ "$MODE" = "dry" ] && [[ "$ORDER" =~ ^#?[0-9]+$ ]] && F="--order ${ORDER#\#}"     # a dry run can look at one order
           python tools/fraud_gate.py --days 3 $F | tee fraud.log
           { echo '## Fraud gate'; echo; echo '```'; cat fraud.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Fraud gate issues
