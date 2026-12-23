@@ -32,6 +32,12 @@
       .then(function (j) { if (!j || !j.data) throw new Error('no data'); return j.data; });
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  // On the light site the pictures are the light copies in /img/light/cdn/ (tools/light_site.py); the shop's _uuid endings are dropped, and one that has no copy yet falls back to the shop's own.
+  var LIGHT = document.documentElement.getAttribute('data-theme') === 'light' && !!document.querySelector('link[href*="/css/light.css"]');
+  function shown(u) {
+    if (!LIGHT) return 'src="' + esc(sized(u)) + '"';
+    return 'src="/img/light/cdn/' + esc(u.split('?')[0].split('/').pop().replace(/\.\w+$/, '').replace(/_[0-9a-f]{8}-[0-9a-f-]{27}$/, '')) + '.webp" onerror="this.onerror=null;this.src=this.dataset.own" data-own="' + esc(sized(u)) + '"';
+  }
   function sized(u) { return u + (u.indexOf('?') < 0 ? '?' : '&') + 'width=600'; }
   function store(k, v) { try { localStorage.setItem(k, JSON.stringify({ t: Date.now(), v: v })); } catch (e) {} }
   function load(k) { try { var o = JSON.parse(localStorage.getItem(k)); return o && Date.now() - o.t < TTL ? o.v : null; } catch (e) { return null; } }
@@ -91,7 +97,7 @@
   function card(s, p) {
     var name = shortName(p.title), href = shop + '/products/' + p.handle, vs = views(p);
     var imgs = vs.map(function (n, k) {
-      return '<img class="ds-v' + (k ? '' : ' on') + '" ' + (k ? 'data-src' : 'src') + '="' + esc(sized(n.url)) + '" width="600" height="600" decoding="async" alt="' + esc(k ? '' : name) + '"' + (k ? ' aria-hidden="true"' : '') + '>';
+      return '<img class="ds-v' + (k ? '' : ' on') + '" ' + (k ? 'data-' : '') + shown(n.url) + ' width="600" height="600" decoding="async" alt="' + esc(k ? '' : name) + '"' + (k ? ' aria-hidden="true"' : '') + '>';
     }).join('');
     return '<figure data-buy="' + esc(p.handle) + '"><a class="ph" href="' + esc(href) + '" data-umami-event="home-pick" data-umami-event-item="' + esc(p.handle) + '">' + imgs + '</a>'
       + '<figcaption><span class="k"><a href="' + esc(s.u) + '" data-umami-event="home-pick-line">' + esc(s.l) + '</a></span>'
