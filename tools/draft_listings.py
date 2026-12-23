@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+"""Make hidden Shopify DRAFT listings from a sealed list (tools/sealed.py), for goods whose names are not public yet.
+
+  tools/draft_listings.py LIST OUT [CODE ...]     LIST = [{code, input: ProductSetInput}]; all of them, or only those codes.
+
+Every product is made as DRAFT whatever the list says, and this app cannot publish. A handle that is already in the store is
+left alone, so a run can be repeated. The log and OUT/report.json are public: they carry codes and product ids, no names."""
+import json, os, sys
+from concurrent.futures import ThreadPoolExecutor
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
+import sealed
+from store_seo_audit import gql
+
+SET = '''mutation($i: ProductSetInput!) { productSet(synchronous: true, input: $i) {
+  product { id status } userErrors { field message } } }'''
+FIND = 'query($h: String!) { productByIdentifier(identifier: {handle: $h}) { id status } }'
+
+
+def one(e):
+    try:
+        have = gql(FIND, {'h': e['input']['handle']})['productByIdentifier']
+        if have: return {'code': e['code'], 'id': have['id'], 'status': have['status'], 'existed': True}
+        r = gql(SET, {'i': dict(e['input'], status='DRAFT')})['productSet']
+        if r['userErrors']: return {'code': e['code'], 'error': '; '.join(f'{u["field"]}: {u["message"]}' for u in r['userErrors'])}
+        return {'code': e['code'], **r['product']}
+    except BaseException as x:
+        return {'code': e['code'], 'error': repr(x)[:300]}
+
+
+def main():
+    items, out, only = sealed.read(sys.argv[1]), sys.argv[2], set(sys.argv[3:])
+    todo = [e for e in items if not only or e['code'] in only]
+    if only - {e['code'] for e in items}: sys.exit('a code is not in the list')
+    os.makedirs(out, exist_ok=True)
+    with ThreadPoolExecutor(4) as ex: recs = list(ex.map(one, todo))
+    json.dump(recs, open(f'{out}/report.json', 'w'), indent=1)
+    for r in recs: print(r['code'], r.get('error') or f'{r["id"].rsplit("/", 1)[1]} {r["status"]}' + (' (was there)' if r.get('existed') else ''))
+    bad = [r for r in recs if r.get('error')]
+    print(json.dumps({'asked': len(todo), 'made': sum('id' in r and not r.get('existed') for r in recs), 'existed': sum(bool(r.get('existed')) for r in recs), 'errors': len(bad)}))
+    if bad: sys.exit(1)
+
+
+if __name__ == '__main__': main()
