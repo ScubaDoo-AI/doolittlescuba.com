@@ -8,6 +8,7 @@ join them. Instead two profiles at Shop location charge the same US rates as Pri
 and caps:
   Custom tees (made to order, Printful rates)   Standard $4.95 · Express $9.99   (Printful: Tshirts #PF-FRG1001)
   Custom caps (made to order, Printful rates)   Standard $4.69 · Express $11.99  (Printful: Snapbacks #PF-FRG1096)
+The 18 Bubble Watcher tees (96 sizes each) joined on 23 Dec 2026: on the General profile the shop showed them as sold out.
 US only, as the shipping policy says. Idempotent: creates the profiles once, then adds any custom variant not yet in.
 The digitization fee ships nothing and stays where it is.
   tools/ship_profiles.py [--apply]
@@ -18,7 +19,7 @@ import aquatic_order as AO
 
 SHOP_LOC = 'gid://shopify/Location/88138612922'
 PROFILES = {'tees': ('Custom tees (made to order, Printful rates)', '4.95', '9.99',
-                     'tag:personalize\\:1 OR tag:personalize\\:buddy OR tag:personalize\\:couple OR handle:make-it-yours-tee'),
+                     'tag:personalize\\:1 OR tag:personalize\\:buddy OR tag:personalize\\:couple OR tag:personalize\\:watcher OR handle:make-it-yours-tee'),
             'caps': ('Custom caps (made to order, Printful rates)', '4.69', '11.99', 'handle:make-it-yours-cap')}
 apply = '--apply' in sys.argv
 
@@ -26,8 +27,8 @@ apply = '--apply' in sys.argv
 def variants(q):
     out, after = [], None
     while True:
-        r = AO.shopify('query($q: String!, $a: String) { products(first: 50, after: $a, query: $q) { pageInfo { hasNextPage endCursor } '
-                       'nodes { variants(first: 50) { nodes { id deliveryProfile { id name } } } } } }', {'q': q, 'a': after})['products']
+        r = AO.shopify('query($q: String!, $a: String) { products(first: 10, after: $a, query: $q) { pageInfo { hasNextPage endCursor } '
+                       'nodes { variants(first: 100) { nodes { id deliveryProfile { id name } } } } } }', {'q': q, 'a': after})['products']
         out += [v for p in r['nodes'] for v in p['variants']['nodes']]
         if not r['pageInfo']['hasNextPage']: return out
         after = r['pageInfo']['endCursor']
