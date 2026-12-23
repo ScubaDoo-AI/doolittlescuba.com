@@ -70,9 +70,12 @@ def site_tile(slug, colour, hexc, guide, text, img, cap, label, alt, title, sub,
 
 
 def cdn_tile(slug, colour, hexc, guide, text, front, sleeve, back, cap, label, alt, title, sub):
+    """A tile whose pictures are in the shop's files; a name that starts with / is on the site instead."""
+    front, sleeve, back = (u if u[0] == '/' else CDN + u for u in (front, sleeve, back))
+    thumb = front if front[0] == '/' else front + '&width=600'
     return (f'<figure class="sh" data-line="coll" data-slug="{slug}" data-colour="{colour}" data-hex="{hexc}" data-guide="{guide}" '
-            f'data-text="{text}" hidden><button type="button" class="sh-img" data-front="{CDN}{front}" data-sleeve="{CDN}{sleeve}" '
-            f'data-back="{CDN}{back}" data-cap="{cap}" aria-label="{label}"><img src="{CDN}{front}&width=600" width="600" height="600" '
+            f'data-text="{text}" hidden><button type="button" class="sh-img" data-front="{front}" data-sleeve="{sleeve}" '
+            f'data-back="{back}" data-cap="{cap}" aria-label="{label}"><img src="{thumb}" width="600" height="600" '
             f'loading="lazy" decoding="async" alt="{alt}"></button><figcaption><span class="dz-row"><span class="dz-t">{title}</span></span>'
             f'<span class="dz-s">{sub} · <a href="{guide}">the page</a></span></figcaption></figure>')
 
@@ -125,7 +128,7 @@ NEW.update({
                      'The Mermaid Treasury one-piece swimsuit, half of A Tale of Plunder &amp; Pearl (Printful mockup)', 'His &amp; hers swim', '53 sets, from $49'),
     'body-pillows': cdn_tile('body-pillows', '22 designs · 20 × 54 in', '#122A55', '/body-pillows/',
                              'Body pillows printed on both sides: a manatee, a whale shark, an octopus, a scuba tank and a mermaid tail, 54 inches long.',
-                             'ds-bp-01-front-back.jpg?v=1796436058', 'ds-bp-09-front-back.jpg?v=1796436058', 'ds-bp-22-front-back.jpg?v=1796408734',
+                             '/img/body-pillows/ds-bp-01-front-back.webp', '/img/body-pillows/ds-bp-09-front-back.webp', '/img/body-pillows/ds-bp-22-front-back.webp',
                              'Body pillows · the collection', 'Open the body pillows',
                              'The West Indian Manatee body pillow, front above back (preview)', 'Body pillows', '20 × 54 in, two-sided'),
 })

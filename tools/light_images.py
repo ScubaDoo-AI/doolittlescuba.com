@@ -24,7 +24,7 @@ CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 MAP = os.path.join(HERE, 'data', 'light_images.json')
 SKIP = os.path.join(HERE, 'data', 'light_skip.txt')
 # local folders that hold product photos; the others are artwork, photographs and flat towel or cover art, which stay as they are
-LOCAL = re.compile(r'img/(?:hats|organic|jackets|packs|pairs|woven/(?:mazes|maps)|stickers|bags|rash-guards)/')
+LOCAL = re.compile(r'img/(?:hats|organic|jackets|packs|pairs|woven/(?:mazes|maps)|stickers|bags|rash-guards|body-pillows)/')
 SIZE, QUALITY = 800, 78
 
 

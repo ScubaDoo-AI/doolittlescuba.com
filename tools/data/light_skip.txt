@@ -1,2 +1,7 @@
 # pictures the cutter spoils; the site shows the original
 /img/light/cdn/visor-navy-front-6b02fb5d91b34.webp
+# already on a light ground
+/img/light/packs/hero-trio.webp
+/img/light/packs/reef-heroes-t.webp
+/img/light/packs/reef-heroes.webp
+/img/light/rash-guards/hero.webp

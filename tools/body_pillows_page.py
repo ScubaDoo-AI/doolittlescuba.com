@@ -3,7 +3,7 @@
 
 22 two-sided 20 x 54 in body pillows (DS-BP-01 … 24; 10 and 20 were dropped), printed to order: 17 animals and five
 scenes and gear. Shopify: tag series:ds-bp, collection body-pillows. The list is tools/body_pillows.json (code, title,
-handle, live, kind, the product copy's opening lines, the Shopify image file, price). Each image shows the front over the back.
+handle, live, kind, the product copy's opening lines, the picture made by tools/missing_pictures.py, price). Each image shows the front over the back.
 
 While a pillow is a Shopify draft its card says "Coming soon" and has no shop link; set "live": true in the json (or
 rebuild the json from the store) when it goes on sale and re-run.
@@ -19,7 +19,6 @@ import html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SHOP = 'https://shop.doolittlescuba.com'
-CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 PILLOWS = json.load(open(os.path.join(ROOT, 'tools', 'body_pillows.json'), encoding='utf-8'))
 E = html.escape
 
@@ -30,7 +29,7 @@ def price(p):
 
 def card(p):
     slug = re.sub(r'[^a-z0-9]+', '-', p['title'].lower()).strip('-') + '-body-pillow'
-    full, thumb = f'{CDN}{p["img"]}&width=1600', f'{CDN}{p["img"]}&width=700'
+    full = thumb = p['img']
     # the copy opens "<Title>. <hook> <what each side shows>"
     line = re.sub(r'^' + re.escape(p['title']) + r'\.\s*', '', p['desc'])
     buy = (f'<a class="txt" href="{SHOP}/products/{p["handle"]}" data-umami-event="pillow-shop" data-umami-event-pillow="{p["code"]}">In the shop &rarr;</a>'
@@ -74,7 +73,7 @@ def main_block():
     state = (f'All {n} are in the shop now.' if live == n else
              f'{live} are in the shop now; the rest are marked Coming soon.' if live else
              'They are not on sale yet, so every one is marked Coming soon.')
-    hero = f'{CDN}{PILLOWS[0]["img"]}&width=1200'
+    hero = PILLOWS[0]['img']
     sets = ''.join(f'<div class="bp-set" id="{sid}"><h3>{name} <span class="mono">{len(ps)}</span></h3><p>{blurb}</p>'
                    f'<div class="sh-grid bp-grid">{"".join(card(p) for p in ps)}</div></div>'
                    for sid, name, blurb, ps in [
@@ -157,7 +156,7 @@ def build():
     head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + E(DESC), head)
     head = head.replace('https://doolittlescuba.com/stickers/', 'https://doolittlescuba.com/body-pillows/')
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1Body pillows: sea life at full length', head)
-    og = f'{CDN}{PILLOWS[0]["img"]}&amp;width=1200'
+    og = 'https://doolittlescuba.com' + PILLOWS[0]['img']
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The West Indian Manatee body pillow, front and back, on navy', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
