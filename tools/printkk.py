@@ -185,6 +185,7 @@ def check_link(plan='tools/data/printkk_link.json'):
         elif d['base'] != o['base']: why.append('other product')
         for v in o['variants']:
             n = v['size'] if len(o['variants']) > 1 else next(iter(sizes), None) if len(sizes) == 1 else None
+            if n == '2XL' and n not in sizes: n = 'XXL'             # the long sleeve two-piece calls it XXL
             if n in sizes: skus[v['sku']] = [o['design'], n, sizes[n]]
             else: why.append('no size ' + v['size'])
         if why: bad.append(o['handle']); print('PROBLEM', o['handle'], o['design'], why, sizes)
