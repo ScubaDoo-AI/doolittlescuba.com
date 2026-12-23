@@ -95,7 +95,7 @@ CAPS_DESC = ('Embroidered caps from Doolittle Scuba: a cap for every dive site w
              'coordinates. Flexfit 6277, S/M and L/XL.')
 TOWEL_DESC = ('16 × 24 in hanging hand towels for the dive boat: Water Hazard (Dive Briefing Translated, Where the Air Went, Snot Rag '
               'and more), plus beach towels. Sublimated edge to edge, gold grommet and ring, made to order, $28.')
-WOVEN_DESC = ('Woven cotton blankets you can get lost in: eight maze blankets with one path to the octopus and one way back out, and two '
+WOVEN_DESC = ('Woven cotton blankets you can get lost in: eight maze blankets with one path to the octopus and one way back out, and six '
               'treasure-map blankets drawn like old sea charts. Three sizes, woven in coloured yarn.')
 BAG_DESC = ('Printed gym bags and cylinder duffles from Doolittle Scuba (coming soon): a crate with something looking back through the '
             'vent, a rum barrel, a crab pot, a security scan with one undeclared octopus.')
@@ -126,11 +126,11 @@ TEXT = [
     ('blankets-pillows/index.html', 'Blankets &amp; pillows: woven, not printed', 'Maze and map blankets: woven, not printed'),
     ('blankets-pillows/index.html', '<p class="eyebrow">Doolittle Scuba &middot; Blankets &amp; pillows</p>', '<p class="eyebrow">Doolittle Scuba &middot; Blankets</p>'),
     ('blankets-pillows/index.html', '12 house designs in navy, white and red, each woven in coloured yarn as a blanket and two pillows. Buy one piece, or all three together as the set.',
-     'Eight mazes you can lie on and two treasure maps, each woven in coloured yarn as a cotton blanket. Three sizes, from a lap throw to a bed.'),
+     'Eight mazes you can lie on and six treasure maps, each woven in coloured yarn as a cotton blanket. Three sizes, from a lap throw to a bed.'),
     ('blankets-pillows/index.html', 'href="#woven">The 12 designs</a>', 'href="#woven">The blankets</a>'),
     ('blankets-pillows/index.html', '<h2 id="woven-h">The blankets and pillows</h2>', '<h2 id="woven-h">The blankets</h2>'),
     ('blankets-pillows/index.html', 'Every design comes four ways: the blanket, pillow A, pillow B, and the set of all three. Tap a picture to see it large, then switch between the woven preview and the artwork.',
-     'Tap a picture to see it large, then switch between the woven preview and the artwork. The house designs, with their pillows and sets, are in ' + BRAND_LINK.format('#woven', 'woven-brand', 'The brand') + '.'),
+     'Tap a picture to see it large, then switch the view. The house designs, with their pillows and sets, are in ' + BRAND_LINK.format('#woven', 'woven-brand', 'The brand') + '.'),
     ('blankets-pillows/index.html', '>Shop the blankets and pillows</a>', '>Shop the blankets</a>'),
     ('blankets-pillows/index.html', '        <dt>Pillows</dt><dd>17 &times; 18 in woven tapestry fabric (58% cotton, 42% polyester), the same design front and back, poly-filled and sewn closed. $44.99 each.</dd>\n', ''),
     ('blankets-pillows/index.html', '        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $179. Bought on its own, the set ships free in the continental US.</dd>\n', ''),
