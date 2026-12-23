@@ -32,11 +32,13 @@
       .then(function (j) { if (!j || !j.data) throw new Error('no data'); return j.data; });
   }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  // On the light site the pictures are the light copies in /img/light/cdn/ (tools/light_site.py); the shop's _uuid endings are dropped, and one that has no copy yet falls back to the shop's own.
+  // On the light site the pictures are the light copies in /img/light/cdn/ (tools/light_site.py); tried under the shop's file name, then without its _uuid ending; one that has no copy yet falls back to the shop's own.
   var LIGHT = document.documentElement.getAttribute('data-theme') === 'light' && !!document.querySelector('link[href*="/css/light.css"]');
   function shown(u) {
     if (!LIGHT) return 'src="' + esc(sized(u)) + '"';
-    return 'src="/img/light/cdn/' + esc(u.split('?')[0].split('/').pop().replace(/\.\w+$/, '').replace(/_[0-9a-f]{8}-[0-9a-f-]{27}$/, '')) + '.webp" onerror="this.onerror=null;this.src=this.dataset.own" data-own="' + esc(sized(u)) + '"';
+    var f = u.split('?')[0].split('/').pop().replace(/\.\w+$/, ''), bare = f.replace(/_[0-9a-f]{8}-[0-9a-f-]{27}$/, '');
+    return 'src="/img/light/cdn/' + esc(f) + '.webp" onerror="var n=this.dataset.next||this.dataset.own;if(!this.dataset.next)this.onerror=null;this.removeAttribute(\'data-next\');this.src=n"'
+      + (bare === f ? '' : ' data-next="/img/light/cdn/' + esc(bare) + '.webp"') + ' data-own="' + esc(sized(u)) + '"';
   }
   function sized(u) { return u + (u.indexOf('?') < 0 ? '?' : '&') + 'width=600'; }
   function store(k, v) { try { localStorage.setItem(k, JSON.stringify({ t: Date.now(), v: v })); } catch (e) {} }
