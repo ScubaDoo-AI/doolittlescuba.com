@@ -17,6 +17,8 @@ Images: PrintKK's mockups, faces cut off, on brand navy (tools/kk_swim_img.py). 
 
   python tools/kk_swim_shopify.py dry   [NN ...]     build the images and contact sheets only (kk-swim-out/)
   python tools/kk_swim_shopify.py apply [NN ...]     create or update the products of those sets (all sets if none)
+  python tools/kk_swim_shopify.py dress [NN ...]     create the 41 sets' swim dresses (tools/kk_swim_dress.json) as hidden
+                                                     DRAFTS, $59, Coming soon (Eric, 22 Dec 2026: photos to him first)
 Writes kk-swim-out/report.json (handle, product id, image URLs) and kk-swim-out/sheet-*.jpg.
 """
 import html, io, json, os, re, sys, time, uuid, urllib.request
@@ -30,6 +32,7 @@ OUT = 'kk-swim-out'
 ONLINE_STORE = 'gid://shopify/Publication/226259370170'
 SETS = {s['n']: s for s in json.load(open('tools/swim.json', encoding='utf-8'))}
 ITEMS = json.load(open('tools/kk_swim.json', encoding='utf-8'))
+DRESSES = json.load(open('tools/kk_swim_dress.json', encoding='utf-8'))
 E = lambda s: html.escape(s, quote=False)
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
@@ -42,7 +45,11 @@ KIND = {
             [(0, 'front', 'front'), (3, 'back', 'back'), (1, 'front-2', 'front, arm raised'), (2, 'front-3', 'front, hand on hip')]),
     'cov': ('39.00', ['One size'], 'CVR', 'Coverup', 'coverup',
             [(0, 'front', 'front'), (3, 'back', 'back'), (1, 'front-2', 'front, second view'), (2, 'front-3', 'front, third view')]),
+    'sdr': ('59.00', ['S', 'M', 'L', 'XL', '2XL'], 'SDR', 'Swimsuit', 'swim-dress',
+            [(0, 'worn-front', 'worn, front'), (2, 'front', 'front'), (3, 'back', 'back')]),
 }
+SDR_SIZES = [('S', '24.4', '12.4', '15.6'), ('M', '25.1', '13.4', '16.5'), ('L', '25.7', '14.4', '17.5'),
+             ('XL', '26.4', '15.4', '18.5'), ('2XL', '27', '16.3', '19.5')]
 STYLE_LINE = {
     'A': 'All-Over: the {hers} print on the ruffle and on the body.',
     'B': 'Pinstripe Ruffle: a solid ruffle finished with pinstripes at the hem, over a body in the {hers} print.',
@@ -98,6 +105,14 @@ def description(e):
                 '<ul><li>Long sleeve swim top with a crew neck, cropped at the waist, and high-waisted bottoms</li>'
                 '<li>Printed edge to edge, with a small DS mark at the left hip of the bottoms</li><li>Polyester and spandex</li>'
                 f'<li>Sizes S to 2XL</li><li>Made to order</li></ul>{foot}')
+    if e['kind'] == 'sdr':
+        rows = ''.join(f'<tr><td><strong>{a}</strong></td><td>{b}</td><td>{c}</td><td>{d}</td></tr>' for a, b, c, d in SDR_SIZES)
+        return (f'<p>Part of the {E(pair)} his-and-hers swim pair by Doolittle Scuba. Hers: the {E(hers)} print on a cross-back swim dress. His: {his_links}.</p>{goes}'
+                '<ul><li>Cross-back swim dress with a cutout at the waist and a tie at the back</li>'
+                '<li>Printed front and back, with small DS marks</li><li>Sizes S to 2XL</li><li>Made to order</li></ul>'
+                '<p><strong>Size guide</strong> (laid flat, inches)</p><table cellpadding="5"><tbody>'
+                '<tr><td> </td><td><strong>LENGTH</strong></td><td><strong>HALF WAIST</strong></td><td><strong>HALF HIP</strong></td></tr>'
+                f'{rows}</tbody></table>{foot}')
     what = f'in his {E(his)} print' if e.get('his') else 'in the pair’s own patterns and colours'
     return (f'<p>Part of the {E(pair)} his-and-hers swim pair by Doolittle Scuba. Hers: a coverup made to go with the pair, {what}. His: {his_links}.</p>{goes}'
             '<ul><li>Loose V-neck coverup with short open sleeves and side slits; black lace trim at the neckline, sleeves and hem</li>'
@@ -115,8 +130,9 @@ def seo_desc(e):
     s = SETS[e['n']]
     what = {'rop': f'Off-shoulder ruffle one-piece swimsuit in the {s["hers"]} print, {e.get("variant", "")} style. Sizes XS to 2XL.',
             'ls2': f'Long sleeve two-piece swimsuit in the {s["hers"]} print: cropped swim top and high-waisted bottoms. Sizes S to 2XL.',
+            'sdr': f'Cross-back swim dress in the {s["hers"]} print, with a cutout at the waist and a tie at the back. Sizes S to 2XL.',
             'cov': f'Swim coverup made to go with the {s["pair"]} pair. One size.'}[e['kind']]
-    end = 'Printed front and back, made to order.' if e['kind'] == 'cov' else 'Printed edge to edge, made to order.'
+    end = 'Printed front and back, made to order.' if e['kind'] in ('cov', 'sdr') else 'Printed edge to edge, made to order.'
     return f'{what} Part of the {s["pair"]} his-and-hers swim pair by Doolittle Scuba. {end}'[:320]
 
 
@@ -132,7 +148,7 @@ def fetch(url, tries=4):
 
 def mockups(e):
     urls = e['images']
-    want = {'19CGMB': 9, 'WJMRN': 4, 'VCKPQ1': 5}[e['printkk']]
+    want = {'19CGMB': 9, 'WJMRN': 4, 'VCKPQ1': 5, '35SGJT': 5}[e['printkk']]
     if len(urls) < want:                                   # the state missed them: ask PrintKK
         import printkk as kk
         c, r = kk.call('GET', f'/api/v1/design/{e["design"]}')
@@ -157,7 +173,7 @@ def images(e):
             if k not in MATTE: MATTE[k] = Image.open(f'tools/data/kk_swim_matte/{e["printkk"]}_{v}.png')
             c = KI.check(im, MATTE[k])
             if c < 0.97: raise RuntimeError(f'{e["key"]} view {v} ({name}): background match {c:.3f}, not the expected view')
-            im = KI.on_navy(im, MATTE[k])
+            im = (KI.cut if e['kind'] == 'sdr' else KI.on_navy)(im, MATTE[k])
         im = KI.crop_sq(im, top)
         b = io.BytesIO(); im.save(b, 'JPEG', quality=90, optimize=True)
         out.append((f'{base}-{suf}.jpg', f'{e["title"]}: {alt}', b.getvalue(), im))
@@ -200,7 +216,7 @@ def product_input(e, srcs, files):
     if e.get('variant'): tags.append('ruffle:' + slug(e['variant']))
     if e.get('his'): tags.append('his-print')
     return {'title': e['title'], 'handle': e['handle'], 'descriptionHtml': description(e), 'vendor': 'Doolittle Scuba Designs',
-            'productType': ptype, 'status': 'ACTIVE', 'tags': tags,
+            'productType': ptype, 'status': 'DRAFT' if e['kind'] == 'sdr' else 'ACTIVE', 'tags': tags,
             'seo': {'title': seo_title(e), 'description': seo_desc(e)},
             'metafields': [{'namespace': 'doolittle', 'key': 'printkk_design', 'type': 'single_line_text_field', 'value': e['design']},
                            {'namespace': 'doolittle', 'key': 'printkk_product', 'type': 'single_line_text_field', 'value': e['printkk']}],
@@ -229,7 +245,7 @@ def one(e, apply):
 
 def sheets(recs):
     for kind in KIND:
-        rows = [r for r in recs if r.get('thumbs') and next(x for x in ITEMS if x['key'] == r['key'])['kind'] == kind]
+        rows = [r for r in recs if r.get('thumbs') and next(x for x in ITEMS + DRESSES if x['key'] == r['key'])['kind'] == kind]
         for i in range(0, len(rows), 20):
             part = rows[i:i + 20]; w = max(len(r['thumbs']) for r in part)
             S = Image.new('RGB', (220 * w, 220 * len(part)), 'white')
@@ -241,11 +257,11 @@ def sheets(recs):
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else 'dry'; only = set(sys.argv[2:])
-    todo = [e for e in ITEMS if not only or e['n'] in only]
+    todo = [e for e in (DRESSES if mode == 'dress' else ITEMS) if not only or e['n'] in only]
     os.makedirs(OUT, exist_ok=True)
-    with ThreadPoolExecutor(5) as ex: recs = list(ex.map(lambda e: one(e, mode == 'apply'), todo))
+    with ThreadPoolExecutor(5) as ex: recs = list(ex.map(lambda e: one(e, mode in ('apply', 'dress')), todo))
     sheets(recs)
-    if mode == 'apply':                                        # image URLs, once Shopify has processed them
+    if mode in ('apply', 'dress'):                                        # image URLs, once Shopify has processed them
         ids = [r['id'] for r in recs if r.get('id')]; urls = {}
         for attempt in range(12):
             pend = 0
