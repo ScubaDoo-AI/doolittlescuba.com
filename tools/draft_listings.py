@@ -1,26 +1,30 @@
 #!/usr/bin/env python3
 """Make hidden Shopify DRAFT listings from a sealed list (tools/sealed.py), for goods whose names are not public yet.
 
-  tools/draft_listings.py LIST OUT [CODE ...]     LIST = [{code, input: ProductSetInput}]; all of them, or only those codes.
+  tools/draft_listings.py LIST OUT [CODE ...]     LIST = [{code, input: ProductSetInput, id?}]; all of them, or only those codes.
 
 Every product is made as DRAFT whatever the list says, and this app cannot publish. A handle that is already in the store is
-left alone, so a run can be repeated. The log and OUT/report.json are public: they carry codes and product ids, no names."""
+left alone, so a run can be repeated. An item with an id rewrites that product, and only while it is still a draft. The log and OUT/report.json are public: they carry codes and product ids, no names."""
 import json, os, sys
 from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import sealed
 from store_seo_audit import gql
 
-SET = '''mutation($i: ProductSetInput!) { productSet(synchronous: true, input: $i) {
+SET = '''mutation($i: ProductSetInput!, $k: ProductSetIdentifiers) { productSet(synchronous: true, input: $i, identifier: $k) {
   product { id status } userErrors { field message } } }'''
+OWN = 'query($id: ID!) { product(id: $id) { status } }'
 FIND = 'query($h: String!) { productByIdentifier(identifier: {handle: $h}) { id status } }'
 
 
 def one(e):
     try:
         have = gql(FIND, {'h': e['input']['handle']})['productByIdentifier']
-        if have: return {'code': e['code'], 'id': have['id'], 'status': have['status'], 'existed': True}
-        r = gql(SET, {'i': dict(e['input'], status='DRAFT')})['productSet']
+        if e.get('id'):
+            p = gql(OWN, {'id': e['id']})['product']
+            if not p or p['status'] != 'DRAFT' or have and have['id'] != e['id']: return {'code': e['code'], 'error': 'not a draft, or its new handle is taken'}
+        elif have: return {'code': e['code'], 'id': have['id'], 'status': have['status'], 'existed': True}
+        r = gql(SET, {'i': dict(e['input'], status='DRAFT'), 'k': {'id': e['id']} if e.get('id') else None})['productSet']
         if r['userErrors']: return {'code': e['code'], 'error': '; '.join(f'{u["field"]}: {u["message"]}' for u in r['userErrors'])}
         return {'code': e['code'], **r['product']}
     except BaseException as x:
