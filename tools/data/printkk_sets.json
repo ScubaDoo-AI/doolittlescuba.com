@@ -13445,6 +13445,32 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/iPCTFS-dmWn9zvP2NVzF.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/IDsHAPUNYmdZn-R182Pn.jpeg"
    ]
+  },
+  "PAT-04-DRESS-V2": {
+   "design_code": "nNnyyxHdbsf",
+   "name": "Swim Dress DS-PAT-04 v2",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/z9OQKUKEkmh0PUmECGpf.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/z9OQKUKEkmh0PUmECGpf.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/kR3RcI4nu1RRCMBdLPNv.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/_VYvwomKUYTsbpnw5eK0.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/euO9biW3Dp0VuH16L6pd.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/sBEZjq34ARJmp-1eETwp.jpeg"
+   ]
+  },
+  "PAT-03-DRESS-V2": {
+   "design_code": "nNnyPUifWCn",
+   "name": "Swim Dress DS-PAT-03 v2",
+   "product": "35SGJT",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/_1o0K7gf0w_S_BdnzfIC.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/_1o0K7gf0w_S_BdnzfIC.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/J5ZfczKtrABkha67XUSX.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/vfuPWzzoLucPEYakLiCg.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/4ezUrL4Ffvhqe4vo291n.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261223/WLhtmYNamM2XyYtG9vLE.jpeg"
+   ]
   }
  },
  "images": {
@@ -18454,6 +18480,8 @@
   "d6066f019bc2bd1bfc4818155b5ca5f1": "2135739644774592514",
   "89fcc946f5cd1da4d9e6362471e7373a": "2135739645470908417",
   "18305fad6c499c5499bd226311176feb": "2135739650810257409",
-  "acd6e2e542634b6c2d6831f913fede20": "2135739672087961601"
+  "acd6e2e542634b6c2d6831f913fede20": "2135739672087961601",
+  "dc267a698feba2e30a14b151b37b1160": "2135742221847244801",
+  "13da050f047be3d098c647b375bbcf74": "2135742248707567618"
  }
 }
