@@ -118,11 +118,11 @@ NEW.update({
 })
 # 4 Dec 2026 21:20 (Eric: "Add these and beach blankets and body pillows to DoolittleScuba.com"): the swim pairs and the body pillows
 NEW.update({
-    'swim': cdn_tile('swim', '41 pairs · one-piece · bikinis · trunks · board shorts', '#122A55', '/swim/',
+    'swim': cdn_tile('swim', '53 sets · one-piece · bikinis · trunks · board shorts', '#122A55', '/swim/',
                      'His and hers swim: a one-piece or a bikini for her, swim trunks or board shorts for him, in patterns that belong together without matching.',
                      'all-over-print-one-piece-swimsuit-white-front-6b1316db15554.jpg?v=1796429052', 'all-over-print-recycled-swim-trunks-white-front-6b13177b978fd.jpg?v=1796428021', 'all-over-print-mens-board-shorts-black-front-6b13192bc3901.jpg?v=1796428021',
                      'His &amp; hers swim · the collection', 'Open the swim pairs',
-                     'The Mermaid Treasury one-piece swimsuit, half of the Plunder &amp; Pearl pair (Printful mockup)', 'His &amp; hers swim', '41 pairs, from $49'),
+                     'The Mermaid Treasury one-piece swimsuit, half of A Tale of Plunder &amp; Pearl (Printful mockup)', 'His &amp; hers swim', '53 sets, from $49'),
     'body-pillows': cdn_tile('body-pillows', '22 designs · 20 × 54 in', '#122A55', '/body-pillows/',
                              'Body pillows printed on both sides: a manatee, a whale shark, an octopus, a scuba tank and a mermaid tail, 54 inches long.',
                              'ds-bp-01-front-back.jpg?v=1796436058', 'ds-bp-09-front-back.jpg?v=1796436058', 'ds-bp-22-front-back.jpg?v=1796408734',

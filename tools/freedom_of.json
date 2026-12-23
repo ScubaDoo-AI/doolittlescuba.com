@@ -1,0 +1,2546 @@
+[
+ {
+  "n": "01",
+  "title": "Freedom of Love",
+  "hers": "Pressed Kisses",
+  "his": "Straight Arrow",
+  "line": "Hers: Pressed Kisses, lips, cherries, linked hearts and a few loose sparkles on deep plum. His: Straight Arrow, gold arrows with pink, white and lilac feathers on deep plum.",
+  "pieces": [
+   {
+    "handle": "pressed-kisses-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "pressed-kisses-one-piece-swimsuit-front.jpg?v=1798036806",
+     "pressed-kisses-one-piece-swimsuit-back.jpg?v=1798036806"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "pressed-kisses-one-piece-swimsuit-ghost-hearts",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "pressed-kisses-one-piece-swimsuit-ghost-hearts-front.jpg?v=1798036806",
+     "pressed-kisses-one-piece-swimsuit-ghost-hearts-back.jpg?v=1798036807"
+    ],
+    "top": "$53",
+    "variant": "Ghost Hearts"
+   },
+   {
+    "handle": "pressed-kisses-one-piece-swimsuit-pinstripe",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "pressed-kisses-one-piece-swimsuit-pinstripe-front.jpg?v=1798036808",
+     "pressed-kisses-one-piece-swimsuit-pinstripe-back.jpg?v=1798036808"
+    ],
+    "top": "$53",
+    "variant": "Pinstripe"
+   },
+   {
+    "handle": "pressed-kisses-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "pressed-kisses-high-waisted-bikini-front.jpg?v=1798036808",
+     "pressed-kisses-high-waisted-bikini-back.jpg?v=1798036807"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "pressed-kisses-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "pressed-kisses-string-bikini-front.jpg?v=1798036808",
+     "pressed-kisses-string-bikini-back.jpg?v=1798036808"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "pressed-kisses-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "pressed-kisses-bandeau-bikini-front.jpg?v=1798036808",
+     "pressed-kisses-bandeau-bikini-back.jpg?v=1798036808"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "straight-arrow-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "straight-arrow-swim-trunks-front.jpg?v=1798036806",
+     "straight-arrow-swim-trunks-back.jpg?v=1798036806"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "straight-arrow-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "straight-arrow-board-shorts-flat-front.jpg?v=1798036806",
+     "straight-arrow-board-shorts-flat-back.jpg?v=1798036806"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "pressed-kisses-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "pressed-kisses-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-front.jpg?v=1798036809",
+     "pressed-kisses-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-back.jpg?v=1798036809"
+    ],
+    "variant": "Pinstripe Ruffle"
+   },
+   {
+    "handle": "pressed-kisses-ruffle-one-piece-swimsuit-ghost-body",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "pressed-kisses-ruffle-one-piece-swimsuit-ghost-body-flat-front.jpg?v=1798036458",
+     "pressed-kisses-ruffle-one-piece-swimsuit-ghost-body-flat-back.jpg?v=1798036458"
+    ],
+    "variant": "Ghost Body"
+   },
+   {
+    "handle": "pressed-kisses-long-sleeve-two-piece-swimsuit",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "pressed-kisses-long-sleeve-two-piece-swimsuit-front.jpg?v=1798036809",
+     "pressed-kisses-long-sleeve-two-piece-swimsuit-back.jpg?v=1798036809"
+    ]
+   },
+   {
+    "handle": "pressed-kisses-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "pressed-kisses-swim-dress-flat-front.jpg?v=1798036810",
+     "pressed-kisses-swim-dress-flat-back.jpg?v=1798036810"
+    ]
+   },
+   {
+    "handle": "pressed-kisses-swim-coverup-ghost-hearts",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "pressed-kisses-swim-coverup-ghost-hearts-front.jpg?v=1798036809",
+     "pressed-kisses-swim-coverup-ghost-hearts-back.jpg?v=1798036809"
+    ],
+    "variant": "Ghost Hearts"
+   },
+   {
+    "handle": "pressed-kisses-swim-coverup-ghost-print",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "pressed-kisses-swim-coverup-ghost-print-front.jpg?v=1798036809",
+     "pressed-kisses-swim-coverup-ghost-print-back.jpg?v=1798036809"
+    ],
+    "variant": "Ghost Print"
+   }
+  ]
+ },
+ {
+  "n": "02",
+  "title": "Freedom of Nature",
+  "hers": "Wild Petals",
+  "his": "Palm Shade",
+  "line": "Hers: Wild Petals, big tropical flowers in pink, orange, lilac and white, packed over deep green leaves. His: Palm Shade, palm fronds and fan leaves on deep green, with a few small flowers.",
+  "pieces": [
+   {
+    "handle": "wild-petals-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "wild-petals-one-piece-swimsuit-front.jpg?v=1798036811",
+     "wild-petals-one-piece-swimsuit-back.jpg?v=1798036811"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "wild-petals-one-piece-swimsuit-small-flowers",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "wild-petals-one-piece-swimsuit-small-flowers-front.jpg?v=1798036811",
+     "wild-petals-one-piece-swimsuit-small-flowers-back.jpg?v=1798036811"
+    ],
+    "top": "$53",
+    "variant": "Small Flowers"
+   },
+   {
+    "handle": "wild-petals-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "wild-petals-high-waisted-bikini-front.jpg?v=1798036812",
+     "wild-petals-high-waisted-bikini-back.jpg?v=1798036812"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "wild-petals-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "wild-petals-string-bikini-front.jpg?v=1798036812",
+     "wild-petals-string-bikini-back.jpg?v=1798036812"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "wild-petals-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "wild-petals-bandeau-bikini-front.jpg?v=1798036811",
+     "wild-petals-bandeau-bikini-back.jpg?v=1798036812"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "palm-shade-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "palm-shade-swim-trunks-front.jpg?v=1798036810",
+     "palm-shade-swim-trunks-back.jpg?v=1798036810"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "palm-shade-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "palm-shade-board-shorts-flat-front.jpg?v=1798036810",
+     "palm-shade-board-shorts-flat-back.jpg?v=1798036810"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "wild-petals-ruffle-one-piece-swimsuit",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "wild-petals-ruffle-one-piece-swimsuit-flat-front.jpg?v=1798036813",
+     "wild-petals-ruffle-one-piece-swimsuit-flat-back.jpg?v=1798036812"
+    ]
+   },
+   {
+    "handle": "wild-petals-long-sleeve-two-piece-swimsuit-small-flower-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "wild-petals-long-sleeve-two-piece-swimsuit-small-flower-sleeves-front.jpg?v=1798036813",
+     "wild-petals-long-sleeve-two-piece-swimsuit-small-flower-sleeves-back.jpg?v=1798036813"
+    ],
+    "variant": "Small Flower Sleeves"
+   },
+   {
+    "handle": "wild-petals-long-sleeve-two-piece-swimsuit-solid-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "wild-petals-long-sleeve-two-piece-swimsuit-solid-sleeves-front.jpg?v=1798036813",
+     "wild-petals-long-sleeve-two-piece-swimsuit-solid-sleeves-back.jpg?v=1798036813"
+    ],
+    "variant": "Solid Sleeves"
+   },
+   {
+    "handle": "wild-petals-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "wild-petals-swim-dress-flat-front.jpg?v=1798036814",
+     "wild-petals-swim-dress-flat-back.jpg?v=1798036814"
+    ]
+   },
+   {
+    "handle": "wild-petals-swim-coverup-small-flowers",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "wild-petals-swim-coverup-small-flowers-front.jpg?v=1798036813",
+     "wild-petals-swim-coverup-small-flowers-back.jpg?v=1798036813"
+    ],
+    "variant": "Small Flowers"
+   },
+   {
+    "handle": "wild-petals-swim-coverup-ghost-print",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "wild-petals-swim-coverup-ghost-print-front.jpg?v=1798036814",
+     "wild-petals-swim-coverup-ghost-print-back.jpg?v=1798036814"
+    ],
+    "variant": "Ghost Print"
+   }
+  ]
+ },
+ {
+  "n": "03",
+  "title": "Freedom of Thought",
+  "hers": "Daydream",
+  "his": "Mind Bender",
+  "line": "Hers: Daydream, rainbow swirls with moons, stars and the odd eye looking back. His: Mind Bender, rings within rings in every color on dark navy.",
+  "pieces": [
+   {
+    "handle": "daydream-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "daydream-one-piece-swimsuit-front.jpg?v=1798036815",
+     "daydream-one-piece-swimsuit-back.jpg?v=1798036815"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "daydream-one-piece-swimsuit-swirls",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "daydream-one-piece-swimsuit-swirls-front.jpg?v=1798036815",
+     "daydream-one-piece-swimsuit-swirls-back.jpg?v=1798036815"
+    ],
+    "top": "$53",
+    "variant": "Swirls"
+   },
+   {
+    "handle": "daydream-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "daydream-high-waisted-bikini-front.jpg?v=1798036816",
+     "daydream-high-waisted-bikini-back.jpg?v=1798036816"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "daydream-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "daydream-string-bikini-front.jpg?v=1798036816",
+     "daydream-string-bikini-back.jpg?v=1798036816"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "daydream-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "daydream-bandeau-bikini-front.jpg?v=1798036816",
+     "daydream-bandeau-bikini-back.jpg?v=1798036816"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "mind-bender-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "mind-bender-swim-trunks-front.jpg?v=1798036814",
+     "mind-bender-swim-trunks-back.jpg?v=1798036814"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "mind-bender-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "mind-bender-board-shorts-flat-front.jpg?v=1798036814",
+     "mind-bender-board-shorts-flat-back.jpg?v=1798036815"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "daydream-ruffle-one-piece-swimsuit",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "daydream-ruffle-one-piece-swimsuit-flat-front.jpg?v=1798036816",
+     "daydream-ruffle-one-piece-swimsuit-flat-back.jpg?v=1798036816"
+    ]
+   },
+   {
+    "handle": "daydream-long-sleeve-two-piece-swimsuit",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "daydream-long-sleeve-two-piece-swimsuit-front.jpg?v=1798036817",
+     "daydream-long-sleeve-two-piece-swimsuit-back.jpg?v=1798036817"
+    ]
+   },
+   {
+    "handle": "daydream-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "daydream-swim-dress-flat-front.jpg?v=1798036458",
+     "daydream-swim-dress-flat-back.jpg?v=1798036458"
+    ]
+   },
+   {
+    "handle": "daydream-swim-coverup-ghost-swirls",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "daydream-swim-coverup-ghost-swirls-front.jpg?v=1798036817",
+     "daydream-swim-coverup-ghost-swirls-back.jpg?v=1798036817"
+    ],
+    "variant": "Ghost Swirls"
+   },
+   {
+    "handle": "daydream-swim-coverup-swirls",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "daydream-swim-coverup-swirls-front.jpg?v=1798036817",
+     "daydream-swim-coverup-swirls-back.jpg?v=1798036817"
+    ],
+    "variant": "Swirls"
+   }
+  ]
+ },
+ {
+  "n": "04",
+  "title": "Freedom of Form",
+  "hers": "Dune Lines",
+  "his": "Contour",
+  "line": "Hers: Dune Lines, rolling dunes in cream, orange, wine and pink. His: Contour, contour lines, like a depth chart, in wine red and orange.",
+  "pieces": [
+   {
+    "handle": "dune-lines-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "dune-lines-one-piece-swimsuit-front.jpg?v=1798036818",
+     "dune-lines-one-piece-swimsuit-back.jpg?v=1798036818"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "dune-lines-one-piece-swimsuit-wavy-stripes",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "dune-lines-one-piece-swimsuit-wavy-stripes-front.jpg?v=1798036819",
+     "dune-lines-one-piece-swimsuit-wavy-stripes-back.jpg?v=1798036819"
+    ],
+    "top": "$53",
+    "variant": "Wavy Stripes"
+   },
+   {
+    "handle": "dune-lines-high-waisted-bikini-wavy-stripe-top",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "dune-lines-high-waisted-bikini-wavy-stripe-top-front.jpg?v=1798036819",
+     "dune-lines-high-waisted-bikini-wavy-stripe-top-back.jpg?v=1798036819"
+    ],
+    "top": "$63",
+    "variant": "Wavy Stripe Top"
+   },
+   {
+    "handle": "dune-lines-high-waisted-bikini-solid-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "dune-lines-high-waisted-bikini-solid-bottoms-front.jpg?v=1798036820",
+     "dune-lines-high-waisted-bikini-solid-bottoms-back.jpg?v=1798036820"
+    ],
+    "top": "$63",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "dune-lines-string-bikini-wavy-stripe-top",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "dune-lines-string-bikini-wavy-stripe-top-front.jpg?v=1798036819",
+     "dune-lines-string-bikini-wavy-stripe-top-back.jpg?v=1798036820"
+    ],
+    "top": "$59",
+    "variant": "Wavy Stripe Top"
+   },
+   {
+    "handle": "dune-lines-string-bikini-solid-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "dune-lines-string-bikini-solid-bottoms-front.jpg?v=1798036821",
+     "dune-lines-string-bikini-solid-bottoms-back.jpg?v=1798036821"
+    ],
+    "top": "$59",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "dune-lines-bandeau-bikini-wavy-stripe-top",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "dune-lines-bandeau-bikini-wavy-stripe-top-front.jpg?v=1798036820",
+     "dune-lines-bandeau-bikini-wavy-stripe-top-back.jpg?v=1798036820"
+    ],
+    "top": "$65",
+    "variant": "Wavy Stripe Top"
+   },
+   {
+    "handle": "dune-lines-bandeau-bikini-solid-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "dune-lines-bandeau-bikini-solid-bottoms-front.jpg?v=1798036820",
+     "dune-lines-bandeau-bikini-solid-bottoms-back.jpg?v=1798036820"
+    ],
+    "top": "$65",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "contour-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "contour-swim-trunks-front.jpg?v=1798036818",
+     "contour-swim-trunks-back.jpg?v=1798036818"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "contour-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "contour-board-shorts-flat-front.jpg?v=1798036818",
+     "contour-board-shorts-flat-back.jpg?v=1798036818"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "dune-lines-ruffle-one-piece-swimsuit",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "dune-lines-ruffle-one-piece-swimsuit-flat-front.jpg?v=1798036821",
+     "dune-lines-ruffle-one-piece-swimsuit-flat-back.jpg?v=1798036821"
+    ]
+   },
+   {
+    "handle": "dune-lines-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "dune-lines-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves-front.jpg?v=1798036821",
+     "dune-lines-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves-back.jpg?v=1798036821"
+    ],
+    "variant": "Wavy Stripe Sleeves"
+   },
+   {
+    "handle": "dune-lines-long-sleeve-two-piece-swimsuit-ghost-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "dune-lines-long-sleeve-two-piece-swimsuit-ghost-sleeves-front.jpg?v=1798036821",
+     "dune-lines-long-sleeve-two-piece-swimsuit-ghost-sleeves-back.jpg?v=1798036821"
+    ],
+    "variant": "Ghost Sleeves"
+   },
+   {
+    "handle": "dune-lines-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "dune-lines-swim-dress-flat-front.jpg?v=1798036822",
+     "dune-lines-swim-dress-flat-back.jpg?v=1798036822"
+    ]
+   },
+   {
+    "handle": "dune-lines-swim-coverup-ghost-print",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "dune-lines-swim-coverup-ghost-print-front.jpg?v=1798036822",
+     "dune-lines-swim-coverup-ghost-print-back.jpg?v=1798036822"
+    ],
+    "variant": "Ghost Print"
+   },
+   {
+    "handle": "dune-lines-swim-coverup-solid-wine-red",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "dune-lines-swim-coverup-solid-wine-red-front.jpg?v=1798036822",
+     "dune-lines-swim-coverup-solid-wine-red-back.jpg?v=1798036822"
+    ],
+    "variant": "Solid Wine Red"
+   }
+  ]
+ },
+ {
+  "n": "05",
+  "title": "Freedom of Beauty",
+  "hers": "Shell Game",
+  "his": "Shucked",
+  "line": "Hers: Shell Game, scallop shells in every color, each holding a pearl, on pale pink scales. His: Shucked, oysters, open and shut, with loose pearls on dark teal.",
+  "pieces": [
+   {
+    "handle": "shell-game-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "shell-game-one-piece-swimsuit-front.jpg?v=1798036823",
+     "shell-game-one-piece-swimsuit-back.jpg?v=1798036823"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "shell-game-one-piece-swimsuit-ghost-scales",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "shell-game-one-piece-swimsuit-ghost-scales-front.jpg?v=1798036824",
+     "shell-game-one-piece-swimsuit-ghost-scales-back.jpg?v=1798036824"
+    ],
+    "top": "$53",
+    "variant": "Ghost Scales"
+   },
+   {
+    "handle": "shell-game-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "shell-game-high-waisted-bikini-front.jpg?v=1798036824",
+     "shell-game-high-waisted-bikini-back.jpg?v=1798036824"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "shell-game-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "shell-game-string-bikini-front.jpg?v=1798036825",
+     "shell-game-string-bikini-back.jpg?v=1798036825"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "shell-game-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "shell-game-bandeau-bikini-front.jpg?v=1798036824",
+     "shell-game-bandeau-bikini-back.jpg?v=1798036824"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "shucked-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "shucked-swim-trunks-front.jpg?v=1798036823",
+     "shucked-swim-trunks-back.jpg?v=1798036823"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "shucked-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "shucked-board-shorts-flat-front.jpg?v=1798036823",
+     "shucked-board-shorts-flat-back.jpg?v=1798036823"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "shell-game-ruffle-one-piece-swimsuit",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "shell-game-ruffle-one-piece-swimsuit-flat-front.jpg?v=1798036825",
+     "shell-game-ruffle-one-piece-swimsuit-flat-back.jpg?v=1798036825"
+    ]
+   },
+   {
+    "handle": "shell-game-long-sleeve-two-piece-swimsuit-scale-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "shell-game-long-sleeve-two-piece-swimsuit-scale-sleeves-front.jpg?v=1798036825",
+     "shell-game-long-sleeve-two-piece-swimsuit-scale-sleeves-back.jpg?v=1798036825"
+    ],
+    "variant": "Scale Sleeves"
+   },
+   {
+    "handle": "shell-game-long-sleeve-two-piece-swimsuit-scale-top",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "shell-game-long-sleeve-two-piece-swimsuit-scale-top-front.jpg?v=1798036826",
+     "shell-game-long-sleeve-two-piece-swimsuit-scale-top-back.jpg?v=1798036826"
+    ],
+    "variant": "Scale Top"
+   },
+   {
+    "handle": "shell-game-long-sleeve-two-piece-swimsuit-solid-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "shell-game-long-sleeve-two-piece-swimsuit-solid-sleeves-front.jpg?v=1798036826",
+     "shell-game-long-sleeve-two-piece-swimsuit-solid-sleeves-back.jpg?v=1798036826"
+    ],
+    "variant": "Solid Sleeves"
+   },
+   {
+    "handle": "shell-game-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "shell-game-swim-dress-flat-front.jpg?v=1798036827",
+     "shell-game-swim-dress-flat-back.jpg?v=1798036827"
+    ]
+   },
+   {
+    "handle": "shell-game-swim-coverup-ghost-print",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "shell-game-swim-coverup-ghost-print-front.jpg?v=1798036826",
+     "shell-game-swim-coverup-ghost-print-back.jpg?v=1798036826"
+    ],
+    "variant": "Ghost Print"
+   },
+   {
+    "handle": "shell-game-swim-coverup-scales",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "shell-game-swim-coverup-scales-front.jpg?v=1798036827",
+     "shell-game-swim-coverup-scales-back.jpg?v=1798036827"
+    ],
+    "variant": "Scales"
+   }
+  ]
+ },
+ {
+  "n": "06",
+  "title": "Freedom of Spirit",
+  "hers": "Unbound",
+  "his": "Sailor's Swallow",
+  "line": "Hers: Unbound, ribbons, butterflies and swallows on bright yellow. His: Sailor's Swallow, navy swallows with small stars and dots on golden yellow.",
+  "pieces": [
+   {
+    "handle": "unbound-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "unbound-one-piece-swimsuit-front.jpg?v=1798036828",
+     "unbound-one-piece-swimsuit-back.jpg?v=1798036828"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "unbound-one-piece-swimsuit-ghost-dots",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "unbound-one-piece-swimsuit-ghost-dots-front.jpg?v=1798036828",
+     "unbound-one-piece-swimsuit-ghost-dots-back.jpg?v=1798036828"
+    ],
+    "top": "$53",
+    "variant": "Ghost Dots"
+   },
+   {
+    "handle": "unbound-one-piece-swimsuit-pinstripe",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "unbound-one-piece-swimsuit-pinstripe-front.jpg?v=1798036829",
+     "unbound-one-piece-swimsuit-pinstripe-back.jpg?v=1798036829"
+    ],
+    "top": "$53",
+    "variant": "Pinstripe"
+   },
+   {
+    "handle": "unbound-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "unbound-high-waisted-bikini-front.jpg?v=1798036829",
+     "unbound-high-waisted-bikini-back.jpg?v=1798036829"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "unbound-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "unbound-string-bikini-front.jpg?v=1798036830",
+     "unbound-string-bikini-back.jpg?v=1798036830"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "unbound-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "unbound-bandeau-bikini-front.jpg?v=1798036829",
+     "unbound-bandeau-bikini-back.jpg?v=1798036829"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "sailors-swallow-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "sailors-swallow-swim-trunks-front.jpg?v=1798036827",
+     "sailors-swallow-swim-trunks-back.jpg?v=1798036827"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "sailors-swallow-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "sailors-swallow-board-shorts-flat-front.jpg?v=1798036828",
+     "sailors-swallow-board-shorts-flat-back.jpg?v=1798036828"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "unbound-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "unbound-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-front.jpg?v=1798036830",
+     "unbound-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-back.jpg?v=1798036830"
+    ],
+    "variant": "Pinstripe Ruffle"
+   },
+   {
+    "handle": "unbound-ruffle-one-piece-swimsuit-ghost-body",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "unbound-ruffle-one-piece-swimsuit-ghost-body-flat-front.jpg?v=1798036830",
+     "unbound-ruffle-one-piece-swimsuit-ghost-body-flat-back.jpg?v=1798036830"
+    ],
+    "variant": "Ghost Body"
+   },
+   {
+    "handle": "unbound-long-sleeve-two-piece-swimsuit",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "unbound-long-sleeve-two-piece-swimsuit-front.jpg?v=1798036831",
+     "unbound-long-sleeve-two-piece-swimsuit-back.jpg?v=1798036831"
+    ]
+   },
+   {
+    "handle": "unbound-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "unbound-swim-dress-flat-front.jpg?v=1798036831",
+     "unbound-swim-dress-flat-back.jpg?v=1798036831"
+    ]
+   },
+   {
+    "handle": "unbound-swim-coverup",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "unbound-swim-coverup-front.jpg?v=1798036831",
+     "unbound-swim-coverup-back.jpg?v=1798036831"
+    ]
+   }
+  ]
+ },
+ {
+  "n": "07",
+  "title": "Freedom of Desire",
+  "hers": "Cherry Kiss",
+  "his": "Cherry Fuse",
+  "line": "Hers: Cherry Kiss, red lips holding cherries, with hearts and lipstick on deep burgundy. His: Cherry Fuse, round red bombs with lit fuses, and cherries, on near-black burgundy.",
+  "pieces": [
+   {
+    "handle": "cherry-kiss-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-one-piece-swimsuit-front.jpg?v=1798036460",
+     "cherry-kiss-one-piece-swimsuit-back.jpg?v=1798036460"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "cherry-kiss-one-piece-swimsuit-dots",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-one-piece-swimsuit-dots-front.jpg?v=1798036832",
+     "cherry-kiss-one-piece-swimsuit-dots-back.jpg?v=1798036832"
+    ],
+    "top": "$53",
+    "variant": "Dots"
+   },
+   {
+    "handle": "cherry-kiss-one-piece-swimsuit-pinstripe",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-one-piece-swimsuit-pinstripe-front.jpg?v=1798036832",
+     "cherry-kiss-one-piece-swimsuit-pinstripe-back.jpg?v=1798036832"
+    ],
+    "top": "$53",
+    "variant": "Pinstripe"
+   },
+   {
+    "handle": "cherry-kiss-one-piece-swimsuit-cherry-red",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-one-piece-swimsuit-cherry-red-front.jpg?v=1798036832",
+     "cherry-kiss-one-piece-swimsuit-cherry-red-back.jpg?v=1798036832"
+    ],
+    "top": "$53",
+    "variant": "Cherry Red"
+   },
+   {
+    "handle": "cherry-kiss-high-waisted-bikini-dot-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-high-waisted-bikini-dot-bottoms-front.jpg?v=1798036832",
+     "cherry-kiss-high-waisted-bikini-dot-bottoms-back.jpg?v=1798036832"
+    ],
+    "top": "$63",
+    "variant": "Dot Bottoms"
+   },
+   {
+    "handle": "cherry-kiss-high-waisted-bikini-dot-top",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-high-waisted-bikini-dot-top-front.jpg?v=1798036833",
+     "cherry-kiss-high-waisted-bikini-dot-top-back.jpg?v=1798036833"
+    ],
+    "top": "$63",
+    "variant": "Dot Top"
+   },
+   {
+    "handle": "cherry-kiss-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-high-waisted-bikini-front.jpg?v=1798036834",
+     "cherry-kiss-high-waisted-bikini-back.jpg?v=1798036834"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "cherry-kiss-high-waisted-bikini-dots",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-high-waisted-bikini-dots-front.jpg?v=1798036836",
+     "cherry-kiss-high-waisted-bikini-dots-back.jpg?v=1798036836"
+    ],
+    "top": "$63",
+    "variant": "Dots"
+   },
+   {
+    "handle": "cherry-kiss-high-waisted-bikini-solid-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "cherry-kiss-high-waisted-bikini-solid-bottoms-front.jpg?v=1798036836",
+     "cherry-kiss-high-waisted-bikini-solid-bottoms-back.jpg?v=1798036836"
+    ],
+    "top": "$63",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "cherry-kiss-string-bikini-dot-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-string-bikini-dot-bottoms-front.jpg?v=1798036833",
+     "cherry-kiss-string-bikini-dot-bottoms-back.jpg?v=1798036833"
+    ],
+    "top": "$59",
+    "variant": "Dot Bottoms"
+   },
+   {
+    "handle": "cherry-kiss-string-bikini-dot-top",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-string-bikini-dot-top-front.jpg?v=1798036834",
+     "cherry-kiss-string-bikini-dot-top-back.jpg?v=1798036834"
+    ],
+    "top": "$59",
+    "variant": "Dot Top"
+   },
+   {
+    "handle": "cherry-kiss-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-string-bikini-front.jpg?v=1798036835",
+     "cherry-kiss-string-bikini-back.jpg?v=1798036835"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "cherry-kiss-string-bikini-dots",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-string-bikini-dots-front.jpg?v=1798036836",
+     "cherry-kiss-string-bikini-dots-back.jpg?v=1798036836"
+    ],
+    "top": "$59",
+    "variant": "Dots"
+   },
+   {
+    "handle": "cherry-kiss-string-bikini-solid-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-string-bikini-solid-bottoms-front.jpg?v=1798036837",
+     "cherry-kiss-string-bikini-solid-bottoms-back.jpg?v=1798036837"
+    ],
+    "top": "$59",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "cherry-kiss-bandeau-bikini-dot-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-bandeau-bikini-dot-bottoms-front.jpg?v=1798036833",
+     "cherry-kiss-bandeau-bikini-dot-bottoms-back.jpg?v=1798036833"
+    ],
+    "top": "$65",
+    "variant": "Dot Bottoms"
+   },
+   {
+    "handle": "cherry-kiss-bandeau-bikini-dot-top",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-bandeau-bikini-dot-top-front.jpg?v=1798036833",
+     "cherry-kiss-bandeau-bikini-dot-top-back.jpg?v=1798036833"
+    ],
+    "top": "$65",
+    "variant": "Dot Top"
+   },
+   {
+    "handle": "cherry-kiss-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-bandeau-bikini-front.jpg?v=1798036835",
+     "cherry-kiss-bandeau-bikini-back.jpg?v=1798036834"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "cherry-kiss-bandeau-bikini-dots",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-bandeau-bikini-dots-front.jpg?v=1798036836",
+     "cherry-kiss-bandeau-bikini-dots-back.jpg?v=1798036836"
+    ],
+    "top": "$65",
+    "variant": "Dots"
+   },
+   {
+    "handle": "cherry-kiss-bandeau-bikini-solid-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-kiss-bandeau-bikini-solid-bottoms-front.jpg?v=1798036837",
+     "cherry-kiss-bandeau-bikini-solid-bottoms-back.jpg?v=1798036837"
+    ],
+    "top": "$65",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "cherry-fuse-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-fuse-swim-trunks-front.jpg?v=1798036458",
+     "cherry-fuse-swim-trunks-back.jpg?v=1798036458"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "cherry-fuse-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "cherry-fuse-board-shorts-flat-front.jpg?v=1798036459",
+     "cherry-fuse-board-shorts-flat-back.jpg?v=1798036459"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "cherry-kiss-ruffle-one-piece-swimsuit-dot-ruffle",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "cherry-kiss-ruffle-one-piece-swimsuit-dot-ruffle-flat-front.jpg?v=1798036837",
+     "cherry-kiss-ruffle-one-piece-swimsuit-dot-ruffle-flat-back.jpg?v=1798036837"
+    ],
+    "variant": "Dot Ruffle"
+   },
+   {
+    "handle": "cherry-kiss-ruffle-one-piece-swimsuit-dot-body",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "cherry-kiss-ruffle-one-piece-swimsuit-dot-body-flat-front.jpg?v=1798036837",
+     "cherry-kiss-ruffle-one-piece-swimsuit-dot-body-flat-back.jpg?v=1798036837"
+    ],
+    "variant": "Dot Body"
+   },
+   {
+    "handle": "cherry-kiss-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "cherry-kiss-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-front.jpg?v=1798036838",
+     "cherry-kiss-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-back.jpg?v=1798036838"
+    ],
+    "variant": "Pinstripe Ruffle"
+   },
+   {
+    "handle": "cherry-kiss-ruffle-one-piece-swimsuit-solid-body",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "cherry-kiss-ruffle-one-piece-swimsuit-solid-body-flat-front.jpg?v=1798036838",
+     "cherry-kiss-ruffle-one-piece-swimsuit-solid-body-flat-back.jpg?v=1798036838"
+    ],
+    "variant": "Solid Body"
+   },
+   {
+    "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-sleeves-front.jpg?v=1798036838",
+     "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-sleeves-back.jpg?v=1798036839"
+    ],
+    "variant": "Dot Sleeves"
+   },
+   {
+    "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-top",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-top-front.jpg?v=1798036839",
+     "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-top-back.jpg?v=1798036839"
+    ],
+    "variant": "Dot Top"
+   },
+   {
+    "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-ghost-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "cherry-kiss-long-sleeve-two-piece-swimsuit-ghost-sleeves-front.jpg?v=1798036840",
+     "cherry-kiss-long-sleeve-two-piece-swimsuit-ghost-sleeves-back.jpg?v=1798036840"
+    ],
+    "variant": "Ghost Sleeves"
+   },
+   {
+    "handle": "cherry-kiss-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "cherry-kiss-swim-dress-flat-front.jpg?v=1798036840",
+     "cherry-kiss-swim-dress-flat-back.jpg?v=1798036840"
+    ]
+   },
+   {
+    "handle": "cherry-kiss-swim-coverup-ghost-dots",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "cherry-kiss-swim-coverup-ghost-dots-front.jpg?v=1798036840",
+     "cherry-kiss-swim-coverup-ghost-dots-back.jpg?v=1798036839"
+    ],
+    "variant": "Ghost Dots"
+   },
+   {
+    "handle": "cherry-kiss-swim-coverup-dots",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "cherry-kiss-swim-coverup-dots-front.jpg?v=1798036840",
+     "cherry-kiss-swim-coverup-dots-back.jpg?v=1798036840"
+    ],
+    "variant": "Dots"
+   },
+   {
+    "handle": "cherry-kiss-swim-coverup-ghost-print",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "cherry-kiss-swim-coverup-ghost-print-front.jpg?v=1798036840",
+     "cherry-kiss-swim-coverup-ghost-print-back.jpg?v=1798036840"
+    ],
+    "variant": "Ghost Print"
+   }
+  ]
+ },
+ {
+  "n": "08",
+  "title": "Freedom of Choice",
+  "hers": "Forbidden Fruit",
+  "his": "Fig Leaf",
+  "line": "Hers: Forbidden Fruit, pomegranates, peaches, figs and cherries in deep green leaves. His: Fig Leaf, fig leaves and purple figs on deep green.",
+  "pieces": [
+   {
+    "handle": "forbidden-fruit-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "forbidden-fruit-one-piece-swimsuit-front.jpg?v=1798036841",
+     "forbidden-fruit-one-piece-swimsuit-back.jpg?v=1798036841"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "forbidden-fruit-one-piece-swimsuit-leaves",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "forbidden-fruit-one-piece-swimsuit-leaves-front.jpg?v=1798036842",
+     "forbidden-fruit-one-piece-swimsuit-leaves-back.jpg?v=1798036842"
+    ],
+    "top": "$53",
+    "variant": "Leaves"
+   },
+   {
+    "handle": "forbidden-fruit-one-piece-swimsuit-pinstripe",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "forbidden-fruit-one-piece-swimsuit-pinstripe-front.jpg?v=1798036842",
+     "forbidden-fruit-one-piece-swimsuit-pinstripe-back.jpg?v=1798036842"
+    ],
+    "top": "$53",
+    "variant": "Pinstripe"
+   },
+   {
+    "handle": "forbidden-fruit-high-waisted-bikini-leaves",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "forbidden-fruit-high-waisted-bikini-leaves-front.jpg?v=1798036842",
+     "forbidden-fruit-high-waisted-bikini-leaves-back.jpg?v=1798036842"
+    ],
+    "top": "$63",
+    "variant": "Leaves"
+   },
+   {
+    "handle": "forbidden-fruit-high-waisted-bikini-ghost-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "forbidden-fruit-high-waisted-bikini-ghost-bottoms-front.jpg?v=1798036843",
+     "forbidden-fruit-high-waisted-bikini-ghost-bottoms-back.jpg?v=1798036843"
+    ],
+    "top": "$63",
+    "variant": "Ghost Bottoms"
+   },
+   {
+    "handle": "forbidden-fruit-high-waisted-bikini-solid-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "forbidden-fruit-high-waisted-bikini-solid-bottoms-front.jpg?v=1798036844",
+     "forbidden-fruit-high-waisted-bikini-solid-bottoms-back.jpg?v=1798036844"
+    ],
+    "top": "$63",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "forbidden-fruit-string-bikini-leaves",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "forbidden-fruit-string-bikini-leaves-front.jpg?v=1798036843",
+     "forbidden-fruit-string-bikini-leaves-back.jpg?v=1798036843"
+    ],
+    "top": "$59",
+    "variant": "Leaves"
+   },
+   {
+    "handle": "forbidden-fruit-string-bikini-ghost-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "forbidden-fruit-string-bikini-ghost-bottoms-front.jpg?v=1798036844",
+     "forbidden-fruit-string-bikini-ghost-bottoms-back.jpg?v=1798036843"
+    ],
+    "top": "$59",
+    "variant": "Ghost Bottoms"
+   },
+   {
+    "handle": "forbidden-fruit-string-bikini-solid-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "forbidden-fruit-string-bikini-solid-bottoms-front.jpg?v=1798036845",
+     "forbidden-fruit-string-bikini-solid-bottoms-back.jpg?v=1798036845"
+    ],
+    "top": "$59",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "forbidden-fruit-bandeau-bikini-leaves",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "forbidden-fruit-bandeau-bikini-leaves-front.jpg?v=1798036842",
+     "forbidden-fruit-bandeau-bikini-leaves-back.jpg?v=1798036842"
+    ],
+    "top": "$65",
+    "variant": "Leaves"
+   },
+   {
+    "handle": "forbidden-fruit-bandeau-bikini-ghost-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "forbidden-fruit-bandeau-bikini-ghost-bottoms-front.jpg?v=1798036843",
+     "forbidden-fruit-bandeau-bikini-ghost-bottoms-back.jpg?v=1798036843"
+    ],
+    "top": "$65",
+    "variant": "Ghost Bottoms"
+   },
+   {
+    "handle": "forbidden-fruit-bandeau-bikini-solid-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "forbidden-fruit-bandeau-bikini-solid-bottoms-front.jpg?v=1798036845",
+     "forbidden-fruit-bandeau-bikini-solid-bottoms-back.jpg?v=1798036845"
+    ],
+    "top": "$65",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "fig-leaf-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "fig-leaf-swim-trunks-front.jpg?v=1798036841",
+     "fig-leaf-swim-trunks-back.jpg?v=1798036841"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "fig-leaf-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "fig-leaf-board-shorts-flat-front.jpg?v=1798036841",
+     "fig-leaf-board-shorts-flat-back.jpg?v=1798036841"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "forbidden-fruit-ruffle-one-piece-swimsuit-leaf-body",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "forbidden-fruit-ruffle-one-piece-swimsuit-leaf-body-flat-front.jpg?v=1798036845",
+     "forbidden-fruit-ruffle-one-piece-swimsuit-leaf-body-flat-back.jpg?v=1798036845"
+    ],
+    "variant": "Leaf Body"
+   },
+   {
+    "handle": "forbidden-fruit-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "forbidden-fruit-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-front.jpg?v=1798036846",
+     "forbidden-fruit-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-back.jpg?v=1798036846"
+    ],
+    "variant": "Pinstripe Ruffle"
+   },
+   {
+    "handle": "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-sleeves-front.jpg?v=1798036846",
+     "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-sleeves-back.jpg?v=1798036846"
+    ],
+    "variant": "Leaf Sleeves"
+   },
+   {
+    "handle": "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-top",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-top-front.jpg?v=1798036846",
+     "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-top-back.jpg?v=1798036846"
+    ],
+    "variant": "Leaf Top"
+   },
+   {
+    "handle": "forbidden-fruit-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "forbidden-fruit-swim-dress-flat-front.jpg?v=1798036847",
+     "forbidden-fruit-swim-dress-flat-back.jpg?v=1798036847"
+    ]
+   },
+   {
+    "handle": "forbidden-fruit-swim-coverup-ghost-leaves",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "forbidden-fruit-swim-coverup-ghost-leaves-front.jpg?v=1798036846",
+     "forbidden-fruit-swim-coverup-ghost-leaves-back.jpg?v=1798036846"
+    ],
+    "variant": "Ghost Leaves"
+   },
+   {
+    "handle": "forbidden-fruit-swim-coverup-leaves",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "forbidden-fruit-swim-coverup-leaves-front.jpg?v=1798036847",
+     "forbidden-fruit-swim-coverup-leaves-back.jpg?v=1798036847"
+    ],
+    "variant": "Leaves"
+   }
+  ]
+ },
+ {
+  "n": "09",
+  "title": "Freedom of Secrets",
+  "hers": "Keyhole",
+  "his": "Skeleton Key",
+  "line": "Hers: Keyhole, gold-framed keyholes on deep violet, each one opening on a different view. His: Skeleton Key, gold skeleton keys and pink padlocks on deep violet.",
+  "pieces": [
+   {
+    "handle": "keyhole-one-piece-swimsuit",
+    "garment": "One-piece swimsuit",
+    "kind": "op",
+    "price": "$49",
+    "top": "$53",
+    "sizes": "XS–3XL",
+    "img": [
+     "keyhole-one-piece-swimsuit-front_4d1c7c64-5234-4cc0-a6cd-48efa4add4e8.jpg?v=1797996957",
+     "keyhole-one-piece-swimsuit-back_ee037993-ac98-465a-8155-3e816c666f00.jpg?v=1797996957"
+    ]
+   },
+   {
+    "handle": "keyhole-high-waisted-bikini",
+    "garment": "High-waisted bikini",
+    "kind": "hw",
+    "price": "$59",
+    "top": "$63",
+    "sizes": "XS–3XL",
+    "img": [
+     "keyhole-high-waisted-bikini-front_48187f73-96c5-4aa8-b740-fad2984b56a2.jpg?v=1797996957",
+     "keyhole-high-waisted-bikini-back_b3c255d6-6f11-4961-b812-fcbef50f1434.jpg?v=1797996957"
+    ]
+   },
+   {
+    "handle": "keyhole-string-bikini",
+    "garment": "String bikini",
+    "kind": "st",
+    "price": "$49",
+    "top": "$59",
+    "sizes": "2XS–6XL",
+    "img": [
+     "keyhole-string-bikini-front_d5c4ca0d-4dfd-4292-ad99-c9c097334149.jpg?v=1797996957",
+     "keyhole-string-bikini-back_773cf062-cd65-4fbb-b344-48d000671b57.jpg?v=1797996957"
+    ]
+   },
+   {
+    "handle": "keyhole-bandeau-bikini",
+    "garment": "Bandeau bikini",
+    "kind": "bd",
+    "price": "$55",
+    "top": "$65",
+    "sizes": "2XS–6XL",
+    "img": [
+     "keyhole-bandeau-bikini-front_d755c827-b9ff-4a31-abd6-3c1f92751ea6.jpg?v=1797996957",
+     "keyhole-bandeau-bikini-back_cfa3f245-72a6-4153-85d0-856c2593a0c3.jpg?v=1797996957"
+    ]
+   },
+   {
+    "handle": "skeleton-key-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "skeleton-key-swim-trunks-front.jpg?v=1798036847",
+     "skeleton-key-swim-trunks-back.jpg?v=1798036847"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "skeleton-key-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "skeleton-key-board-shorts-flat-front.jpg?v=1798036847",
+     "skeleton-key-board-shorts-flat-back.jpg?v=1798036847"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "keyhole-ruffle-one-piece-swimsuit",
+    "garment": "Ruffle one-piece",
+    "kind": "rop",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "keyhole-ruffle-one-piece-swimsuit-flat-front_791a152d-7220-4249-8cc8-bcbdc24adc61.jpg?v=1797979612",
+     "keyhole-ruffle-one-piece-swimsuit-flat-back_d6fcdeca-b202-4066-99fb-33e83799eb09.jpg?v=1797979612"
+    ]
+   },
+   {
+    "handle": "keyhole-long-sleeve-two-piece-swimsuit",
+    "garment": "Long sleeve two-piece",
+    "kind": "ls2",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "keyhole-long-sleeve-two-piece-swimsuit-front_6669535c-d570-4892-a9ab-324f3dc80d3c.jpg?v=1797979612",
+     "keyhole-long-sleeve-two-piece-swimsuit-back_46e8f226-8051-4b5c-8e5b-2b6ec551eba8.jpg?v=1797979612"
+    ]
+   },
+   {
+    "handle": "keyhole-swim-dress",
+    "garment": "Swim dress",
+    "kind": "sdr",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "keyhole-swim-dress-flat-front_22047f23-5ea3-4947-b219-149fb93bae7d.jpg?v=1797997689",
+     "keyhole-swim-dress-flat-back_1e711d86-4dfd-4d5d-a86e-4e60666f8651.jpg?v=1797997690"
+    ]
+   },
+   {
+    "handle": "keyhole-swim-coverup",
+    "garment": "Swim coverup",
+    "kind": "cov",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "keyhole-swim-coverup-front_30fd63c5-843d-491f-9419-8dd7bb4bb100.jpg?v=1797979613",
+     "keyhole-swim-coverup-back_997b9f12-2373-43b8-8652-95a00eb3ebd7.jpg?v=1797979613"
+    ]
+   }
+  ]
+ },
+ {
+  "n": "10",
+  "title": "Freedom of Time",
+  "hers": "Hourglass",
+  "his": "Bottom Time",
+  "line": "Hers: Hourglass, hourglass curves running top to bottom in plum, pink, orange and cream. His: Bottom Time, dive watches on deep plum, no two reading the same time.",
+  "pieces": [
+   {
+    "handle": "hourglass-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "hourglass-one-piece-swimsuit-front.jpg?v=1798036848",
+     "hourglass-one-piece-swimsuit-back.jpg?v=1798036848"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "hourglass-one-piece-swimsuit-pinstripe",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "hourglass-one-piece-swimsuit-pinstripe-front.jpg?v=1798036849",
+     "hourglass-one-piece-swimsuit-pinstripe-back.jpg?v=1798036848"
+    ],
+    "top": "$53",
+    "variant": "Pinstripe"
+   },
+   {
+    "handle": "hourglass-one-piece-swimsuit-cream",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "hourglass-one-piece-swimsuit-cream-front.jpg?v=1798036850",
+     "hourglass-one-piece-swimsuit-cream-back.jpg?v=1798036850"
+    ],
+    "top": "$53",
+    "variant": "Cream"
+   },
+   {
+    "handle": "hourglass-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "hourglass-high-waisted-bikini-front.jpg?v=1798036849",
+     "hourglass-high-waisted-bikini-back.jpg?v=1798036849"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "hourglass-high-waisted-bikini-wavy-stripes",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "hourglass-high-waisted-bikini-wavy-stripes-front.jpg?v=1798036850",
+     "hourglass-high-waisted-bikini-wavy-stripes-back.jpg?v=1798036850"
+    ],
+    "top": "$63",
+    "variant": "Wavy Stripes"
+   },
+   {
+    "handle": "hourglass-high-waisted-bikini-solid-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "hourglass-high-waisted-bikini-solid-bottoms-front.jpg?v=1798036851",
+     "hourglass-high-waisted-bikini-solid-bottoms-back.jpg?v=1798036851"
+    ],
+    "top": "$63",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "hourglass-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hourglass-string-bikini-front.jpg?v=1798036850",
+     "hourglass-string-bikini-back.jpg?v=1798036850"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "hourglass-string-bikini-wavy-stripes",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hourglass-string-bikini-wavy-stripes-front.jpg?v=1798036851",
+     "hourglass-string-bikini-wavy-stripes-back.jpg?v=1798036851"
+    ],
+    "top": "$59",
+    "variant": "Wavy Stripes"
+   },
+   {
+    "handle": "hourglass-string-bikini-solid-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hourglass-string-bikini-solid-bottoms-front.jpg?v=1798036852",
+     "hourglass-string-bikini-solid-bottoms-back.jpg?v=1798036852"
+    ],
+    "top": "$59",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "hourglass-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hourglass-bandeau-bikini-front.jpg?v=1798036459",
+     "hourglass-bandeau-bikini-back.jpg?v=1798036459"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "hourglass-bandeau-bikini-wavy-stripes",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hourglass-bandeau-bikini-wavy-stripes-front.jpg?v=1798036851",
+     "hourglass-bandeau-bikini-wavy-stripes-back.jpg?v=1798036851"
+    ],
+    "top": "$65",
+    "variant": "Wavy Stripes"
+   },
+   {
+    "handle": "hourglass-bandeau-bikini-solid-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hourglass-bandeau-bikini-solid-bottoms-front.jpg?v=1798036851",
+     "hourglass-bandeau-bikini-solid-bottoms-back.jpg?v=1798036851"
+    ],
+    "top": "$65",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "bottom-time-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "bottom-time-swim-trunks-front.jpg?v=1798036848",
+     "bottom-time-swim-trunks-back.jpg?v=1798036849"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "bottom-time-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "bottom-time-board-shorts-flat-front.jpg?v=1798036848",
+     "bottom-time-board-shorts-flat-back.jpg?v=1798036848"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "hourglass-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "hourglass-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-front.jpg?v=1798036852",
+     "hourglass-ruffle-one-piece-swimsuit-pinstripe-ruffle-flat-back.jpg?v=1798036852"
+    ],
+    "variant": "Pinstripe Ruffle"
+   },
+   {
+    "handle": "hourglass-ruffle-one-piece-swimsuit-solid-body",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "hourglass-ruffle-one-piece-swimsuit-solid-body-flat-front.jpg?v=1798036852",
+     "hourglass-ruffle-one-piece-swimsuit-solid-body-flat-back.jpg?v=1798036852"
+    ],
+    "variant": "Solid Body"
+   },
+   {
+    "handle": "hourglass-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "hourglass-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves-front.jpg?v=1798036459",
+     "hourglass-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves-back.jpg?v=1798036459"
+    ],
+    "variant": "Wavy Stripe Sleeves"
+   },
+   {
+    "handle": "hourglass-long-sleeve-two-piece-swimsuit-solid-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "hourglass-long-sleeve-two-piece-swimsuit-solid-sleeves-front.jpg?v=1798036852",
+     "hourglass-long-sleeve-two-piece-swimsuit-solid-sleeves-back.jpg?v=1798036852"
+    ],
+    "variant": "Solid Sleeves"
+   },
+   {
+    "handle": "hourglass-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "hourglass-swim-dress-flat-front.jpg?v=1798036854",
+     "hourglass-swim-dress-flat-back.jpg?v=1798036854"
+    ]
+   },
+   {
+    "handle": "hourglass-swim-coverup-wavy-stripes",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "hourglass-swim-coverup-wavy-stripes-front.jpg?v=1798036853",
+     "hourglass-swim-coverup-wavy-stripes-back.jpg?v=1798036853"
+    ],
+    "variant": "Wavy Stripes"
+   },
+   {
+    "handle": "hourglass-swim-coverup-solid-deep-plum",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "hourglass-swim-coverup-solid-deep-plum-front.jpg?v=1798036853",
+     "hourglass-swim-coverup-solid-deep-plum-back.jpg?v=1798036853"
+    ],
+    "variant": "Solid Deep Plum"
+   }
+  ]
+ },
+ {
+  "n": "11",
+  "title": "Freedom of Discovery",
+  "hers": "Pearl Diver",
+  "his": "Hard Hat",
+  "line": "Hers: Pearl Diver, bright scallop shells and strings of pearls on deep navy scales. His: Hard Hat, brass diving helmets, anchors and bubbles on deep navy.",
+  "pieces": [
+   {
+    "handle": "pearl-diver-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "pearl-diver-one-piece-swimsuit-front.jpg?v=1798036855",
+     "pearl-diver-one-piece-swimsuit-back.jpg?v=1798036855"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "pearl-diver-one-piece-swimsuit-pinstripe",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "pearl-diver-one-piece-swimsuit-pinstripe-front.jpg?v=1798036855",
+     "pearl-diver-one-piece-swimsuit-pinstripe-back.jpg?v=1798036855"
+    ],
+    "top": "$53",
+    "variant": "Pinstripe"
+   },
+   {
+    "handle": "pearl-diver-high-waisted-bikini-scales",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "pearl-diver-high-waisted-bikini-scales-front.jpg?v=1798036855",
+     "pearl-diver-high-waisted-bikini-scales-back.jpg?v=1798036855"
+    ],
+    "top": "$63",
+    "variant": "Scales"
+   },
+   {
+    "handle": "pearl-diver-high-waisted-bikini-solid-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "pearl-diver-high-waisted-bikini-solid-bottoms-front.jpg?v=1798036856",
+     "pearl-diver-high-waisted-bikini-solid-bottoms-back.jpg?v=1798036856"
+    ],
+    "top": "$63",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "pearl-diver-string-bikini-scales",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "pearl-diver-string-bikini-scales-front.jpg?v=1798036856",
+     "pearl-diver-string-bikini-scales-back.jpg?v=1798036856"
+    ],
+    "top": "$59",
+    "variant": "Scales"
+   },
+   {
+    "handle": "pearl-diver-string-bikini-solid-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "pearl-diver-string-bikini-solid-bottoms-front.jpg?v=1798036858",
+     "pearl-diver-string-bikini-solid-bottoms-back.jpg?v=1798036858"
+    ],
+    "top": "$59",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "pearl-diver-bandeau-bikini-scales",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "pearl-diver-bandeau-bikini-scales-front.jpg?v=1798036856",
+     "pearl-diver-bandeau-bikini-scales-back.jpg?v=1798036856"
+    ],
+    "top": "$65",
+    "variant": "Scales"
+   },
+   {
+    "handle": "pearl-diver-bandeau-bikini-solid-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "pearl-diver-bandeau-bikini-solid-bottoms-front.jpg?v=1798036857",
+     "pearl-diver-bandeau-bikini-solid-bottoms-back.jpg?v=1798036857"
+    ],
+    "top": "$65",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "hard-hat-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hard-hat-swim-trunks-front.jpg?v=1798036854",
+     "hard-hat-swim-trunks-back.jpg?v=1798036854"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "hard-hat-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "hard-hat-board-shorts-flat-front.jpg?v=1798036855",
+     "hard-hat-board-shorts-flat-back.jpg?v=1798036855"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "pearl-diver-ruffle-one-piece-swimsuit",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "pearl-diver-ruffle-one-piece-swimsuit-flat-front.jpg?v=1798036857",
+     "pearl-diver-ruffle-one-piece-swimsuit-flat-back.jpg?v=1798036857"
+    ]
+   },
+   {
+    "handle": "pearl-diver-long-sleeve-two-piece-swimsuit-scale-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "pearl-diver-long-sleeve-two-piece-swimsuit-scale-sleeves-front.jpg?v=1798036858",
+     "pearl-diver-long-sleeve-two-piece-swimsuit-scale-sleeves-back.jpg?v=1798036858"
+    ],
+    "variant": "Scale Sleeves"
+   },
+   {
+    "handle": "pearl-diver-long-sleeve-two-piece-swimsuit-solid-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "pearl-diver-long-sleeve-two-piece-swimsuit-solid-sleeves-front.jpg?v=1798036858",
+     "pearl-diver-long-sleeve-two-piece-swimsuit-solid-sleeves-back.jpg?v=1798036858"
+    ],
+    "variant": "Solid Sleeves"
+   },
+   {
+    "handle": "pearl-diver-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "pearl-diver-swim-dress-flat-front.jpg?v=1798036859",
+     "pearl-diver-swim-dress-flat-back.jpg?v=1798036859"
+    ]
+   },
+   {
+    "handle": "pearl-diver-swim-coverup",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "pearl-diver-swim-coverup-front.jpg?v=1798036858",
+     "pearl-diver-swim-coverup-back.jpg?v=1798036858"
+    ]
+   }
+  ]
+ },
+ {
+  "n": "12",
+  "title": "Freedom of the Sea",
+  "hers": "Suit Optional",
+  "his": "Trunks Overboard",
+  "line": "Hers: Suit Optional, moonlit blue waves, and the swimwear somebody left floating in them. His: Trunks Overboard, bright swim trunks drifting on dark blue waves.",
+  "pieces": [
+   {
+    "handle": "suit-optional-one-piece-swimsuit",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "suit-optional-one-piece-swimsuit-front.jpg?v=1798036860",
+     "suit-optional-one-piece-swimsuit-back.jpg?v=1798036860"
+    ],
+    "top": "$53"
+   },
+   {
+    "handle": "suit-optional-one-piece-swimsuit-waves",
+    "kind": "op",
+    "garment": "One-piece swimsuit",
+    "price": "$49",
+    "sizes": "XS–3XL",
+    "img": [
+     "suit-optional-one-piece-swimsuit-waves-front.jpg?v=1798036860",
+     "suit-optional-one-piece-swimsuit-waves-back.jpg?v=1798036860"
+    ],
+    "top": "$53",
+    "variant": "Waves"
+   },
+   {
+    "handle": "suit-optional-high-waisted-bikini",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "suit-optional-high-waisted-bikini-front.jpg?v=1798036860",
+     "suit-optional-high-waisted-bikini-back.jpg?v=1798036860"
+    ],
+    "top": "$63"
+   },
+   {
+    "handle": "suit-optional-high-waisted-bikini-waves",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "suit-optional-high-waisted-bikini-waves-front.jpg?v=1798036861",
+     "suit-optional-high-waisted-bikini-waves-back.jpg?v=1798036861"
+    ],
+    "top": "$63",
+    "variant": "Waves"
+   },
+   {
+    "handle": "suit-optional-high-waisted-bikini-solid-bottoms",
+    "kind": "hw",
+    "garment": "High-waisted bikini",
+    "price": "$59",
+    "sizes": "XS–3XL",
+    "img": [
+     "suit-optional-high-waisted-bikini-solid-bottoms-front.jpg?v=1798036862",
+     "suit-optional-high-waisted-bikini-solid-bottoms-back.jpg?v=1798036862"
+    ],
+    "top": "$63",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "suit-optional-string-bikini",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "suit-optional-string-bikini-front.jpg?v=1798036861",
+     "suit-optional-string-bikini-back.jpg?v=1798036861"
+    ],
+    "top": "$59"
+   },
+   {
+    "handle": "suit-optional-string-bikini-waves",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "suit-optional-string-bikini-waves-front.jpg?v=1798036862",
+     "suit-optional-string-bikini-waves-back.jpg?v=1798036862"
+    ],
+    "top": "$59",
+    "variant": "Waves"
+   },
+   {
+    "handle": "suit-optional-string-bikini-solid-bottoms",
+    "kind": "st",
+    "garment": "String bikini",
+    "price": "$49",
+    "sizes": "2XS–6XL",
+    "img": [
+     "suit-optional-string-bikini-solid-bottoms-front.jpg?v=1798036863",
+     "suit-optional-string-bikini-solid-bottoms-back.jpg?v=1798036863"
+    ],
+    "top": "$59",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "suit-optional-bandeau-bikini",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "suit-optional-bandeau-bikini-front.jpg?v=1798036860",
+     "suit-optional-bandeau-bikini-back.jpg?v=1798036860"
+    ],
+    "top": "$65"
+   },
+   {
+    "handle": "suit-optional-bandeau-bikini-waves",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "suit-optional-bandeau-bikini-waves-front.jpg?v=1798036862",
+     "suit-optional-bandeau-bikini-waves-back.jpg?v=1798036862"
+    ],
+    "top": "$65",
+    "variant": "Waves"
+   },
+   {
+    "handle": "suit-optional-bandeau-bikini-solid-bottoms",
+    "kind": "bd",
+    "garment": "Bandeau bikini",
+    "price": "$55",
+    "sizes": "2XS–6XL",
+    "img": [
+     "suit-optional-bandeau-bikini-solid-bottoms-front.jpg?v=1798036863",
+     "suit-optional-bandeau-bikini-solid-bottoms-back.jpg?v=1798036863"
+    ],
+    "top": "$65",
+    "variant": "Solid Bottoms"
+   },
+   {
+    "handle": "trunks-overboard-swim-trunks",
+    "kind": "tr",
+    "garment": "Swim trunks",
+    "price": "$68",
+    "sizes": "2XS–6XL",
+    "img": [
+     "trunks-overboard-swim-trunks-front.jpg?v=1798036859",
+     "trunks-overboard-swim-trunks-back.jpg?v=1798036859"
+    ],
+    "top": "$78"
+   },
+   {
+    "handle": "trunks-overboard-board-shorts",
+    "kind": "bs",
+    "garment": "Board shorts",
+    "price": "$72",
+    "sizes": "2XS–6XL",
+    "img": [
+     "trunks-overboard-board-shorts-flat-front.jpg?v=1798036859",
+     "trunks-overboard-board-shorts-flat-back.jpg?v=1798036859"
+    ],
+    "top": "$82"
+   },
+   {
+    "handle": "suit-optional-ruffle-one-piece-swimsuit",
+    "kind": "rop",
+    "garment": "Ruffle one-piece",
+    "price": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "suit-optional-ruffle-one-piece-swimsuit-flat-front.jpg?v=1798036863",
+     "suit-optional-ruffle-one-piece-swimsuit-flat-back.jpg?v=1798036863"
+    ]
+   },
+   {
+    "handle": "suit-optional-long-sleeve-two-piece-swimsuit-wave-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "suit-optional-long-sleeve-two-piece-swimsuit-wave-sleeves-front.jpg?v=1798036864",
+     "suit-optional-long-sleeve-two-piece-swimsuit-wave-sleeves-back.jpg?v=1798036864"
+    ],
+    "variant": "Wave Sleeves"
+   },
+   {
+    "handle": "suit-optional-long-sleeve-two-piece-swimsuit-solid-sleeves",
+    "kind": "ls2",
+    "garment": "Long sleeve two-piece",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "suit-optional-long-sleeve-two-piece-swimsuit-solid-sleeves-front.jpg?v=1798036864",
+     "suit-optional-long-sleeve-two-piece-swimsuit-solid-sleeves-back.jpg?v=1798036864"
+    ],
+    "variant": "Solid Sleeves"
+   },
+   {
+    "handle": "suit-optional-swim-dress",
+    "kind": "sdr",
+    "garment": "Swim dress",
+    "price": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "suit-optional-swim-dress-flat-front.jpg?v=1798036865",
+     "suit-optional-swim-dress-flat-back.jpg?v=1798036865"
+    ]
+   },
+   {
+    "handle": "suit-optional-swim-coverup-waves",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "suit-optional-swim-coverup-waves-front.jpg?v=1798036864",
+     "suit-optional-swim-coverup-waves-back.jpg?v=1798036864"
+    ],
+    "variant": "Waves"
+   },
+   {
+    "handle": "suit-optional-swim-coverup-ghost-print",
+    "kind": "cov",
+    "garment": "Swim coverup",
+    "price": "$39",
+    "sizes": "One size",
+    "img": [
+     "suit-optional-swim-coverup-ghost-print-front.jpg?v=1798036864",
+     "suit-optional-swim-coverup-ghost-print-back.jpg?v=1798036864"
+    ],
+    "variant": "Ghost Print"
+   }
+  ]
+ }
+]
