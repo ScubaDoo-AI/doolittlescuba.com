@@ -26,6 +26,7 @@ def words(text, pair, esc):
     q = (lambda s: html.escape(s, quote=False)) if esc else (lambda s: s)
     p, t = q(pair), q(tale(pair))
     for a, b in ((f'Part of the {p} his-and-hers swim pair', f'Part of {t}, a his-and-hers swim pair'),
+                 (f'Part of the {p.removeprefix("The ")} his-and-hers swim pair', f'Part of {t}, a his-and-hers swim pair'),   # set 22
                  (f'More of the {p} pair for her', f'More of {t} for her'),
                  (f'to go with the {p} pair', f'to go with {t}')):
         text = text.replace(a, b)
