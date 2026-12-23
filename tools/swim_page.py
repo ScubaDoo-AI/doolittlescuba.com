@@ -43,11 +43,13 @@ KINDS = [('op', 'One-piece swimsuit', '$49', '$53', 'XS–3XL'),
          ('bs', 'Board shorts', '$72', '$82', '2XS–6XL')]
 # 11 Dec 2026: the Coming soon pieces. key, garment, price, sizes
 KK = json.load(open(os.path.join(ROOT, 'tools', 'kk_swim.json'), encoding='utf-8'))
+# 22 Dec 2026 (Eric: "Publish all 41"): the swim dress in every pair, $59, Coming soon
+KK += json.load(open(os.path.join(ROOT, 'tools', 'kk_swim_dress.json'), encoding='utf-8'))
 KKIMG = json.load(open(os.path.join(ROOT, 'tools', 'kk_swim_images.json'), encoding='utf-8'))
 # 22 Dec 2026: single patterns for her, outside the pairs. No file, no section. Written when their listings go live.
 PATF = os.path.join(ROOT, 'tools', 'pattern_swim.json')
 PAT = json.load(open(PATF, encoding='utf-8')) if os.path.exists(PATF) else []
-KK_KINDS = {'rop': ('Ruffle one-piece', '$49', 'XS–2XL'), 'ls2': ('Long sleeve two-piece', '$59', 'S–2XL'), 'cov': ('Swim coverup', '$39', 'One size')}
+KK_KINDS = {'rop': ('Ruffle one-piece', '$49', 'XS–2XL'), 'ls2': ('Long sleeve two-piece', '$59', 'S–2XL'), 'sdr': ('Swim dress', '$59', 'S–2XL'), 'cov': ('Swim coverup', '$39', 'One size')}
 STYLE_KEYS = [k[0] for k in KINDS] + list(KK_KINDS)
 E = html.escape
 
@@ -221,9 +223,9 @@ def main_block():
     <section id="pairs" aria-labelledby="pairs-h">
       <div class="head">
         <h2 id="pairs-h">The pairs</h2>
-        <p>Each pair is six pieces: her pattern on a one-piece and on high-waisted, string and bandeau bikini sets, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Coming soon for her in every pair: an off-shoulder ruffle one-piece, a long sleeve two-piece and a coverup made to go with them. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
+        <p>Each pair is six pieces: her pattern on a one-piece and on high-waisted, string and bandeau bikini sets, and his pattern on swim trunks and on board shorts. Buy one piece or both halves. Coming soon for her in every pair: an off-shoulder ruffle one-piece, a long sleeve two-piece, a swim dress and a coverup made to go with them. Tap a piece to see it large; switch a card to <em>Back</em> for the other side.</p>
       </div>
-      <ul class="sw-styles" aria-label="Shop by style"><li><a href="/swim/#pairs" data-style="" data-umami-event="swim-style" data-umami-event-style="all">All pairs</a></li><li><a href="/swim/?style=op#pairs" data-style="op" data-umami-event="swim-style" data-umami-event-style="op">One-piece swimsuits</a></li><li><a href="/swim/?style=rop#pairs" data-style="rop" data-umami-event="swim-style" data-umami-event-style="rop">Ruffle one-pieces</a></li><li><a href="/swim/?style=bikini#pairs" data-style="bikini" data-umami-event="swim-style" data-umami-event-style="bikini">Bikinis</a></li><li><a href="/swim/?style=hw#pairs" data-style="hw" data-umami-event="swim-style" data-umami-event-style="hw">High-waisted</a></li><li><a href="/swim/?style=st#pairs" data-style="st" data-umami-event="swim-style" data-umami-event-style="st">String</a></li><li><a href="/swim/?style=bd#pairs" data-style="bd" data-umami-event="swim-style" data-umami-event-style="bd">Bandeau</a></li><li><a href="/swim/?style=ls2#pairs" data-style="ls2" data-umami-event="swim-style" data-umami-event-style="ls2">Long sleeve two-pieces</a></li><li><a href="/swim/?style=cov#pairs" data-style="cov" data-umami-event="swim-style" data-umami-event-style="cov">Coverups</a></li><li><a href="/swim/?style=tr#pairs" data-style="tr" data-umami-event="swim-style" data-umami-event-style="tr">Swim trunks</a></li><li><a href="/swim/?style=bs#pairs" data-style="bs" data-umami-event="swim-style" data-umami-event-style="bs">Board shorts</a></li></ul>
+      <ul class="sw-styles" aria-label="Shop by style"><li><a href="/swim/#pairs" data-style="" data-umami-event="swim-style" data-umami-event-style="all">All pairs</a></li><li><a href="/swim/?style=op#pairs" data-style="op" data-umami-event="swim-style" data-umami-event-style="op">One-piece swimsuits</a></li><li><a href="/swim/?style=rop#pairs" data-style="rop" data-umami-event="swim-style" data-umami-event-style="rop">Ruffle one-pieces</a></li><li><a href="/swim/?style=bikini#pairs" data-style="bikini" data-umami-event="swim-style" data-umami-event-style="bikini">Bikinis</a></li><li><a href="/swim/?style=hw#pairs" data-style="hw" data-umami-event="swim-style" data-umami-event-style="hw">High-waisted</a></li><li><a href="/swim/?style=st#pairs" data-style="st" data-umami-event="swim-style" data-umami-event-style="st">String</a></li><li><a href="/swim/?style=bd#pairs" data-style="bd" data-umami-event="swim-style" data-umami-event-style="bd">Bandeau</a></li><li><a href="/swim/?style=ls2#pairs" data-style="ls2" data-umami-event="swim-style" data-umami-event-style="ls2">Long sleeve two-pieces</a></li><li><a href="/swim/?style=sdr#pairs" data-style="sdr" data-umami-event="swim-style" data-umami-event-style="sdr">Swim dresses</a></li><li><a href="/swim/?style=cov#pairs" data-style="cov" data-umami-event="swim-style" data-umami-event-style="cov">Coverups</a></li><li><a href="/swim/?style=tr#pairs" data-style="tr" data-umami-event="swim-style" data-umami-event-style="tr">Swim trunks</a></li><li><a href="/swim/?style=bs#pairs" data-style="bs" data-umami-event="swim-style" data-umami-event-style="bs">Board shorts</a></li></ul>
       <ul class="sw-index" aria-label="Jump to a pair">{index}</ul>
 {pairs}
       <p class="tw-shopset" style="margin-top:28px"><a class="btn" href="{SHOP}/collections/his-and-hers-swim" data-umami-event="swim-shop-collection">Shop all {n} pairs</a></p>
@@ -288,7 +290,7 @@ def main_block():
           </dl>
         </div>
       </div>
-      <div class="head" style="margin-top:28px"><h2 id="soon-h">Coming soon</h2><p>Three more pieces for her in every pair. They are listed in the shop so you can see them, and open for orders once their samples pass.</p></div>
+      <div class="head" style="margin-top:28px"><h2 id="soon-h">Coming soon</h2><p>Four more pieces for her in every pair. They are listed in the shop so you can see them, and open for orders once their samples pass.</p></div>
       <div class="sw-three">
         <div>
           <h3>Ruffle one-piece</h3>
@@ -306,6 +308,14 @@ def main_block():
             <dt>Sizes</dt><dd>S to 2XL</dd>
             <dt>Fit</dt><dd>Long sleeve swim top cropped at the waist, with high-waisted bottoms</dd>
             <dt>Fabric</dt><dd>Polyester and spandex</dd>
+            <dt>Price</dt><dd>$59</dd>
+          </dl>
+        </div>
+        <div>
+          <h3>Swim dress</h3>
+          <dl class="sw-specs">
+            <dt>Sizes</dt><dd>S to 2XL</dd>
+            <dt>Fit</dt><dd>Cross-back swim dress with a cutout at the waist and a tie at the back</dd>
             <dt>Price</dt><dd>$59</dd>
           </dl>
         </div>
@@ -351,7 +361,7 @@ SWIM_JS = r'''<script>DS.lightbox();
 (function(){var sec=document.getElementById('pairs'),links=document.querySelectorAll('.sw-styles a');
 function set(k){if(k)sec.setAttribute('data-style',k);else sec.removeAttribute('data-style');
 for(var i=0;i<links.length;i++){if(links[i].getAttribute('data-style')===k)links[i].setAttribute('aria-current','true');else links[i].removeAttribute('aria-current');}}
-var ok={op:1,bikini:1,hw:1,st:1,bd:1,tr:1,bs:1,rop:1,ls2:1,cov:1},q=(/[?&]style=([a-z]+)/.exec(location.search)||[])[1]||'';set(ok[q]?q:'');
+var ok={op:1,bikini:1,hw:1,st:1,bd:1,tr:1,bs:1,rop:1,ls2:1,sdr:1,cov:1},q=(/[?&]style=([a-z]+)/.exec(location.search)||[])[1]||'';set(ok[q]?q:'');
 for(var i=0;i<links.length;i++)links[i].addEventListener('click',function(e){e.preventDefault();var k=this.getAttribute('data-style');set(k);
 try{history.replaceState(null,'',k?'/swim/?style='+k:'/swim/');}catch(x){}});})();</script>'''
 
