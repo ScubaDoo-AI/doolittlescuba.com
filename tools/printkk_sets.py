@@ -330,7 +330,7 @@ def build(manifest, limit=1000, minutes=320, workers=12):
             with lock: st['images'][h] = img
             pa.append({'imageFillingMode': 'cover' if flat else m['fill'], 'imageId': img, 'printAreaCode': codes[a]})
         keep()
-        found = existing(kk, m) if {'rb21', 'rb22'} & set(m['tags']) else None                      # made by an earlier run whose create timed out or whose list was not saved
+        found = existing(kk, m) if {'rb21', 'rb22', 'pat23'} & set(m['tags']) else None                      # made by an earlier run whose create timed out or whose list was not saved
         if found: say('already in PrintKK', m['key'], found)
         body = {'designTags': m['tags'][:10], 'isWhole': whole, 'productCode': m['product'], 'productPrintAreas': pa}
         c, r, task = 200, {}, None
