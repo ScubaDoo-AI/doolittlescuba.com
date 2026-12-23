@@ -89,7 +89,7 @@ jobs:
           PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
           MODE: ${{ inputs.mode || 'run' }}
           ORDER: ${{ inputs.order }}
-          DAYS: ${{ inputs.days || '3' }}
+          DAYS: ${{ inputs.days || '14' }}      # an order released late by the fraud review is still sent
         run: |
           set -o pipefail
           [[ "$ORDER" =~ ^#?[0-9]*$ && "$DAYS" =~ ^[0-9]+$ ]] || { echo "::error::bad input"; exit 1; }
