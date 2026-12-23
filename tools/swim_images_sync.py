@@ -16,11 +16,7 @@ def shop(coll):
             for i in p['images']: a, _, v = i['src'].rsplit('/', 1)[1].partition('?v='); ver[a] = v
         if len(ps) < 250: return
         n += 1
-for c in ('his-and-hers-swim', 'swim-ruffle-one-pieces', 'swim-long-sleeve-two-pieces', 'swim-coverups'): shop(c)
-for e in json.load(open(os.path.join(ROOT, 'tools', 'kk_swim_dress.json'), encoding='utf-8')):   # the swim dresses have no collection
-    u = f'https://shop.doolittlescuba.com/products/{e["handle"]}.json?t={int(time.time())}'
-    for i in json.load(urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0'}), timeout=60))['product']['images']:
-        a, _, v = i['src'].rsplit('/', 1)[1].partition('?v='); ver[a] = v
+for c in ('his-and-hers-swim', 'swim-ruffle-one-pieces', 'swim-long-sleeve-two-pieces', 'swim-coverups', 'swim-dresses'): shop(c)
 print('shop photos', len(ver)); lost = set()
 for f in ('tools/swim.json', 'tools/kk_swim_images.json', 'index.html'):
     s = open(os.path.join(ROOT, f), encoding='utf-8').read(); n = [0, 0]
