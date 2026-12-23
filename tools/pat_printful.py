@@ -10,7 +10,7 @@ import os, sys, json, time, urllib.request
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import sealed
 lst, out, add = sealed.read(sys.argv[1]), sys.argv[2], sys.argv[3:] != ['mockups']
-sys.argv = ['swim_mockups.py', 'none']                      # its helpers only
+PATH = sys.argv[1]; sys.argv = ['swim_mockups.py', 'none']                      # its helpers only
 src = open(os.path.join(HERE, 'swim_mockups.py')).read(); ns = {'__file__': os.path.join(HERE, 'swim_mockups.py')}
 exec(src[:src.index("if sys.argv[1] == 'list':")], ns)
 exec(next(l for l in src.splitlines() if l.startswith('OPTIONS = ')), ns); OPTIONS = ns['OPTIONS']      # the views the listings use
@@ -34,16 +34,19 @@ def blank(ref):
 
 
 def library():
-    """what Printful made of the files: they are fetched after the request that adds them, so look again later"""
-    want = {n + '.pdf' for s in lst['suits'].values() for _, _, n in s['files'].values()}; got = {}
-    for off in range(0, 6000, 100):
-        r = call(f'/files?limit=100&offset={off}').get('result') or []
-        for f in r:
-            if f.get('filename') in want: got.setdefault(f['filename'], (f.get('status'), f.get('width'), f.get('height')))
-        if len(r) < 100 or len(got) == len(want): break
-    wrong = {n: v for n, v in got.items() if v[0] != 'ok'}
-    print('library:', len(got), 'of', len(want), 'files,', len(wrong), 'not ok', wrong, 'missing', sorted(want - set(got))[:40], flush=True)
-    index['library'] = got; return len(wrong) + len(want - set(got))
+    """what Printful made of the files: it fetches them after the request that adds them, so look again later.
+    The ids come from the run that added them (its index.json, saved as <list name>_files.json with _printful left out)"""
+    p = PATH.replace('_printful.json', '_files.json')
+    if not os.path.exists(p): print('no file ids to check'); return 0
+    from collections import Counter
+    from concurrent.futures import ThreadPoolExecutor
+    want = {s['files'][t][2]: blank(s['like'])[2][t] for s in lst['suits'].values() for t in s['files']}
+    ids = json.load(open(p))
+    with ThreadPoolExecutor(4) as ex: got = dict(zip(ids, ex.map(lambda i: call(f'/files/{i}').get('result'), ids.values())))
+    wrong = [(n, f if not isinstance(f, dict) else (f.get('status'), f.get('width'), f.get('height'), want.get(n)))
+             for n, f in got.items() if not isinstance(f, dict) or f.get('status') != 'ok' or abs(f['width'] / f['height'] - want[n][0] / want[n][1]) > .003]
+    print('library:', Counter(f.get('status') if isinstance(f, dict) else 'none' for f in got.values()), 'missing', sorted(set(want) - set(got)), 'wrong', wrong[:40], flush=True)
+    return len(wrong) + len(set(want) - set(got))
 
 
 if not add: bad += library()
