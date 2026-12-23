@@ -1,0 +1,105 @@
+[
+ {
+  "name": "Keyhole",
+  "code": "PAT-09",
+  "line": "Gold-framed keyholes on deep violet, each one opening on a different view. Eight suits for her, listed in the shop so you can see them.",
+  "pieces": [
+   {
+    "handle": "keyhole-one-piece-swimsuit",
+    "garment": "One-piece",
+    "kind": "op",
+    "price": "$49",
+    "top": "$53",
+    "sizes": "XS–3XL",
+    "img": [
+     "keyhole-one-piece-swimsuit-front_4d1c7c64-5234-4cc0-a6cd-48efa4add4e8.jpg?v=1797979692",
+     "keyhole-one-piece-swimsuit-back_ee037993-ac98-465a-8155-3e816c666f00.jpg?v=1797979692"
+    ]
+   },
+   {
+    "handle": "keyhole-high-waisted-bikini",
+    "garment": "High-waisted bikini",
+    "kind": "hw",
+    "price": "$59",
+    "top": "$63",
+    "sizes": "XS–3XL",
+    "img": [
+     "keyhole-high-waisted-bikini-front_48187f73-96c5-4aa8-b740-fad2984b56a2.jpg?v=1797979693",
+     "keyhole-high-waisted-bikini-back_b3c255d6-6f11-4961-b812-fcbef50f1434.jpg?v=1797979694"
+    ]
+   },
+   {
+    "handle": "keyhole-string-bikini",
+    "garment": "String bikini",
+    "kind": "st",
+    "price": "$49",
+    "top": "$59",
+    "sizes": "2XS–6XL",
+    "img": [
+     "keyhole-string-bikini-front_d5c4ca0d-4dfd-4292-ad99-c9c097334149.jpg?v=1797979695",
+     "keyhole-string-bikini-back_773cf062-cd65-4fbb-b344-48d000671b57.jpg?v=1797979695"
+    ]
+   },
+   {
+    "handle": "keyhole-bandeau-bikini",
+    "garment": "Bandeau bikini",
+    "kind": "bd",
+    "price": "$55",
+    "top": "$65",
+    "sizes": "2XS–6XL",
+    "img": [
+     "keyhole-bandeau-bikini-front_d755c827-b9ff-4a31-abd6-3c1f92751ea6.jpg?v=1797979694",
+     "keyhole-bandeau-bikini-back_cfa3f245-72a6-4153-85d0-856c2593a0c3.jpg?v=1797979694"
+    ]
+   },
+   {
+    "handle": "keyhole-ruffle-one-piece-swimsuit",
+    "garment": "Ruffle one-piece",
+    "kind": "rop",
+    "price": "$49",
+    "top": "$49",
+    "sizes": "XS–2XL",
+    "img": [
+     "keyhole-ruffle-one-piece-swimsuit-flat-front_791a152d-7220-4249-8cc8-bcbdc24adc61.jpg?v=1797979612",
+     "keyhole-ruffle-one-piece-swimsuit-flat-back_d6fcdeca-b202-4066-99fb-33e83799eb09.jpg?v=1797979612"
+    ]
+   },
+   {
+    "handle": "keyhole-long-sleeve-two-piece-swimsuit",
+    "garment": "Long sleeve two-piece",
+    "kind": "ls2",
+    "price": "$59",
+    "top": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "keyhole-long-sleeve-two-piece-swimsuit-front_6669535c-d570-4892-a9ab-324f3dc80d3c.jpg?v=1797979612",
+     "keyhole-long-sleeve-two-piece-swimsuit-back_46e8f226-8051-4b5c-8e5b-2b6ec551eba8.jpg?v=1797979612"
+    ]
+   },
+   {
+    "handle": "keyhole-swim-coverup",
+    "garment": "Swim coverup",
+    "kind": "cov",
+    "price": "$39",
+    "top": "$39",
+    "sizes": "One size",
+    "img": [
+     "keyhole-swim-coverup-front_30fd63c5-843d-491f-9419-8dd7bb4bb100.jpg?v=1797979613",
+     "keyhole-swim-coverup-back_997b9f12-2373-43b8-8652-95a00eb3ebd7.jpg?v=1797979613"
+    ]
+   },
+   {
+    "handle": "keyhole-swim-dress",
+    "garment": "Swim dress",
+    "kind": "dr",
+    "price": "$59",
+    "top": "$59",
+    "sizes": "S–2XL",
+    "img": [
+     "keyhole-swim-dress-flat-front_22047f23-5ea3-4947-b219-149fb93bae7d.jpg?v=1797979614",
+     "keyhole-swim-dress-flat-back_1e711d86-4dfd-4d5d-a86e-4e60666f8651.jpg?v=1797979614"
+    ]
+   }
+  ]
+ }
+]
