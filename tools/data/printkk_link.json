@@ -1,0 +1,8742 @@
+[
+ {
+  "product": 10566806470842,
+  "handle": "pressed-kisses-swim-coverup-ghost-hearts",
+  "title": "Pressed Kisses Swim Coverup · Ghost Hearts",
+  "key": "PAT-01-COV-C",
+  "design": "nNngueixPTi",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-01-CVRC",
+    "id": 51639196483770
+   }
+  ]
+ },
+ {
+  "product": 10566806503610,
+  "handle": "pressed-kisses-swim-coverup-ghost-print",
+  "title": "Pressed Kisses Swim Coverup · Ghost Print",
+  "key": "PAT-01-COV-E",
+  "design": "nNnfWdvdDNa",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-01-CVRE",
+    "id": 51639196516538
+   }
+  ]
+ },
+ {
+  "product": 10566806438074,
+  "handle": "pressed-kisses-long-sleeve-two-piece-swimsuit",
+  "title": "Pressed Kisses Long Sleeve Two-Piece Swimsuit",
+  "key": "PAT-01-TWO-F",
+  "design": "nNngbdhHUxX",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-01-LS2-S",
+    "id": 51639196319930
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-01-LS2-M",
+    "id": 51639196352698
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-01-LS2-L",
+    "id": 51639196385466
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-01-LS2-XL",
+    "id": 51639196418234
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-01-LS2-2XL",
+    "id": 51639196451002
+   }
+  ]
+ },
+ {
+  "product": 10566806405306,
+  "handle": "pressed-kisses-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Pressed Kisses Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "PAT-01-OPS-E",
+  "design": "nNnhiUVluIu",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-01-ROPE-XS",
+    "id": 51639196123322
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-01-ROPE-S",
+    "id": 51639196156090
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-01-ROPE-M",
+    "id": 51639196188858
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-01-ROPE-L",
+    "id": 51639196221626
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-01-ROPE-XL",
+    "id": 51639196254394
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-01-ROPE-2XL",
+    "id": 51639196287162
+   }
+  ]
+ },
+ {
+  "product": 10566793330874,
+  "handle": "pressed-kisses-ruffle-one-piece-swimsuit-ghost-body",
+  "title": "Pressed Kisses Ruffle One-Piece Swimsuit · Ghost Body",
+  "key": "PAT-01-OPS-H",
+  "design": "nNngiaIgXtr",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-01-ROPH-XS",
+    "id": 51639158767802
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-01-ROPH-S",
+    "id": 51639158800570
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-01-ROPH-M",
+    "id": 51639158833338
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-01-ROPH-L",
+    "id": 51639158866106
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-01-ROPH-XL",
+    "id": 51639158898874
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-01-ROPH-2XL",
+    "id": 51639158931642
+   }
+  ]
+ },
+ {
+  "product": 10566806536378,
+  "handle": "pressed-kisses-swim-dress",
+  "title": "Pressed Kisses Swim Dress",
+  "key": "PAT-01-DRESS",
+  "design": "nNnvSrwZogL",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-01-SDR-S",
+    "id": 51639196549306
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-01-SDR-M",
+    "id": 51639196582074
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-01-SDR-L",
+    "id": 51639196614842
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-01-SDR-XL",
+    "id": 51639196647610
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-01-SDR-2XL",
+    "id": 51639196680378
+   }
+  ]
+ },
+ {
+  "product": 10566806995130,
+  "handle": "wild-petals-swim-coverup-small-flowers",
+  "title": "Wild Petals Swim Coverup · Small Flowers",
+  "key": "PAT-02-COV-D",
+  "design": "nNnggqiqCJH",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-02-CVRD",
+    "id": 51639199596730
+   }
+  ]
+ },
+ {
+  "product": 10566807027898,
+  "handle": "wild-petals-swim-coverup-ghost-print",
+  "title": "Wild Petals Swim Coverup · Ghost Print",
+  "key": "PAT-02-COV-E",
+  "design": "nNnfYuZnTPy",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-02-CVRE",
+    "id": 51639199629498
+   }
+  ]
+ },
+ {
+  "product": 10566806929594,
+  "handle": "wild-petals-long-sleeve-two-piece-swimsuit-small-flower-sleeves",
+  "title": "Wild Petals Long Sleeve Two-Piece Swimsuit · Small Flower Sleeves",
+  "key": "PAT-02-TWO-A",
+  "design": "nNngqLjmyhr",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-02-LS2A-S",
+    "id": 51639199269050
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-02-LS2A-M",
+    "id": 51639199301818
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-02-LS2A-L",
+    "id": 51639199334586
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-02-LS2A-XL",
+    "id": 51639199367354
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-02-LS2A-2XL",
+    "id": 51639199400122
+   }
+  ]
+ },
+ {
+  "product": 10566806962362,
+  "handle": "wild-petals-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "title": "Wild Petals Long Sleeve Two-Piece Swimsuit · Solid Sleeves",
+  "key": "PAT-02-TWO-E",
+  "design": "nNnganplNlr",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-02-LS2E-S",
+    "id": 51639199432890
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-02-LS2E-M",
+    "id": 51639199465658
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-02-LS2E-L",
+    "id": 51639199498426
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-02-LS2E-XL",
+    "id": 51639199531194
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-02-LS2E-2XL",
+    "id": 51639199563962
+   }
+  ]
+ },
+ {
+  "product": 10566806896826,
+  "handle": "wild-petals-ruffle-one-piece-swimsuit",
+  "title": "Wild Petals Ruffle One-Piece Swimsuit",
+  "key": "PAT-02-OPS-B",
+  "design": "nNngaLwsSiD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-02-ROP-XS",
+    "id": 51639199072442
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-02-ROP-S",
+    "id": 51639199105210
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-02-ROP-M",
+    "id": 51639199137978
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-02-ROP-L",
+    "id": 51639199170746
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-02-ROP-XL",
+    "id": 51639199203514
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-02-ROP-2XL",
+    "id": 51639199236282
+   }
+  ]
+ },
+ {
+  "product": 10566807060666,
+  "handle": "wild-petals-swim-dress",
+  "title": "Wild Petals Swim Dress",
+  "key": "PAT-02-DRESS",
+  "design": "nNnvMsuWYoe",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-02-SDR-S",
+    "id": 51639199662266
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-02-SDR-M",
+    "id": 51639199695034
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-02-SDR-L",
+    "id": 51639199727802
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-02-SDR-XL",
+    "id": 51639199760570
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-02-SDR-2XL",
+    "id": 51639199793338
+   }
+  ]
+ },
+ {
+  "product": 10566807453882,
+  "handle": "daydream-swim-coverup-ghost-swirls",
+  "title": "Daydream Swim Coverup · Ghost Swirls",
+  "key": "PAT-03-COV-C",
+  "design": "nNngcSCMBYL",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-03-CVRC",
+    "id": 51639202382010
+   }
+  ]
+ },
+ {
+  "product": 10566807486650,
+  "handle": "daydream-swim-coverup-swirls",
+  "title": "Daydream Swim Coverup · Swirls",
+  "key": "PAT-03-COV-D",
+  "design": "nNngyKHwVDP",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-03-CVRD",
+    "id": 51639202414778
+   }
+  ]
+ },
+ {
+  "product": 10566807421114,
+  "handle": "daydream-long-sleeve-two-piece-swimsuit",
+  "title": "Daydream Long Sleeve Two-Piece Swimsuit",
+  "key": "PAT-03-TWO-A",
+  "design": "nNnghrwyAbO",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-03-LS2-S",
+    "id": 51639202218170
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-03-LS2-M",
+    "id": 51639202250938
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-03-LS2-L",
+    "id": 51639202283706
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-03-LS2-XL",
+    "id": 51639202316474
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-03-LS2-2XL",
+    "id": 51639202349242
+   }
+  ]
+ },
+ {
+  "product": 10566807388346,
+  "handle": "daydream-ruffle-one-piece-swimsuit",
+  "title": "Daydream Ruffle One-Piece Swimsuit",
+  "key": "PAT-03-OPS-A",
+  "design": "nNngePRZbBW",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-03-ROP-XS",
+    "id": 51639202021562
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-03-ROP-S",
+    "id": 51639202054330
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-03-ROP-M",
+    "id": 51639202087098
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-03-ROP-L",
+    "id": 51639202119866
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-03-ROP-XL",
+    "id": 51639202152634
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-03-ROP-2XL",
+    "id": 51639202185402
+   }
+  ]
+ },
+ {
+  "product": 10566793298106,
+  "handle": "daydream-swim-dress",
+  "title": "Daydream Swim Dress",
+  "key": "PAT-03-DRESS-V2",
+  "design": "nNnyPUifWCn",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-03-SDR-S",
+    "id": 51639158964410
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-03-SDR-M",
+    "id": 51639158997178
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-03-SDR-L",
+    "id": 51639159029946
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-03-SDR-XL",
+    "id": 51639159062714
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-03-SDR-2XL",
+    "id": 51639159095482
+   }
+  ]
+ },
+ {
+  "product": 10566808043706,
+  "handle": "dune-lines-swim-coverup-ghost-print",
+  "title": "Dune Lines Swim Coverup · Ghost Print",
+  "key": "PAT-04-COV-E",
+  "design": "nNngqpRPnqT",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-04-CVRE",
+    "id": 51639206150330
+   }
+  ]
+ },
+ {
+  "product": 10566808076474,
+  "handle": "dune-lines-swim-coverup-solid-wine-red",
+  "title": "Dune Lines Swim Coverup · Solid Wine Red",
+  "key": "PAT-04-COV-F",
+  "design": "nNngpMoZMMK",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-04-CVRF",
+    "id": 51639206183098
+   }
+  ]
+ },
+ {
+  "product": 10566807978170,
+  "handle": "dune-lines-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves",
+  "title": "Dune Lines Long Sleeve Two-Piece Swimsuit · Wavy Stripe Sleeves",
+  "key": "PAT-04-TWO-A",
+  "design": "nNngqGCpYaC",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-04-LS2A-S",
+    "id": 51639205789882
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-04-LS2A-M",
+    "id": 51639205822650
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-04-LS2A-L",
+    "id": 51639205855418
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-04-LS2A-XL",
+    "id": 51639205888186
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-04-LS2A-2XL",
+    "id": 51639205920954
+   }
+  ]
+ },
+ {
+  "product": 10566808010938,
+  "handle": "dune-lines-long-sleeve-two-piece-swimsuit-ghost-sleeves",
+  "title": "Dune Lines Long Sleeve Two-Piece Swimsuit · Ghost Sleeves",
+  "key": "PAT-04-TWO-F",
+  "design": "nNngsdQUpyT",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-04-LS2F-S",
+    "id": 51639205986490
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-04-LS2F-M",
+    "id": 51639206019258
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-04-LS2F-L",
+    "id": 51639206052026
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-04-LS2F-XL",
+    "id": 51639206084794
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-04-LS2F-2XL",
+    "id": 51639206117562
+   }
+  ]
+ },
+ {
+  "product": 10566807879866,
+  "handle": "dune-lines-ruffle-one-piece-swimsuit",
+  "title": "Dune Lines Ruffle One-Piece Swimsuit",
+  "key": "PAT-04-OPS-B",
+  "design": "nNngoGghtLj",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-04-ROP-XS",
+    "id": 51639205232826
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-04-ROP-S",
+    "id": 51639205265594
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-04-ROP-M",
+    "id": 51639205298362
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-04-ROP-L",
+    "id": 51639205331130
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-04-ROP-XL",
+    "id": 51639205363898
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-04-ROP-2XL",
+    "id": 51639205396666
+   }
+  ]
+ },
+ {
+  "product": 10566808109242,
+  "handle": "dune-lines-swim-dress",
+  "title": "Dune Lines Swim Dress",
+  "key": "PAT-04-DRESS-V2",
+  "design": "nNnyyxHdbsf",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-04-SDR-S",
+    "id": 51639206215866
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-04-SDR-M",
+    "id": 51639206248634
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-04-SDR-L",
+    "id": 51639206281402
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-04-SDR-XL",
+    "id": 51639206314170
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-04-SDR-2XL",
+    "id": 51639206346938
+   }
+  ]
+ },
+ {
+  "product": 10566793363642,
+  "handle": "shell-game-swim-coverup-ghost-print",
+  "title": "Shell Game Swim Coverup · Ghost Print",
+  "key": "PAT-05-COV-B",
+  "design": "nNngFyQdbGS",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-05-CVRB",
+    "id": 51639159488698
+   }
+  ]
+ },
+ {
+  "product": 10566808600762,
+  "handle": "shell-game-swim-coverup-scales",
+  "title": "Shell Game Swim Coverup · Scales",
+  "key": "PAT-05-COV-D",
+  "design": "nNngCzvGVVb",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-05-CVRD",
+    "id": 51639209296058
+   }
+  ]
+ },
+ {
+  "product": 10566808469690,
+  "handle": "shell-game-long-sleeve-two-piece-swimsuit-scale-sleeves",
+  "title": "Shell Game Long Sleeve Two-Piece Swimsuit · Scale Sleeves",
+  "key": "PAT-05-TWO-A",
+  "design": "nNngsUPRdQf",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-05-LS2A-S",
+    "id": 51639208771770
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-05-LS2A-M",
+    "id": 51639208804538
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-05-LS2A-L",
+    "id": 51639208837306
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-05-LS2A-XL",
+    "id": 51639208870074
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-05-LS2A-2XL",
+    "id": 51639208902842
+   }
+  ]
+ },
+ {
+  "product": 10566808502458,
+  "handle": "shell-game-long-sleeve-two-piece-swimsuit-scale-top",
+  "title": "Shell Game Long Sleeve Two-Piece Swimsuit · Scale Top",
+  "key": "PAT-05-TWO-B",
+  "design": "nNngsvaGHlW",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-05-LS2B-S",
+    "id": 51639208935610
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-05-LS2B-M",
+    "id": 51639208968378
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-05-LS2B-L",
+    "id": 51639209001146
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-05-LS2B-XL",
+    "id": 51639209033914
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-05-LS2B-2XL",
+    "id": 51639209066682
+   }
+  ]
+ },
+ {
+  "product": 10566808567994,
+  "handle": "shell-game-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "title": "Shell Game Long Sleeve Two-Piece Swimsuit · Solid Sleeves",
+  "key": "PAT-05-TWO-E",
+  "design": "nNnguiKlRIK",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-05-LS2E-S",
+    "id": 51639209132218
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-05-LS2E-M",
+    "id": 51639209164986
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-05-LS2E-L",
+    "id": 51639209197754
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-05-LS2E-XL",
+    "id": 51639209230522
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-05-LS2E-2XL",
+    "id": 51639209263290
+   }
+  ]
+ },
+ {
+  "product": 10566808436922,
+  "handle": "shell-game-ruffle-one-piece-swimsuit",
+  "title": "Shell Game Ruffle One-Piece Swimsuit",
+  "key": "PAT-05-OPS-H",
+  "design": "nNngsKAFydH",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-05-ROP-XS",
+    "id": 51639208575162
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-05-ROP-S",
+    "id": 51639208607930
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-05-ROP-M",
+    "id": 51639208640698
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-05-ROP-L",
+    "id": 51639208673466
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-05-ROP-XL",
+    "id": 51639208706234
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-05-ROP-2XL",
+    "id": 51639208739002
+   }
+  ]
+ },
+ {
+  "product": 10566808633530,
+  "handle": "shell-game-swim-dress",
+  "title": "Shell Game Swim Dress",
+  "key": "PAT-05-DRESS",
+  "design": "nNnvZLrvsVq",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-05-SDR-S",
+    "id": 51639209328826
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-05-SDR-M",
+    "id": 51639209361594
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-05-SDR-L",
+    "id": 51639209394362
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-05-SDR-XL",
+    "id": 51639209427130
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-05-SDR-2XL",
+    "id": 51639209459898
+   }
+  ]
+ },
+ {
+  "product": 10566809157818,
+  "handle": "unbound-swim-coverup",
+  "title": "Unbound Swim Coverup",
+  "key": "PAT-06-COV-C",
+  "design": "nNngwSUiYoe",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-06-CVR",
+    "id": 51639212638394
+   }
+  ]
+ },
+ {
+  "product": 10566809125050,
+  "handle": "unbound-long-sleeve-two-piece-swimsuit",
+  "title": "Unbound Long Sleeve Two-Piece Swimsuit",
+  "key": "PAT-06-TWO-F",
+  "design": "nNngGTsWYRH",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-06-LS2-S",
+    "id": 51639212474554
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-06-LS2-M",
+    "id": 51639212507322
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-06-LS2-L",
+    "id": 51639212540090
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-06-LS2-XL",
+    "id": 51639212572858
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-06-LS2-2XL",
+    "id": 51639212605626
+   }
+  ]
+ },
+ {
+  "product": 10566809026746,
+  "handle": "unbound-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Unbound Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "PAT-06-OPS-E",
+  "design": "nNnhkmlxRfj",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-06-ROPE-XS",
+    "id": 51639212048570
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-06-ROPE-S",
+    "id": 51639212081338
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-06-ROPE-M",
+    "id": 51639212114106
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-06-ROPE-L",
+    "id": 51639212146874
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-06-ROPE-XL",
+    "id": 51639212179642
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-06-ROPE-2XL",
+    "id": 51639212212410
+   }
+  ]
+ },
+ {
+  "product": 10566809059514,
+  "handle": "unbound-ruffle-one-piece-swimsuit-ghost-body",
+  "title": "Unbound Ruffle One-Piece Swimsuit · Ghost Body",
+  "key": "PAT-06-OPS-H",
+  "design": "nNngBXCEzAL",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-06-ROPH-XS",
+    "id": 51639212245178
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-06-ROPH-S",
+    "id": 51639212277946
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-06-ROPH-M",
+    "id": 51639212310714
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-06-ROPH-L",
+    "id": 51639212343482
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-06-ROPH-XL",
+    "id": 51639212376250
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-06-ROPH-2XL",
+    "id": 51639212409018
+   }
+  ]
+ },
+ {
+  "product": 10566809190586,
+  "handle": "unbound-swim-dress",
+  "title": "Unbound Swim Dress",
+  "key": "PAT-06-DRESS",
+  "design": "nNnwgrFoWrj",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-06-SDR-S",
+    "id": 51639212671162
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-06-SDR-M",
+    "id": 51639212703930
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-06-SDR-L",
+    "id": 51639212736698
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-06-SDR-XL",
+    "id": 51639212769466
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-06-SDR-2XL",
+    "id": 51639212802234
+   }
+  ]
+ },
+ {
+  "product": 10566810206394,
+  "handle": "cherry-kiss-swim-coverup-ghost-dots",
+  "title": "Cherry Kiss Swim Coverup · Ghost Dots",
+  "key": "PAT-07-COV-C",
+  "design": "nNngJdykKEK",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-07-CVRC",
+    "id": 51639219552442
+   }
+  ]
+ },
+ {
+  "product": 10566810239162,
+  "handle": "cherry-kiss-swim-coverup-dots",
+  "title": "Cherry Kiss Swim Coverup · Dots",
+  "key": "PAT-07-COV-D",
+  "design": "nNngQItKpwv",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-07-CVRD",
+    "id": 51639219749050
+   }
+  ]
+ },
+ {
+  "product": 10566810271930,
+  "handle": "cherry-kiss-swim-coverup-ghost-print",
+  "title": "Cherry Kiss Swim Coverup · Ghost Print",
+  "key": "PAT-07-COV-E",
+  "design": "nNngMAQaPNb",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-07-CVRE",
+    "id": 51639219781818
+   }
+  ]
+ },
+ {
+  "product": 10566810075322,
+  "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-sleeves",
+  "title": "Cherry Kiss Long Sleeve Two-Piece Swimsuit · Dot Sleeves",
+  "key": "PAT-07-TWO-A",
+  "design": "nNngKXAlvAK",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-LS2A-S",
+    "id": 51639218995386
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-LS2A-M",
+    "id": 51639219028154
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-LS2A-L",
+    "id": 51639219060922
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-LS2A-XL",
+    "id": 51639219093690
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-LS2A-2XL",
+    "id": 51639219126458
+   }
+  ]
+ },
+ {
+  "product": 10566810140858,
+  "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-top",
+  "title": "Cherry Kiss Long Sleeve Two-Piece Swimsuit · Dot Top",
+  "key": "PAT-07-TWO-B",
+  "design": "nNngMURjRmD",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-LS2B-S",
+    "id": 51639219388602
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-LS2B-M",
+    "id": 51639219421370
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-LS2B-L",
+    "id": 51639219454138
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-LS2B-XL",
+    "id": 51639219486906
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-LS2B-2XL",
+    "id": 51639219519674
+   }
+  ]
+ },
+ {
+  "product": 10566810173626,
+  "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-ghost-sleeves",
+  "title": "Cherry Kiss Long Sleeve Two-Piece Swimsuit · Ghost Sleeves",
+  "key": "PAT-07-TWO-F",
+  "design": "nNngJeMjgFr",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-LS2F-S",
+    "id": 51639219585210
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-LS2F-M",
+    "id": 51639219617978
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-LS2F-L",
+    "id": 51639219650746
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-LS2F-XL",
+    "id": 51639219683514
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-LS2F-2XL",
+    "id": 51639219716282
+   }
+  ]
+ },
+ {
+  "product": 10566809977018,
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-dot-ruffle",
+  "title": "Cherry Kiss Ruffle One-Piece Swimsuit · Dot Ruffle",
+  "key": "PAT-07-OPS-A",
+  "design": "nNngDmhLmoK",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-07-ROPA-XS",
+    "id": 51639218602170
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-ROPA-S",
+    "id": 51639218634938
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-ROPA-M",
+    "id": 51639218667706
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-ROPA-L",
+    "id": 51639218700474
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-ROPA-XL",
+    "id": 51639218733242
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-ROPA-2XL",
+    "id": 51639218766010
+   }
+  ]
+ },
+ {
+  "product": 10566809944250,
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-dot-body",
+  "title": "Cherry Kiss Ruffle One-Piece Swimsuit · Dot Body",
+  "key": "PAT-07-OPS-B",
+  "design": "nNngEUawqFX",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-07-ROPB-XS",
+    "id": 51639218405562
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-ROPB-S",
+    "id": 51639218438330
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-ROPB-M",
+    "id": 51639218471098
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-ROPB-L",
+    "id": 51639218503866
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-ROPB-XL",
+    "id": 51639218536634
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-ROPB-2XL",
+    "id": 51639218569402
+   }
+  ]
+ },
+ {
+  "product": 10566810009786,
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Cherry Kiss Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "PAT-07-OPS-E",
+  "design": "nNnhuEyXSSm",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-07-ROPE-XS",
+    "id": 51639218798778
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-ROPE-S",
+    "id": 51639218831546
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-ROPE-M",
+    "id": 51639218864314
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-ROPE-L",
+    "id": 51639218897082
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-ROPE-XL",
+    "id": 51639218929850
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-ROPE-2XL",
+    "id": 51639218962618
+   }
+  ]
+ },
+ {
+  "product": 10566810042554,
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Cherry Kiss Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "PAT-07-OPS-F",
+  "design": "nNngBoAfqCn",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-07-ROPF-XS",
+    "id": 51639219159226
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-ROPF-S",
+    "id": 51639219191994
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-ROPF-M",
+    "id": 51639219224762
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-ROPF-L",
+    "id": 51639219257530
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-ROPF-XL",
+    "id": 51639219290298
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-ROPF-2XL",
+    "id": 51639219323066
+   }
+  ]
+ },
+ {
+  "product": 10566810337466,
+  "handle": "cherry-kiss-swim-dress",
+  "title": "Cherry Kiss Swim Dress",
+  "key": "PAT-07-DRESS",
+  "design": "nNnvReLuxXz",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-07-SDR-S",
+    "id": 51639219847354
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-07-SDR-M",
+    "id": 51639219880122
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-07-SDR-L",
+    "id": 51639219912890
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-07-SDR-XL",
+    "id": 51639219945658
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-07-SDR-2XL",
+    "id": 51639219978426
+   }
+  ]
+ },
+ {
+  "product": 10566811123898,
+  "handle": "forbidden-fruit-swim-coverup-ghost-leaves",
+  "title": "Forbidden Fruit Swim Coverup · Ghost Leaves",
+  "key": "PAT-08-COV-C",
+  "design": "nNngUhgtHQL",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-08-CVRC",
+    "id": 51639225319610
+   }
+  ]
+ },
+ {
+  "product": 10566811189434,
+  "handle": "forbidden-fruit-swim-coverup-leaves",
+  "title": "Forbidden Fruit Swim Coverup · Leaves",
+  "key": "PAT-08-COV-D",
+  "design": "nNngOGrPanz",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-08-CVRD",
+    "id": 51639225385146
+   }
+  ]
+ },
+ {
+  "product": 10566811058362,
+  "handle": "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-sleeves",
+  "title": "Forbidden Fruit Long Sleeve Two-Piece Swimsuit · Leaf Sleeves",
+  "key": "PAT-08-TWO-A",
+  "design": "nNnhaCennUv",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-08-LS2A-S",
+    "id": 51639224991930
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-08-LS2A-M",
+    "id": 51639225024698
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-08-LS2A-L",
+    "id": 51639225057466
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-08-LS2A-XL",
+    "id": 51639225090234
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-08-LS2A-2XL",
+    "id": 51639225123002
+   }
+  ]
+ },
+ {
+  "product": 10566811091130,
+  "handle": "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-top",
+  "title": "Forbidden Fruit Long Sleeve Two-Piece Swimsuit · Leaf Top",
+  "key": "PAT-08-TWO-G",
+  "design": "nNngVTNzbkL",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-08-LS2G-S",
+    "id": 51639225155770
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-08-LS2G-M",
+    "id": 51639225188538
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-08-LS2G-L",
+    "id": 51639225221306
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-08-LS2G-XL",
+    "id": 51639225254074
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-08-LS2G-2XL",
+    "id": 51639225286842
+   }
+  ]
+ },
+ {
+  "product": 10566810960058,
+  "handle": "forbidden-fruit-ruffle-one-piece-swimsuit-leaf-body",
+  "title": "Forbidden Fruit Ruffle One-Piece Swimsuit · Leaf Body",
+  "key": "PAT-08-OPS-B",
+  "design": "nNngSbmnrpG",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-08-ROPB-XS",
+    "id": 51639224565946
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-08-ROPB-S",
+    "id": 51639224598714
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-08-ROPB-M",
+    "id": 51639224631482
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-08-ROPB-L",
+    "id": 51639224664250
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-08-ROPB-XL",
+    "id": 51639224697018
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-08-ROPB-2XL",
+    "id": 51639224729786
+   }
+  ]
+ },
+ {
+  "product": 10566811025594,
+  "handle": "forbidden-fruit-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Forbidden Fruit Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "PAT-08-OPS-E",
+  "design": "nNnhygNkpSC",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-08-ROPE-XS",
+    "id": 51639224795322
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-08-ROPE-S",
+    "id": 51639224828090
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-08-ROPE-M",
+    "id": 51639224860858
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-08-ROPE-L",
+    "id": 51639224893626
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-08-ROPE-XL",
+    "id": 51639224926394
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-08-ROPE-2XL",
+    "id": 51639224959162
+   }
+  ]
+ },
+ {
+  "product": 10566811222202,
+  "handle": "forbidden-fruit-swim-dress",
+  "title": "Forbidden Fruit Swim Dress",
+  "key": "PAT-08-DRESS",
+  "design": "nNnvWLfujWS",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-08-SDR-S",
+    "id": 51639225417914
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-08-SDR-M",
+    "id": 51639225450682
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-08-SDR-L",
+    "id": 51639225483450
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-08-SDR-XL",
+    "id": 51639225516218
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-08-SDR-2XL",
+    "id": 51639225548986
+   }
+  ]
+ },
+ {
+  "product": 10565118034106,
+  "handle": "keyhole-swim-coverup",
+  "title": "Keyhole Swim Coverup",
+  "key": "PAT-09-COV",
+  "design": "nNhOZaiDFqm",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-09-CVR",
+    "id": 51631055896762
+   }
+  ]
+ },
+ {
+  "product": 10565118001338,
+  "handle": "keyhole-long-sleeve-two-piece-swimsuit",
+  "title": "Keyhole Long Sleeve Two-Piece Swimsuit",
+  "key": "PAT-09-LS2",
+  "design": "nNhNvWjCyhq",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-09-LS2-S",
+    "id": 51631055732922
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-09-LS2-M",
+    "id": 51631055765690
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-09-LS2-L",
+    "id": 51631055798458
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-09-LS2-XL",
+    "id": 51631055831226
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-09-LS2-2XL",
+    "id": 51631055863994
+   }
+  ]
+ },
+ {
+  "product": 10565117968570,
+  "handle": "keyhole-ruffle-one-piece-swimsuit",
+  "title": "Keyhole Ruffle One-Piece Swimsuit",
+  "key": "PAT-09-OPS",
+  "design": "nNhTsavxTjz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-09-ROP-XS",
+    "id": 51631055536314
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-09-ROP-S",
+    "id": 51631055569082
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-09-ROP-M",
+    "id": 51631055601850
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-09-ROP-L",
+    "id": 51631055634618
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-09-ROP-XL",
+    "id": 51631055667386
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-09-ROP-2XL",
+    "id": 51631055700154
+   }
+  ]
+ },
+ {
+  "product": 10565118066874,
+  "handle": "keyhole-swim-dress",
+  "title": "Keyhole Swim Dress",
+  "key": "PAT-09-DRESS",
+  "design": "nNhQUTTCHZr",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-09-SDR-S",
+    "id": 51631055929530
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-09-SDR-M",
+    "id": 51631055962298
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-09-SDR-L",
+    "id": 51631055995066
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-09-SDR-XL",
+    "id": 51631056027834
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-09-SDR-2XL",
+    "id": 51631056060602
+   }
+  ]
+ },
+ {
+  "product": 10566812074170,
+  "handle": "hourglass-swim-coverup-wavy-stripes",
+  "title": "Hourglass Swim Coverup · Wavy Stripes",
+  "key": "PAT-10-COV-D",
+  "design": "nNnhbyFMvGT",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-10-CVRD",
+    "id": 51639231152314
+   }
+  ]
+ },
+ {
+  "product": 10566812139706,
+  "handle": "hourglass-swim-coverup-solid-deep-plum",
+  "title": "Hourglass Swim Coverup · Solid Deep Plum",
+  "key": "PAT-10-COV-F",
+  "design": "nNngXGngFIL",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-10-CVRF",
+    "id": 51639231348922
+   }
+  ]
+ },
+ {
+  "product": 10566793593018,
+  "handle": "hourglass-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves",
+  "title": "Hourglass Long Sleeve Two-Piece Swimsuit · Wavy Stripe Sleeves",
+  "key": "PAT-10-TWO-A",
+  "design": "nNnhhzSAJdX",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-10-LS2A-S",
+    "id": 51639160209594
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-10-LS2A-M",
+    "id": 51639160242362
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-10-LS2A-L",
+    "id": 51639160275130
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-10-LS2A-XL",
+    "id": 51639160307898
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-10-LS2A-2XL",
+    "id": 51639160340666
+   }
+  ]
+ },
+ {
+  "product": 10566812041402,
+  "handle": "hourglass-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "title": "Hourglass Long Sleeve Two-Piece Swimsuit · Solid Sleeves",
+  "key": "PAT-10-TWO-E",
+  "design": "nNnhmNxaVLi",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-10-LS2E-S",
+    "id": 51639230988474
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-10-LS2E-M",
+    "id": 51639231021242
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-10-LS2E-L",
+    "id": 51639231054010
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-10-LS2E-XL",
+    "id": 51639231086778
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-10-LS2E-2XL",
+    "id": 51639231119546
+   }
+  ]
+ },
+ {
+  "product": 10566811910330,
+  "handle": "hourglass-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Hourglass Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "PAT-10-OPS-E",
+  "design": "nNnhpUYPRrz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-10-ROPE-XS",
+    "id": 51639230136506
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-10-ROPE-S",
+    "id": 51639230169274
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-10-ROPE-M",
+    "id": 51639230202042
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-10-ROPE-L",
+    "id": 51639230234810
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-10-ROPE-XL",
+    "id": 51639230267578
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-10-ROPE-2XL",
+    "id": 51639230300346
+   }
+  ]
+ },
+ {
+  "product": 10566812008634,
+  "handle": "hourglass-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Hourglass Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "PAT-10-OPS-F",
+  "design": "nNngXApVWla",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-10-ROPF-XS",
+    "id": 51639230726330
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-10-ROPF-S",
+    "id": 51639230759098
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-10-ROPF-M",
+    "id": 51639230791866
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-10-ROPF-L",
+    "id": 51639230824634
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-10-ROPF-XL",
+    "id": 51639230857402
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-10-ROPF-2XL",
+    "id": 51639230890170
+   }
+  ]
+ },
+ {
+  "product": 10566812106938,
+  "handle": "hourglass-swim-dress",
+  "title": "Hourglass Swim Dress",
+  "key": "PAT-10-DRESS",
+  "design": "nNnvZWvWoEe",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-10-SDR-S",
+    "id": 51639231185082
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-10-SDR-M",
+    "id": 51639231217850
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-10-SDR-L",
+    "id": 51639231250618
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-10-SDR-XL",
+    "id": 51639231283386
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-10-SDR-2XL",
+    "id": 51639231316154
+   }
+  ]
+ },
+ {
+  "product": 10566812762298,
+  "handle": "pearl-diver-swim-coverup",
+  "title": "Pearl Diver Swim Coverup",
+  "key": "PAT-11-COV-D",
+  "design": "nNnhemvRobP",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-11-CVR",
+    "id": 51639235313850
+   }
+  ]
+ },
+ {
+  "product": 10566812663994,
+  "handle": "pearl-diver-long-sleeve-two-piece-swimsuit-scale-sleeves",
+  "title": "Pearl Diver Long Sleeve Two-Piece Swimsuit · Scale Sleeves",
+  "key": "PAT-11-TWO-A",
+  "design": "nNnhmLCWyhq",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-11-LS2A-S",
+    "id": 51639234953402
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-11-LS2A-M",
+    "id": 51639234986170
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-11-LS2A-L",
+    "id": 51639235018938
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-11-LS2A-XL",
+    "id": 51639235051706
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-11-LS2A-2XL",
+    "id": 51639235084474
+   }
+  ]
+ },
+ {
+  "product": 10566812696762,
+  "handle": "pearl-diver-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "title": "Pearl Diver Long Sleeve Two-Piece Swimsuit · Solid Sleeves",
+  "key": "PAT-11-TWO-E",
+  "design": "nNnhbdAVUPi",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-11-LS2E-S",
+    "id": 51639235117242
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-11-LS2E-M",
+    "id": 51639235150010
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-11-LS2E-L",
+    "id": 51639235182778
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-11-LS2E-XL",
+    "id": 51639235215546
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-11-LS2E-2XL",
+    "id": 51639235248314
+   }
+  ]
+ },
+ {
+  "product": 10566812631226,
+  "handle": "pearl-diver-ruffle-one-piece-swimsuit",
+  "title": "Pearl Diver Ruffle One-Piece Swimsuit",
+  "key": "PAT-11-OPS-E",
+  "design": "nNnhvZqNQGC",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-11-ROP-XS",
+    "id": 51639234396346
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-11-ROP-S",
+    "id": 51639234429114
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-11-ROP-M",
+    "id": 51639234461882
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-11-ROP-L",
+    "id": 51639234494650
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-11-ROP-XL",
+    "id": 51639234527418
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-11-ROP-2XL",
+    "id": 51639234560186
+   }
+  ]
+ },
+ {
+  "product": 10566812795066,
+  "handle": "pearl-diver-swim-dress",
+  "title": "Pearl Diver Swim Dress",
+  "key": "PAT-11-DRESS",
+  "design": "nNnvMRLyoNW",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-11-SDR-S",
+    "id": 51639235346618
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-11-SDR-M",
+    "id": 51639235379386
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-11-SDR-L",
+    "id": 51639235412154
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-11-SDR-XL",
+    "id": 51639235444922
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-11-SDR-2XL",
+    "id": 51639235477690
+   }
+  ]
+ },
+ {
+  "product": 10566813515962,
+  "handle": "suit-optional-swim-coverup-waves",
+  "title": "Suit Optional Swim Coverup · Waves",
+  "key": "PAT-12-COV-D",
+  "design": "nNnhlHiwJWm",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-12-CVRD",
+    "id": 51639240327354
+   }
+  ]
+ },
+ {
+  "product": 10566813483194,
+  "handle": "suit-optional-swim-coverup-ghost-print",
+  "title": "Suit Optional Swim Coverup · Ghost Print",
+  "key": "PAT-12-COV-E",
+  "design": "nNnhhQtRIJa",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-PAT-12-CVRE",
+    "id": 51639240294586
+   }
+  ]
+ },
+ {
+  "product": 10566813384890,
+  "handle": "suit-optional-long-sleeve-two-piece-swimsuit-wave-sleeves",
+  "title": "Suit Optional Long Sleeve Two-Piece Swimsuit · Wave Sleeves",
+  "key": "PAT-12-TWO-A",
+  "design": "nNnhniCvnKC",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-12-LS2A-S",
+    "id": 51639239835834
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-12-LS2A-M",
+    "id": 51639239868602
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-12-LS2A-L",
+    "id": 51639239901370
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-12-LS2A-XL",
+    "id": 51639239934138
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-12-LS2A-2XL",
+    "id": 51639239966906
+   }
+  ]
+ },
+ {
+  "product": 10566813450426,
+  "handle": "suit-optional-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "title": "Suit Optional Long Sleeve Two-Piece Swimsuit · Solid Sleeves",
+  "key": "PAT-12-TWO-E",
+  "design": "nNnhHiIWWjO",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-12-LS2E-S",
+    "id": 51639240130746
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-12-LS2E-M",
+    "id": 51639240163514
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-12-LS2E-L",
+    "id": 51639240196282
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-12-LS2E-XL",
+    "id": 51639240229050
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-12-LS2E-2XL",
+    "id": 51639240261818
+   }
+  ]
+ },
+ {
+  "product": 10566813319354,
+  "handle": "suit-optional-ruffle-one-piece-swimsuit",
+  "title": "Suit Optional Ruffle One-Piece Swimsuit",
+  "key": "PAT-12-OPS-B",
+  "design": "nNnhrIOhrni",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-PAT-12-ROP-XS",
+    "id": 51639239606458
+   },
+   {
+    "size": "S",
+    "sku": "DS-PAT-12-ROP-S",
+    "id": 51639239639226
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-12-ROP-M",
+    "id": 51639239671994
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-12-ROP-L",
+    "id": 51639239704762
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-12-ROP-XL",
+    "id": 51639239737530
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-12-ROP-2XL",
+    "id": 51639239770298
+   }
+  ]
+ },
+ {
+  "product": 10566813581498,
+  "handle": "suit-optional-swim-dress",
+  "title": "Suit Optional Swim Dress",
+  "key": "PAT-12-DRESS",
+  "design": "nNnvVyJSjjy",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-PAT-12-SDR-S",
+    "id": 51639240392890
+   },
+   {
+    "size": "M",
+    "sku": "DS-PAT-12-SDR-M",
+    "id": 51639240425658
+   },
+   {
+    "size": "L",
+    "sku": "DS-PAT-12-SDR-L",
+    "id": 51639240458426
+   },
+   {
+    "size": "XL",
+    "sku": "DS-PAT-12-SDR-XL",
+    "id": 51639240491194
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-PAT-12-SDR-2XL",
+    "id": 51639240523962
+   }
+  ]
+ },
+ {
+  "product": 10529107083450,
+  "handle": "mermaid-treasury-swim-coverup",
+  "title": "Mermaid Treasury Swim Coverup",
+  "key": "SWIM3-01-COV",
+  "design": "nNhVNYNDbTi",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-01-CVR",
+    "id": 51457738113210
+   }
+  ]
+ },
+ {
+  "product": 10529107116218,
+  "handle": "mermaid-treasury-long-sleeve-two-piece-swimsuit",
+  "title": "Mermaid Treasury Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-01-TWO",
+  "design": "nNhWaxZugrP",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-01-LS2-S",
+    "id": 51457738178746
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-01-LS2-M",
+    "id": 51457738211514
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-01-LS2-L",
+    "id": 51457738244282
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-01-LS2-XL",
+    "id": 51457738277050
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-01-LS2-2XL",
+    "id": 51457738309818
+   }
+  ]
+ },
+ {
+  "product": 10529107181754,
+  "handle": "mermaid-treasury-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "title": "Mermaid Treasury Ruffle One-Piece Swimsuit · Ghost Ruffle",
+  "key": "SWIM3-01-OPS-D",
+  "design": "nNhVOGkoyXi",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-01-ROPD-XS",
+    "id": 51457738408122
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-01-ROPD-S",
+    "id": 51457738440890
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-01-ROPD-M",
+    "id": 51457738473658
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-01-ROPD-L",
+    "id": 51457738506426
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-01-ROPD-XL",
+    "id": 51457738539194
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-01-ROPD-2XL",
+    "id": 51457738571962
+   }
+  ]
+ },
+ {
+  "product": 10565476876474,
+  "handle": "mermaid-treasury-swim-dress",
+  "title": "Mermaid Treasury Swim Dress",
+  "key": "SWIM5-01-DRESS",
+  "design": "nNhWhumzFvj",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-01-SDR-S",
+    "id": 51633096130746
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-01-SDR-M",
+    "id": 51633096163514
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-01-SDR-L",
+    "id": 51633096196282
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-01-SDR-XL",
+    "id": 51633096229050
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-01-SDR-2XL",
+    "id": 51633096261818
+   }
+  ]
+ },
+ {
+  "product": 10529114194106,
+  "handle": "hold-fast-swim-coverup",
+  "title": "Hold Fast Swim Coverup",
+  "key": "SWIM3-02-COV",
+  "design": "nNhWecjxBtX",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-02-CVR",
+    "id": 51457757446330
+   }
+  ]
+ },
+ {
+  "product": 10529114128570,
+  "handle": "hold-fast-long-sleeve-two-piece-swimsuit",
+  "title": "Hold Fast Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-02-TWO",
+  "design": "nNhVPRXZgoe",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-02-LS2-S",
+    "id": 51457757249722
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-02-LS2-M",
+    "id": 51457757282490
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-02-LS2-L",
+    "id": 51457757315258
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-02-LS2-XL",
+    "id": 51457757348026
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-02-LS2-2XL",
+    "id": 51457757380794
+   }
+  ]
+ },
+ {
+  "product": 10529114292410,
+  "handle": "hold-fast-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Hold Fast Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-02-OPS-C",
+  "design": "nNhWalMHIwK",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-02-ROPC-XS",
+    "id": 51457757708474
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-02-ROPC-S",
+    "id": 51457757741242
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-02-ROPC-M",
+    "id": 51457757774010
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-02-ROPC-L",
+    "id": 51457757806778
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-02-ROPC-XL",
+    "id": 51457757839546
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-02-ROPC-2XL",
+    "id": 51457757872314
+   }
+  ]
+ },
+ {
+  "product": 10565476778170,
+  "handle": "hold-fast-swim-dress",
+  "title": "Hold Fast Swim Dress",
+  "key": "SWIM5-02-DRESS",
+  "design": "nNhWahucqKT",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-02-SDR-S",
+    "id": 51633095639226
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-02-SDR-M",
+    "id": 51633095671994
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-02-SDR-L",
+    "id": 51633095704762
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-02-SDR-XL",
+    "id": 51633095737530
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-02-SDR-2XL",
+    "id": 51633095770298
+   }
+  ]
+ },
+ {
+  "product": 10529114489018,
+  "handle": "guiding-light-swim-coverup",
+  "title": "Guiding Light Swim Coverup",
+  "key": "SWIM3-03-COV",
+  "design": "nNhVVIzinGS",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-03-CVR",
+    "id": 51457758298298
+   }
+  ]
+ },
+ {
+  "product": 10529114259642,
+  "handle": "guiding-light-long-sleeve-two-piece-swimsuit",
+  "title": "Guiding Light Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-03-TWO",
+  "design": "nNhVZHDhvKD",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-03-LS2-S",
+    "id": 51457757511866
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-03-LS2-M",
+    "id": 51457757544634
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-03-LS2-L",
+    "id": 51457757577402
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-03-LS2-XL",
+    "id": 51457757610170
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-03-LS2-2XL",
+    "id": 51457757642938
+   }
+  ]
+ },
+ {
+  "product": 10529114357946,
+  "handle": "guiding-light-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Guiding Light Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-03-OPS-B",
+  "design": "nNhVOiJRRam",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-03-ROPB-XS",
+    "id": 51457757937850
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-03-ROPB-S",
+    "id": 51457757970618
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-03-ROPB-M",
+    "id": 51457758003386
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-03-ROPB-L",
+    "id": 51457758036154
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-03-ROPB-XL",
+    "id": 51457758068922
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-03-ROPB-2XL",
+    "id": 51457758101690
+   }
+  ]
+ },
+ {
+  "product": 10565476843706,
+  "handle": "guiding-light-swim-dress",
+  "title": "Guiding Light Swim Dress",
+  "key": "SWIM5-03-DRESS",
+  "design": "nNhWonSyFBr",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-03-SDR-S",
+    "id": 51633095803066
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-03-SDR-M",
+    "id": 51633095835834
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-03-SDR-L",
+    "id": 51633095868602
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-03-SDR-XL",
+    "id": 51633095901370
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-03-SDR-2XL",
+    "id": 51633095934138
+   }
+  ]
+ },
+ {
+  "product": 10529114620090,
+  "handle": "jelly-bloom-swim-coverup",
+  "title": "Jelly Bloom Swim Coverup",
+  "key": "SWIM3-04-COV",
+  "design": "nNhVXgrazWT",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-04-CVR",
+    "id": 51457758593210
+   }
+  ]
+ },
+ {
+  "product": 10529114554554,
+  "handle": "jelly-bloom-long-sleeve-two-piece-swimsuit",
+  "title": "Jelly Bloom Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-04-TWO",
+  "design": "nNhWdjcdBNH",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-04-LS2-S",
+    "id": 51457758363834
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-04-LS2-M",
+    "id": 51457758396602
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-04-LS2-L",
+    "id": 51457758429370
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-04-LS2-XL",
+    "id": 51457758462138
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-04-LS2-2XL",
+    "id": 51457758494906
+   }
+  ]
+ },
+ {
+  "product": 10529114685626,
+  "handle": "jelly-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Jelly Bloom Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-04-OPS-B",
+  "design": "nNhWciShzkK",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-04-ROPB-XS",
+    "id": 51457758658746
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-04-ROPB-S",
+    "id": 51457758691514
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-04-ROPB-M",
+    "id": 51457758724282
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-04-ROPB-L",
+    "id": 51457758757050
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-04-ROPB-XL",
+    "id": 51457758789818
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-04-ROPB-2XL",
+    "id": 51457758822586
+   }
+  ]
+ },
+ {
+  "product": 10565476745402,
+  "handle": "jelly-bloom-swim-dress",
+  "title": "Jelly Bloom Swim Dress",
+  "key": "SWIM5-04-DRESS",
+  "design": "nNhWgZLzHYe",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-04-SDR-S",
+    "id": 51633095475386
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-04-SDR-M",
+    "id": 51633095508154
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-04-SDR-L",
+    "id": 51633095540922
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-04-SDR-XL",
+    "id": 51633095573690
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-04-SDR-2XL",
+    "id": 51633095606458
+   }
+  ]
+ },
+ {
+  "product": 10529114849466,
+  "handle": "pilot-fish-swim-coverup",
+  "title": "Pilot Fish Swim Coverup",
+  "key": "SWIM3-05-COV",
+  "design": "nNhWjpANJGm",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-05-CVR",
+    "id": 51457759346874
+   }
+  ]
+ },
+ {
+  "product": 10529114783930,
+  "handle": "pilot-fish-long-sleeve-two-piece-swimsuit",
+  "title": "Pilot Fish Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-05-TWO",
+  "design": "nNhWrJCQAtb",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-05-LS2-S",
+    "id": 51457759117498
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-05-LS2-M",
+    "id": 51457759150266
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-05-LS2-L",
+    "id": 51457759183034
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-05-LS2-XL",
+    "id": 51457759215802
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-05-LS2-2XL",
+    "id": 51457759248570
+   }
+  ]
+ },
+ {
+  "product": 10529114718394,
+  "handle": "pilot-fish-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Pilot Fish Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-05-OPS-F",
+  "design": "nNhWlpvXJIK",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-05-ROPF-XS",
+    "id": 51457758855354
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-05-ROPF-S",
+    "id": 51457758888122
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-05-ROPF-M",
+    "id": 51457758920890
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-05-ROPF-L",
+    "id": 51457758953658
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-05-ROPF-XL",
+    "id": 51457758986426
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-05-ROPF-2XL",
+    "id": 51457759019194
+   }
+  ]
+ },
+ {
+  "product": 10565476810938,
+  "handle": "pilot-fish-swim-dress",
+  "title": "Pilot Fish Swim Dress",
+  "key": "SWIM5-05-DRESS",
+  "design": "nNhWrrWgBYL",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-05-SDR-S",
+    "id": 51633095966906
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-05-SDR-M",
+    "id": 51633095999674
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-05-SDR-L",
+    "id": 51633096032442
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-05-SDR-XL",
+    "id": 51633096065210
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-05-SDR-2XL",
+    "id": 51633096097978
+   }
+  ]
+ },
+ {
+  "product": 10529115013306,
+  "handle": "anemone-swim-coverup",
+  "title": "Anemone Swim Coverup",
+  "key": "SWIM3-06-COV",
+  "design": "nNhWnhzppRr",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-06-CVR",
+    "id": 51457759674554
+   }
+  ]
+ },
+ {
+  "product": 10529114947770,
+  "handle": "anemone-long-sleeve-two-piece-swimsuit",
+  "title": "Anemone Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-06-TWO",
+  "design": "nNhWzNLYKJH",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-06-LS2-S",
+    "id": 51457759445178
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-06-LS2-M",
+    "id": 51457759477946
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-06-LS2-L",
+    "id": 51457759510714
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-06-LS2-XL",
+    "id": 51457759543482
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-06-LS2-2XL",
+    "id": 51457759576250
+   }
+  ]
+ },
+ {
+  "product": 10529115111610,
+  "handle": "anemone-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Anemone Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-06-OPS-F",
+  "design": "nNhWrTDgJRr",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-06-ROPF-XS",
+    "id": 51457759772858
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-06-ROPF-S",
+    "id": 51457759805626
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-06-ROPF-M",
+    "id": 51457759838394
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-06-ROPF-L",
+    "id": 51457759871162
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-06-ROPF-XL",
+    "id": 51457759903930
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-06-ROPF-2XL",
+    "id": 51457759936698
+   }
+  ]
+ },
+ {
+  "product": 10565476942010,
+  "handle": "anemone-swim-dress",
+  "title": "Anemone Swim Dress",
+  "key": "SWIM5-06-DRESS",
+  "design": "nNhWtwRkEGC",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-06-SDR-S",
+    "id": 51633096327354
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-06-SDR-M",
+    "id": 51633096360122
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-06-SDR-L",
+    "id": 51633096392890
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-06-SDR-XL",
+    "id": 51633096425658
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-06-SDR-2XL",
+    "id": 51633096458426
+   }
+  ]
+ },
+ {
+  "product": 10529115373754,
+  "handle": "deco-siren-swim-coverup",
+  "title": "Deco Siren Swim Coverup",
+  "key": "SWIM3-07-COV",
+  "design": "nNhWAkJNbQK",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-07-CVR",
+    "id": 51457760952506
+   }
+  ]
+ },
+ {
+  "product": 10529115242682,
+  "handle": "deco-siren-long-sleeve-two-piece-swimsuit",
+  "title": "Deco Siren Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-07-TWO",
+  "design": "nNhWROBLrYe",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-07-LS2-S",
+    "id": 51457760264378
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-07-LS2-M",
+    "id": 51457760297146
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-07-LS2-L",
+    "id": 51457760329914
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-07-LS2-XL",
+    "id": 51457760362682
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-07-LS2-2XL",
+    "id": 51457760395450
+   }
+  ]
+ },
+ {
+  "product": 10529115177146,
+  "handle": "deco-siren-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Deco Siren Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-07-OPS-C",
+  "design": "nNhWrRpBEAv",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-07-ROPC-XS",
+    "id": 51457760035002
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-07-ROPC-S",
+    "id": 51457760067770
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-07-ROPC-M",
+    "id": 51457760100538
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-07-ROPC-L",
+    "id": 51457760133306
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-07-ROPC-XL",
+    "id": 51457760166074
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-07-ROPC-2XL",
+    "id": 51457760198842
+   }
+  ]
+ },
+ {
+  "product": 10565477040314,
+  "handle": "deco-siren-swim-dress",
+  "title": "Deco Siren Swim Dress",
+  "key": "SWIM5-07-DRESS",
+  "design": "nNhWByVtgRG",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-07-SDR-S",
+    "id": 51633096818874
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-07-SDR-M",
+    "id": 51633096851642
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-07-SDR-L",
+    "id": 51633096884410
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-07-SDR-XL",
+    "id": 51633096917178
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-07-SDR-2XL",
+    "id": 51633096949946
+   }
+  ]
+ },
+ {
+  "product": 10529115570362,
+  "handle": "the-loot-swim-coverup",
+  "title": "The Loot Swim Coverup",
+  "key": "SWIM3-08-COV",
+  "design": "nNhWxVSukbO",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-08-CVR",
+    "id": 51457761509562
+   }
+  ]
+ },
+ {
+  "product": 10529115406522,
+  "handle": "the-loot-long-sleeve-two-piece-swimsuit",
+  "title": "The Loot Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-08-TWO",
+  "design": "nNhWQggqOmm",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-08-LS2-S",
+    "id": 51457760985274
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-08-LS2-M",
+    "id": 51457761018042
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-08-LS2-L",
+    "id": 51457761050810
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-08-LS2-XL",
+    "id": 51457761083578
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-08-LS2-2XL",
+    "id": 51457761116346
+   }
+  ]
+ },
+ {
+  "product": 10529115472058,
+  "handle": "the-loot-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "The Loot Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-08-OPS-B",
+  "design": "nNhWyAXAqcv",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-08-ROPB-XS",
+    "id": 51457761214650
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-08-ROPB-S",
+    "id": 51457761247418
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-08-ROPB-M",
+    "id": 51457761280186
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-08-ROPB-L",
+    "id": 51457761312954
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-08-ROPB-XL",
+    "id": 51457761345722
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-08-ROPB-2XL",
+    "id": 51457761378490
+   }
+  ]
+ },
+ {
+  "product": 10565477007546,
+  "handle": "the-loot-swim-dress",
+  "title": "The Loot Swim Dress",
+  "key": "SWIM5-08-DRESS",
+  "design": "nNhWNZTodRq",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-08-SDR-S",
+    "id": 51633096655034
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-08-SDR-M",
+    "id": 51633096687802
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-08-SDR-L",
+    "id": 51633096720570
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-08-SDR-XL",
+    "id": 51633096753338
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-08-SDR-2XL",
+    "id": 51633096786106
+   }
+  ]
+ },
+ {
+  "product": 10529115766970,
+  "handle": "moon-phases-swim-coverup",
+  "title": "Moon Phases Swim Coverup",
+  "key": "SWIM3-09-COV",
+  "design": "nNhWIQDVFMv",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-09-CVR",
+    "id": 51457762033850
+   }
+  ]
+ },
+ {
+  "product": 10529115701434,
+  "handle": "moon-phases-long-sleeve-two-piece-swimsuit",
+  "title": "Moon Phases Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-09-TWO",
+  "design": "nNhWLghgcKn",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-09-LS2-S",
+    "id": 51457761837242
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-09-LS2-M",
+    "id": 51457761870010
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-09-LS2-L",
+    "id": 51457761902778
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-09-LS2-XL",
+    "id": 51457761935546
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-09-LS2-2XL",
+    "id": 51457761968314
+   }
+  ]
+ },
+ {
+  "product": 10529115635898,
+  "handle": "moon-phases-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Moon Phases Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "SWIM3-09-OPS-H",
+  "design": "nNhWBwKdsfz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-09-ROPH-XS",
+    "id": 51457761575098
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-09-ROPH-S",
+    "id": 51457761607866
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-09-ROPH-M",
+    "id": 51457761640634
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-09-ROPH-L",
+    "id": 51457761673402
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-09-ROPH-XL",
+    "id": 51457761706170
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-09-ROPH-2XL",
+    "id": 51457761738938
+   }
+  ]
+ },
+ {
+  "product": 10565477073082,
+  "handle": "moon-phases-swim-dress",
+  "title": "Moon Phases Swim Dress",
+  "key": "SWIM5-09-DRESS",
+  "design": "nNhWOToYHDj",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-09-SDR-S",
+    "id": 51633096982714
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-09-SDR-M",
+    "id": 51633097015482
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-09-SDR-L",
+    "id": 51633097048250
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-09-SDR-XL",
+    "id": 51633097081018
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-09-SDR-2XL",
+    "id": 51633097113786
+   }
+  ]
+ },
+ {
+  "product": 10529116029114,
+  "handle": "coral-garden-swim-coverup",
+  "title": "Coral Garden Swim Coverup",
+  "key": "SWIM3-10-COV",
+  "design": "nNhWIbPKOZG",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-10-CVR",
+    "id": 51457762689210
+   }
+  ]
+ },
+ {
+  "product": 10529115930810,
+  "handle": "coral-garden-long-sleeve-two-piece-swimsuit",
+  "title": "Coral Garden Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-10-TWO",
+  "design": "nNhWWUqefTi",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-10-LS2-S",
+    "id": 51457762263226
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-10-LS2-M",
+    "id": 51457762295994
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-10-LS2-L",
+    "id": 51457762328762
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-10-LS2-XL",
+    "id": 51457762361530
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-10-LS2-2XL",
+    "id": 51457762394298
+   }
+  ]
+ },
+ {
+  "product": 10529115996346,
+  "handle": "coral-garden-ruffle-one-piece-swimsuit-all-over",
+  "title": "Coral Garden Ruffle One-Piece Swimsuit · All-Over",
+  "key": "SWIM3-10-OPS-A",
+  "design": "nNhWQxcpHim",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-10-ROPA-XS",
+    "id": 51457762427066
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-10-ROPA-S",
+    "id": 51457762459834
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-10-ROPA-M",
+    "id": 51457762492602
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-10-ROPA-L",
+    "id": 51457762525370
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-10-ROPA-XL",
+    "id": 51457762558138
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-10-ROPA-2XL",
+    "id": 51457762590906
+   }
+  ]
+ },
+ {
+  "product": 10565476974778,
+  "handle": "coral-garden-swim-dress",
+  "title": "Coral Garden Swim Dress",
+  "key": "SWIM5-10-DRESS",
+  "design": "nNhWWROLeZH",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-10-SDR-S",
+    "id": 51633096491194
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-10-SDR-M",
+    "id": 51633096523962
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-10-SDR-L",
+    "id": 51633096556730
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-10-SDR-XL",
+    "id": 51633096589498
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-10-SDR-2XL",
+    "id": 51633096622266
+   }
+  ]
+ },
+ {
+  "product": 10529116291258,
+  "handle": "hibiscus-swim-coverup",
+  "title": "Hibiscus Swim Coverup",
+  "key": "SWIM3-11-COV",
+  "design": "nNibpovtaYv",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-11-CVR",
+    "id": 51457763311802
+   }
+  ]
+ },
+ {
+  "product": 10529116127418,
+  "handle": "hibiscus-long-sleeve-two-piece-swimsuit",
+  "title": "Hibiscus Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-11-TWO",
+  "design": "nNibwTkCrFH",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-11-LS2-S",
+    "id": 51457762820282
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-11-LS2-M",
+    "id": 51457762853050
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-11-LS2-L",
+    "id": 51457762885818
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-11-LS2-XL",
+    "id": 51457762918586
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-11-LS2-2XL",
+    "id": 51457762951354
+   }
+  ]
+ },
+ {
+  "product": 10529116160186,
+  "handle": "hibiscus-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Hibiscus Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-11-OPS-F",
+  "design": "nNiaYWzgtWm",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-11-ROPF-XS",
+    "id": 51457762984122
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-11-ROPF-S",
+    "id": 51457763016890
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-11-ROPF-M",
+    "id": 51457763049658
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-11-ROPF-L",
+    "id": 51457763082426
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-11-ROPF-XL",
+    "id": 51457763115194
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-11-ROPF-2XL",
+    "id": 51457763147962
+   }
+  ]
+ },
+ {
+  "product": 10565477138618,
+  "handle": "hibiscus-swim-dress",
+  "title": "Hibiscus Swim Dress",
+  "key": "SWIM5-11-DRESS",
+  "design": "nNibHjboDYf",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-11-SDR-S",
+    "id": 51633097310394
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-11-SDR-M",
+    "id": 51633097343162
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-11-SDR-L",
+    "id": 51633097375930
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-11-SDR-XL",
+    "id": 51633097408698
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-11-SDR-2XL",
+    "id": 51633097441466
+   }
+  ]
+ },
+ {
+  "product": 10529116487866,
+  "handle": "plankton-swim-coverup",
+  "title": "Plankton Swim Coverup",
+  "key": "SWIM3-12-COV",
+  "design": "nNhWIYIYIqC",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-12-CVR",
+    "id": 51457764360378
+   }
+  ]
+ },
+ {
+  "product": 10529116389562,
+  "handle": "plankton-long-sleeve-two-piece-swimsuit",
+  "title": "Plankton Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-12-TWO",
+  "design": "nNhXccEdQVr",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-12-LS2-S",
+    "id": 51457763410106
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-12-LS2-M",
+    "id": 51457763442874
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-12-LS2-L",
+    "id": 51457763475642
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-12-LS2-XL",
+    "id": 51457763508410
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-12-LS2-2XL",
+    "id": 51457763541178
+   }
+  ]
+ },
+ {
+  "product": 10529116422330,
+  "handle": "plankton-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "title": "Plankton Ruffle One-Piece Swimsuit · Ghost Ruffle",
+  "key": "SWIM3-12-OPS-D",
+  "design": "nNhWPCJQtnO",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-12-ROPD-XS",
+    "id": 51457763606714
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-12-ROPD-S",
+    "id": 51457763639482
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-12-ROPD-M",
+    "id": 51457763672250
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-12-ROPD-L",
+    "id": 51457763705018
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-12-ROPD-XL",
+    "id": 51457763737786
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-12-ROPD-2XL",
+    "id": 51457763770554
+   }
+  ]
+ },
+ {
+  "product": 10565477171386,
+  "handle": "plankton-swim-dress",
+  "title": "Plankton Swim Dress",
+  "key": "SWIM5-12-DRESS",
+  "design": "nNhXbFletFa",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-12-SDR-S",
+    "id": 51633097474234
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-12-SDR-M",
+    "id": 51633097507002
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-12-SDR-L",
+    "id": 51633097539770
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-12-SDR-XL",
+    "id": 51633097572538
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-12-SDR-2XL",
+    "id": 51633097605306
+   }
+  ]
+ },
+ {
+  "product": 10529116684474,
+  "handle": "selkie-swim-coverup",
+  "title": "Selkie Swim Coverup",
+  "key": "SWIM3-13-COV",
+  "design": "nNhWWygxTeC",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-13-CVR",
+    "id": 51457765376186
+   }
+  ]
+ },
+ {
+  "product": 10529116651706,
+  "handle": "selkie-long-sleeve-two-piece-swimsuit",
+  "title": "Selkie Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-13-TWO",
+  "design": "nNhXbPdssKm",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-13-LS2-S",
+    "id": 51457764720826
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-13-LS2-M",
+    "id": 51457764753594
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-13-LS2-L",
+    "id": 51457764786362
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-13-LS2-XL",
+    "id": 51457764819130
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-13-LS2-2XL",
+    "id": 51457764851898
+   }
+  ]
+ },
+ {
+  "product": 10529116553402,
+  "handle": "selkie-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Selkie Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-13-OPS-C",
+  "design": "nNhXbBTROVW",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-13-ROPC-XS",
+    "id": 51457764425914
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-13-ROPC-S",
+    "id": 51457764458682
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-13-ROPC-M",
+    "id": 51457764491450
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-13-ROPC-L",
+    "id": 51457764524218
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-13-ROPC-XL",
+    "id": 51457764556986
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-13-ROPC-2XL",
+    "id": 51457764589754
+   }
+  ]
+ },
+ {
+  "product": 10565477105850,
+  "handle": "selkie-swim-dress",
+  "title": "Selkie Swim Dress",
+  "key": "SWIM5-13-DRESS",
+  "design": "nNhXgpdbDvO",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-13-SDR-S",
+    "id": 51633097146554
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-13-SDR-M",
+    "id": 51633097179322
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-13-SDR-L",
+    "id": 51633097212090
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-13-SDR-XL",
+    "id": 51633097244858
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-13-SDR-2XL",
+    "id": 51633097277626
+   }
+  ]
+ },
+ {
+  "product": 10529116881082,
+  "handle": "nile-lotus-swim-coverup",
+  "title": "Nile Lotus Swim Coverup",
+  "key": "SWIM3-14-COV",
+  "design": "nNhXcJjltry",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-14-CVR",
+    "id": 51457766097082
+   }
+  ]
+ },
+ {
+  "product": 10529116815546,
+  "handle": "nile-lotus-long-sleeve-two-piece-swimsuit",
+  "title": "Nile Lotus Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-14-TWO",
+  "design": "nNhXcxomywe",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-14-LS2-S",
+    "id": 51457765736634
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-14-LS2-M",
+    "id": 51457765769402
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-14-LS2-L",
+    "id": 51457765802170
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-14-LS2-XL",
+    "id": 51457765834938
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-14-LS2-2XL",
+    "id": 51457765867706
+   }
+  ]
+ },
+ {
+  "product": 10529116750010,
+  "handle": "nile-lotus-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Nile Lotus Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-14-OPS-B",
+  "design": "nNhXbCSUHeD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-14-ROPB-XS",
+    "id": 51457765474490
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-14-ROPB-S",
+    "id": 51457765507258
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-14-ROPB-M",
+    "id": 51457765540026
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-14-ROPB-L",
+    "id": 51457765572794
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-14-ROPB-XL",
+    "id": 51457765605562
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-14-ROPB-2XL",
+    "id": 51457765638330
+   }
+  ]
+ },
+ {
+  "product": 10529116848314,
+  "handle": "nile-lotus-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Nile Lotus Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-14-OPS-F",
+  "design": "nNhXbuYMWFX",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-14-ROPF-XS",
+    "id": 51457765900474
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-14-ROPF-S",
+    "id": 51457765933242
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-14-ROPF-M",
+    "id": 51457765966010
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-14-ROPF-L",
+    "id": 51457765998778
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-14-ROPF-XL",
+    "id": 51457766031546
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-14-ROPF-2XL",
+    "id": 51457766064314
+   }
+  ]
+ },
+ {
+  "product": 10565477204154,
+  "handle": "nile-lotus-swim-dress",
+  "title": "Nile Lotus Swim Dress",
+  "key": "SWIM5-14-DRESS",
+  "design": "nNhXoHJfAJa",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-14-SDR-S",
+    "id": 51633097638074
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-14-SDR-M",
+    "id": 51633097670842
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-14-SDR-L",
+    "id": 51633097703610
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-14-SDR-XL",
+    "id": 51633097736378
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-14-SDR-2XL",
+    "id": 51633097769146
+   }
+  ]
+ },
+ {
+  "product": 10529117175994,
+  "handle": "nebula-jelly-swim-coverup",
+  "title": "Nebula Jelly Swim Coverup",
+  "key": "SWIM3-16-COV",
+  "design": "nNhXiEjTQkv",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-16-CVR",
+    "id": 51457767932090
+   }
+  ]
+ },
+ {
+  "product": 10529117044922,
+  "handle": "nebula-jelly-long-sleeve-two-piece-swimsuit",
+  "title": "Nebula Jelly Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-16-TWO",
+  "design": "nNhXrWIIrou",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-16-LS2-S",
+    "id": 51457766490298
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-16-LS2-M",
+    "id": 51457766523066
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-16-LS2-L",
+    "id": 51457766555834
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-16-LS2-XL",
+    "id": 51457766588602
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-16-LS2-2XL",
+    "id": 51457766621370
+   }
+  ]
+ },
+ {
+  "product": 10529116979386,
+  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Nebula Jelly Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-16-OPS-B",
+  "design": "nNhXkbkfQJb",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-16-ROPB-XS",
+    "id": 51457766260922
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-16-ROPB-S",
+    "id": 51457766293690
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-16-ROPB-M",
+    "id": 51457766326458
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-16-ROPB-L",
+    "id": 51457766359226
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-16-ROPB-XL",
+    "id": 51457766391994
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-16-ROPB-2XL",
+    "id": 51457766424762
+   }
+  ]
+ },
+ {
+  "product": 10529117077690,
+  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Nebula Jelly Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "SWIM3-16-OPS-H",
+  "design": "nNhXkXGwAen",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-16-ROPH-XS",
+    "id": 51457766654138
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-16-ROPH-S",
+    "id": 51457766686906
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-16-ROPH-M",
+    "id": 51457766719674
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-16-ROPH-L",
+    "id": 51457766752442
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-16-ROPH-XL",
+    "id": 51457766785210
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-16-ROPH-2XL",
+    "id": 51457766817978
+   }
+  ]
+ },
+ {
+  "product": 10565477236922,
+  "handle": "nebula-jelly-swim-dress",
+  "title": "Nebula Jelly Swim Dress",
+  "key": "SWIM5-16-DRESS",
+  "design": "nNhXvoWFjfO",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-16-SDR-S",
+    "id": 51633097801914
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-16-SDR-M",
+    "id": 51633097834682
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-16-SDR-L",
+    "id": 51633097867450
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-16-SDR-XL",
+    "id": 51633097900218
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-16-SDR-2XL",
+    "id": 51633097932986
+   }
+  ]
+ },
+ {
+  "product": 10529117438138,
+  "handle": "koi-peony-swim-coverup",
+  "title": "Koi & Peony Swim Coverup",
+  "key": "SWIM3-17-COV",
+  "design": "nNhXpUPVTNb",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-17-CVR",
+    "id": 51457769111738
+   }
+  ]
+ },
+ {
+  "product": 10529117307066,
+  "handle": "koi-peony-long-sleeve-two-piece-swimsuit",
+  "title": "Koi & Peony Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-17-TWO",
+  "design": "nNhXuoXadlq",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-17-LS2-S",
+    "id": 51457768423610
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-17-LS2-M",
+    "id": 51457768456378
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-17-LS2-L",
+    "id": 51457768489146
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-17-LS2-XL",
+    "id": 51457768521914
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-17-LS2-2XL",
+    "id": 51457768554682
+   }
+  ]
+ },
+ {
+  "product": 10529132216506,
+  "handle": "koi-peony-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Koi & Peony Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-17-OPS-B",
+  "design": "nNhXpiYUjPy",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-17-ROPB-XS",
+    "id": 51457906311354
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-17-ROPB-S",
+    "id": 51457906344122
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-17-ROPB-M",
+    "id": 51457906376890
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-17-ROPB-L",
+    "id": 51457906409658
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-17-ROPB-XL",
+    "id": 51457906442426
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-17-ROPB-2XL",
+    "id": 51457906475194
+   }
+  ]
+ },
+ {
+  "product": 10529144373434,
+  "handle": "koi-peony-ruffle-one-piece-swimsuit-ghost-body",
+  "title": "Koi & Peony Ruffle One-Piece Swimsuit · Ghost Body",
+  "key": "SWIM3-17-OPS-G",
+  "design": "nNhXpjpAIPi",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-17-ROPG-XS",
+    "id": 51458001895610
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-17-ROPG-S",
+    "id": 51458001928378
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-17-ROPG-M",
+    "id": 51458001961146
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-17-ROPG-L",
+    "id": 51458001993914
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-17-ROPG-XL",
+    "id": 51458002026682
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-17-ROPG-2XL",
+    "id": 51458002059450
+   }
+  ]
+ },
+ {
+  "product": 10565477269690,
+  "handle": "koi-peony-swim-dress",
+  "title": "Koi & Peony Swim Dress",
+  "key": "SWIM5-17-DRESS",
+  "design": "nNhXuoYhLAK",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-17-SDR-S",
+    "id": 51633097965754
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-17-SDR-M",
+    "id": 51633097998522
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-17-SDR-L",
+    "id": 51633098031290
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-17-SDR-XL",
+    "id": 51633098064058
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-17-SDR-2XL",
+    "id": 51633098096826
+   }
+  ]
+ },
+ {
+  "product": 10529118159034,
+  "handle": "la-sirena-swim-coverup",
+  "title": "La Sirena Swim Coverup",
+  "key": "SWIM3-18-COV",
+  "design": "nNibrkIJtcL",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-18-CVR",
+    "id": 51457772191930
+   }
+  ]
+ },
+ {
+  "product": 10529118027962,
+  "handle": "la-sirena-long-sleeve-two-piece-swimsuit",
+  "title": "La Sirena Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-18-TWO",
+  "design": "nNibskhrHEu",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-18-LS2-S",
+    "id": 51457771897018
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-18-LS2-M",
+    "id": 51457771929786
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-18-LS2-L",
+    "id": 51457771962554
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-18-LS2-XL",
+    "id": 51457771995322
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-18-LS2-2XL",
+    "id": 51457772028090
+   }
+  ]
+ },
+ {
+  "product": 10529117667514,
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "La Sirena Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-18-OPS-B",
+  "design": "nNibdkyeYCS",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-18-ROPB-XS",
+    "id": 51457770619066
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-18-ROPB-S",
+    "id": 51457770651834
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-18-ROPB-M",
+    "id": 51457770684602
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-18-ROPB-L",
+    "id": 51457770717370
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-18-ROPB-XL",
+    "id": 51457770750138
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-18-ROPB-2XL",
+    "id": 51457770782906
+   }
+  ]
+ },
+ {
+  "product": 10529117831354,
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "La Sirena Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-18-OPS-C",
+  "design": "nNibdgcGzeC",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-18-ROPC-XS",
+    "id": 51457770946746
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-18-ROPC-S",
+    "id": 51457770979514
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-18-ROPC-M",
+    "id": 51457771012282
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-18-ROPC-L",
+    "id": 51457771045050
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-18-ROPC-XL",
+    "id": 51457771077818
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-18-ROPC-2XL",
+    "id": 51457771110586
+   }
+  ]
+ },
+ {
+  "product": 10529117929658,
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "title": "La Sirena Ruffle One-Piece Swimsuit · His-Print Ruffle",
+  "key": "SWIM3-18-OPS-E",
+  "design": "nNibkZfCSEK",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-18-ROPE-XS",
+    "id": 51457771602106
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-18-ROPE-S",
+    "id": 51457771634874
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-18-ROPE-M",
+    "id": 51457771667642
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-18-ROPE-L",
+    "id": 51457771700410
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-18-ROPE-XL",
+    "id": 51457771733178
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-18-ROPE-2XL",
+    "id": 51457771765946
+   }
+  ]
+ },
+ {
+  "product": 10565477335226,
+  "handle": "la-sirena-swim-dress",
+  "title": "La Sirena Swim Dress",
+  "key": "SWIM5-18-DRESS",
+  "design": "nNibBNLlzOn",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-18-SDR-S",
+    "id": 51633098293434
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-18-SDR-M",
+    "id": 51633098326202
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-18-SDR-L",
+    "id": 51633098358970
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-18-SDR-XL",
+    "id": 51633098391738
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-18-SDR-2XL",
+    "id": 51633098424506
+   }
+  ]
+ },
+ {
+  "product": 10529118585018,
+  "handle": "the-reef-swim-coverup",
+  "title": "The Reef Swim Coverup",
+  "key": "SWIM3-19-COV",
+  "design": "nNhXvkjWXPz",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-19-CVR",
+    "id": 51457774583994
+   }
+  ]
+ },
+ {
+  "product": 10529118355642,
+  "handle": "the-reef-long-sleeve-two-piece-swimsuit",
+  "title": "The Reef Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-19-TWO",
+  "design": "nNhXBsAZWla",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-19-LS2-S",
+    "id": 51457772781754
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-19-LS2-M",
+    "id": 51457772814522
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-19-LS2-L",
+    "id": 51457772847290
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-19-LS2-XL",
+    "id": 51457772880058
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-19-LS2-2XL",
+    "id": 51457772912826
+   }
+  ]
+ },
+ {
+  "product": 10529118257338,
+  "handle": "the-reef-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "The Reef Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-19-OPS-C",
+  "design": "nNhXsnjZqTz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-19-ROPC-XS",
+    "id": 51457772355770
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-19-ROPC-S",
+    "id": 51457772388538
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-19-ROPC-M",
+    "id": 51457772421306
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-19-ROPC-L",
+    "id": 51457772454074
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-19-ROPC-XL",
+    "id": 51457772486842
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-19-ROPC-2XL",
+    "id": 51457772519610
+   }
+  ]
+ },
+ {
+  "product": 10529118322874,
+  "handle": "the-reef-ruffle-one-piece-swimsuit-ghost-body",
+  "title": "The Reef Ruffle One-Piece Swimsuit · Ghost Body",
+  "key": "SWIM3-19-OPS-G",
+  "design": "nNhXvochCwf",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-19-ROPG-XS",
+    "id": 51457772585146
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-19-ROPG-S",
+    "id": 51457772617914
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-19-ROPG-M",
+    "id": 51457772650682
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-19-ROPG-L",
+    "id": 51457772683450
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-19-ROPG-XL",
+    "id": 51457772716218
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-19-ROPG-2XL",
+    "id": 51457772748986
+   }
+  ]
+ },
+ {
+  "product": 10565477302458,
+  "handle": "the-reef-swim-dress",
+  "title": "The Reef Swim Dress",
+  "key": "SWIM5-19-DRESS",
+  "design": "nNhXKmNyxpa",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-19-SDR-S",
+    "id": 51633098129594
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-19-SDR-M",
+    "id": 51633098162362
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-19-SDR-L",
+    "id": 51633098195130
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-19-SDR-XL",
+    "id": 51633098227898
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-19-SDR-2XL",
+    "id": 51633098260666
+   }
+  ]
+ },
+ {
+  "product": 10529119273146,
+  "handle": "aurora-swim-coverup",
+  "title": "Aurora Swim Coverup",
+  "key": "SWIM3-20-COV",
+  "design": "nNhXBOLMIKm",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-20-CVR",
+    "id": 51457778811066
+   }
+  ]
+ },
+ {
+  "product": 10529118912698,
+  "handle": "aurora-long-sleeve-two-piece-swimsuit",
+  "title": "Aurora Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-20-TWO",
+  "design": "nNhXHkPYvBW",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-20-LS2-S",
+    "id": 51457776615610
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-20-LS2-M",
+    "id": 51457776648378
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-20-LS2-L",
+    "id": 51457776681146
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-20-LS2-XL",
+    "id": 51457776713914
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-20-LS2-2XL",
+    "id": 51457776746682
+   }
+  ]
+ },
+ {
+  "product": 10529118847162,
+  "handle": "aurora-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Aurora Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-20-OPS-C",
+  "design": "nNhXFfLhntq",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-20-ROPC-XS",
+    "id": 51457775861946
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-20-ROPC-S",
+    "id": 51457775894714
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-20-ROPC-M",
+    "id": 51457775927482
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-20-ROPC-L",
+    "id": 51457775960250
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-20-ROPC-XL",
+    "id": 51457775993018
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-20-ROPC-2XL",
+    "id": 51457776025786
+   }
+  ]
+ },
+ {
+  "product": 10529118945466,
+  "handle": "aurora-ruffle-one-piece-swimsuit-ghost-body",
+  "title": "Aurora Ruffle One-Piece Swimsuit · Ghost Body",
+  "key": "SWIM3-20-OPS-G",
+  "design": "nNhXFiUslYL",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-20-ROPG-XS",
+    "id": 51457776779450
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-20-ROPG-S",
+    "id": 51457776812218
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-20-ROPG-M",
+    "id": 51457776844986
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-20-ROPG-L",
+    "id": 51457776877754
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-20-ROPG-XL",
+    "id": 51457776910522
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-20-ROPG-2XL",
+    "id": 51457776943290
+   }
+  ]
+ },
+ {
+  "product": 10565477367994,
+  "handle": "aurora-swim-dress",
+  "title": "Aurora Swim Dress",
+  "key": "SWIM5-20-DRESS",
+  "design": "nNhXSTIvXfP",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-20-SDR-S",
+    "id": 51633098457274
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-20-SDR-M",
+    "id": 51633098490042
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-20-SDR-L",
+    "id": 51633098522810
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-20-SDR-XL",
+    "id": 51633098555578
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-20-SDR-2XL",
+    "id": 51633098588346
+   }
+  ]
+ },
+ {
+  "product": 10529119895738,
+  "handle": "clockwork-reef-swim-coverup",
+  "title": "Clockwork Reef Swim Coverup",
+  "key": "SWIM3-21-COV",
+  "design": "nNhXFEhkXjz",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-21-CVR",
+    "id": 51457784938682
+   }
+  ]
+ },
+ {
+  "product": 10529119436986,
+  "handle": "clockwork-reef-long-sleeve-two-piece-swimsuit",
+  "title": "Clockwork Reef Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-21-TWO",
+  "design": "nNhXSjpeGeT",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-21-LS2-S",
+    "id": 51457780482234
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-21-LS2-M",
+    "id": 51457780515002
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-21-LS2-L",
+    "id": 51457780547770
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-21-LS2-XL",
+    "id": 51457780580538
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-21-LS2-2XL",
+    "id": 51457780613306
+   }
+  ]
+ },
+ {
+  "product": 10529119600826,
+  "handle": "clockwork-reef-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Clockwork Reef Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-21-OPS-F",
+  "design": "nNhXGqAWgBH",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-21-ROPF-XS",
+    "id": 51457781792954
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-21-ROPF-S",
+    "id": 51457781825722
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-21-ROPF-M",
+    "id": 51457781858490
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-21-ROPF-L",
+    "id": 51457781891258
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-21-ROPF-XL",
+    "id": 51457781924026
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-21-ROPF-2XL",
+    "id": 51457781956794
+   }
+  ]
+ },
+ {
+  "product": 10565477400762,
+  "handle": "clockwork-reef-swim-dress",
+  "title": "Clockwork Reef Swim Dress",
+  "key": "SWIM5-21-DRESS",
+  "design": "nNhXTwbSfEu",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-21-SDR-S",
+    "id": 51633098621114
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-21-SDR-M",
+    "id": 51633098653882
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-21-SDR-L",
+    "id": 51633098686650
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-21-SDR-XL",
+    "id": 51633098719418
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-21-SDR-2XL",
+    "id": 51633098752186
+   }
+  ]
+ },
+ {
+  "product": 10529120714938,
+  "handle": "got-away-swim-coverup",
+  "title": "Got Away Swim Coverup",
+  "key": "SWIM3-22-COV",
+  "design": "nNhXKALLASS",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-22-CVR",
+    "id": 51457792803002
+   }
+  ]
+ },
+ {
+  "product": 10529120387258,
+  "handle": "got-away-long-sleeve-two-piece-swimsuit",
+  "title": "Got Away Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-22-TWO",
+  "design": "nNhXTPduxNH",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-22-LS2-S",
+    "id": 51457789132986
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-22-LS2-M",
+    "id": 51457789165754
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-22-LS2-L",
+    "id": 51457789198522
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-22-LS2-XL",
+    "id": 51457789231290
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-22-LS2-2XL",
+    "id": 51457789264058
+   }
+  ]
+ },
+ {
+  "product": 10529120157882,
+  "handle": "got-away-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Got Away Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-22-OPS-C",
+  "design": "nNhXPbMjdke",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-22-ROPC-XS",
+    "id": 51457788707002
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-22-ROPC-S",
+    "id": 51457788739770
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-22-ROPC-M",
+    "id": 51457788772538
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-22-ROPC-L",
+    "id": 51457788805306
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-22-ROPC-XL",
+    "id": 51457788838074
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-22-ROPC-2XL",
+    "id": 51457788870842
+   }
+  ]
+ },
+ {
+  "product": 10529120452794,
+  "handle": "got-away-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Got Away Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-22-OPS-F",
+  "design": "nNhXOWzJrGT",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-22-ROPF-XS",
+    "id": 51457791328442
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-22-ROPF-S",
+    "id": 51457791361210
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-22-ROPF-M",
+    "id": 51457791393978
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-22-ROPF-L",
+    "id": 51457791426746
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-22-ROPF-XL",
+    "id": 51457791459514
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-22-ROPF-2XL",
+    "id": 51457791492282
+   }
+  ]
+ },
+ {
+  "product": 10565477433530,
+  "handle": "got-away-swim-dress",
+  "title": "Got Away Swim Dress",
+  "key": "SWIM5-22-DRESS",
+  "design": "nNhYaIvcpyS",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-22-SDR-S",
+    "id": 51633098784954
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-22-SDR-M",
+    "id": 51633098817722
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-22-SDR-L",
+    "id": 51633098850490
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-22-SDR-XL",
+    "id": 51633098883258
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-22-SDR-2XL",
+    "id": 51633098916026
+   }
+  ]
+ },
+ {
+  "product": 10529121108154,
+  "handle": "the-letter-swim-coverup",
+  "title": "The Letter Swim Coverup",
+  "key": "SWIM3-23-COV",
+  "design": "nNibufPJjJq",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-23-CVR",
+    "id": 51457795719354
+   }
+  ]
+ },
+ {
+  "product": 10529121042618,
+  "handle": "the-letter-long-sleeve-two-piece-swimsuit",
+  "title": "The Letter Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-23-TWO",
+  "design": "nNibwEBFrim",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-23-LS2-S",
+    "id": 51457794998458
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-23-LS2-M",
+    "id": 51457795031226
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-23-LS2-L",
+    "id": 51457795063994
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-23-LS2-XL",
+    "id": 51457795096762
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-23-LS2-2XL",
+    "id": 51457795129530
+   }
+  ]
+ },
+ {
+  "product": 10529120747706,
+  "handle": "the-letter-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "The Letter Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-23-OPS-C",
+  "design": "nNibfmfWIoe",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-23-ROPC-XS",
+    "id": 51457793327290
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-23-ROPC-S",
+    "id": 51457793360058
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-23-ROPC-M",
+    "id": 51457793392826
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-23-ROPC-L",
+    "id": 51457793425594
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-23-ROPC-XL",
+    "id": 51457793458362
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-23-ROPC-2XL",
+    "id": 51457793491130
+   }
+  ]
+ },
+ {
+  "product": 10529120911546,
+  "handle": "the-letter-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "The Letter Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-23-OPS-F",
+  "design": "nNibfyqutTP",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-23-ROPF-XS",
+    "id": 51457793687738
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-23-ROPF-S",
+    "id": 51457793720506
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-23-ROPF-M",
+    "id": 51457793753274
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-23-ROPF-L",
+    "id": 51457793786042
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-23-ROPF-XL",
+    "id": 51457793818810
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-23-ROPF-2XL",
+    "id": 51457793851578
+   }
+  ]
+ },
+ {
+  "product": 10565477466298,
+  "handle": "the-letter-swim-dress",
+  "title": "The Letter Swim Dress",
+  "key": "SWIM5-23-DRESS",
+  "design": "nNibHxRggzi",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-23-SDR-S",
+    "id": 51633098981562
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-23-SDR-M",
+    "id": 51633099014330
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-23-SDR-L",
+    "id": 51633099047098
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-23-SDR-XL",
+    "id": 51633099079866
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-23-SDR-2XL",
+    "id": 51633099112634
+   }
+  ]
+ },
+ {
+  "product": 10529121796282,
+  "handle": "sea-fan-swim-coverup",
+  "title": "Sea Fan Swim Coverup",
+  "key": "SWIM3-26-COV",
+  "design": "nNhXRJSRagf",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-26-CVR",
+    "id": 51457800306874
+   }
+  ]
+ },
+ {
+  "product": 10529121534138,
+  "handle": "sea-fan-long-sleeve-two-piece-swimsuit",
+  "title": "Sea Fan Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-26-TWO",
+  "design": "nNhYeAaeoXO",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-26-LS2-S",
+    "id": 51457798373562
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-26-LS2-M",
+    "id": 51457798406330
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-26-LS2-L",
+    "id": 51457798439098
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-26-LS2-XL",
+    "id": 51457798471866
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-26-LS2-2XL",
+    "id": 51457798504634
+   }
+  ]
+ },
+ {
+  "product": 10529121370298,
+  "handle": "sea-fan-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "title": "Sea Fan Ruffle One-Piece Swimsuit · Ghost Ruffle",
+  "key": "SWIM3-26-OPS-D",
+  "design": "nNhXTABUHWT",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-26-ROPD-XS",
+    "id": 51457797357754
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-26-ROPD-S",
+    "id": 51457797390522
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-26-ROPD-M",
+    "id": 51457797423290
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-26-ROPD-L",
+    "id": 51457797456058
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-26-ROPD-XL",
+    "id": 51457797488826
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-26-ROPD-2XL",
+    "id": 51457797521594
+   }
+  ]
+ },
+ {
+  "product": 10529121501370,
+  "handle": "sea-fan-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Sea Fan Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-26-OPS-F",
+  "design": "nNhXXGPUmiD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-26-ROPF-XS",
+    "id": 51457798176954
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-26-ROPF-S",
+    "id": 51457798209722
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-26-ROPF-M",
+    "id": 51457798242490
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-26-ROPF-L",
+    "id": 51457798275258
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-26-ROPF-XL",
+    "id": 51457798308026
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-26-ROPF-2XL",
+    "id": 51457798340794
+   }
+  ]
+ },
+ {
+  "product": 10565477531834,
+  "handle": "sea-fan-swim-dress",
+  "title": "Sea Fan Swim Dress",
+  "key": "SWIM5-26-DRESS",
+  "design": "nNhYjOWDNHy",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-26-SDR-S",
+    "id": 51633099145402
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-26-SDR-M",
+    "id": 51633099178170
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-26-SDR-L",
+    "id": 51633099210938
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-26-SDR-XL",
+    "id": 51633099243706
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-26-SDR-2XL",
+    "id": 51633099276474
+   }
+  ]
+ },
+ {
+  "product": 10529122582714,
+  "handle": "star-chart-swim-coverup",
+  "title": "Star Chart Swim Coverup",
+  "key": "SWIM3-27-COV",
+  "design": "nNhYjOWDjse",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-27-CVR",
+    "id": 51457807089850
+   }
+  ]
+ },
+ {
+  "product": 10529122287802,
+  "handle": "star-chart-long-sleeve-two-piece-swimsuit",
+  "title": "Star Chart Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-27-TWO",
+  "design": "nNhYjSsuZAf",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-27-LS2-S",
+    "id": 51457804173498
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-27-LS2-M",
+    "id": 51457804206266
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-27-LS2-L",
+    "id": 51457804239034
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-27-LS2-XL",
+    "id": 51457804271802
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-27-LS2-2XL",
+    "id": 51457804304570
+   }
+  ]
+ },
+ {
+  "product": 10529122025658,
+  "handle": "star-chart-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Star Chart Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-27-OPS-B",
+  "design": "nNhYeeWvwvz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-27-ROPB-XS",
+    "id": 51457801486522
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-27-ROPB-S",
+    "id": 51457801519290
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-27-ROPB-M",
+    "id": 51457801552058
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-27-ROPB-L",
+    "id": 51457801584826
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-27-ROPB-XL",
+    "id": 51457801617594
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-27-ROPB-2XL",
+    "id": 51457801650362
+   }
+  ]
+ },
+ {
+  "product": 10529122123962,
+  "handle": "star-chart-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Star Chart Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-27-OPS-F",
+  "design": "nNhYdCmWbPz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-27-ROPF-XS",
+    "id": 51457802862778
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-27-ROPF-S",
+    "id": 51457802895546
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-27-ROPF-M",
+    "id": 51457802928314
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-27-ROPF-L",
+    "id": 51457802961082
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-27-ROPF-XL",
+    "id": 51457802993850
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-27-ROPF-2XL",
+    "id": 51457803026618
+   }
+  ]
+ },
+ {
+  "product": 10565477564602,
+  "handle": "star-chart-swim-dress",
+  "title": "Star Chart Swim Dress",
+  "key": "SWIM5-27-DRESS",
+  "design": "nNhYilovQJa",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-27-SDR-S",
+    "id": 51633099309242
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-27-SDR-M",
+    "id": 51633099342010
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-27-SDR-L",
+    "id": 51633099374778
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-27-SDR-XL",
+    "id": 51633099407546
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-27-SDR-2XL",
+    "id": 51633099440314
+   }
+  ]
+ },
+ {
+  "product": 10529123336378,
+  "handle": "moon-jelly-swim-coverup",
+  "title": "Moon Jelly Swim Coverup",
+  "key": "SWIM3-28-COV",
+  "design": "nNhYcNJbDvO",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-28-CVR",
+    "id": 51457813840058
+   }
+  ]
+ },
+ {
+  "product": 10529123074234,
+  "handle": "moon-jelly-long-sleeve-two-piece-swimsuit",
+  "title": "Moon Jelly Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-28-TWO",
+  "design": "nNhYrchswzj",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-28-LS2-S",
+    "id": 51457811447994
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-28-LS2-M",
+    "id": 51457811480762
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-28-LS2-L",
+    "id": 51457811513530
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-28-LS2-XL",
+    "id": 51457811546298
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-28-LS2-2XL",
+    "id": 51457811579066
+   }
+  ]
+ },
+ {
+  "product": 10529122844858,
+  "handle": "moon-jelly-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Moon Jelly Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-28-OPS-C",
+  "design": "nNhYgNddXGS",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-28-ROPC-XS",
+    "id": 51457809875130
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-28-ROPC-S",
+    "id": 51457809907898
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-28-ROPC-M",
+    "id": 51457809940666
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-28-ROPC-L",
+    "id": 51457809973434
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-28-ROPC-XL",
+    "id": 51457810006202
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-28-ROPC-2XL",
+    "id": 51457810038970
+   }
+  ]
+ },
+ {
+  "product": 10529122910394,
+  "handle": "moon-jelly-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Moon Jelly Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-28-OPS-F",
+  "design": "nNhYmmDKjjz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-28-ROPF-XS",
+    "id": 51457810104506
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-28-ROPF-S",
+    "id": 51457810137274
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-28-ROPF-M",
+    "id": 51457810170042
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-28-ROPF-L",
+    "id": 51457810202810
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-28-ROPF-XL",
+    "id": 51457810235578
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-28-ROPF-2XL",
+    "id": 51457810268346
+   }
+  ]
+ },
+ {
+  "product": 10565477597370,
+  "handle": "moon-jelly-swim-dress",
+  "title": "Moon Jelly Swim Dress",
+  "key": "SWIM5-28-DRESS",
+  "design": "nNhYQZqflcL",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-28-SDR-S",
+    "id": 51633099473082
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-28-SDR-M",
+    "id": 51633099505850
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-28-SDR-L",
+    "id": 51633099538618
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-28-SDR-XL",
+    "id": 51633099571386
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-28-SDR-2XL",
+    "id": 51633099604154
+   }
+  ]
+ },
+ {
+  "product": 10529123664058,
+  "handle": "bait-ball-swim-coverup",
+  "title": "Bait Ball Swim Coverup",
+  "key": "SWIM3-29-COV",
+  "design": "nNhYxdhBaYv",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-29-CVR",
+    "id": 51457815707834
+   }
+  ]
+ },
+ {
+  "product": 10529123860666,
+  "handle": "hammerhead-school-swim-coverup",
+  "title": "Hammerhead School Swim Coverup",
+  "key": "SWIM3-29-COV6",
+  "design": "nNhYqhzYNry",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-29-CVR2",
+    "id": 51457816920250
+   }
+  ]
+ },
+ {
+  "product": 10529123598522,
+  "handle": "bait-ball-long-sleeve-two-piece-swimsuit",
+  "title": "Bait Ball Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-29-TWO",
+  "design": "nNhZyNBWFcL",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-29-LS2-S",
+    "id": 51457815511226
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-29-LS2-M",
+    "id": 51457815543994
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-29-LS2-L",
+    "id": 51457815576762
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-29-LS2-XL",
+    "id": 51457815609530
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-29-LS2-2XL",
+    "id": 51457815642298
+   }
+  ]
+ },
+ {
+  "product": 10529123369146,
+  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "title": "Bait Ball Ruffle One-Piece Swimsuit · His-Print Ruffle",
+  "key": "SWIM3-29-OPS-E",
+  "design": "nNhYHydnxdX",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-29-ROPE-XS",
+    "id": 51457813905594
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-29-ROPE-S",
+    "id": 51457813938362
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-29-ROPE-M",
+    "id": 51457813971130
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-29-ROPE-L",
+    "id": 51457814003898
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-29-ROPE-XL",
+    "id": 51457814036666
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-29-ROPE-2XL",
+    "id": 51457814069434
+   }
+  ]
+ },
+ {
+  "product": 10529123434682,
+  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Bait Ball Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-29-OPS-F",
+  "design": "nNhYnWdTqny",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-29-ROPF-XS",
+    "id": 51457814659258
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-29-ROPF-S",
+    "id": 51457814692026
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-29-ROPF-M",
+    "id": 51457814724794
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-29-ROPF-L",
+    "id": 51457814757562
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-29-ROPF-XL",
+    "id": 51457814790330
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-29-ROPF-2XL",
+    "id": 51457814823098
+   }
+  ]
+ },
+ {
+  "product": 10565477695674,
+  "handle": "bait-ball-swim-dress",
+  "title": "Bait Ball Swim Dress",
+  "key": "SWIM5-29-DRESS",
+  "design": "nNhYJFolVHy",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-29-SDR-S",
+    "id": 51633099702458
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-29-SDR-M",
+    "id": 51633099735226
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-29-SDR-L",
+    "id": 51633099767994
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-29-SDR-XL",
+    "id": 51633099800762
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-29-SDR-2XL",
+    "id": 51633099833530
+   }
+  ]
+ },
+ {
+  "product": 10529124221114,
+  "handle": "caustics-swim-coverup",
+  "title": "Caustics Swim Coverup",
+  "key": "SWIM3-30-COV",
+  "design": "nNhYmMrifpH",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-30-CVR",
+    "id": 51457819607226
+   }
+  ]
+ },
+ {
+  "product": 10529123958970,
+  "handle": "caustics-long-sleeve-two-piece-swimsuit",
+  "title": "Caustics Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-30-TWO",
+  "design": "nNhYPYeQZMv",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-30-LS2-S",
+    "id": 51457818525882
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-30-LS2-M",
+    "id": 51457818558650
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-30-LS2-L",
+    "id": 51457818591418
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-30-LS2-XL",
+    "id": 51457818624186
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-30-LS2-2XL",
+    "id": 51457818656954
+   }
+  ]
+ },
+ {
+  "product": 10529124090042,
+  "handle": "caustics-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Caustics Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-30-OPS-C",
+  "design": "nNhZoiofnUu",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-30-ROPC-XS",
+    "id": 51457818820794
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-30-ROPC-S",
+    "id": 51457818853562
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-30-ROPC-M",
+    "id": 51457818886330
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-30-ROPC-L",
+    "id": 51457818919098
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-30-ROPC-XL",
+    "id": 51457818951866
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-30-ROPC-2XL",
+    "id": 51457818984634
+   }
+  ]
+ },
+ {
+  "product": 10565477728442,
+  "handle": "caustics-swim-dress",
+  "title": "Caustics Swim Dress",
+  "key": "SWIM5-30-DRESS",
+  "design": "nNhZfUKkJRq",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-30-SDR-S",
+    "id": 51633099866298
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-30-SDR-M",
+    "id": 51633099899066
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-30-SDR-L",
+    "id": 51633099931834
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-30-SDR-XL",
+    "id": 51633099964602
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-30-SDR-2XL",
+    "id": 51633099997370
+   }
+  ]
+ },
+ {
+  "product": 10529125040314,
+  "handle": "seagrass-swim-coverup",
+  "title": "Seagrass Swim Coverup",
+  "key": "SWIM3-31-COV",
+  "design": "nNhYwOWexpa",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-31-CVR",
+    "id": 51457826914490
+   }
+  ]
+ },
+ {
+  "product": 10529124614330,
+  "handle": "seagrass-long-sleeve-two-piece-swimsuit",
+  "title": "Seagrass Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-31-TWO",
+  "design": "nNhZgsdNtZX",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-31-LS2-S",
+    "id": 51457823015098
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-31-LS2-M",
+    "id": 51457823047866
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-31-LS2-L",
+    "id": 51457823080634
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-31-LS2-XL",
+    "id": 51457823113402
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-31-LS2-2XL",
+    "id": 51457823146170
+   }
+  ]
+ },
+ {
+  "product": 10529124548794,
+  "handle": "seagrass-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Seagrass Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-31-OPS-C",
+  "design": "nNhZGdcdbni",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-31-ROPC-XS",
+    "id": 51457822752954
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-31-ROPC-S",
+    "id": 51457822785722
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-31-ROPC-M",
+    "id": 51457822818490
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-31-ROPC-L",
+    "id": 51457822851258
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-31-ROPC-XL",
+    "id": 51457822884026
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-31-ROPC-2XL",
+    "id": 51457822916794
+   }
+  ]
+ },
+ {
+  "product": 10529124745402,
+  "handle": "seagrass-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Seagrass Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-31-OPS-F",
+  "design": "nNhYEjhhFsK",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-31-ROPF-XS",
+    "id": 51457823801530
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-31-ROPF-S",
+    "id": 51457823834298
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-31-ROPF-M",
+    "id": 51457823867066
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-31-ROPF-L",
+    "id": 51457823899834
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-31-ROPF-XL",
+    "id": 51457823932602
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-31-ROPF-2XL",
+    "id": 51457823965370
+   }
+  ]
+ },
+ {
+  "product": 10565477826746,
+  "handle": "seagrass-swim-dress",
+  "title": "Seagrass Swim Dress",
+  "key": "SWIM5-31-DRESS",
+  "design": "nNhZzKXqKVW",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-31-SDR-S",
+    "id": 51633100062906
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-31-SDR-M",
+    "id": 51633100095674
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-31-SDR-L",
+    "id": 51633100128442
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-31-SDR-XL",
+    "id": 51633100161210
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-31-SDR-2XL",
+    "id": 51633100193978
+   }
+  ]
+ },
+ {
+  "product": 10529125630138,
+  "handle": "lemon-swim-coverup",
+  "title": "Lemon Swim Coverup",
+  "key": "SWIM3-35-COV",
+  "design": "nNhYQpcBsfy",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-35-CVR",
+    "id": 51457830715578
+   }
+  ]
+ },
+ {
+  "product": 10529125597370,
+  "handle": "lemon-long-sleeve-two-piece-swimsuit",
+  "title": "Lemon Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-35-TWO",
+  "design": "nNhZdkxYJsK",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-35-LS2-S",
+    "id": 51457830551738
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-35-LS2-M",
+    "id": 51457830584506
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-35-LS2-L",
+    "id": 51457830617274
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-35-LS2-XL",
+    "id": 51457830650042
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-35-LS2-2XL",
+    "id": 51457830682810
+   }
+  ]
+ },
+ {
+  "product": 10529125236922,
+  "handle": "lemon-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Lemon Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-35-OPS-C",
+  "design": "nNhZbFWAjKD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-35-ROPC-XS",
+    "id": 51457827635386
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-35-ROPC-S",
+    "id": 51457827668154
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-35-ROPC-M",
+    "id": 51457827700922
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-35-ROPC-L",
+    "id": 51457827733690
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-35-ROPC-XL",
+    "id": 51457827766458
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-35-ROPC-2XL",
+    "id": 51457827799226
+   }
+  ]
+ },
+ {
+  "product": 10529125269690,
+  "handle": "lemon-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Lemon Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-35-OPS-F",
+  "design": "nNhZwmmXfRX",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-35-ROPF-XS",
+    "id": 51457827831994
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-35-ROPF-S",
+    "id": 51457827864762
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-35-ROPF-M",
+    "id": 51457827897530
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-35-ROPF-L",
+    "id": 51457827930298
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-35-ROPF-XL",
+    "id": 51457827963066
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-35-ROPF-2XL",
+    "id": 51457827995834
+   }
+  ]
+ },
+ {
+  "product": 10529125531834,
+  "handle": "lemon-ruffle-one-piece-swimsuit-ghost-body",
+  "title": "Lemon Ruffle One-Piece Swimsuit · Ghost Body",
+  "key": "SWIM3-35-OPS-G",
+  "design": "nNhZdzcrcGD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-35-ROPG-XS",
+    "id": 51457829798074
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-35-ROPG-S",
+    "id": 51457829830842
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-35-ROPG-M",
+    "id": 51457829863610
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-35-ROPG-L",
+    "id": 51457829896378
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-35-ROPG-XL",
+    "id": 51457829929146
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-35-ROPG-2XL",
+    "id": 51457829961914
+   }
+  ]
+ },
+ {
+  "product": 10565477859514,
+  "handle": "lemon-swim-dress",
+  "title": "Lemon Swim Dress",
+  "key": "SWIM5-35-DRESS",
+  "design": "nNhZMEGgWPO",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-35-SDR-S",
+    "id": 51633100390586
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-35-SDR-M",
+    "id": 51633100423354
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-35-SDR-L",
+    "id": 51633100456122
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-35-SDR-XL",
+    "id": 51633100488890
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-35-SDR-2XL",
+    "id": 51633100521658
+   }
+  ]
+ },
+ {
+  "product": 10529126777018,
+  "handle": "pearl-swim-coverup",
+  "title": "Pearl Swim Coverup",
+  "key": "SWIM3-36-COV",
+  "design": "nNhZAHOTePP",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-36-CVR",
+    "id": 51457839464634
+   }
+  ]
+ },
+ {
+  "product": 10529126547642,
+  "handle": "pearl-long-sleeve-two-piece-swimsuit",
+  "title": "Pearl Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-36-TWO",
+  "design": "nNhZxCJoEhX",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-36-LS2-S",
+    "id": 51457838088378
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-36-LS2-M",
+    "id": 51457838121146
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-36-LS2-L",
+    "id": 51457838153914
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-36-LS2-XL",
+    "id": 51457838186682
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-36-LS2-2XL",
+    "id": 51457838219450
+   }
+  ]
+ },
+ {
+  "product": 10529125925050,
+  "handle": "pearl-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Pearl Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-36-OPS-B",
+  "design": "nNhZGzkAxhH",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-36-ROPB-XS",
+    "id": 51457833205946
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-36-ROPB-S",
+    "id": 51457833238714
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-36-ROPB-M",
+    "id": 51457833271482
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-36-ROPB-L",
+    "id": 51457833304250
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-36-ROPB-XL",
+    "id": 51457833337018
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-36-ROPB-2XL",
+    "id": 51457833369786
+   }
+  ]
+ },
+ {
+  "product": 10529126056122,
+  "handle": "pearl-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Pearl Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-36-OPS-C",
+  "design": "nNhZMegPIGD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-36-ROPC-XS",
+    "id": 51457833533626
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-36-ROPC-S",
+    "id": 51457833566394
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-36-ROPC-M",
+    "id": 51457833599162
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-36-ROPC-L",
+    "id": 51457833631930
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-36-ROPC-XL",
+    "id": 51457833664698
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-36-ROPC-2XL",
+    "id": 51457833697466
+   }
+  ]
+ },
+ {
+  "product": 10529126088890,
+  "handle": "pearl-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Pearl Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "SWIM3-36-OPS-H",
+  "design": "nNhZLhPdcfy",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-36-ROPH-XS",
+    "id": 51457833730234
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-36-ROPH-S",
+    "id": 51457833763002
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-36-ROPH-M",
+    "id": 51457833795770
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-36-ROPH-L",
+    "id": 51457833828538
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-36-ROPH-XL",
+    "id": 51457833861306
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-36-ROPH-2XL",
+    "id": 51457833894074
+   }
+  ]
+ },
+ {
+  "product": 10565477793978,
+  "handle": "pearl-swim-dress",
+  "title": "Pearl Swim Dress",
+  "key": "SWIM5-36-DRESS",
+  "design": "nNhZwFcwxGm",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-36-SDR-S",
+    "id": 51633100226746
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-36-SDR-M",
+    "id": 51633100259514
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-36-SDR-L",
+    "id": 51633100292282
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-36-SDR-XL",
+    "id": 51633100325050
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-36-SDR-2XL",
+    "id": 51633100357818
+   }
+  ]
+ },
+ {
+  "product": 10529127661754,
+  "handle": "sea-star-swim-coverup",
+  "title": "Sea Star Swim Coverup",
+  "key": "SWIM3-38-COV",
+  "design": "nNhZyRVJaOC",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-38-CVR",
+    "id": 51457849000122
+   }
+  ]
+ },
+ {
+  "product": 10529127301306,
+  "handle": "sea-star-long-sleeve-two-piece-swimsuit",
+  "title": "Sea Star Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-38-TWO",
+  "design": "nNhZKxqaEku",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-38-LS2-S",
+    "id": 51457844314298
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-38-LS2-M",
+    "id": 51457844347066
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-38-LS2-L",
+    "id": 51457844379834
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-38-LS2-XL",
+    "id": 51457844412602
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-38-LS2-2XL",
+    "id": 51457844445370
+   }
+  ]
+ },
+ {
+  "product": 10529126842554,
+  "handle": "sea-star-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Sea Star Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-38-OPS-C",
+  "design": "nNiaggGILVG",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-38-ROPC-XS",
+    "id": 51457841496250
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-38-ROPC-S",
+    "id": 51457841529018
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-38-ROPC-M",
+    "id": 51457841561786
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-38-ROPC-L",
+    "id": 51457841594554
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-38-ROPC-XL",
+    "id": 51457841627322
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-38-ROPC-2XL",
+    "id": 51457841660090
+   }
+  ]
+ },
+ {
+  "product": 10529127039162,
+  "handle": "sea-star-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Sea Star Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-38-OPS-F",
+  "design": "nNhZFQYyJgv",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-38-ROPF-XS",
+    "id": 51457843396794
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-38-ROPF-S",
+    "id": 51457843429562
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-38-ROPF-M",
+    "id": 51457843462330
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-38-ROPF-L",
+    "id": 51457843495098
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-38-ROPF-XL",
+    "id": 51457843527866
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-38-ROPF-2XL",
+    "id": 51457843560634
+   }
+  ]
+ },
+ {
+  "product": 10529127334074,
+  "handle": "sea-star-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Sea Star Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "SWIM3-38-OPS-H",
+  "design": "nNiastfXaRb",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-38-ROPH-XS",
+    "id": 51457845002426
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-38-ROPH-S",
+    "id": 51457845035194
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-38-ROPH-M",
+    "id": 51457845067962
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-38-ROPH-L",
+    "id": 51457845100730
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-38-ROPH-XL",
+    "id": 51457845133498
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-38-ROPH-2XL",
+    "id": 51457845166266
+   }
+  ]
+ },
+ {
+  "product": 10565477925050,
+  "handle": "sea-star-swim-dress",
+  "title": "Sea Star Swim Dress",
+  "key": "SWIM5-38-DRESS",
+  "design": "nNiagxvjlGn",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-38-SDR-S",
+    "id": 51633100587194
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-38-SDR-M",
+    "id": 51633100619962
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-38-SDR-L",
+    "id": 51633100652730
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-38-SDR-XL",
+    "id": 51633100685498
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-38-SDR-2XL",
+    "id": 51633100718266
+   }
+  ]
+ },
+ {
+  "product": 10529128349882,
+  "handle": "flamingo-swim-coverup",
+  "title": "Flamingo Swim Coverup",
+  "key": "SWIM3-39-COV",
+  "design": "nNiafVTsgum",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-39-CVR",
+    "id": 51457856700602
+   }
+  ]
+ },
+ {
+  "product": 10529128317114,
+  "handle": "flamingo-long-sleeve-two-piece-swimsuit",
+  "title": "Flamingo Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-39-TWO",
+  "design": "nNiawiDKbFG",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-39-LS2-S",
+    "id": 51457855553722
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-39-LS2-M",
+    "id": 51457855586490
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-39-LS2-L",
+    "id": 51457855619258
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-39-LS2-XL",
+    "id": 51457855652026
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-39-LS2-2XL",
+    "id": 51457855684794
+   }
+  ]
+ },
+ {
+  "product": 10529127923898,
+  "handle": "flamingo-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Flamingo Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-39-OPS-C",
+  "design": "nNhZLPZtqJG",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-39-ROPC-XS",
+    "id": 51457852735674
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-39-ROPC-S",
+    "id": 51457852768442
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-39-ROPC-M",
+    "id": 51457852801210
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-39-ROPC-L",
+    "id": 51457852833978
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-39-ROPC-XL",
+    "id": 51457852866746
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-39-ROPC-2XL",
+    "id": 51457852899514
+   }
+  ]
+ },
+ {
+  "product": 10529128022202,
+  "handle": "flamingo-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Flamingo Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-39-OPS-F",
+  "design": "nNhZSsNZnIf",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-39-ROPF-XS",
+    "id": 51457853391034
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-39-ROPF-S",
+    "id": 51457853423802
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-39-ROPF-M",
+    "id": 51457853456570
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-39-ROPF-L",
+    "id": 51457853489338
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-39-ROPF-XL",
+    "id": 51457853522106
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-39-ROPF-2XL",
+    "id": 51457853554874
+   }
+  ]
+ },
+ {
+  "product": 10529128186042,
+  "handle": "flamingo-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Flamingo Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "SWIM3-39-OPS-H",
+  "design": "nNhZSsYTxiS",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-39-ROPH-XS",
+    "id": 51457854243002
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-39-ROPH-S",
+    "id": 51457854275770
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-39-ROPH-M",
+    "id": 51457854308538
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-39-ROPH-L",
+    "id": 51457854341306
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-39-ROPH-XL",
+    "id": 51457854374074
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-39-ROPH-2XL",
+    "id": 51457854406842
+   }
+  ]
+ },
+ {
+  "product": 10565478023354,
+  "handle": "flamingo-swim-dress",
+  "title": "Flamingo Swim Dress",
+  "key": "SWIM5-39-DRESS",
+  "design": "nNiafSEuSpX",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-39-SDR-S",
+    "id": 51633101078714
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-39-SDR-M",
+    "id": 51633101111482
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-39-SDR-L",
+    "id": 51633101144250
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-39-SDR-XL",
+    "id": 51633101177018
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-39-SDR-2XL",
+    "id": 51633101209786
+   }
+  ]
+ },
+ {
+  "product": 10529129103546,
+  "handle": "ink-swim-coverup",
+  "title": "Ink Swim Coverup",
+  "key": "SWIM3-41-COV",
+  "design": "nNhZVFNhdrz",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-41-CVR",
+    "id": 51457861222586
+   }
+  ]
+ },
+ {
+  "product": 10529129005242,
+  "handle": "ink-long-sleeve-two-piece-swimsuit",
+  "title": "Ink Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-41-TWO",
+  "design": "nNianfHjdIK",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-41-LS2-S",
+    "id": 51457859485882
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-41-LS2-M",
+    "id": 51457859518650
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-41-LS2-L",
+    "id": 51457859551418
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-41-LS2-XL",
+    "id": 51457859584186
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-41-LS2-2XL",
+    "id": 51457859616954
+   }
+  ]
+ },
+ {
+  "product": 10529128546490,
+  "handle": "ink-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Ink Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-41-OPS-C",
+  "design": "nNiahqttWTy",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-41-ROPC-XS",
+    "id": 51457857945786
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-41-ROPC-S",
+    "id": 51457857978554
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-41-ROPC-M",
+    "id": 51457858011322
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-41-ROPC-L",
+    "id": 51457858044090
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-41-ROPC-XL",
+    "id": 51457858076858
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-41-ROPC-2XL",
+    "id": 51457858109626
+   }
+  ]
+ },
+ {
+  "product": 10529128710330,
+  "handle": "ink-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "title": "Ink Ruffle One-Piece Swimsuit · His-Print Ruffle",
+  "key": "SWIM3-41-OPS-E",
+  "design": "nNiaoLwFZry",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-41-ROPE-XS",
+    "id": 51457858339002
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-41-ROPE-S",
+    "id": 51457858371770
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-41-ROPE-M",
+    "id": 51457858404538
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-41-ROPE-L",
+    "id": 51457858437306
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-41-ROPE-XL",
+    "id": 51457858470074
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-41-ROPE-2XL",
+    "id": 51457858502842
+   }
+  ]
+ },
+ {
+  "product": 10529128775866,
+  "handle": "ink-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Ink Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-41-OPS-F",
+  "design": "nNiatIwWeHj",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-41-ROPF-XS",
+    "id": 51457858535610
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-41-ROPF-S",
+    "id": 51457858568378
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-41-ROPF-M",
+    "id": 51457858601146
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-41-ROPF-L",
+    "id": 51457858633914
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-41-ROPF-XL",
+    "id": 51457858666682
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-41-ROPF-2XL",
+    "id": 51457858699450
+   }
+  ]
+ },
+ {
+  "product": 10565477957818,
+  "handle": "ink-swim-dress",
+  "title": "Ink Swim Dress",
+  "key": "SWIM5-41-DRESS",
+  "design": "nNiazhePEHO",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-41-SDR-S",
+    "id": 51633100751034
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-41-SDR-M",
+    "id": 51633100783802
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-41-SDR-L",
+    "id": 51633100816570
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-41-SDR-XL",
+    "id": 51633100849338
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-41-SDR-2XL",
+    "id": 51633100882106
+   }
+  ]
+ },
+ {
+  "product": 10529129758906,
+  "handle": "kelp-swim-coverup",
+  "title": "Kelp Swim Coverup",
+  "key": "SWIM3-42-COV",
+  "design": "nNiavJzkCVW",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-42-CVR",
+    "id": 51457865384122
+   }
+  ]
+ },
+ {
+  "product": 10529129529530,
+  "handle": "kelp-long-sleeve-two-piece-swimsuit",
+  "title": "Kelp Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-42-TWO",
+  "design": "nNiatoNBOMf",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-42-LS2-S",
+    "id": 51457863516346
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-42-LS2-M",
+    "id": 51457863549114
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-42-LS2-L",
+    "id": 51457863581882
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-42-LS2-XL",
+    "id": 51457863614650
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-42-LS2-2XL",
+    "id": 51457863647418
+   }
+  ]
+ },
+ {
+  "product": 10529129234618,
+  "handle": "kelp-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Kelp Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-42-OPS-C",
+  "design": "nNiaFuCbDKC",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-42-ROPC-XS",
+    "id": 51457862369466
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-42-ROPC-S",
+    "id": 51457862402234
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-42-ROPC-M",
+    "id": 51457862435002
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-42-ROPC-L",
+    "id": 51457862467770
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-42-ROPC-XL",
+    "id": 51457862500538
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-42-ROPC-2XL",
+    "id": 51457862533306
+   }
+  ]
+ },
+ {
+  "product": 10529129463994,
+  "handle": "kelp-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Kelp Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-42-OPS-F",
+  "design": "nNiayRPhKyD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-42-ROPF-XS",
+    "id": 51457863286970
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-42-ROPF-S",
+    "id": 51457863319738
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-42-ROPF-M",
+    "id": 51457863352506
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-42-ROPF-L",
+    "id": 51457863385274
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-42-ROPF-XL",
+    "id": 51457863418042
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-42-ROPF-2XL",
+    "id": 51457863450810
+   }
+  ]
+ },
+ {
+  "product": 10565477990586,
+  "handle": "kelp-swim-dress",
+  "title": "Kelp Swim Dress",
+  "key": "SWIM5-42-DRESS",
+  "design": "nNiaAmNRGbj",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-42-SDR-S",
+    "id": 51633100914874
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-42-SDR-M",
+    "id": 51633100947642
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-42-SDR-L",
+    "id": 51633100980410
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-42-SDR-XL",
+    "id": 51633101013178
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-42-SDR-2XL",
+    "id": 51633101045946
+   }
+  ]
+ },
+ {
+  "product": 10529130381498,
+  "handle": "sailor-knots-swim-coverup",
+  "title": "Sailor Knots Swim Coverup",
+  "key": "SWIM3-43-COV",
+  "design": "nNibulxubvO",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-43-CVR",
+    "id": 51457870463162
+   }
+  ]
+ },
+ {
+  "product": 10529130086586,
+  "handle": "sailor-knots-long-sleeve-two-piece-swimsuit",
+  "title": "Sailor Knots Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-43-TWO",
+  "design": "nNibBYcLveC",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-43-LS2-S",
+    "id": 51457868103866
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-43-LS2-M",
+    "id": 51457868136634
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-43-LS2-L",
+    "id": 51457868169402
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-43-LS2-XL",
+    "id": 51457868202170
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-43-LS2-2XL",
+    "id": 51457868234938
+   }
+  ]
+ },
+ {
+  "product": 10529129857210,
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Sailor Knots Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-43-OPS-B",
+  "design": "nNibhnjWFZW",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-43-ROPB-XS",
+    "id": 51457866006714
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-43-ROPB-S",
+    "id": 51457866039482
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-43-ROPB-M",
+    "id": 51457866072250
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-43-ROPB-L",
+    "id": 51457866105018
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-43-ROPB-XL",
+    "id": 51457866137786
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-43-ROPB-2XL",
+    "id": 51457866170554
+   }
+  ]
+ },
+ {
+  "product": 10529174257850,
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Sailor Knots Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-43-OPS-C",
+  "design": "nNibjKeGwGC",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-43-ROPC-XS",
+    "id": 51458206859450
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-43-ROPC-S",
+    "id": 51458206892218
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-43-ROPC-M",
+    "id": 51458206924986
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-43-ROPC-L",
+    "id": 51458206957754
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-43-ROPC-XL",
+    "id": 51458206990522
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-43-ROPC-2XL",
+    "id": 51458207023290
+   }
+  ]
+ },
+ {
+  "product": 10529129988282,
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Sailor Knots Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-43-OPS-F",
+  "design": "nNibjFvvkku",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-43-ROPF-XS",
+    "id": 51457867808954
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-43-ROPF-S",
+    "id": 51457867841722
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-43-ROPF-M",
+    "id": 51457867874490
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-43-ROPF-L",
+    "id": 51457867907258
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-43-ROPF-XL",
+    "id": 51457867940026
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-43-ROPF-2XL",
+    "id": 51457867972794
+   }
+  ]
+ },
+ {
+  "product": 10565478056122,
+  "handle": "sailor-knots-swim-dress",
+  "title": "Sailor Knots Swim Dress",
+  "key": "SWIM5-43-DRESS",
+  "design": "nNibIWSVuyC",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-43-SDR-S",
+    "id": 51633101242554
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-43-SDR-M",
+    "id": 51633101275322
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-43-SDR-L",
+    "id": 51633101308090
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-43-SDR-XL",
+    "id": 51633101340858
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-43-SDR-2XL",
+    "id": 51633101373626
+   }
+  ]
+ },
+ {
+  "product": 10529131987130,
+  "handle": "signal-flags-swim-coverup",
+  "title": "Signal Flags Swim Coverup",
+  "key": "SWIM3-44-COV",
+  "design": "nNiaVkxkFam",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-44-CVR",
+    "id": 51457897922746
+   }
+  ]
+ },
+ {
+  "product": 10529131528378,
+  "handle": "signal-flags-long-sleeve-two-piece-swimsuit",
+  "title": "Signal Flags Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-44-TWO",
+  "design": "nNiaOQqrOpX",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-44-LS2-S",
+    "id": 51457887240378
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-44-LS2-M",
+    "id": 51457887273146
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-44-LS2-L",
+    "id": 51457887305914
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-44-LS2-XL",
+    "id": 51457887338682
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-44-LS2-2XL",
+    "id": 51457887371450
+   }
+  ]
+ },
+ {
+  "product": 10529130807482,
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Signal Flags Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-44-OPS-B",
+  "design": "nNiazEQKRCD",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-44-ROPB-XS",
+    "id": 51457874264250
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-44-ROPB-S",
+    "id": 51457874297018
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-44-ROPB-M",
+    "id": 51457874329786
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-44-ROPB-L",
+    "id": 51457874362554
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-44-ROPB-XL",
+    "id": 51457874395322
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-44-ROPB-2XL",
+    "id": 51457874428090
+   }
+  ]
+ },
+ {
+  "product": 10529131069626,
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-ghost-body",
+  "title": "Signal Flags Ruffle One-Piece Swimsuit · Ghost Body",
+  "key": "SWIM3-44-OPS-G",
+  "design": "nNiazPAacML",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-44-ROPG-XS",
+    "id": 51457878294714
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-44-ROPG-S",
+    "id": 51457878327482
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-44-ROPG-M",
+    "id": 51457878360250
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-44-ROPG-L",
+    "id": 51457878393018
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-44-ROPG-XL",
+    "id": 51457878425786
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-44-ROPG-2XL",
+    "id": 51457878458554
+   }
+  ]
+ },
+ {
+  "product": 10529131299002,
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-solid-body",
+  "title": "Signal Flags Ruffle One-Piece Swimsuit · Solid Body",
+  "key": "SWIM3-44-OPS-H",
+  "design": "nNiawFMsCnz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-44-ROPH-XS",
+    "id": 51457883996346
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-44-ROPH-S",
+    "id": 51457884029114
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-44-ROPH-M",
+    "id": 51457884061882
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-44-ROPH-L",
+    "id": 51457884094650
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-44-ROPH-XL",
+    "id": 51457884127418
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-44-ROPH-2XL",
+    "id": 51457884160186
+   }
+  ]
+ },
+ {
+  "product": 10565478121658,
+  "handle": "signal-flags-swim-dress",
+  "title": "Signal Flags Swim Dress",
+  "key": "SWIM5-44-DRESS",
+  "design": "nNiaMFGJAwK",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-44-SDR-S",
+    "id": 51633101439162
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-44-SDR-M",
+    "id": 51633101471930
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-44-SDR-L",
+    "id": 51633101504698
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-44-SDR-XL",
+    "id": 51633101537466
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-44-SDR-2XL",
+    "id": 51633101570234
+   }
+  ]
+ },
+ {
+  "product": 10529132642490,
+  "handle": "bubbles-swim-coverup",
+  "title": "Bubbles Swim Coverup",
+  "key": "SWIM3-45-COV",
+  "design": "nNiaGVhSzRW",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-45-CVR",
+    "id": 51457909555386
+   }
+  ]
+ },
+ {
+  "product": 10529132576954,
+  "handle": "bubbles-long-sleeve-two-piece-swimsuit",
+  "title": "Bubbles Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-45-TWO",
+  "design": "nNiaVbaMhBr",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-45-LS2-S",
+    "id": 51457909358778
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-45-LS2-M",
+    "id": 51457909391546
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-45-LS2-L",
+    "id": 51457909424314
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-45-LS2-XL",
+    "id": 51457909457082
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-45-LS2-2XL",
+    "id": 51457909489850
+   }
+  ]
+ },
+ {
+  "product": 10529132249274,
+  "handle": "bubbles-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Bubbles Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-45-OPS-B",
+  "design": "nNiaJfBxBDP",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-45-ROPB-XS",
+    "id": 51457906540730
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-45-ROPB-S",
+    "id": 51457906573498
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-45-ROPB-M",
+    "id": 51457906606266
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-45-ROPB-L",
+    "id": 51457906639034
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-45-ROPB-XL",
+    "id": 51457906671802
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-45-ROPB-2XL",
+    "id": 51457906704570
+   }
+  ]
+ },
+ {
+  "product": 10529132544186,
+  "handle": "bubbles-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Bubbles Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-45-OPS-C",
+  "design": "nNiaHVNEIqC",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-45-ROPC-XS",
+    "id": 51457908670650
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-45-ROPC-S",
+    "id": 51457908703418
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-45-ROPC-M",
+    "id": 51457908736186
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-45-ROPC-L",
+    "id": 51457908768954
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-45-ROPC-XL",
+    "id": 51457908801722
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-45-ROPC-2XL",
+    "id": 51457908834490
+   }
+  ]
+ },
+ {
+  "product": 10565478154426,
+  "handle": "bubbles-swim-dress",
+  "title": "Bubbles Swim Dress",
+  "key": "SWIM5-45-DRESS",
+  "design": "nNiaVlNxNqn",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-45-SDR-S",
+    "id": 51633101603002
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-45-SDR-M",
+    "id": 51633101635770
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-45-SDR-L",
+    "id": 51633101668538
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-45-SDR-XL",
+    "id": 51633101701306
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-45-SDR-2XL",
+    "id": 51633101734074
+   }
+  ]
+ },
+ {
+  "product": 10529133297850,
+  "handle": "sea-glass-swim-coverup",
+  "title": "Sea Glass Swim Coverup",
+  "key": "SWIM3-46-COV",
+  "design": "nNiaSUrpAdb",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-46-CVR",
+    "id": 51457914798266
+   }
+  ]
+ },
+ {
+  "product": 10529132970170,
+  "handle": "sea-glass-long-sleeve-two-piece-swimsuit",
+  "title": "Sea Glass Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-46-TWO",
+  "design": "nNibaMVCFVb",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-46-LS2-S",
+    "id": 51457913094330
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-46-LS2-M",
+    "id": 51457913127098
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-46-LS2-L",
+    "id": 51457913159866
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-46-LS2-XL",
+    "id": 51457913192634
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-46-LS2-2XL",
+    "id": 51457913225402
+   }
+  ]
+ },
+ {
+  "product": 10529132937402,
+  "handle": "sea-glass-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Sea Glass Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-46-OPS-B",
+  "design": "nNiaOZgfWsv",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-46-ROPB-XS",
+    "id": 51457912897722
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-46-ROPB-S",
+    "id": 51457912930490
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-46-ROPB-M",
+    "id": 51457912963258
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-46-ROPB-L",
+    "id": 51457912996026
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-46-ROPB-XL",
+    "id": 51457913028794
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-46-ROPB-2XL",
+    "id": 51457913061562
+   }
+  ]
+ },
+ {
+  "product": 10529133068474,
+  "handle": "sea-glass-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Sea Glass Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-46-OPS-C",
+  "design": "nNiaMndPnqS",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-46-ROPC-XS",
+    "id": 51457913847994
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-46-ROPC-S",
+    "id": 51457913880762
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-46-ROPC-M",
+    "id": 51457913913530
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-46-ROPC-L",
+    "id": 51457913946298
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-46-ROPC-XL",
+    "id": 51457913979066
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-46-ROPC-2XL",
+    "id": 51457914011834
+   }
+  ]
+ },
+ {
+  "product": 10565478219962,
+  "handle": "sea-glass-swim-dress",
+  "title": "Sea Glass Swim Dress",
+  "key": "SWIM5-46-DRESS",
+  "design": "nNibgukbDUu",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-46-SDR-S",
+    "id": 51633101930682
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-46-SDR-M",
+    "id": 51633101963450
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-46-SDR-L",
+    "id": 51633101996218
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-46-SDR-XL",
+    "id": 51633102028986
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-46-SDR-2XL",
+    "id": 51633102061754
+   }
+  ]
+ },
+ {
+  "product": 10529133789370,
+  "handle": "batik-bloom-swim-coverup",
+  "title": "Batik Bloom Swim Coverup",
+  "key": "SWIM3-47-COV",
+  "design": "nNiaSiEoGhr",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-47-CVR",
+    "id": 51457917845690
+   }
+  ]
+ },
+ {
+  "product": 10529133625530,
+  "handle": "batik-bloom-long-sleeve-two-piece-swimsuit",
+  "title": "Batik Bloom Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-47-TWO",
+  "design": "nNibkroitFa",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-47-LS2-S",
+    "id": 51457917485242
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-47-LS2-M",
+    "id": 51457917518010
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-47-LS2-L",
+    "id": 51457917550778
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-47-LS2-XL",
+    "id": 51457917583546
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-47-LS2-2XL",
+    "id": 51457917616314
+   }
+  ]
+ },
+ {
+  "product": 10529133461690,
+  "handle": "batik-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Batik Bloom Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-47-OPS-B",
+  "design": "nNiaZqtZoPj",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-47-ROPB-XS",
+    "id": 51457915945146
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-47-ROPB-S",
+    "id": 51457915977914
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-47-ROPB-M",
+    "id": 51457916010682
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-47-ROPB-L",
+    "id": 51457916043450
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-47-ROPB-XL",
+    "id": 51457916076218
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-47-ROPB-2XL",
+    "id": 51457916108986
+   }
+  ]
+ },
+ {
+  "product": 10529133527226,
+  "handle": "batik-bloom-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "title": "Batik Bloom Ruffle One-Piece Swimsuit · His Ghost Ruffle",
+  "key": "SWIM3-47-OPS-F",
+  "design": "nNiaVFHMRbz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-47-ROPF-XS",
+    "id": 51457916240058
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-47-ROPF-S",
+    "id": 51457916272826
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-47-ROPF-M",
+    "id": 51457916305594
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-47-ROPF-L",
+    "id": 51457916338362
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-47-ROPF-XL",
+    "id": 51457916371130
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-47-ROPF-2XL",
+    "id": 51457916403898
+   }
+  ]
+ },
+ {
+  "product": 10565478187194,
+  "handle": "batik-bloom-swim-dress",
+  "title": "Batik Bloom Swim Dress",
+  "key": "SWIM5-47-DRESS",
+  "design": "nNibigkwHRW",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-47-SDR-S",
+    "id": 51633101766842
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-47-SDR-M",
+    "id": 51633101799610
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-47-SDR-L",
+    "id": 51633101832378
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-47-SDR-XL",
+    "id": 51633101865146
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-47-SDR-2XL",
+    "id": 51633101897914
+   }
+  ]
+ },
+ {
+  "product": 10529134346426,
+  "handle": "fan-swim-coverup",
+  "title": "Fan Swim Coverup",
+  "key": "SWIM3-48-COV",
+  "design": "nNibluCLrTj",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-48-CVR",
+    "id": 51457921220794
+   }
+  ]
+ },
+ {
+  "product": 10529134018746,
+  "handle": "fan-long-sleeve-two-piece-swimsuit",
+  "title": "Fan Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-48-TWO",
+  "design": "nNibEOtGbAK",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-48-LS2-S",
+    "id": 51457919090874
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-48-LS2-M",
+    "id": 51457919123642
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-48-LS2-L",
+    "id": 51457919156410
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-48-LS2-XL",
+    "id": 51457919189178
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-48-LS2-2XL",
+    "id": 51457919221946
+   }
+  ]
+ },
+ {
+  "product": 10529134084282,
+  "handle": "fan-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Fan Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-48-OPS-B",
+  "design": "nNibsEbcUhW",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-48-ROPB-XS",
+    "id": 51457919287482
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-48-ROPB-S",
+    "id": 51457919320250
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-48-ROPB-M",
+    "id": 51457919353018
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-48-ROPB-L",
+    "id": 51457919385786
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-48-ROPB-XL",
+    "id": 51457919418554
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-48-ROPB-2XL",
+    "id": 51457919451322
+   }
+  ]
+ },
+ {
+  "product": 10565478285498,
+  "handle": "fan-swim-dress",
+  "title": "Fan Swim Dress",
+  "key": "SWIM5-48-DRESS",
+  "design": "nNibOsoKjRW",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-48-SDR-S",
+    "id": 51633102127290
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-48-SDR-M",
+    "id": 51633102160058
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-48-SDR-L",
+    "id": 51633102192826
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-48-SDR-XL",
+    "id": 51633102225594
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-48-SDR-2XL",
+    "id": 51633102258362
+   }
+  ]
+ },
+ {
+  "product": 10529135001786,
+  "handle": "cleaner-shrimp-swim-coverup",
+  "title": "Cleaner Shrimp Swim Coverup",
+  "key": "SWIM3-49-COV",
+  "design": "nNhANIWBmFX",
+  "base": "VCKPQ1",
+  "variants": [
+   {
+    "size": "One size",
+    "sku": "DS-SWIM-49-CVR",
+    "id": 51457927413946
+   }
+  ]
+ },
+ {
+  "product": 10529134706874,
+  "handle": "cleaner-shrimp-long-sleeve-two-piece-swimsuit",
+  "title": "Cleaner Shrimp Long Sleeve Two-Piece Swimsuit",
+  "key": "SWIM3-49-TWO",
+  "design": "nNhDaIGJuNq",
+  "base": "WJMRN",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-49-LS2-S",
+    "id": 51457926463674
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-49-LS2-M",
+    "id": 51457926496442
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-49-LS2-L",
+    "id": 51457926529210
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-49-LS2-XL",
+    "id": 51457926561978
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-49-LS2-2XL",
+    "id": 51457926594746
+   }
+  ]
+ },
+ {
+  "product": 10529134674106,
+  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "title": "Cleaner Shrimp Ruffle One-Piece Swimsuit · Pinstripe Ruffle",
+  "key": "SWIM3-49-OPS-B",
+  "design": "nNhVIiNqLTj",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-49-ROPB-XS",
+    "id": 51457924563130
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-49-ROPB-S",
+    "id": 51457924595898
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-49-ROPB-M",
+    "id": 51457924628666
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-49-ROPB-L",
+    "id": 51457924661434
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-49-ROPB-XL",
+    "id": 51457924694202
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-49-ROPB-2XL",
+    "id": 51457924726970
+   }
+  ]
+ },
+ {
+  "product": 10529134739642,
+  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-accent-ruffle",
+  "title": "Cleaner Shrimp Ruffle One-Piece Swimsuit · Accent Ruffle",
+  "key": "SWIM3-49-OPS-C",
+  "design": "nNhBQKluUfz",
+  "base": "19CGMB",
+  "variants": [
+   {
+    "size": "XS",
+    "sku": "DS-SWIM-49-ROPC-XS",
+    "id": 51457926267066
+   },
+   {
+    "size": "S",
+    "sku": "DS-SWIM-49-ROPC-S",
+    "id": 51457926299834
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-49-ROPC-M",
+    "id": 51457926332602
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-49-ROPC-L",
+    "id": 51457926365370
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-49-ROPC-XL",
+    "id": 51457926398138
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-49-ROPC-2XL",
+    "id": 51457926430906
+   }
+  ]
+ },
+ {
+  "product": 10565478351034,
+  "handle": "cleaner-shrimp-swim-dress",
+  "title": "Cleaner Shrimp Swim Dress",
+  "key": "SWIM5-49-DRESS",
+  "design": "nNhIUPIzNCD",
+  "base": "35SGJT",
+  "variants": [
+   {
+    "size": "S",
+    "sku": "DS-SWIM-49-SDR-S",
+    "id": 51633102323898
+   },
+   {
+    "size": "M",
+    "sku": "DS-SWIM-49-SDR-M",
+    "id": 51633102356666
+   },
+   {
+    "size": "L",
+    "sku": "DS-SWIM-49-SDR-L",
+    "id": 51633102389434
+   },
+   {
+    "size": "XL",
+    "sku": "DS-SWIM-49-SDR-XL",
+    "id": 51633102422202
+   },
+   {
+    "size": "2XL",
+    "sku": "DS-SWIM-49-SDR-2XL",
+    "id": 51633102454970
+   }
+  ]
+ }
+]
