@@ -3,7 +3,7 @@ name: Launch hold
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'dry | apply | release', default: 'dry' }
+      mode: { description: 'dry | apply | release | swim-audit | swim-open | swim-hold', default: 'dry' }
       args: { description: 'groups (dry/apply, blank = all) or product handles (release)', default: '' }
 permissions:
   contents: read
@@ -23,10 +23,14 @@ jobs:
           MODE: ${{ inputs.mode }}
           ARGS: ${{ inputs.args }}
         run: |
-          [[ "$MODE" =~ ^(dry|apply|release)$ ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$MODE" =~ ^(dry|apply|release|swim-audit|swim-open|swim-hold)$ ]] || { echo "::error::bad mode"; exit 1; }
           [[ "$ARGS" =~ ^[a-z0-9\ -]*$ ]] || { echo "::error::bad args"; exit 1; }
-          python tools/launch_hold.py "$MODE" $ARGS | tee out.txt
+          set -o pipefail
+          case "$MODE" in
+            swim-*) python tools/swim_launch.py "${MODE#swim-}" $ARGS | tee out.txt ;;
+            *) python tools/launch_hold.py "$MODE" $ARGS | tee out.txt ;;
+          esac
           { echo '```'; cat out.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: launch-hold, path: launch-hold-report.json, retention-days: 90 }
+        with: { name: launch-hold, path: '*-report.json', retention-days: 90 }
