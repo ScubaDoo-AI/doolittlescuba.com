@@ -3,7 +3,8 @@
 
   tools/draft_listings.py LIST OUT [CODE ...]     LIST = [{code, input: ProductSetInput, id?}]; all of them, or only those codes.
 
-Every product is made as DRAFT whatever the list says, and this app cannot publish. A handle that is already in the store is
+An item {code, id, activate: true} instead turns that finished draft ACTIVE, for a launch Eric has said yes to; only a draft on the
+coming-soon hold with nothing in stock. Every other product is made as DRAFT whatever the list says, and this app cannot publish. A handle that is already in the store is
 left alone, so a run can be repeated. An item with an id rewrites that product, and only while it is still a draft. The log and OUT/report.json are public: they carry codes and product ids, no names."""
 import json, os, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -17,8 +18,21 @@ OWN = 'query($id: ID!) { product(id: $id) { status } }'
 FIND = 'query($h: String!) { productByIdentifier(identifier: {handle: $h}) { id status } }'
 
 
+GO = 'mutation($p: ProductUpdateInput!) { productUpdate(product: $p) { product { id status } userErrors { field message } } }'
+HELD = 'query($id: ID!) { product(id: $id) { id status tags totalInventory } }'
+
+
+def activate(e):
+    p = gql(HELD, {'id': e['id']})['product']
+    if not p or 'hold:coming-soon' not in p['tags'] or p['totalInventory'] != 0: return {'code': e['code'], 'error': 'not on the coming-soon hold with zero stock'}
+    if p['status'] == 'ACTIVE': return {'code': e['code'], 'id': p['id'], 'status': 'ACTIVE', 'existed': True}
+    r = gql(GO, {'p': {'id': e['id'], 'status': 'ACTIVE'}})['productUpdate']
+    return {'code': e['code'], 'error': str(r['userErrors'])} if r['userErrors'] else {'code': e['code'], **r['product']}
+
+
 def one(e):
     try:
+        if e.get('activate'): return activate(e)
         have = gql(FIND, {'h': e['input']['handle']})['productByIdentifier']
         if e.get('id'):
             p = gql(OWN, {'id': e['id']})['product']
