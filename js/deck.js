@@ -33,7 +33,7 @@ window.DS=(function(){
   // The pulled card turns its garment: each view (front, the sleeve when it carries a print, back) swings in, holds, and
   // swings out as the next swings in. Views are 600 px thumbs: a Shopify CDN image gets &width=600, a local render its -t
   // file. The card opens on the view its thumb shows; the others load only when the card is first pulled forward.
-  function thumbOf(u){ if(!u) return ''; if(/cdn\.shopify\.com/.test(u)) return u.replace(/([?&])width=\d+&?/,'$1').replace(/[?&]$/,'')+(u.indexOf('?')>-1?'&':'?')+'width=600'; return /-t\.\w+(\?|$)/.test(u)?u:u.replace(/(\.\w+)(\?.*)?$/,'-t$1$2'); }
+  function thumbOf(u){ if(!u) return ''; if(/\/img\/light\//.test(u)) return u; if(/cdn\.shopify\.com/.test(u)) return u.replace(/([?&])width=\d+&?/,'$1').replace(/[?&]$/,'')+(u.indexOf('?')>-1?'&':'?')+'width=600'; return /-t\.\w+(\?|$)/.test(u)?u:u.replace(/(\.\w+)(\?.*)?$/,'-t$1$2'); }
   function spinPic(it,cfg){
     var path=function(u){ return String(u).split('?')[0]; }, shown=path(it.thumb), seen={}, views=[];
     if(cfg.spin!==false) [it.front,it.side,it.back].forEach(function(u){ if(!u) return; var k=path(thumbOf(u)); if(seen[k]) return; seen[k]=1; views.push(u); });
@@ -361,7 +361,7 @@ window.DS=(function(){
     b.addEventListener('click',function(){
       var fig=b.closest('.sh'), btn=fig.querySelector('.sh-img'), img=btn.querySelector('img'), side=b.dataset.side;
       var full=btn.dataset[side]; if(!full) return;
-      img.src=full.replace('.webp','-t.webp'); btn.dataset.side=side; btn.dataset.lab=b.textContent.toLowerCase();
+      img.src=/\/img\/light\//.test(full)?full:full.replace('.webp','-t.webp'); btn.dataset.side=side; btn.dataset.lab=b.textContent.toLowerCase();
       img.alt=img.alt.replace(/: (chest|back) print[^]*$/, side==='back' ? ': back print with the full site illustration, facts, species and water notes' : ': chest print with dive flag, site name and coordinates');
       fig.querySelectorAll('.sh-flip button').forEach(function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
     });

@@ -1,0 +1,112 @@
+/* The light site (23 Dec 2026, Eric: "create a light themed website use the light catalog").
+   The look of the Light edition of the 2027 merchandise catalog: pale paper, navy ink, one red, sunlit water behind the
+   page openers, a dark water band only at the very top and bottom, and every product on the pale DS wallpaper.
+   Loaded last on every page by tools/light_site.py, which also sets data-theme="light" and points the pictures at
+   img/light/. Everything here is scoped to data-theme="light", so taking the attribute off restores the old look. */
+
+:root[data-theme="light"]{
+  color-scheme:light;
+  --paper:#F3F5F8; --panel:#FFFFFF; --text:#24344F; --muted:#4F6382; --ink:#0F2345;
+  --red:#C82026; --brand-red:#C82026; --blue:#1F4FA3; --rule:#D0D7E1; --contour:#E2E7EE;
+  --deep:#0A1B3A; --deep-2:#102A54; --on-deep:#FFFFFF; --on-deep-muted:#C6D3E6; --phos:#C82026;
+  --cream:#F4EFE3; --mock:#F4F6FA;
+  --f-display:"Almendra","Palatino Linotype",Palatino,Georgia,serif;
+  --f-voice:"IM Fell English",Georgia,serif;
+  --f-body:"Barlow",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-data:"Barlow Condensed","Arial Narrow","Roboto Condensed",sans-serif;
+  --s-1:.9375rem; --s0:1.0625rem;
+}
+:root[data-theme="light"] body{background:var(--paper);background-image:none;color:var(--text)}
+:root[data-theme="light"] #sea{display:none}
+:root[data-theme="light"] :is(h1,h2,h3){color:var(--ink)}
+
+/* Condensed labels: the catalog sets them semibold and larger than the old typewriter face */
+:root[data-theme="light"] :is(.eyebrow,.flag,.chip,.pill,.specs dt,.facts .note,.req label,.signup label,.ccard dt,.sh-view .cap,.deck-foot,.deck-hint,.dk-tag .ln,.dk-open .c,.dk-open .g,.txt,.coll a,.coll .lbl,.dd-h,.pick-grid .k){font-weight:600;letter-spacing:.05em}
+:root[data-theme="light"] :is(.eyebrow,.deck-foot,.deck-hint,.pick-grid .k,.dk-tag .ln,.dk-open .c,.dk-open .g,.coll .lbl){font-size:.875rem}
+
+/* Top band: dark water, as the running head on every catalog page */
+:root[data-theme="light"] .deep:has(> .wrap > .top){background:linear-gradient(rgba(8,24,54,.5),rgba(8,24,54,.5)),#0A1B3A url(/img/light/site/surface.webp) center/cover;color:#fff}
+:root[data-theme="light"] .top{padding-block:12px 11px;border-bottom:0}
+:root[data-theme="light"] :is(.top nav a,.top nav summary){font-size:1.0625rem;font-weight:600;letter-spacing:.02em;text-transform:none;color:#E6EDF7}
+:root[data-theme="light"] :is(.top nav a,.top nav summary):is(:hover,[aria-current],.cur),:root[data-theme="light"] .top nav details[open]>summary{color:#fff}
+:root[data-theme="light"] .dd-panel{background:#fff;border:1px solid var(--rule);border-top:3px solid var(--red);border-radius:0;box-shadow:0 18px 38px -14px rgba(10,27,58,.4)}
+:root[data-theme="light"] .dd-h{color:var(--red);border-bottom-color:var(--rule)}
+:root[data-theme="light"] .dd-h2{border-top-color:var(--rule)}
+:root[data-theme="light"] .top nav .dd-panel a{font-weight:500;color:var(--ink)}
+:root[data-theme="light"] .top nav .dd-panel a:is(:hover,:focus-visible){color:var(--red)}
+
+/* Shop notice: cream, so the red is left for the things to press */
+:root[data-theme="light"] .ds-status{background:var(--cream);color:var(--ink);border-bottom:1px solid #DDD3BC;box-shadow:none;--sz:calc(1rem / var(--ds-z,1))}
+:root[data-theme="light"] :is(.ds-status__msg,.ds-status__msg a,.ds-status__x){color:var(--ink)}
+:root[data-theme="light"] .ds-status__when{color:#5D5747;font-size:.9em}
+:root[data-theme="light"] .ds-status__tag{letter-spacing:.05em;font-size:1em}
+:root[data-theme="light"] .ds-status__tag svg{outline:0}
+:root[data-theme="light"] .ds-status__state{background:var(--red);color:#fff}
+:root[data-theme="light"] .ds-status__state::before{background:#fff;animation:none}
+:root[data-theme="light"] .ds-status__x:is(:hover,:focus-visible){outline-color:var(--ink)}
+
+/* Page openers: sunlit shallows, navy words */
+:root[data-theme="light"] :is(.hero-band,.intro-band){
+  --on-deep:#0F2345; --on-deep-muted:#3D4C63;
+  background:linear-gradient(rgba(243,248,251,.8),rgba(243,248,251,.86)),#E4EEF5 url(/img/light/site/shallows.webp) center/cover;color:var(--ink);border-bottom:3px solid var(--red)}
+:root[data-theme="light"] :is(.hero-band,.intro-band) h1{color:var(--ink)}
+:root[data-theme="light"] :is(.hero-band,.intro-band) .lede{font-family:var(--f-voice);font-style:italic;font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.4;color:#24344F}
+:root[data-theme="light"] :is(.hero-band,.intro-band) .eyebrow{display:flex;align-items:center;gap:12px;color:#A5181D}
+:root[data-theme="light"] :is(.hero-band,.intro-band) .hero-copy>.eyebrow::before{content:"";flex:none;width:34px;height:2px;background:var(--red)}
+:root[data-theme="light"] :is(.hero-band,.intro-band) :is(.coord,.crumb,.rules,.back){color:var(--ink)}
+:root[data-theme="light"] :is(.hero-band,.intro-band) .rules{border-left-color:var(--red)}
+:root[data-theme="light"] :is(.hero-band,.intro-band) :is(.back,.crumb a){border-bottom-color:var(--red)}
+:root[data-theme="light"] .hero .sheet img:not(.hero-photo){border:0;border-radius:0;filter:none;background:#fff;box-shadow:0 0 0 1px rgba(15,35,69,.14)}
+:root[data-theme="light"] .hero-photo{border-radius:0;border:7px solid #fff;box-shadow:0 14px 30px -16px rgba(10,27,58,.5)}
+:root[data-theme="light"] .plate.pending{background:#fff}
+:root[data-theme="light"] .intro-band .plate{box-shadow:0 0 0 1px rgba(15,35,69,.14)}
+:root[data-theme="light"] .intro-band .plate.pending span{color:var(--muted);border-color:var(--rule)}
+
+/* Buttons and chips */
+:root[data-theme="light"] :is(.btn,.send,a.cta){background:var(--red);color:#fff;border-radius:0;font-family:var(--f-data);font-weight:600;font-size:1.125rem;letter-spacing:.01em}
+:root[data-theme="light"] :is(.btn,.send,a.cta):hover{background:#A5181D;filter:none}
+:root[data-theme="light"] .btn.ghost{background:rgba(255,255,255,.6);color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+:root[data-theme="light"] .btn.ghost:hover{background:var(--ink);color:#fff}
+:root[data-theme="light"] .chip{border-width:1px;border-radius:0;background:#fff}
+:root[data-theme="light"] .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+:root[data-theme="light"] .pill.completed{background:#3D4C63}
+
+/* Cards and panels: white on the pale paper */
+:root[data-theme="light"] :is(.facts,.scard,.line,.two .card,.mini,.find,.ccard,.sh-panel){background:#fff;border-radius:0}
+:root[data-theme="light"] .card,:root[data-theme="light"] .mini{border-width:1px;border-color:var(--rule);border-top:3px solid var(--ink);background:#fff}
+:root[data-theme="light"] :is(.find input,.dz-q){background:var(--paper);border:1px solid #7F8FA8;border-radius:0}
+:root[data-theme="light"] :is(.req,.signup) :is(input,select,textarea){background:var(--paper);border:1px solid #7F8FA8;border-radius:0}
+:root[data-theme="light"] .divemap{border-radius:0}
+
+/* Products: pale wallpaper with a hairline, square corners, never navy */
+:root[data-theme="light"] :is(.sh-img,.dk-face,.dk-pic,.lb img,.sh-view .big,.pick-grid .ph,.wear-grid .ph,.dz-img,.line-art,.ref-img){background:var(--mock)}
+:root[data-theme="light"] :is(.sh-img,.sw .sh-img,.bg .sh-img,.wv .sh-img,.tw .sh-img,.bt .sh-img,.tw-house .sh-img,.pk .sh-img){background:var(--mock);border:1px solid var(--rule);border-radius:0;box-shadow:none}
+:root[data-theme="light"] :is(.sh-img img,.pk .sh-img img,.pick-grid .ph,.wear-grid .ph,.dz-img,.line-art,.sh-view .big){border-radius:0}
+:root[data-theme="light"] :is(.pick-grid .ph,.wear-grid .ph){box-shadow:inset 0 0 0 1px var(--rule)}
+:root[data-theme="light"] :is(.price,.sw-buy .price,.tw-buy .price,.bg-buy .price,.wv-buy .price){color:var(--red);font-family:var(--f-data);font-weight:600;font-size:1.125rem}
+:root[data-theme="light"] :is(.an > summary img,.an-view svg,.an-all svg,.an-sol img){background:#fff}
+:root[data-theme="light"] .dk .dk-pic img[src*="/img/light/cdn/"],:root[data-theme="light"] .dk .dk-pic img[src*="/img/light/organic/"]{object-fit:contain;transform:scale(1.25);transform-origin:50% 50%}
+:root[data-theme="light"] .dk{box-shadow:-8px 0 16px -12px rgba(15,35,69,.35)}
+:root[data-theme="light"] .dk.on{box-shadow:0 26px 40px -20px rgba(15,35,69,.45),0 2px 8px rgba(15,35,69,.14)}
+:root[data-theme="light"] .lb::backdrop{background:rgba(10,27,58,.82)}
+
+/* The label over the collections deck is a line taller in this type: give it room under the filter bar */
+:root[data-theme="light"] .deck-coll.deck{padding-top:246px}
+:root[data-theme="light"] .deck-coll .deck-hint{top:214px}
+
+/* Foot: the one deep-water field, as the catalog's back cover */
+:root[data-theme="light"] .foot-band{background:#0A1B3A url(/img/light/site/deepfield.webp) center/cover;border-top:3px solid var(--red)}
+
+/* Phones: the five menu links stay on one line */
+@media (max-width:640px){
+  :root[data-theme="light"] .top nav{gap:10px 14px}
+  :root[data-theme="light"] :is(.top nav>a,.top nav summary){font-size:1rem;letter-spacing:0}
+  :root[data-theme="light"] .top .nav-n{display:none}
+}
+@media (max-width:360px){:root[data-theme="light"] .top nav{gap:10px 9px}:root[data-theme="light"] :is(.top nav>a,.top nav summary){font-size:.9375rem}}
+/* Nine collection tabs used to run off the side of a phone screen: share out the width that is there */
+@media (max-width:620px){
+  :root[data-theme="light"] body{overflow-x:clip}
+  :root[data-theme="light"] .deck-coll{--open-w:clamp(112px,34vw,190px)}
+  :root[data-theme="light"] :is(.deck-coll .deck-row,.deck-coll .dk){--step:clamp(20px,calc((100vw - 2 * var(--gut,16px) - var(--open-w) - 34px) / 8),36px)!important}
+}

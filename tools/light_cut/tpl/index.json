@@ -1,0 +1,870 @@
+[
+ {
+  "f": "fam_00.png",
+  "shape": [
+   640,
+   640
+  ],
+  "how": "clean",
+  "clean": 4,
+  "paths": [
+   "/home/claude/s/cat/img/023e69f00c46.jpg",
+   "/home/claude/s/cat/img/ccdf13550fb6.jpg",
+   "/home/claude/s/cat/img/fix17/4a43b5d924fa82.jpg",
+   "/home/claude/s/cat/img/fix17/8027ace5aa113b.jpg",
+   "/home/claude/s/cat/img/12b5f93c5994.jpg",
+   "/home/claude/s/cat/img/b3cd88bb1777.jpg",
+   "/home/claude/s/cat/img/fix17/59219cb1afbbaa.jpg"
+  ],
+  "dirty": [
+   [
+    "12b5f93c5994.jpg",
+    "key",
+    0.9946
+   ],
+   [
+    "b3cd88bb1777.jpg",
+    "key",
+    0.9946
+   ],
+   [
+    "59219cb1afbbaa.jpg",
+    "key",
+    0.995
+   ]
+  ]
+ },
+ {
+  "f": "fam_01.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "clean",
+  "clean": 5,
+  "paths": [
+   "/home/claude/s/cat/img/02534fa41c64.jpg",
+   "/home/claude/s/cat/img/5c70b6809508.jpg",
+   "/home/claude/s/cat/img/6444698cd960.jpg",
+   "/home/claude/s/cat/img/7bc8d8a8d3cb.jpg",
+   "/home/claude/s/cat/img/df02313a62a2.jpg",
+   "/home/claude/s/cat/img/579d0cefee81.jpg",
+   "/home/claude/s/cat/img/9f48d81ae21a.jpg"
+  ],
+  "dirty": [
+   [
+    "579d0cefee81.jpg",
+    "key",
+    0.9971
+   ],
+   [
+    "9f48d81ae21a.jpg",
+    "key",
+    0.9972
+   ]
+  ]
+ },
+ {
+  "f": "fam_02.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "clean",
+  "clean": 5,
+  "paths": [
+   "/home/claude/s/cat/img/0525264b1dc6.jpg",
+   "/home/claude/s/cat/img/19b55d0ea034.jpg",
+   "/home/claude/s/cat/img/790e61533829.jpg",
+   "/home/claude/s/cat/img/bf9631e21cdb.jpg",
+   "/home/claude/s/cat/img/d0f59ad7e25c.jpg",
+   "/home/claude/s/cat/img/4fe8eb8ff9a1.jpg",
+   "/home/claude/s/cat/img/c0e5ab1dbb8f.jpg"
+  ],
+  "dirty": [
+   [
+    "4fe8eb8ff9a1.jpg",
+    "key",
+    0.9967
+   ],
+   [
+    "c0e5ab1dbb8f.jpg",
+    "key",
+    0.996
+   ]
+  ]
+ },
+ {
+  "f": "fam_03.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "clean",
+  "clean": 10,
+  "paths": [
+   "/home/claude/s/cat/img/06a581945c76.jpg",
+   "/home/claude/s/cat/img/17ec58370c1c.jpg",
+   "/home/claude/s/cat/img/2d873f66e553.jpg",
+   "/home/claude/s/cat/img/31390bedbc70.jpg",
+   "/home/claude/s/cat/img/73bef0b45062.jpg",
+   "/home/claude/s/cat/img/ac925f89e3c6.jpg",
+   "/home/claude/s/cat/img/c8785fc8c592.jpg",
+   "/home/claude/s/cat/img/d14903c17627.jpg",
+   "/home/claude/s/cat/img/d97275621a6f.jpg",
+   "/home/claude/s/cat/img/e5a01a8da068.jpg",
+   "/home/claude/s/cat/img/26c9d894b486.jpg",
+   "/home/claude/s/cat/img/3ccced2f616f.jpg",
+   "/home/claude/s/cat/img/4615c6a3e820.jpg",
+   "/home/claude/s/cat/img/a06aa24595cf.jpg",
+   "/home/claude/s/cat/img/a1df8ebefb30.jpg",
+   "/home/claude/s/cat/img/d381b1c2d288.jpg",
+   "/home/claude/s/cat/img/d3b3e9ae71a5.jpg"
+  ],
+  "dirty": [
+   [
+    "26c9d894b486.jpg",
+    "wd",
+    0.992
+   ],
+   [
+    "3ccced2f616f.jpg",
+    "wd",
+    0.996
+   ],
+   [
+    "4615c6a3e820.jpg",
+    "wd",
+    0.996
+   ],
+   [
+    "a06aa24595cf.jpg",
+    "wd",
+    0.9959
+   ],
+   [
+    "a1df8ebefb30.jpg",
+    "key",
+    0.9976
+   ],
+   [
+    "d381b1c2d288.jpg",
+    "wd",
+    0.9919
+   ],
+   [
+    "d3b3e9ae71a5.jpg",
+    "gc",
+    0.9956
+   ]
+  ]
+ },
+ {
+  "f": "fam_04.png",
+  "shape": [
+   600,
+   600
+  ],
+  "how": "clean",
+  "clean": 9,
+  "paths": [
+   "/home/claude/s/cat/img/0957c0246935.jpg",
+   "/home/claude/s/cat/img/3455ac6ef252.jpg",
+   "/home/claude/s/cat/img/3774060f6dd9.jpg",
+   "/home/claude/s/cat/img/41f71ee4ef9f.jpg",
+   "/home/claude/s/cat/img/5083b31474bb.jpg",
+   "/home/claude/s/cat/img/9e4e9e615358.jpg",
+   "/home/claude/s/cat/img/a3cc1e5eff84.jpg",
+   "/home/claude/s/cat/img/ef87508f8651.jpg",
+   "/home/claude/s/cat/img/fb2c4d0371b4.jpg",
+   "/home/claude/s/cat/img/12c04f321e97.jpg",
+   "/home/claude/s/cat/img/b67233ee8a7c.jpg",
+   "/home/claude/s/cat/img/ce231f57985d.jpg"
+  ],
+  "dirty": [
+   [
+    "12c04f321e97.jpg",
+    "wd",
+    0.9948
+   ],
+   [
+    "b67233ee8a7c.jpg",
+    "wd",
+    0.97
+   ],
+   [
+    "ce231f57985d.jpg",
+    "wd",
+    0.9899
+   ]
+  ]
+ },
+ {
+  "f": "fam_05.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "clean",
+  "clean": 65,
+  "paths": [
+   "/home/claude/s/cat/img/09be06ef93b2.jpg",
+   "/home/claude/s/cat/img/0a12e573a953.jpg",
+   "/home/claude/s/cat/img/0b327f328581.jpg",
+   "/home/claude/s/cat/img/104949b07b1f.jpg",
+   "/home/claude/s/cat/img/14e761ee448f.jpg",
+   "/home/claude/s/cat/img/158bc031e506.jpg",
+   "/home/claude/s/cat/img/16eabd37ee3d.jpg",
+   "/home/claude/s/cat/img/1982ff3d5c51.jpg",
+   "/home/claude/s/cat/img/19b504aefbec.jpg",
+   "/home/claude/s/cat/img/2050c410fce6.jpg",
+   "/home/claude/s/cat/img/24022e8c0d21.jpg",
+   "/home/claude/s/cat/img/28722f258d13.jpg",
+   "/home/claude/s/cat/img/28a566676f43.jpg",
+   "/home/claude/s/cat/img/33993a3011b7.jpg",
+   "/home/claude/s/cat/img/36624a8cc770.jpg",
+   "/home/claude/s/cat/img/425b01941f6e.jpg",
+   "/home/claude/s/cat/img/485dae104e86.jpg",
+   "/home/claude/s/cat/img/4a6c0f35a163.jpg",
+   "/home/claude/s/cat/img/4c95c6594410.jpg",
+   "/home/claude/s/cat/img/51ca9181c8fa.jpg",
+   "/home/claude/s/cat/img/5e8bc4ed3a3b.jpg",
+   "/home/claude/s/cat/img/5eea6ee5e5cb.jpg",
+   "/home/claude/s/cat/img/5f97a47b000e.jpg",
+   "/home/claude/s/cat/img/616acf99d3f1.jpg",
+   "/home/claude/s/cat/img/63a3bf5446b1.jpg",
+   "/home/claude/s/cat/img/678c59269576.jpg",
+   "/home/claude/s/cat/img/6900f50bba49.jpg",
+   "/home/claude/s/cat/img/6ac947017ac9.jpg",
+   "/home/claude/s/cat/img/6ffd280bff02.jpg",
+   "/home/claude/s/cat/img/716f21aaff1d.jpg",
+   "/home/claude/s/cat/img/719cb53ce4fe.jpg",
+   "/home/claude/s/cat/img/73892b96667c.jpg",
+   "/home/claude/s/cat/img/7477efcfd8e2.jpg",
+   "/home/claude/s/cat/img/74e9eb6c3a66.jpg",
+   "/home/claude/s/cat/img/7d42e195a56a.jpg",
+   "/home/claude/s/cat/img/7f88b5200b48.jpg",
+   "/home/claude/s/cat/img/8759a67a4b46.jpg",
+   "/home/claude/s/cat/img/894c5687402a.jpg",
+   "/home/claude/s/cat/img/8fb8b4ed0544.jpg",
+   "/home/claude/s/cat/img/9003641565ca.jpg",
+   "/home/claude/s/cat/img/9195f099fa0e.jpg",
+   "/home/claude/s/cat/img/9939bb66acad.jpg",
+   "/home/claude/s/cat/img/9996aed9afec.jpg",
+   "/home/claude/s/cat/img/99abee8bf6e2.jpg",
+   "/home/claude/s/cat/img/a940978ab588.jpg",
+   "/home/claude/s/cat/img/b5983abed26c.jpg",
+   "/home/claude/s/cat/img/bd0564a5f41f.jpg",
+   "/home/claude/s/cat/img/c104e6612205.jpg",
+   "/home/claude/s/cat/img/c1375bc50a77.jpg",
+   "/home/claude/s/cat/img/c8173266bbf2.jpg",
+   "/home/claude/s/cat/img/d36aff633086.jpg",
+   "/home/claude/s/cat/img/d3d20ccd3cc5.jpg",
+   "/home/claude/s/cat/img/d3fc989133f4.jpg",
+   "/home/claude/s/cat/img/dc484cea94d8.jpg",
+   "/home/claude/s/cat/img/df750de929ff.jpg",
+   "/home/claude/s/cat/img/e15deeccf1fd.jpg",
+   "/home/claude/s/cat/img/e1df7e80a1b5.jpg",
+   "/home/claude/s/cat/img/ea768c630326.jpg",
+   "/home/claude/s/cat/img/ef7d19264c5e.jpg",
+   "/home/claude/s/cat/img/f21b1fd6ad81.jpg",
+   "/home/claude/s/cat/img/f53103cf223d.jpg",
+   "/home/claude/s/cat/img/f559e5a848b3.jpg",
+   "/home/claude/s/cat/img/f55e2c77deaa.jpg",
+   "/home/claude/s/cat/img/f9de45b6c14e.jpg",
+   "/home/claude/s/cat/img/fa4c830d8e4e.jpg",
+   "/home/claude/s/cat/img/28e680a38f46.jpg",
+   "/home/claude/s/cat/img/730285d606a3.jpg",
+   "/home/claude/s/cat/img/dd8b6a4b66b2.jpg",
+   "/home/claude/s/cat/img/e9a7169ea192.jpg",
+   "/home/claude/s/cat/img/fd212a2b891c.jpg"
+  ],
+  "dirty": [
+   [
+    "28e680a38f46.jpg",
+    "gc",
+    0.9941
+   ],
+   [
+    "730285d606a3.jpg",
+    "wd",
+    0.9991
+   ],
+   [
+    "dd8b6a4b66b2.jpg",
+    "key",
+    0.9988
+   ],
+   [
+    "e9a7169ea192.jpg",
+    "wd",
+    0.9949
+   ],
+   [
+    "fd212a2b891c.jpg",
+    "wd",
+    0.9944
+   ]
+  ]
+ },
+ {
+  "f": "fam_06.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "clean",
+  "clean": 7,
+  "paths": [
+   "/home/claude/s/cat/img/0a90e7329683.jpg",
+   "/home/claude/s/cat/img/1e3ecd5fb3d7.jpg",
+   "/home/claude/s/cat/img/69ef1cbd576b.jpg",
+   "/home/claude/s/cat/img/8a0c37fbed33.jpg",
+   "/home/claude/s/cat/img/b58e4593d476.jpg",
+   "/home/claude/s/cat/img/dc1202c14cb9.jpg",
+   "/home/claude/s/cat/img/f29031cd9444.jpg",
+   "/home/claude/s/cat/img/2c8fb6bb82bb.jpg",
+   "/home/claude/s/cat/img/48b6b2c8ac7f.jpg",
+   "/home/claude/s/cat/img/a8267dd09448.jpg",
+   "/home/claude/s/cat/img/e388e9d1d491.jpg",
+   "/home/claude/s/cat/img/fda2018db99f.jpg"
+  ],
+  "dirty": [
+   [
+    "2c8fb6bb82bb.jpg",
+    "wd",
+    0.9992
+   ],
+   [
+    "48b6b2c8ac7f.jpg",
+    "wd",
+    0.9981
+   ],
+   [
+    "a8267dd09448.jpg",
+    "wd",
+    0.9976
+   ],
+   [
+    "e388e9d1d491.jpg",
+    "wd",
+    0.9997
+   ],
+   [
+    "fda2018db99f.jpg",
+    "wd",
+    0.9994
+   ]
+  ]
+ },
+ {
+  "f": "fam_07.png",
+  "shape": [
+   640,
+   640
+  ],
+  "how": "clean",
+  "clean": 4,
+  "paths": [
+   "/home/claude/s/cat/img/0b41cad169f0.jpg",
+   "/home/claude/s/cat/img/89ea420a6e14.jpg",
+   "/home/claude/s/cat/img/c53201c57acc.jpg",
+   "/home/claude/s/cat/img/c735f842e773.jpg",
+   "/home/claude/s/cat/img/539ccde86aab.jpg",
+   "/home/claude/s/cat/img/c814036877aa.jpg",
+   "/home/claude/s/cat/img/e35277fd66be.jpg"
+  ],
+  "dirty": [
+   [
+    "539ccde86aab.jpg",
+    "key",
+    0.9967
+   ],
+   [
+    "c814036877aa.jpg",
+    "key",
+    0.9939
+   ],
+   [
+    "e35277fd66be.jpg",
+    "wd",
+    0.9938
+   ]
+  ]
+ },
+ {
+  "f": "fam_08.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "clean",
+  "clean": 3,
+  "paths": [
+   "/home/claude/s/cat/img/164a306afaad.jpg",
+   "/home/claude/s/cat/img/ccf540f4a1b3.jpg",
+   "/home/claude/s/cat/img/f08ba8ec31e2.jpg",
+   "/home/claude/s/cat/img/2b63985a7197.jpg",
+   "/home/claude/s/cat/img/304ed9e1f53a.jpg",
+   "/home/claude/s/cat/img/3cb5aa467ca9.jpg",
+   "/home/claude/s/cat/img/3d00201cb3ac.jpg",
+   "/home/claude/s/cat/img/3e116c403900.jpg",
+   "/home/claude/s/cat/img/40665c8406b2.jpg",
+   "/home/claude/s/cat/img/4134c3b4d223.jpg",
+   "/home/claude/s/cat/img/418ce4d3e749.jpg",
+   "/home/claude/s/cat/img/603cf69540a5.jpg",
+   "/home/claude/s/cat/img/61da60d4c209.jpg",
+   "/home/claude/s/cat/img/64d057e9e085.jpg",
+   "/home/claude/s/cat/img/89fb1cb96182.jpg",
+   "/home/claude/s/cat/img/a19cfd07ffd9.jpg",
+   "/home/claude/s/cat/img/aa0a9c46c48c.jpg",
+   "/home/claude/s/cat/img/cfd67c5fc28b.jpg",
+   "/home/claude/s/cat/img/dda13737a224.jpg",
+   "/home/claude/s/cat/img/e2c1059603aa.jpg",
+   "/home/claude/s/cat/img/e743e5a08e7e.jpg",
+   "/home/claude/s/cat/img/ef4f3fd3d13b.jpg",
+   "/home/claude/s/cat/img/f19c061d5b09.jpg",
+   "/home/claude/s/cat/img/f4fc8d15e32e.jpg"
+  ],
+  "dirty": [
+   [
+    "2b63985a7197.jpg",
+    "wd",
+    0.9747
+   ],
+   [
+    "304ed9e1f53a.jpg",
+    "wd",
+    0.997
+   ],
+   [
+    "3cb5aa467ca9.jpg",
+    "wd",
+    0.9959
+   ],
+   [
+    "3d00201cb3ac.jpg",
+    "wd",
+    0.9835
+   ],
+   [
+    "3e116c403900.jpg",
+    "wd",
+    0.9964
+   ],
+   [
+    "40665c8406b2.jpg",
+    "wd",
+    0.9842
+   ],
+   [
+    "4134c3b4d223.jpg",
+    "wd",
+    0.9784
+   ],
+   [
+    "418ce4d3e749.jpg",
+    "wd",
+    0.9836
+   ],
+   [
+    "603cf69540a5.jpg",
+    "wd",
+    0.9833
+   ],
+   [
+    "61da60d4c209.jpg",
+    "wd",
+    0.9836
+   ],
+   [
+    "64d057e9e085.jpg",
+    "wd",
+    0.983
+   ],
+   [
+    "89fb1cb96182.jpg",
+    "wd",
+    0.9771
+   ],
+   [
+    "a19cfd07ffd9.jpg",
+    "wd",
+    0.9828
+   ],
+   [
+    "aa0a9c46c48c.jpg",
+    "wd",
+    0.9735
+   ],
+   [
+    "cfd67c5fc28b.jpg",
+    "wd",
+    0.9777
+   ],
+   [
+    "dda13737a224.jpg",
+    "wd",
+    0.9983
+   ],
+   [
+    "e2c1059603aa.jpg",
+    "wd",
+    0.9845
+   ],
+   [
+    "e743e5a08e7e.jpg",
+    "wd",
+    0.9826
+   ],
+   [
+    "ef4f3fd3d13b.jpg",
+    "wd",
+    0.9835
+   ],
+   [
+    "f19c061d5b09.jpg",
+    "wd",
+    0.9837
+   ],
+   [
+    "f4fc8d15e32e.jpg",
+    "wd",
+    0.9781
+   ]
+  ]
+ },
+ {
+  "f": "fam_09.png",
+  "shape": [
+   600,
+   600
+  ],
+  "how": "clean",
+  "clean": 4,
+  "paths": [
+   "/home/claude/s/cat/img/1ced781aaaa9.jpg",
+   "/home/claude/s/cat/img/2d8171953b3e.jpg",
+   "/home/claude/s/cat/img/32c5112e6a7b.jpg",
+   "/home/claude/s/cat/img/e87fe9ee1d55.jpg",
+   "/home/claude/s/cat/img/0d3fe173fb89.jpg",
+   "/home/claude/s/cat/img/109d9f0968bb.jpg",
+   "/home/claude/s/cat/img/2fba592e5261.jpg",
+   "/home/claude/s/cat/img/7fb4d9c9cb16.jpg",
+   "/home/claude/s/cat/img/8b61bb3f5f36.jpg",
+   "/home/claude/s/cat/img/a2d58728ec05.jpg",
+   "/home/claude/s/cat/img/baba95cf43e1.jpg",
+   "/home/claude/s/cat/img/f5bdf7c233cd.jpg"
+  ],
+  "dirty": [
+   [
+    "0d3fe173fb89.jpg",
+    "wd",
+    0.9928
+   ],
+   [
+    "109d9f0968bb.jpg",
+    "wd",
+    0.9689
+   ],
+   [
+    "2fba592e5261.jpg",
+    "wd",
+    0.9926
+   ],
+   [
+    "7fb4d9c9cb16.jpg",
+    "wd",
+    0.9928
+   ],
+   [
+    "8b61bb3f5f36.jpg",
+    "wd",
+    0.9933
+   ],
+   [
+    "a2d58728ec05.jpg",
+    "wd",
+    0.9769
+   ],
+   [
+    "baba95cf43e1.jpg",
+    "wd",
+    0.9876
+   ],
+   [
+    "f5bdf7c233cd.jpg",
+    "wd",
+    0.9885
+   ]
+  ]
+ },
+ {
+  "f": "fam_10.png",
+  "shape": [
+   640,
+   640
+  ],
+  "how": "clean",
+  "clean": 4,
+  "paths": [
+   "/home/claude/s/cat/img/34198f5a60d4.jpg",
+   "/home/claude/s/cat/img/53fe0f85c76f.jpg",
+   "/home/claude/s/cat/img/8c227bd7c96b.jpg",
+   "/home/claude/s/cat/img/9bff7272d09d.jpg",
+   "/home/claude/s/cat/img/bf8cc5c737e0.jpg",
+   "/home/claude/s/cat/img/e66f13e9ff08.jpg"
+  ],
+  "dirty": [
+   [
+    "bf8cc5c737e0.jpg",
+    "key",
+    0.9981
+   ],
+   [
+    "e66f13e9ff08.jpg",
+    "key",
+    0.9978
+   ]
+  ]
+ },
+ {
+  "f": "fam_11.png",
+  "shape": [
+   640,
+   640
+  ],
+  "how": "clean",
+  "clean": 3,
+  "paths": [
+   "/home/claude/s/cat/img/37c6dda0e42a.jpg",
+   "/home/claude/s/cat/img/3d03ce9f694f.jpg",
+   "/home/claude/s/cat/img/c030f9125441.jpg",
+   "/home/claude/s/cat/img/9ad412fd62e9.jpg",
+   "/home/claude/s/cat/img/f4888b46c83b.jpg",
+   "/home/claude/s/cat/img/ff4de880366b.jpg"
+  ],
+  "dirty": [
+   [
+    "9ad412fd62e9.jpg",
+    "key",
+    0.9992
+   ],
+   [
+    "f4888b46c83b.jpg",
+    "wd",
+    0.9879
+   ],
+   [
+    "ff4de880366b.jpg",
+    "key",
+    0.999
+   ]
+  ]
+ },
+ {
+  "f": "fam_12.png",
+  "shape": [
+   640,
+   640
+  ],
+  "how": "clean",
+  "clean": 3,
+  "paths": [
+   "/home/claude/s/cat/img/463f962c2e2c.jpg",
+   "/home/claude/s/cat/img/be09be8f8731.jpg",
+   "/home/claude/s/cat/img/d253087a7362.jpg",
+   "/home/claude/s/cat/img/5518b6220c4b.jpg",
+   "/home/claude/s/cat/img/87e03068cb9a.jpg"
+  ],
+  "dirty": [
+   [
+    "5518b6220c4b.jpg",
+    "key",
+    0.9991
+   ],
+   [
+    "87e03068cb9a.jpg",
+    "key",
+    0.9963
+   ]
+  ]
+ },
+ {
+  "f": "fam_13.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "clean",
+  "clean": 3,
+  "paths": [
+   "/home/claude/s/cat/img/5b2d65306466.jpg",
+   "/home/claude/s/cat/img/5dae09ec0c9f.jpg",
+   "/home/claude/s/cat/img/e7e4a1c99b0c.jpg",
+   "/home/claude/s/cat/img/2474e22f94b3.jpg",
+   "/home/claude/s/cat/img/83dc22758240.jpg"
+  ],
+  "dirty": [
+   [
+    "2474e22f94b3.jpg",
+    "gc",
+    0.995
+   ],
+   [
+    "83dc22758240.jpg",
+    "wd",
+    0.9922
+   ]
+  ]
+ },
+ {
+  "f": "fam_14.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "consensus 12/13",
+  "clean": 2,
+  "paths": [
+   "/home/claude/s/cat/img/6483b7dcec72.jpg",
+   "/home/claude/s/cat/img/bc4ec8b98cf2.jpg",
+   "/home/claude/s/cat/img/0fef663acb6e.jpg",
+   "/home/claude/s/cat/img/15f1202d9647.jpg",
+   "/home/claude/s/cat/img/243474727d84.jpg",
+   "/home/claude/s/cat/img/3ea44be83c5a.jpg",
+   "/home/claude/s/cat/img/43ae52cb2c2a.jpg",
+   "/home/claude/s/cat/img/67e4aa0231f8.jpg",
+   "/home/claude/s/cat/img/7ff9b5625dc8.jpg",
+   "/home/claude/s/cat/img/b8c47ab9bb15.jpg",
+   "/home/claude/s/cat/img/c9ef4c9e4ba8.jpg",
+   "/home/claude/s/cat/img/d43a70c1a4f1.jpg",
+   "/home/claude/s/cat/img/d81e90d34574.jpg"
+  ],
+  "dirty": [
+   [
+    "0fef663acb6e.jpg",
+    "wd",
+    0.9956
+   ],
+   [
+    "15f1202d9647.jpg",
+    "wd",
+    0.9924
+   ],
+   [
+    "243474727d84.jpg",
+    "wd",
+    0.9989
+   ],
+   [
+    "3ea44be83c5a.jpg",
+    "wd",
+    0.999
+   ],
+   [
+    "43ae52cb2c2a.jpg",
+    "wd",
+    0.9939
+   ],
+   [
+    "67e4aa0231f8.jpg",
+    "wd",
+    0.9957
+   ],
+   [
+    "7ff9b5625dc8.jpg",
+    "wd",
+    0.9988
+   ],
+   [
+    "b8c47ab9bb15.jpg",
+    "wd",
+    0.999
+   ],
+   [
+    "c9ef4c9e4ba8.jpg",
+    "wd",
+    0.9913
+   ],
+   [
+    "d43a70c1a4f1.jpg",
+    "wd",
+    0.9929
+   ],
+   [
+    "d81e90d34574.jpg",
+    "wd",
+    0.9939
+   ]
+  ]
+ },
+ {
+  "f": "fam_15.png",
+  "shape": [
+   720,
+   720
+  ],
+  "how": "consensus 5/10",
+  "clean": 1,
+  "paths": [
+   "/home/claude/s/cat/img/e8e639456257.jpg",
+   "/home/claude/s/cat/img/0b68c7738218.jpg",
+   "/home/claude/s/cat/img/193d117852f5.jpg",
+   "/home/claude/s/cat/img/2d953fbed453.jpg",
+   "/home/claude/s/cat/img/4dfb8bd93820.jpg",
+   "/home/claude/s/cat/img/6f8958060a2f.jpg",
+   "/home/claude/s/cat/img/a3efe26a6b79.jpg",
+   "/home/claude/s/cat/img/a5131f9120f3.jpg",
+   "/home/claude/s/cat/img/b044f7a2b085.jpg",
+   "/home/claude/s/cat/img/f50e36b5eefd.jpg"
+  ],
+  "dirty": [
+   [
+    "0b68c7738218.jpg",
+    "key",
+    0.9935
+   ],
+   [
+    "193d117852f5.jpg",
+    "wd",
+    0.9977
+   ],
+   [
+    "2d953fbed453.jpg",
+    "wd",
+    0.9972
+   ],
+   [
+    "4dfb8bd93820.jpg",
+    "wd",
+    0.9991
+   ],
+   [
+    "6f8958060a2f.jpg",
+    "wd",
+    0.9932
+   ],
+   [
+    "a3efe26a6b79.jpg",
+    "wd",
+    0.9839
+   ],
+   [
+    "a5131f9120f3.jpg",
+    "wd",
+    0.9993
+   ],
+   [
+    "b044f7a2b085.jpg",
+    "wd",
+    0.9872
+   ],
+   [
+    "f50e36b5eefd.jpg",
+    "wd",
+    0.9843
+   ]
+  ]
+ }
+]
