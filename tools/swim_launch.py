@@ -2,6 +2,9 @@
 """The swim launch (Eric, 23 Dec 2026: "Launch the bathing suits"). Swim only: active, tag `swim`, tag hold:coming-soon.
 
   tools/swim_launch.py audit            read-only: what every held suit has (price, sizes, weight, stock rule, shipping profile, wording)
+  tools/swim_launch.py ship             the PrintKK suits go on their own shipping profile (on the General one the shop page says sold out);
+                                        every suit weighs 1 lb, which is how the shipping rates count items (tools/ship_units.py)
+  tools/swim_launch.py check [handle..] what a buyer's product page data says: can it be bought, is it still held
   tools/swim_launch.py open [handle..]  the PrintKK suits may sell at zero stock (made to order), then the hold comes off
   tools/swim_launch.py hold [handle..]  the undo: the hold goes back on, and those suits stop selling at zero stock
 Stock itself is not written: this app has no inventory scope, and these suits are made to order. Writes swim-launch-report.json.
@@ -18,6 +21,8 @@ Q = '''query($q: String!, $a: String) { products(first: 25, after: $a, query: $q
     variants(first: 30) { nodes { id sku price compareAtPrice inventoryQuantity inventoryPolicy availableForSale
       inventoryItem { tracked measurement { weight { value unit } } } deliveryProfile { name } } } } } }'''
 POLICY = '''mutation($p: ID!, $v: [ProductVariantsBulkInput!]!) { productVariantsBulkUpdate(productId: $p, variants: $v) { userErrors { field message } } }'''
+PROFILE = 'gid://shopify/DeliveryProfile/110136983738'      # "PrintKK: Swimwear", made 23 Dec 2026, US, the General profile's $9.64
+ASSOC = '''mutation($id: ID!, $v: [ID!]!) { deliveryProfileUpdate(id: $id, profile: {variantsToAssociate: $v}) { userErrors { field message } } }'''
 ADD = 'mutation($id: ID!, $t: [String!]!) { tagsAdd(id: $id, tags: $t) { userErrors { message } } }'
 DROP = 'mutation($id: ID!, $t: [String!]!) { tagsRemove(id: $id, tags: $t) { userErrors { message } } }'
 
@@ -60,6 +65,39 @@ def audit(P):
           'no SKU:', [p['handle'] for p in P if any(not v['sku'] for v in p['variants']['nodes'])][:10])
 
 
+def ship(P):
+    ids = [v['id'] for p in P if p['handle'] in KK for v in p['variants']['nodes'] if (v['deliveryProfile'] or {}).get('name') != 'PrintKK: Swimwear']
+    bad = [e for i in range(0, len(ids), 100) if (e := do(ASSOC, {'id': PROFILE, 'v': ids[i:i + 100]}))]
+    print('to the PrintKK swim profile:', len(ids), 'sizes, errors:', bad)
+
+    def light(v):
+        w = (v['inventoryItem']['measurement'] or {}).get('weight') or {}
+        return (w.get('value'), w.get('unit')) != (1, 'POUNDS')
+    def one(p):
+        v = [{'id': x['id'], 'inventoryItem': {'measurement': {'weight': {'value': 1, 'unit': 'POUNDS'}}}} for x in p['variants']['nodes'] if light(x)]
+        return (len(v), do(POLICY, {'p': p['id'], 'v': v})) if v else (0, None)
+    with ThreadPoolExecutor(4) as ex: R = list(ex.map(one, P))
+    err = [e for _, e in R if e]
+    print('weights set to 1 lb:', sum(n for n, e in R if not e), 'errors:', err[:5])
+    if bad or err: sys.exit(1)
+
+
+def check(H):
+    import urllib.error, urllib.request, store_check as SC
+    print('signed:', SC.SIGNED)
+    def one(h):
+        for k in range(6):
+            st, _, body, _ = SC.fetch(f'https://shop.doolittlescuba.com/products/{h}.js?c={int(time.time())}')
+            if st == 200: d = json.loads(body); return h, TAG in d['tags'], sum(v['available'] for v in d['variants']), len(d['variants'])
+            time.sleep(4 * (k + 1))
+        return h, 'status', st, 0
+    with ThreadPoolExecutor(3) as ex: R = list(ex.map(one, H))
+    json.dump(R, open('swim-launch-report.json', 'w'))
+    ok = [r for r in R if r[1] is False and r[2] == r[3] > 0]
+    print(len(R), 'pages;', 'open and every size buyable:', len(ok), '; held:', sum(r[1] is True for r in R), '; unread:', sum(r[1] == 'status' for r in R))
+    print('not fully open:', [r for r in R if r not in ok][:25])
+
+
 def change(P, on):
     def one(p):
         e = None
@@ -77,6 +115,7 @@ def change(P, on):
 
 def main():
     mode, only = sys.argv[1], set(sys.argv[2:])
+    if mode == 'check': return check(sorted(only) or json.load(open(os.path.join(HERE, 'data', 'swim_launch.json'))))
     P = find(f"status:active tag:'swim' tag:'{TAG}'" if mode != 'hold' else "status:active tag:'swim'")
     if mode == 'hold':
         if not only: only = set(json.load(open(os.path.join(HERE, 'data', 'swim_launch.json'))))
@@ -84,8 +123,9 @@ def main():
     if only: P = [p for p in P if p['handle'] in only]
     if mode == 'audit':
         audit(P); json.dump(P, open('swim-launch-report.json', 'w'))
+    elif mode == 'ship': ship(P)
     elif mode in ('open', 'hold'): change(P, mode == 'open')
-    else: sys.exit('audit | open | hold')
+    else: sys.exit('audit | ship | check | open | hold')
 
 
 if __name__ == '__main__': main()
