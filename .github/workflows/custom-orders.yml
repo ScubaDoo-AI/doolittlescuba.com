@@ -42,11 +42,13 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           FRAUD_GATE: apply
           MODE: ${{ inputs.mode || 'run' }}
+          ORDER: ${{ inputs.order }}
         if: ${{ (inputs.mode || 'run') == 'run' || inputs.mode == 'dry' }}
         continue-on-error: true   # a gate error shows red but does not stop the custom orders below
         run: |
           set -o pipefail
           F=""; [ "$FRAUD_GATE" = "apply" ] && [ "$MODE" = "run" ] && F="--apply"
+          [ "$MODE" = "dry" ] && [[ "$ORDER" =~ ^#?[0-9]+$ ]] && F="--order ${ORDER#\#}"     # a dry run can look at one order
           python tools/fraud_gate.py --days 3 $F | tee fraud.log
           { echo '## Fraud gate'; echo; echo '```'; cat fraud.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Fraud gate issues
@@ -76,8 +78,31 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python tools/custom_order_issues.py custom_orders.json
-      - name: Shipped → Shopify fulfillment with tracking
+      - name: PrintKK swimsuits
+        timeout-minutes: 12      # PrintKK can answer slowly; the tags on the order make a cut-off run safe to repeat
+        # tools/printkk_order.py: a paid, released order with PrintKK suits → an UNPAID PrintKK order; tracking back to Shopify
         if: ${{ (inputs.mode || 'run') == 'run' || inputs.mode == 'dry' }}
+        env:
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          PRINTKK_KEY: ${{ secrets.PRINTKK_KEY }}
+          PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
+          MODE: ${{ inputs.mode || 'run' }}
+          ORDER: ${{ inputs.order }}
+          DAYS: ${{ inputs.days || '14' }}      # an order released late by the fraud review is still sent
+        run: |
+          set -o pipefail
+          [[ "$ORDER" =~ ^#?[0-9]*$ && "$DAYS" =~ ^[0-9]+$ ]] || { echo "::error::bad input"; exit 1; }
+          FLAG="--days $DAYS"; [ -n "$ORDER" ] && FLAG="$FLAG --order ${ORDER#\#}"; [ "$MODE" = "dry" ] && FLAG="$FLAG --dry"
+          python tools/printkk_order.py $FLAG | tee printkk.log
+          { echo '## PrintKK swimsuits'; echo; echo '```'; cat printkk.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: PrintKK issues
+        if: ${{ !cancelled() && (inputs.mode || 'run') == 'run' && hashFiles('printkk_orders.json') != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python tools/printkk_order_issues.py printkk_orders.json
+      - name: Shipped → Shopify fulfillment with tracking
+        if: ${{ !cancelled() && ((inputs.mode || 'run') == 'run' || inputs.mode == 'dry') }}
         env:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}

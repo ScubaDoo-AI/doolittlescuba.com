@@ -89,12 +89,16 @@ def fos(o):
     return o['fulfillmentOrders']['nodes']
 
 
-MERCHANT = {'shop location'}   # our own location (custom lines, fees): never sent as a fulfillment request
+
+
+# The supplier locations in Shopify. Anything else is our own location (custom lines, PrintKK swim, fees): never sent as a
+# fulfillment request, and its name (a street address) stays out of the public log. Add a new supplier here.
+SUPPLIERS = {'printful', 'gooten', 'printkk', 'spreadconnect'}
 
 
 def service(fo):   # the supplier's location name (Printful, Gooten, PrintKK ...) or None for our own location
     name = ((fo.get('assignedLocation') or {}).get('name') or '').strip()
-    return None if not name or name.lower() in MERCHANT else name
+    return name if name.lower() in SUPPLIERS else None
 
 
 def pending(fo):   # not yet sent to a supplier and not finished
@@ -139,9 +143,9 @@ def gate(o):
         rep['action'] = 'hold for review'
         for f in fos(o):
             if pending(f):
-                rep['steps'].append(f'hold {f["assignedLocation"]["name"]}: ' + run(M_HOLD, {'id': f['id'], 'notes': 'Fraud gate: medium risk. Review the order, then release this hold or cancel the order.'}, 'fulfillmentOrderHold'))
+                rep['steps'].append(f'hold {service(f) or "our own items"}: ' + run(M_HOLD, {'id': f['id'], 'notes': 'Fraud gate: medium risk. Review the order, then release this hold or cancel the order.'}, 'fulfillmentOrderHold'))
             elif f['status'] in ('IN_PROGRESS', 'OPEN') and f['requestStatus'] in ('ACCEPTED', 'SUBMITTED'):
-                rep['steps'].append(f'already with {f["assignedLocation"]["name"]} (cancel the order within 12 h to stop Gooten)')
+                rep['steps'].append(f'already with {service(f) or "us"} (cancel the order within 12 h to stop Gooten)')
         retag(o, 'fraud:review')
         return rep
 

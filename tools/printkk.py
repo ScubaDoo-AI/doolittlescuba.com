@@ -161,6 +161,38 @@ def details(codes, out='printkk_catalog.json'):
         json.dump(res, open(out, 'w'), indent=1)
 
 
+def check_link(plan='tools/data/printkk_link.json'):
+    """Read-only: every suit in the plan against its PrintKK design (exists, right base product, same sizes).
+    Writes printkk_catalog.json: suit handle -> design name, tags and the size codes."""
+    from concurrent.futures import ThreadPoolExecutor
+    P = json.load(open(plan, encoding='utf-8')); out, bad, found, skus = {}, [], {}, {}
+
+    def page(a):
+        st, r = call('GET', '/api/v1/design/page', {'current': a[1], 'size': 50, 'productCode': a[0]})
+        if st != 200: sys.exit(f'design page {a}: {st} {str(r)[:200]}')
+        print('page', a, len(r['data']['records']), 'of', r['data']['total'], flush=True)
+        return a[0], r['data']
+    with ThreadPoolExecutor(4) as ex:                          # the list carries the size codes; PrintKK answers slowly
+        first = list(ex.map(page, [(b, 1) for b in sorted({o['base'] for o in P})]))
+        rest = list(ex.map(page, [(b, n) for b, d in first for n in range(2, -(-d['total'] // 50) + 1)]))
+    for b, d in first + rest: found.update({r['designCode']: dict(r, base=b) for r in d['records']})
+    for o in P:
+        d = found.get(o['design']) or {}
+        sizes = {s['designSpecificationName']: s['designSpecificationCode'] for s in d.get('designSpecifications') or []}
+        out[o['handle']] = dict(name=d.get('designName'), tags=d.get('designTags'), base=d.get('base'), sizes=sizes)
+        why = []
+        if not d: why.append('no such design')
+        elif d['base'] != o['base']: why.append('other product')
+        for v in o['variants']:
+            n = v['size'] if len(o['variants']) > 1 else next(iter(sizes), None) if len(sizes) == 1 else None
+            if n == '2XL' and n not in sizes: n = 'XXL'             # the long sleeve two-piece calls it XXL
+            if n in sizes: skus[v['sku']] = [o['design'], n, sizes[n]]
+            else: why.append('no size ' + v['size'])
+        if why: bad.append(o['handle']); print('PROBLEM', o['handle'], o['design'], why, sizes)
+    json.dump(dict(suits=out, skus=skus), open('printkk_catalog.json', 'w'), indent=1, ensure_ascii=False)
+    print('checked:', len(P), 'suits,', len(skus), 'sizes, problems:', len(bad))
+
+
 def shrink(raw, name, max_side=3000, max_bytes=8 * 1024 * 1024):
     """Big files outlast PrintKK's 60 s signature window in transit (slow link, then 400). Scale down to max_side and
     re-encode: PNG (keeps transparency, optimized) or JPEG q90; smaller again until under max_bytes."""
@@ -406,6 +438,7 @@ if __name__ == '__main__':
                 print(k, v['design_code'], c, len((out[k] or {}).get('designImageUrls') or []), flush=True)
                 json.dump(out, open('printkk_catalog.json', 'w'), indent=1)          # saved as it goes: a timeout keeps what is done
         json.dump(out, open('printkk_catalog.json', 'w'), indent=1)
+    elif sys.argv[1] == 'checklink': check_link(*sys.argv[2:])
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
