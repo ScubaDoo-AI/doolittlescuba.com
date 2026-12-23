@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'list | render | pattern'
+        description: 'list | render | pattern | pattern-mockups (files already in the library)'
         required: true
         default: 'render'
       only:
@@ -16,6 +16,10 @@ on:
         description: 'i/n: this run does every n-th product'
         required: false
         default: '1/1'
+      list:
+        description: 'pattern modes: the sealed list in tools/data'
+        required: false
+        default: 'pat09_printful.json'
       allgroups:
         description: '1 = every option group, 2 = only count files'
         required: false
@@ -38,11 +42,15 @@ jobs:
           ONLY: ${{ inputs.only }}
           ALLGROUPS: ${{ inputs.allgroups }}
           SHARD: ${{ inputs.shard }}
+          LIST: ${{ inputs.list }}
         run: |
-          [[ "$M" == list || "$M" == render || "$M" == pattern ]] || { echo "::error::bad mode"; exit 1; }
-          [[ "$ONLY" =~ ^[@0-9,]*$ && "$ALLGROUPS" =~ ^[012]$ && "$SHARD" =~ ^[1-9]/[1-9]$ ]] || { echo "::error::bad input"; exit 1; }
+          [[ "$M" == list || "$M" == render || "$M" == pattern || "$M" == pattern-mockups ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$ONLY" =~ ^[@0-9A-Z,-]*$ && "$LIST" =~ ^[a-z0-9_]+\.json$ && "$ALLGROUPS" =~ ^[012]$ && "$SHARD" =~ ^[1-9]/[1-9]$ ]] || { echo "::error::bad input"; exit 1; }
           set -o pipefail
-          if [ "$M" = pattern ]; then pip install -q cryptography; python -u tools/pat_printful.py tools/data/pat09_printful.json mockups | tee mockups.log; exit; fi
+          if [[ "$M" == pattern* ]]; then
+            pip install -q cryptography; [ "$M" = pattern-mockups ] && R=mockups || R=
+            python -u tools/pat_printful.py "tools/data/$LIST" mockups $R | tee mockups.log; exit
+          fi
           if [ "$M" = list ]; then python -u tools/swim_mockups.py list | tee mockups.log; mkdir -p mockups; cp mockups.log mockups/; else python -u tools/swim_mockups.py render mockups | tee mockups.log; fi
       - uses: actions/upload-artifact@v4
         if: always()
