@@ -33,6 +33,8 @@ VIEWS = {
           ('back', M + 'Back', 352, 320, 1280), ('side', M + 'Right-Front', 398, 310, 1280)],
     1483: [('flat-front', 'front__main', 0, 0, 2000), ('flat-back', 'Flat__Back', 0, 0, 2000)],
 }
+STRANDS = {(272, 'front'): [(1304, 955), (1300, 990), (1308, 1030), (1315, 1065), (1316, 1090), (1318, 1115), (1323, 1140), (1324, 1160), (1324, 1190), (1321, 1220), (1317, 1245),
+                             (1258, 1245), (1256, 1190), (1259, 1120), (1264, 1085), (1270, 1045), (1278, 1020), (1285, 985), (1290, 935), (1298, 935)]}   # hair between arm and body
 SHADOWED = {1483}                      # mockups that carry their own soft grey shadow on the ground
 ALT = {'front': 'worn (on body), front', 'back': 'worn (on body), back', 'side': 'worn (on body), side', 'flat-front': 'front', 'flat-back': 'back'}
 
@@ -42,23 +44,59 @@ def full(a):
     return a if a.shape[0] == 2000 else cv2.resize(a, (2000, 2000), interpolation=cv2.INTER_CUBIC)
 
 
-def matte(paths, shadowed=False):
-    """0 on the ground, 255 on the product. Ground = near white in every sample, and joined to the edge or a sizeable gap
-    (an arm, a strap loop) that is as white as the ground; lining is greyer (about 240) and stays."""
-    white, total = None, None
+def stats(paths):
+    """Darkest, mean and lightest of every pixel's lowest channel, over all designs of one view."""
+    mn = mx = total = None
     for p in paths:
-        a = full(cv2.imread(p)); lo, hi = a.min(2), a.max(2)
-        w = (lo >= 150) & (hi - lo <= 9) if shadowed else lo >= 247
-        white = w if white is None else white & w
+        lo = full(cv2.imread(p)).min(2)
+        mn = lo if mn is None else np.minimum(mn, lo); mx = lo if mx is None else np.maximum(mx, lo)
         total = lo.astype(np.uint32) if total is None else total + lo
-    mean = total / len(paths)
+    return mn, (total / len(paths)).astype(np.float32), mx
+
+
+def parts(white, mean, least, light):
+    """White areas joined to the edge, or inner gaps of at least `least` pixels that are as white as the ground."""
     n, lab, st, _ = cv2.connectedComponentsWithStats(white.astype(np.uint8), connectivity=4)
     edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
     avg = np.bincount(lab.ravel(), weights=mean.ravel(), minlength=n) / np.maximum(1, st[:, 4])
     keep = np.zeros(n, bool)
-    for i in range(1, n): keep[i] = i in edge or (st[i, 4] >= 250 and avg[i] >= 251)
-    g = cv2.dilate(keep[lab].astype(np.uint8), np.ones((3, 3), np.uint8))
+    for i in range(1, n): keep[i] = i in edge or (st[i, 4] >= least and avg[i] >= light)
+    return keep[lab]
+
+
+def matte(paths, shadowed=False, worn=False, strands=None):
+    """0 on the ground, 255 on the product. Ground = near white in every sample; lining is greyer (about 240) and stays."""
+    if shadowed:
+        white, total = None, 0
+        for p in paths:
+            a = full(cv2.imread(p)); lo, hi = a.min(2), a.max(2); w = (lo >= 150) & (hi - lo <= 9)
+            white = w if white is None else white & w; total = total + lo.astype(np.uint32)
+        return hard(parts(white, total / len(paths), 250, 251))
+    return soft(*stats(paths), strands) if worn else flat(*stats(paths))
+
+
+def hard(g):
+    g = cv2.dilate(g.astype(np.uint8), np.ones((3, 3), np.uint8))
     return 255 - cv2.GaussianBlur(g * 255, (0, 0), .9)
+
+
+def flat(mn, mean, mx): return hard(parts(mean >= 250, mean, 250, 251))
+
+
+def soft(mn, mean, mx, strands=None):
+    """Worn views: real part-cover at the rim, so skin and print have no steps. `strands` = the outline
+    of a place where loose hair hangs over the ground."""
+    g = parts(mean >= 251, mean, 8, 252)   # the mean: a mockup's JPEG specks beside bright art are not product
+    n, lab, st, _ = cv2.connectedComponentsWithStats((~g).astype(np.uint8), connectivity=8)
+    g |= (st[:, 4] < 400)[lab]   # specks lying loose on the ground
+    near = lambda m, r: cv2.dilate(m.astype(np.uint8), cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (2 * r + 1,) * 2)) > 0
+    F = np.minimum(cv2.erode(mean, np.ones((9, 9), np.uint8)), 225)
+    rim = np.clip((254 - mean) / (254 - F) * 1.06, 0, 1)
+    a = np.where(g, 0, np.where(near(g, 4), rim, 1))
+    if strands:   # loose hair over the ground: the darker the strand, the more it covers
+        z = np.zeros(mean.shape, np.uint8); cv2.fillPoly(z, [np.array(strands)], 255); z = cv2.GaussianBlur(z, (0, 0), 1.2) / 255
+        a = a * (1 - z) + np.clip((253 - mean) / 190, 0, 1) * z
+    return (a * 255).astype(np.uint8)
 
 
 GROUND = {}
@@ -124,7 +162,7 @@ def build(mock, out):
             ps = [f'{v["dir"]}/{f}.jpg' for v in index.values() if v['product'] == pid]
             ps = [p for p in ps if os.path.exists(p)]
             if not ps: continue
-            m = f'/tmp/matte-{pid}-{role}.npy'; np.save(m, matte(ps, pid in SHADOWED)); mats[pid, role] = m
+            m = f'/tmp/matte-{pid}-{role}.npy'; np.save(m, matte(ps, pid in SHADOWED, not role.startswith('flat'), STRANDS.get((pid, role)))); mats[pid, role] = m
     for p in live:
         v = index.get(p['title'])
         if not v: bad.append(f'{p["handle"]}: no mockups'); continue
