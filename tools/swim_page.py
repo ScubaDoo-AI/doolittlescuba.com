@@ -142,7 +142,7 @@ STYLE = '''<style>
 .sw-pair h3 .mono{font-size:var(--s-1);color:var(--muted)}
 .sw-pair > p{color:var(--muted);max-width:72ch;margin:6px 0 14px}
 .sw-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 20px;max-width:960px}
-@media (max-width:640px){.sw-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}}
+@media (max-width:640px){.sw-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 12px}.sw .sh-flip{flex-wrap:wrap;border-radius:14px;max-width:100%}.sw .sh-flip button{padding:6px 8px;flex:1 0 auto}}
 .sw .sh-img{aspect-ratio:1;border:1px solid #1B2C52;border-radius:8px;background:#122A55;box-shadow:0 10px 22px -18px rgba(18,42,85,.5)}
 .sw .sh-img img{border-radius:7px;object-fit:cover}
 .sw-who{font-size:var(--s-1);color:var(--muted);margin-left:auto;text-transform:uppercase;letter-spacing:.06em}
