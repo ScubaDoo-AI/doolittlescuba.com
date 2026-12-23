@@ -5,12 +5,13 @@
 #   photos-pf  (sources = the Swim mockups run ids)   build new photos for the 246 Printful listings (changes nothing)
 #   photos-live (sources = the id of the photos-* run) put exactly those checked photos on the listings, old ones saved first
 #   drafts   (list = a sealed list in tools/data, sets = codes) make hidden drafts from it (tools/draft_listings.py)
+#   series-dry, series-apply         the set names "A Tale of ..." and "Freedom of Secrets" in the live swim descriptions (tools/swim_series.py)
 #   old-files                        list swim files in Shopify Files that nothing uses any more (deletes nothing)
 name: PrintKK swim listings (Shopify)
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'dry | apply | dress | photos-kk | photos-pf | photos-live | old-files | drafts', default: 'dry' }
+      mode: { description: 'dry | apply | dress | photos-kk | photos-pf | photos-live | old-files | drafts | series-dry | series-apply', default: 'dry' }
       sets: { description: 'set numbers, e.g. "01 17 29" (blank = all)', default: '' }
       sources: { description: 'run ids, for photos-pf and photos-live', default: '' }
       list: { description: 'drafts: the sealed list in tools/data', default: '' }
@@ -38,7 +39,7 @@ jobs:
           SOURCES: ${{ inputs.sources }}
           LIST: ${{ inputs.list }}
         run: |
-          [[ "$MODE" =~ ^(dry|apply|dress|photos-kk|photos-pf|photos-live|old-files|drafts)$ ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$MODE" =~ ^(dry|apply|dress|photos-kk|photos-pf|photos-live|old-files|drafts|series-dry|series-apply)$ ]] || { echo "::error::bad mode"; exit 1; }
           [[ "$SETS" =~ ^[0-9A-Z\ -]*$ && "$LIST" =~ ^([a-z0-9_]+\.json)?$ && "$SOURCES" =~ ^[0-9\ ]*$ ]] || { echo "::error::bad input"; exit 1; }
           pip install -q pillow numpy scipy opencv-python-headless cryptography
           mkdir -p in kk-swim-out
@@ -47,6 +48,7 @@ jobs:
             dry|apply|dress) python -u tools/kk_swim_shopify.py "$MODE" $SETS ;;
             photos-kk) python -u tools/swim_photos.py kk kk-swim-out ;;
             drafts) python -u tools/draft_listings.py "tools/data/$LIST" kk-swim-out $SETS ;;
+            series-*) python -u tools/swim_series.py "${MODE#series-}" kk-swim-out ;;
             old-files) python -u tools/swim_old_files.py kk-swim-out ;;
             photos-pf) python -u tools/swim_photos.py build in kk-swim-out ;;
             photos-live) mv in/*/* kk-swim-out/; d=$(dirname "$(find kk-swim-out -name plan.json | head -1)"); python -u tools/swim_photos.py apply "$d" $SETS ;;
