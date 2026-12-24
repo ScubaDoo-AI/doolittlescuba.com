@@ -7,6 +7,11 @@ on:
         description: 'Printful file ids, space-separated'
         required: true
         type: string
+      cert:
+        description: 'Optional: base64 of a PEM certificate. The files are then encrypted to it, since anyone can download artifacts from a public repo.'
+        required: false
+        default: ''
+        type: string
 permissions:
   contents: read
 jobs:
@@ -20,9 +25,16 @@ jobs:
       - env:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           IDS: ${{ inputs.ids }}
+          CERT: ${{ inputs.cert }}
         run: |
           [[ "$IDS" =~ ^[0-9\ ]+$ ]] || { echo "::error::ids: numbers only"; exit 1; }
           python tools/printful_file.py printful-files $IDS
+          if [ -n "$CERT" ]; then
+            printf %s "$CERT" | base64 -d > cert.pem
+            for f in printful-files/*; do
+              openssl cms -encrypt -binary -aes-256-cbc -in "$f" -outform DER -out "$f.cms" cert.pem && rm "$f" || exit 1
+            done
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: printful-files
