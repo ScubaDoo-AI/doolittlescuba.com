@@ -8,7 +8,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "A classic square-corridor maze woven into a cotton throw.",
+  "blurb": "A classic square-corridor maze on a pale blue pool-tile floor, woven into a cotton throw.",
   "img": "ds-maze-01"
  },
  {
@@ -20,7 +20,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "Whole hexagon cells in deep honey gold, with bees resting on amber honey cells along the way.",
+  "blurb": "Whole hexagon cells on a floor of small honeycomb in deep honey gold, with bees resting on amber honey cells along the way.",
   "img": "ds-maze-02"
  },
  {
@@ -32,7 +32,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "A triangle-cell maze with sharp zigzag corridors.",
+  "blurb": "A triangle-cell maze with sharp zigzag corridors, on a floor of small seafoam triangles.",
   "img": "ds-maze-03"
  },
  {
@@ -44,7 +44,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "A diamond-grid maze of diagonal corridors.",
+  "blurb": "A diamond-grid maze of diagonal corridors, on a sand-colored harlequin floor.",
   "img": "ds-maze-04"
  },
  {
@@ -56,7 +56,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "An oval ring maze floating among planets, a crescent moon and stars.",
+  "blurb": "A white oval ring maze floating among planets, a crescent moon and stars, on a night-sky blue.",
   "img": "ds-maze-05"
  },
  {
@@ -68,7 +68,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "Roll off the dive boat, swim past framed sea life (shark, sea turtle, manta and more) to the octopus on the bottom, then find the route back up to the boat for pick up.",
+  "blurb": "Roll off the dive boat into water that gets bluer as you go down, swim past framed sea life (shark, sea turtle, manta and more) to the octopus on the bottom, then find the route back up to the boat for pick up.",
   "img": "ds-maze-06"
  },
  {
@@ -80,7 +80,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "An offset-brick maze of staggered corridors.",
+  "blurb": "An offset-brick maze of staggered corridors, on a floor of small coral bricks.",
   "img": "ds-maze-07"
  },
  {
@@ -92,7 +92,7 @@
   "live": true,
   "min": 64.99,
   "max": 119.99,
-  "blurb": "A maze of mixed-size rooms and corridors.",
+  "blurb": "A maze of mixed-size rooms and corridors, on a patchwork of soft blue, yellow, coral and green.",
   "img": "ds-maze-08"
  }
 ]
