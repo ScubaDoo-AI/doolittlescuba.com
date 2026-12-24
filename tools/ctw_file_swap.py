@@ -3,6 +3,7 @@
 
   keys    print the public key that the file addresses must be encrypted to
   check   list each towel's current print file (read only)
+  mockups make product photos of each towel (LIST = landscape art) and print their addresses
   apply   send the new file to each towel, or with --restore put back the file ids in tools/ctw_file_swap.json
 
 The repo and its logs are public and the print files are private, so their (temporary) addresses arrive encrypted and are
@@ -62,6 +63,35 @@ if MODE == 'keys':
         private_key(f'{t}/k.der')
         print('PUBLIC-KEY', openssl('pkey', '-inform', 'DER', '-in', f'{t}/k.der', '-pubout', '-outform', 'DER')[-32:].hex())
     sys.exit()
+
+if MODE == 'mockups':
+    info = api('GET', '/mockup-generator/printfiles/259')['result']
+    pf = {f['printfile_id']: f for f in info['printfiles']}
+    area = {v['variant_id']: pf[v['placements']['default']] for v in info['variant_printfiles']}
+    tasks, bad = {}, []
+    for key, url in addresses().items():
+        v = VARIANT[key[-2:]]; W, H = area[v]['width'], area[v]['height']
+        assert W > H
+        r = api('POST', '/mockup-generator/create-task/259',
+                {'variant_ids': [v], 'format': 'jpg', 'width': 2000, 'option_groups': info.get('option_groups', []),
+                 'files': [{'placement': 'default', 'image_url': url,
+                            'position': {'area_width': W, 'area_height': H, 'width': W, 'height': H, 'top': 0, 'left': 0}}]})
+        if 'result' in r: tasks[key] = r['result']['task_key']
+        else: bad.append(key); print('FAILED', key, str(r)[:300], flush=True)
+        time.sleep(3)
+    for key, t in tasks.items():
+        for _ in range(60):
+            r = api('GET', f'/mockup-generator/task?task_key={t}').get('result', {})
+            if r.get('status') in ('completed', 'failed'): break
+            time.sleep(6)
+        got = {}
+        for m in r.get('mockups', []):
+            got[m.get('placement')] = m.get('mockup_url')
+            got.update({e.get('option') or e.get('title'): e.get('url') for e in m.get('extra', [])})
+        if not {'default', 'Front', 'Product details'} <= set(got): bad.append(key); print('FAILED', key, str(r)[:300], flush=True)
+        else: print('PHOTOS', key, json.dumps(got), flush=True)
+    print(f'\nmockups: {len(tasks)} made, {len(bad)} problems', bad)
+    sys.exit(bool(bad))
 
 restore = '--restore' in sys.argv
 urls = addresses() if MODE == 'apply' and not restore else {}

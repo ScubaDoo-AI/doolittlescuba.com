@@ -1,6 +1,6 @@
 name: Printful towel swap
 # Replace beach towel print files. coastal = off: OI towels (tools/printful_towel_swap.py), dry run unless apply is on.
-# coastal = keys | check | apply | restore: the DS-CTW coastal map towels (tools/ctw_file_swap.py).
+# coastal = keys | check | apply | restore | mockups: the DS-CTW coastal map towels (tools/ctw_file_swap.py).
 on:
   workflow_dispatch:
     inputs:
@@ -9,12 +9,12 @@ on:
         type: boolean
         default: false
       coastal:
-        description: 'Coastal map towels: off | keys | check | apply | restore'
+        description: 'Coastal map towels: off | keys | check | apply | restore | mockups'
         type: choice
-        options: ['off', keys, check, apply, restore]
+        options: ['off', keys, check, apply, restore, mockups]
         default: 'off'
       list_b64:
-        description: 'coastal apply: encrypted file addresses'
+        description: 'coastal apply, mockups: encrypted file addresses'
         default: ''
       only:
         description: 'coastal: only these towels, comma separated (e.g. AMJ-SAT-30)'
@@ -25,7 +25,7 @@ concurrency: printful
 jobs:
   swap:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
