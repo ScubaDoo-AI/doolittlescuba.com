@@ -109,6 +109,8 @@ def ci(src, pub, only, workers=6, minutes=300):
     def safe(k):
         try: return one(k)
         except Exception as e: say('error', k, repr(e)[:300])
+    for c, n in names.items():                # a design code instead of a key renames an older design, so nobody orders it by mistake
+        if '-' not in c: say('renamed', c, kk.call('PUT', f'/api/v1/design/{c}', {'designName': n})[0], (kk.call('GET', f'/api/v1/design/{c}')[1].get('data') or {}).get('designName') == n)
     with ThreadPoolExecutor(workers) as ex: done = [r for r in ex.map(safe, want) if r]
     buf = io.BytesIO()
     with zipfile.ZipFile(buf, 'w', zipfile.ZIP_STORED) as o:
