@@ -1,4 +1,4 @@
-// deck.js · 25 Nov 2026: DS.rashCfg, the rash guards deck with its style picker and prices; 19 Nov 2026: the pulled card turns its garment (front, sleeve, back); 11 Nov: rolling decks drag-rolled, tabs fitted
+// deck.js · 23 Dec 2026: light copies have no small version, so the deck uses the picture itself; 25 Nov 2026: DS.rashCfg, the rash guards deck with its style picker and prices; 19 Nov 2026: the pulled card turns its garment (front, sleeve, back); 11 Nov: rolling decks drag-rolled, tabs fitted
 /* Doolittle Scuba — the shared page scripts: the photo viewer, the shirts/hats as a deck of cards, and the designs grid filter.
    Used by the home page and the collection pages. Each page calls what it has:
      DS.lightbox()                               every .sh-grid on the page opens its photos in #sh-lb
