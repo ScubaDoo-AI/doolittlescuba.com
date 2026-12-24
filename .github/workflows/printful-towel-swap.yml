@@ -1,5 +1,6 @@
 name: Printful towel swap
-# Replace the print file on the OI12 Satellite City and OI20 Summer Lawn beach towels (tools/printful_towel_swap.py).
+# Replace beach towel print files. coastal = off: OI towels (tools/printful_towel_swap.py), dry run unless apply is on.
+# coastal = keys | check | apply | restore: the DS-CTW coastal map towels (tools/ctw_file_swap.py).
 on:
   workflow_dispatch:
     inputs:
@@ -7,6 +8,17 @@ on:
         description: 'Apply (send the new files). Off = dry run'
         type: boolean
         default: false
+      coastal:
+        description: 'Coastal map towels: off | keys | check | apply | restore'
+        type: choice
+        options: ['off', keys, check, apply, restore]
+        default: 'off'
+      list_b64:
+        description: 'coastal apply: encrypted file addresses'
+        default: ''
+      only:
+        description: 'coastal: only these towels, comma separated (e.g. AMJ-SAT-30)'
+        default: ''
 permissions:
   contents: read
 concurrency: printful
@@ -18,7 +30,8 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
-      - env:
+      - if: inputs.coastal == 'off'
+        env:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           APPLY: ${{ inputs.apply }}
         run: |
@@ -26,3 +39,11 @@ jobs:
           if [ "$APPLY" = "true" ]; then FLAG=--apply; else FLAG=; fi
           python tools/printful_towel_swap.py $FLAG | tee swap.log
           { echo '## Printful towel swap'; echo; echo '```'; cat swap.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - if: inputs.coastal != 'off'
+        env:
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
+          MODE: ${{ inputs.coastal }}
+          LIST: ${{ inputs.list_b64 }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ "$MODE" = restore ]; then MODE=apply python tools/ctw_file_swap.py --restore; else python tools/ctw_file_swap.py; fi
