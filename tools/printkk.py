@@ -45,6 +45,14 @@ def docs(pages):
             print(f'\n===== {n} =====\n{t[:20000]}')
 
 
+# PrintKK's servers often drop the opening handshake. Left alone, Linux keeps trying the same address for about 130 s, by which time
+# the signed timestamp is out of its 60 s window and the call is refused ("Param validation error"). Give up on an address after 6 s.
+import socket
+_connect = socket.create_connection
+def _quick_connect(address, timeout=60, *a, **k):
+    s = _connect(address, 6, *a, **k); s.settimeout(timeout if isinstance(timeout, (int, float)) else 60); return s
+socket.create_connection = _quick_connect
+
 RECV = '60000'                                              # PrintKK's maximum; its servers answer slowly
 _SKEW = {}
 
@@ -78,7 +86,7 @@ def sign(method, path, params):
     return hmac.new(os.environ['PRINTKK_SECRET'].encode(), f'{method.upper()}\n{path}\n{s}'.encode(), hashlib.sha256).hexdigest()
 
 
-def call(method, path, params=None, tries=6):
+def call(method, path, params=None, tries=10):
     """Signed request. GET/DELETE: params in the query; POST/PUT: JSON body. → (status, json|text)"""
     for k in range(tries):
         p = dict(params or {}); p.update(timestamp=now_ms(), recvWindow=RECV)
@@ -161,38 +169,6 @@ def details(codes, out='printkk_catalog.json'):
         json.dump(res, open(out, 'w'), indent=1)
 
 
-def check_link(plan='tools/data/printkk_link.json'):
-    """Read-only: every suit in the plan against its PrintKK design (exists, right base product, same sizes).
-    Writes printkk_catalog.json: suit handle -> design name, tags and the size codes."""
-    from concurrent.futures import ThreadPoolExecutor
-    P = json.load(open(plan, encoding='utf-8')); out, bad, found, skus = {}, [], {}, {}
-
-    def page(a):
-        st, r = call('GET', '/api/v1/design/page', {'current': a[1], 'size': 50, 'productCode': a[0]})
-        if st != 200: sys.exit(f'design page {a}: {st} {str(r)[:200]}')
-        print('page', a, len(r['data']['records']), 'of', r['data']['total'], flush=True)
-        return a[0], r['data']
-    with ThreadPoolExecutor(4) as ex:                          # the list carries the size codes; PrintKK answers slowly
-        first = list(ex.map(page, [(b, 1) for b in sorted({o['base'] for o in P})]))
-        rest = list(ex.map(page, [(b, n) for b, d in first for n in range(2, -(-d['total'] // 50) + 1)]))
-    for b, d in first + rest: found.update({r['designCode']: dict(r, base=b) for r in d['records']})
-    for o in P:
-        d = found.get(o['design']) or {}
-        sizes = {s['designSpecificationName']: s['designSpecificationCode'] for s in d.get('designSpecifications') or []}
-        out[o['handle']] = dict(name=d.get('designName'), tags=d.get('designTags'), base=d.get('base'), sizes=sizes)
-        why = []
-        if not d: why.append('no such design')
-        elif d['base'] != o['base']: why.append('other product')
-        for v in o['variants']:
-            n = v['size'] if len(o['variants']) > 1 else next(iter(sizes), None) if len(sizes) == 1 else None
-            if n == '2XL' and n not in sizes: n = 'XXL'             # the long sleeve two-piece calls it XXL
-            if n in sizes: skus[v['sku']] = [o['design'], n, sizes[n]]
-            else: why.append('no size ' + v['size'])
-        if why: bad.append(o['handle']); print('PROBLEM', o['handle'], o['design'], why, sizes)
-    json.dump(dict(suits=out, skus=skus), open('printkk_catalog.json', 'w'), indent=1, ensure_ascii=False)
-    print('checked:', len(P), 'suits,', len(skus), 'sizes, problems:', len(bad))
-
-
 def shrink(raw, name, max_side=3000, max_bytes=8 * 1024 * 1024):
     """Big files outlast PrintKK's 60 s signature window in transit (slow link, then 400). Scale down to max_side and
     re-encode: PNG (keeps transparency, optimized) or JPEG q90; smaller again until under max_bytes."""
@@ -234,9 +210,15 @@ def upload(url, name, keep=False):
         name = os.path.splitext(name)[0] + '.jpg'
         print('converted PDF to JPEG', len(raw) // 1024, 'KB', flush=True)
     if not keep: raw, name = shrink(raw, name)
+    return upload_raw(raw, name)
+
+
+def upload_raw(raw, name):
+    """Upload file bytes to PrintKK's image library as they are → imageId."""
+    import uuid
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
-    for k in range(6):
+    for k in range(14):
         f = {'fileName': name[:50], 'folderId': '0', 'timestamp': now_ms(), 'recvWindow': RECV}
         f['signature'] = sign('POST', path, f)
         b = uuid.uuid4().hex; body = b''
@@ -251,12 +233,16 @@ def upload(url, name, keep=False):
             print('upload', name, json.dumps(res)[:300], flush=True)
             d = res.get('data') or {}
             if res.get('code') not in (200, None) or not (d.get('imageId') or d.get('id')):
-                if k < 5: time.sleep(5 * (k + 1)); continue
+                if k < 13: time.sleep(min(20, 5 * (k + 1))); continue
                 return None
             return d.get('imageId') or d.get('id')
         except urllib.error.HTTPError as e:
             t = e.read().decode()[:500]; print('upload fail', e.code, t, flush=True)
-            if e.code in (400, 429) and k < 5: time.sleep(5 * (k + 1)); continue
+            if e.code in (400, 429) and k < 13: time.sleep(min(20, 5 * (k + 1))); continue
+            return None
+        except Exception as e:                                   # a hung connection: try again
+            print('upload error', repr(e)[:200], flush=True)
+            if k < 13: time.sleep(2); continue
             return None
 
 
@@ -438,10 +424,17 @@ if __name__ == '__main__':
                 print(k, v['design_code'], c, len((out[k] or {}).get('designImageUrls') or []), flush=True)
                 json.dump(out, open('printkk_catalog.json', 'w'), indent=1)          # saved as it goes: a timeout keeps what is done
         json.dump(out, open('printkk_catalog.json', 'w'), indent=1)
-    elif sys.argv[1] == 'checklink': check_link(*sys.argv[2:])
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
+    elif sys.argv[1] == 'designs':         # read-only: every design in the account, one line each: code, made, status, tags, name
+        n = 1
+        while True:
+            c, r = call('GET', '/api/v1/design/page', {'current': n, 'size': 50}); d = (r.get('data') or {}) if isinstance(r, dict) else {}; rec = d.get('records') or []
+            for x in rec: print('D', '\t'.join([x['designCode'], x.get('createTime') or '', x.get('designStatus') or '', ','.join(x.get('designTags') or []), (x.get('designName') or '').replace('\n', ' ')]), sep='\t', flush=True)
+            print('page', n, len(rec), 'of', d.get('total'), flush=True)
+            if len(rec) < 50: break
+            n += 1
     elif sys.argv[1] == 'get':
         code, r = get(sys.argv[2], dict(a.split('=', 1) for a in sys.argv[3:]))
         print(code, json.dumps(r)[:20000] if not isinstance(r, str) else r)
