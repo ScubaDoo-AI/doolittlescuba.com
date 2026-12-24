@@ -40,7 +40,7 @@ def pack(src, out, codes):
 
 
 def ci(src, pub, only, workers=6, minutes=300):
-    import printkk as kk
+    import printkk as kk; kk.print = lambda *a, **k: None      # its upload lines name picture addresses, and this log is public
     z = zipfile.ZipFile(io.BytesIO(unlock(sealed.private(), open(src, 'rb').read())))
     want = {k: v for k, v in json.loads(z.read('want.json')).items() if not only or k in only}
     t0 = time.time(); say = lambda *a: print(f'[{int(time.time() - t0):5d}s]', *a, flush=True)
