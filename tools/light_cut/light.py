@@ -375,7 +375,8 @@ def compose(a, mask, shadow=.17, flat=None):
     if flat is not None: shadow = shadow * .6
     if shadow:
         sd = cv2.GaussianBlur(mask.astype(np.float32), (0, 0), max(3, w / 42))
-        sd = np.roll(np.roll(sd, max(2, w // 60), 0), max(1, w // 120), 1)[..., None]
+        dy, dx = max(2, w // 60), max(1, w // 120)          # shifted, not rolled round: a model who runs off the foot of the picture left a grey strip along the top
+        sd = cv2.warpAffine(sd, np.float32([[1, 0, dx], [0, 1, dy]]), (w, h), borderMode=cv2.BORDER_REPLICATE)[..., None]
         wp = wp * (1 - shadow * sd * np.array([.85, .95, 1.0], np.float32))
     return (af * al + wp * (1 - al)).clip(0, 255).astype(np.uint8)
 
