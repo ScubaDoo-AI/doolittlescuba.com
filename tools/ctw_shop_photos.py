@@ -4,13 +4,14 @@
 LIST (encrypted, see ctw_file_swap.py) = {product handle: [flat, chair, close-up image address]}, straight from Printful.
 Printful's flat photo lies on its side, so it is turned upright here.
 For each product: add the three new photos (with the old photos' alt text), wait until Shopify has them ready, then delete the photos that were there before.
-A product whose new photos fail keeps its old ones. A product that already has them (file name ends in -v3) is skipped.
+A product whose new photos fail keeps its old ones. A product that already has them (file names end in ROUND) is skipped.
 """
-import io, os, sys, json, time, urllib.parse, urllib.request, urllib.error
+import io, os, re, sys, json, time, urllib.parse, urllib.request, urllib.error
 from PIL import Image
 from ctw_file_swap import addresses, ONLY
 
 SHOP = 'https://x00ytr-y9.myshopify.com/admin'
+ROUND = '-v4'  # raise this for each new set of photos, so that a listing already done is skipped
 LABELS = ['flat', 'chair', 'close-up']
 
 
@@ -60,9 +61,9 @@ for handle, urls in addresses().items():
     p = media(handle)
     if not p or len(urls) != 3: bad.append(handle); print('NOT FOUND', handle, flush=True); continue
     old = p['media']['nodes']
-    if len(old) == 3 and all('-v3' in ((m.get('image') or {}).get('url') or '') for m in old): print('already', handle, flush=True); continue
+    if len(old) == 3 and all(ROUND + '.' in ((m.get('image') or {}).get('url') or '') for m in old): print('already', handle, flush=True); continue
     if len(old) != 3 or [m['alt'].split(' — ')[-1] for m in old] != LABELS: bad.append(handle); print('UNEXPECTED PHOTOS, left alone', handle, flush=True); continue
-    names = [m['image']['url'].split('/')[-1].split('.jpg')[0] + '-v3.jpg' for m in old]
+    names = [re.sub(r'(-v\d+)?\.jpg.*', '', m['image']['url'].split('/')[-1]) + ROUND + '.jpg' for m in old]
     try: sources = [upload(u, n, i == 0) for i, (u, n) in enumerate(zip(urls, names))]
     except Exception as e: bad.append(handle); print('FAILED, old photos kept', handle, type(e).__name__, flush=True); continue
     r = gql('mutation($id:ID!,$m:[CreateMediaInput!]!){productCreateMedia(productId:$id,media:$m){media{id} mediaUserErrors{message}}}',
