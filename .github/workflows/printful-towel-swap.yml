@@ -1,6 +1,6 @@
 name: Printful towel swap
 # Replace beach towel print files. coastal = off: OI towels (tools/printful_towel_swap.py), dry run unless apply is on.
-# coastal = keys | check | apply | restore | mockups: the DS-CTW coastal map towels (tools/ctw_file_swap.py).
+# coastal = keys | check | apply | restore | mockups: the DS-CTW coastal map towels (tools/ctw_file_swap.py, tools/ctw_shop_photos.py).
 on:
   workflow_dispatch:
     inputs:
@@ -9,12 +9,12 @@ on:
         type: boolean
         default: false
       coastal:
-        description: 'Coastal map towels: off | keys | check | apply | restore | mockups'
+        description: 'Coastal map towels: off | keys | check | apply | restore | mockups | photos'
         type: choice
-        options: ['off', keys, check, apply, restore, mockups]
+        options: ['off', keys, check, apply, restore, mockups, photos]
         default: 'off'
       list_b64:
-        description: 'coastal apply, mockups: encrypted file addresses'
+        description: 'coastal apply, mockups, photos: encrypted file addresses'
         default: ''
       only:
         description: 'coastal: only these towels, comma separated (e.g. AMJ-SAT-30)'
@@ -45,5 +45,9 @@ jobs:
           MODE: ${{ inputs.coastal }}
           LIST: ${{ inputs.list_b64 }}
           ONLY: ${{ inputs.only }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
         run: |
-          if [ "$MODE" = restore ]; then MODE=apply python tools/ctw_file_swap.py --restore; else python tools/ctw_file_swap.py; fi
+          if [ "$MODE" = restore ]; then MODE=apply python tools/ctw_file_swap.py --restore
+          elif [ "$MODE" = photos ]; then python tools/ctw_shop_photos.py
+          else python tools/ctw_file_swap.py; fi

@@ -58,62 +58,67 @@ def show(f):
     return f"{f.get('id')} {f.get('filename')} {f.get('width')}x{f.get('height')} {f.get('status')}"
 
 
-if MODE == 'keys':
-    with tempfile.TemporaryDirectory() as t:
-        private_key(f'{t}/k.der')
-        print('PUBLIC-KEY', openssl('pkey', '-inform', 'DER', '-in', f'{t}/k.der', '-pubout', '-outform', 'DER')[-32:].hex())
-    sys.exit()
+def main():
+    if MODE == 'keys':
+        with tempfile.TemporaryDirectory() as t:
+            private_key(f'{t}/k.der')
+            print('PUBLIC-KEY', openssl('pkey', '-inform', 'DER', '-in', f'{t}/k.der', '-pubout', '-outform', 'DER')[-32:].hex())
+        sys.exit()
 
-if MODE == 'mockups':
-    info = api('GET', '/mockup-generator/printfiles/259')['result']
-    pf = {f['printfile_id']: f for f in info['printfiles']}
-    area = {v['variant_id']: pf[v['placements']['default']] for v in info['variant_printfiles']}
-    tasks, bad = {}, []
-    for key, url in addresses().items():
-        v = VARIANT[key[-2:]]; W, H = area[v]['width'], area[v]['height']
-        assert W > H
-        r = api('POST', '/mockup-generator/create-task/259',
-                {'variant_ids': [v], 'format': 'jpg', 'width': 2000, 'option_groups': info.get('option_groups', []),
-                 'files': [{'placement': 'default', 'image_url': url,
-                            'position': {'area_width': W, 'area_height': H, 'width': W, 'height': H, 'top': 0, 'left': 0}}]})
-        if 'result' in r: tasks[key] = r['result']['task_key']
+    if MODE == 'mockups':
+        info = api('GET', '/mockup-generator/printfiles/259')['result']
+        pf = {f['printfile_id']: f for f in info['printfiles']}
+        area = {v['variant_id']: pf[v['placements']['default']] for v in info['variant_printfiles']}
+        tasks, bad = {}, []
+        for key, url in addresses().items():
+            v = VARIANT[key[-2:]]; W, H = area[v]['width'], area[v]['height']
+            assert W > H
+            r = api('POST', '/mockup-generator/create-task/259',
+                    {'variant_ids': [v], 'format': 'jpg', 'width': 2000, 'option_groups': info.get('option_groups', []),
+                     'files': [{'placement': 'default', 'image_url': url,
+                                'position': {'area_width': W, 'area_height': H, 'width': W, 'height': H, 'top': 0, 'left': 0}}]})
+            if 'result' in r: tasks[key] = r['result']['task_key']
+            else: bad.append(key); print('FAILED', key, str(r)[:300], flush=True)
+            time.sleep(3)
+        for key, t in tasks.items():
+            for _ in range(60):
+                r = api('GET', f'/mockup-generator/task?task_key={t}').get('result', {})
+                if r.get('status') in ('completed', 'failed'): break
+                time.sleep(6)
+            got = {}
+            for m in r.get('mockups', []):
+                got[m.get('placement')] = m.get('mockup_url')
+                got.update({e.get('option') or e.get('title'): e.get('url') for e in m.get('extra', [])})
+            if not {'default', 'Front', 'Product details'} <= set(got): bad.append(key); print('FAILED', key, str(r)[:300], flush=True)
+            else: print('PHOTOS', key, json.dumps(got), flush=True)
+        print(f'\nmockups: {len(tasks)} made, {len(bad)} problems', bad)
+        sys.exit(bool(bad))
+
+    restore = '--restore' in sys.argv
+    urls = addresses() if MODE == 'apply' and not restore else {}
+    bad, done, new = [], 0, 0
+    for key, p in PLAN.items():
+        if ONLY and key not in ONLY: continue
+        size = key[-2:]
+        r = api('GET', f"/sync/variant/{p['sync_variant']}"); time.sleep(0.4)
+        sv = r.get('result', {}).get('sync_variant') or r.get('result', {})
+        if sv.get('variant_id') != VARIANT[size]: bad.append(key); print('NOT AS EXPECTED', key, str(r)[:200], flush=True); continue
+        cur = [f for f in sv.get('files', []) if f.get('type') == 'default']
+        if MODE == 'check':
+            f = cur[0] if len(cur) == 1 else {}
+            ok = (f.get('width'), f.get('height')) == SIZE[size] and f.get('status') == 'ok'
+            changed = f.get('id') != p['old_file']; new += changed
+            if not ok or not sv.get('synced') or sv.get('is_ignored'): bad.append(key)
+            print(key, 'new' if changed else 'old', 'synced' if sv.get('synced') else 'NOT SYNCED', [show(f) for f in cur], flush=True)
+            continue
+        if not restore and key not in urls: bad.append(key); print('no file for', key); continue
+        r = api('PUT', f"/sync/variant/{p['sync_variant']}",
+                {'files': [{'type': 'default', 'id': p['old_file']} if restore else {'type': 'default', 'url': urls[key]}]}); time.sleep(0.6)
+        if 'result' in r: done += 1; print('ok', key, flush=True)
         else: bad.append(key); print('FAILED', key, str(r)[:300], flush=True)
-        time.sleep(3)
-    for key, t in tasks.items():
-        for _ in range(60):
-            r = api('GET', f'/mockup-generator/task?task_key={t}').get('result', {})
-            if r.get('status') in ('completed', 'failed'): break
-            time.sleep(6)
-        got = {}
-        for m in r.get('mockups', []):
-            got[m.get('placement')] = m.get('mockup_url')
-            got.update({e.get('option') or e.get('title'): e.get('url') for e in m.get('extra', [])})
-        if not {'default', 'Front', 'Product details'} <= set(got): bad.append(key); print('FAILED', key, str(r)[:300], flush=True)
-        else: print('PHOTOS', key, json.dumps(got), flush=True)
-    print(f'\nmockups: {len(tasks)} made, {len(bad)} problems', bad)
+    print(f'\n{MODE}: {done} sent, {new} with a new file, {len(bad)} problems', bad)
     sys.exit(bool(bad))
 
-restore = '--restore' in sys.argv
-urls = addresses() if MODE == 'apply' and not restore else {}
-bad, done, new = [], 0, 0
-for key, p in PLAN.items():
-    if ONLY and key not in ONLY: continue
-    size = key[-2:]
-    r = api('GET', f"/sync/variant/{p['sync_variant']}"); time.sleep(0.4)
-    sv = r.get('result', {}).get('sync_variant') or r.get('result', {})
-    if sv.get('variant_id') != VARIANT[size]: bad.append(key); print('NOT AS EXPECTED', key, str(r)[:200], flush=True); continue
-    cur = [f for f in sv.get('files', []) if f.get('type') == 'default']
-    if MODE == 'check':
-        f = cur[0] if len(cur) == 1 else {}
-        ok = (f.get('width'), f.get('height')) == SIZE[size] and f.get('status') == 'ok'
-        changed = f.get('id') != p['old_file']; new += changed
-        if not ok or not sv.get('synced') or sv.get('is_ignored'): bad.append(key)
-        print(key, 'new' if changed else 'old', 'synced' if sv.get('synced') else 'NOT SYNCED', [show(f) for f in cur], flush=True)
-        continue
-    if not restore and key not in urls: bad.append(key); print('no file for', key); continue
-    r = api('PUT', f"/sync/variant/{p['sync_variant']}",
-            {'files': [{'type': 'default', 'id': p['old_file']} if restore else {'type': 'default', 'url': urls[key]}]}); time.sleep(0.6)
-    if 'result' in r: done += 1; print('ok', key, flush=True)
-    else: bad.append(key); print('FAILED', key, str(r)[:300], flush=True)
-print(f'\n{MODE}: {done} sent, {new} with a new file, {len(bad)} problems', bad)
-sys.exit(bool(bad))
+
+if __name__ == '__main__':
+    main()
