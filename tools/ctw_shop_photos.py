@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Replace the shop photos of the DS-CTW coastal map towels (run by the Printful towel swap job, coastal = photos).
 
-LIST (encrypted, see ctw_file_swap.py) = {product handle: [flat, chair, close-up image address]}.
-For each product: add the three new photos, wait until Shopify has them ready, then delete the photos that were there before.
-A product whose new photos fail keeps its old ones. A product that already has them (alt text plus file name) is skipped.
+LIST (encrypted, see ctw_file_swap.py) = {product handle: [flat, chair, close-up image address]}, straight from Printful.
+Printful's flat photo lies on its side, so it is turned upright here.
+For each product: add the three new photos (with the old photos' alt text), wait until Shopify has them ready, then delete the photos that were there before.
+A product whose new photos fail keeps its old ones. A product that already has them (file name ends in -v3) is skipped.
 """
-import os, sys, json, time, urllib.parse, urllib.request, urllib.error
+import io, os, sys, json, time, urllib.parse, urllib.request, urllib.error
+from PIL import Image
 from ctw_file_swap import addresses, ONLY
 
 SHOP = 'https://x00ytr-y9.myshopify.com/admin'
@@ -40,6 +42,18 @@ def media(handle):
                '... on MediaImage{image{url}}}}}}', h=handle)['productByHandle']
 
 
+def upload(url, name, turn):
+    raw = urllib.request.urlopen(url, timeout=120).read()
+    im = Image.open(io.BytesIO(raw)); im.load()
+    if turn:
+        b = io.BytesIO(); im.convert('RGB').transpose(Image.ROTATE_270).save(b, 'JPEG', quality=92); raw = b.getvalue()
+    t = gql('mutation($i:[StagedUploadInput!]!){stagedUploadsCreate(input:$i){stagedTargets{url resourceUrl parameters{name value}}}}',
+            i=[{'filename': name, 'mimeType': 'image/jpeg', 'httpMethod': 'PUT', 'resource': 'IMAGE', 'fileSize': str(len(raw))}])['stagedUploadsCreate']['stagedTargets'][0]
+    head = {'Content-Type': 'image/jpeg', **{p['name']: p['value'] for p in t['parameters']}}
+    urllib.request.urlopen(urllib.request.Request(t['url'], data=raw, headers=head, method='PUT'), timeout=120).read()
+    return t['resourceUrl']
+
+
 done, bad = 0, []
 for handle, urls in addresses().items():
     if ONLY and handle not in ONLY: continue
@@ -47,9 +61,12 @@ for handle, urls in addresses().items():
     if not p or len(urls) != 3: bad.append(handle); print('NOT FOUND', handle, flush=True); continue
     old = p['media']['nodes']
     if len(old) == 3 and all('-v3' in ((m.get('image') or {}).get('url') or '') for m in old): print('already', handle, flush=True); continue
-    title = p['title'].replace(' (30 x 60 in)', ' 30 x 60 in')
+    if len(old) != 3 or [m['alt'].split(' — ')[-1] for m in old] != LABELS: bad.append(handle); print('UNEXPECTED PHOTOS, left alone', handle, flush=True); continue
+    names = [m['image']['url'].split('/')[-1].split('.jpg')[0] + '-v3.jpg' for m in old]
+    try: sources = [upload(u, n, i == 0) for i, (u, n) in enumerate(zip(urls, names))]
+    except Exception as e: bad.append(handle); print('FAILED, old photos kept', handle, type(e).__name__, flush=True); continue
     r = gql('mutation($id:ID!,$m:[CreateMediaInput!]!){productCreateMedia(productId:$id,media:$m){media{id} mediaUserErrors{message}}}',
-            id=p['id'], m=[{'originalSource': u, 'mediaContentType': 'IMAGE', 'alt': f'{title} — {l}'} for u, l in zip(urls, LABELS)])['productCreateMedia']
+            id=p['id'], m=[{'originalSource': u, 'mediaContentType': 'IMAGE', 'alt': o['alt']} for u, o in zip(sources, old)])['productCreateMedia']
     new = [m['id'] for m in r['media'] or [] if m]
     state = {}
     for _ in range(40):
@@ -62,7 +79,7 @@ for handle, urls in addresses().items():
         if new: gql('mutation($id:ID!,$m:[ID!]!){productDeleteMedia(productId:$id,mediaIds:$m){deletedMediaIds}}', id=p['id'], m=new)
         continue
     d = gql('mutation($id:ID!,$m:[ID!]!){productDeleteMedia(productId:$id,mediaIds:$m){deletedMediaIds mediaUserErrors{message}}}',
-            id=p['id'], m=[m['id'] for m in old])['productDeleteMedia'] if old else {'deletedMediaIds': []}
+            id=p['id'], m=[m['id'] for m in old])['productDeleteMedia']
     print('ok', handle, '3 new,', len(d['deletedMediaIds'] or []), 'old removed', flush=True); done += 1
 print(f'\nphotos: {done} listings done, {len(bad)} problems', bad)
 sys.exit(bool(bad))

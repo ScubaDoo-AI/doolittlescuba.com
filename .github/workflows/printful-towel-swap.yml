@@ -49,5 +49,5 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
         run: |
           if [ "$MODE" = restore ]; then MODE=apply python tools/ctw_file_swap.py --restore
-          elif [ "$MODE" = photos ]; then python tools/ctw_shop_photos.py
+          elif [ "$MODE" = photos ]; then pip install -q pillow && python tools/ctw_shop_photos.py
           else python tools/ctw_file_swap.py; fi

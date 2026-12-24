@@ -36,7 +36,8 @@ def addresses():
         shared = openssl('pkeyutl', '-derive', '-inkey', f'{t}/k.der', '-keyform', 'DER', '-peerkey', f'{t}/p.der', '-peerform', 'DER')
         with open(f'{t}/pw', 'w') as f: f.write(hashlib.sha256(shared).hexdigest())
         out = json.loads(gzip.decompress(openssl('enc', '-d', '-aes-256-cbc', '-pbkdf2', '-pass', f'file:{t}/pw', data=raw[32:])))
-    for u in out.values(): print(f'::add-mask::{u}')
+    for u in out.values():
+        if isinstance(u, str): print(f'::add-mask::{u}')
     return out
 
 
