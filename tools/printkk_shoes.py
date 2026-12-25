@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sealed
 
 TAG = 'shoe-ideas'
+ACC = {'E78SFX', 'VN18YA', 'V8PKYT', 'YNHHYH', 'R7FH70'}       # scarves, blankets, clippers, fan, watch band: tagged ds-accessories
 
 
 def lock(pub, raw):
@@ -124,7 +125,7 @@ def ci(src, pub, only, workers=6, minutes=300):
 
 def tags(k, a):
     """The last tag changes with the art, so a redrawn idea is a new design and an unchanged one is reused."""
-    return [TAG, k, hashlib.md5(json.dumps(a, sort_keys=True).encode()).hexdigest()[:10]]
+    return ['ds-accessories' if k.split('-')[0] in ACC else TAG, k, hashlib.md5(json.dumps(a, sort_keys=True).encode()).hexdigest()[:10]]
 
 
 def existing(kk, tg):
