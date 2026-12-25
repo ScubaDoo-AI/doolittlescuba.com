@@ -139,12 +139,32 @@ def printkk(want, put):
     with ThreadPoolExecutor(4) as ex: return dict(ex.map(safe, want))
 
 
+def kkcheck(want, put):
+    """Read-only: the art PrintKK holds, and PrintKK's own sample pictures of the paper."""
+    import wrap_printkk as kk; kk.print = lambda *a, **k: None
+    for q in ('/api/v1/image/page', '/api/v1/image', '/api/v1/image/list'):
+        c, r = kk.call('GET', q, {'current': 1, 'size': 50}, tries=3); print('look', q, c, flush=True); put('kkcheck' + q.replace('/', '_') + '.json', json.dumps(r, indent=1).encode())
+        rec = ((r.get('data') or {}).get('records') or []) if isinstance(r, dict) and isinstance(r.get('data'), dict) else []
+        if rec: break
+    for x in rec:
+        name = str(x.get('fileName') or x.get('imageName') or x.get('name') or '')
+        if 'ds-wrap' not in name: continue
+        for k, v in x.items():
+            if isinstance(v, str) and v.startswith('http'):
+                try: put(f'kkcheck/{name}__{k}', fetch(v)); print('held', name, k, flush=True)
+                except Exception as e: print('not fetched', name, k, type(e).__name__, flush=True)
+    for u in ('', '-effect'):
+        try: put(f'kkcheck/printkk-own{u}.png', fetch(f'https://images.printkk.com/product/gift-wrapping-paper-118in-y0yb0n{u}.png'))
+        except Exception as e: print('own picture', u, type(e).__name__, flush=True)
+    return {n: {'design_code': '-'} for n in want}
+
+
 if __name__ == '__main__':
     c, a = sys.argv[1], sys.argv[2:]
     if c == 'pubkey': print('SEAL-PUBKEY', base64.b64encode(sealed.raw(sealed.private().public_key())).decode())
-    elif c in ('printful', 'printkk'):
+    elif c in ('printful', 'printkk', 'kkcheck'):
         want = {k: v for k, v in sealed.read(a[0]).items() if not a[2:] or k in a[2:]}; buf = io.BytesIO()
-        with zipfile.ZipFile(buf, 'w', zipfile.ZIP_STORED) as z: res = {'printful': printful, 'printkk': printkk}[c](want, lambda n, b, L=threading.Lock(): (L.acquire(), z.writestr(n, b), L.release())); z.writestr(f'{c}.json', json.dumps(res, indent=1))
+        with zipfile.ZipFile(buf, 'w', zipfile.ZIP_STORED) as z: res = {'printful': printful, 'printkk': printkk, 'kkcheck': kkcheck}[c](want, lambda n, b, L=threading.Lock(): (L.acquire(), z.writestr(n, b), L.release())); z.writestr(f'{c}.json', json.dumps(res, indent=1))
         open('wrap.bin', 'wb').write(lock(a[1], buf.getvalue()))
         ok = sum(1 for v in (res['designs'] if c == 'printful' else res).values() if v and (v.get('file_id') or v.get('design_code'))); print('done:', ok, 'of', len(want)); sys.exit(0 if ok == len(want) else 1)
     elif c == 'open':
