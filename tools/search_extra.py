@@ -192,6 +192,11 @@ def main():
         if slug:
             add(slug, inner(f, 'dz-t') + ' sticker', inner(f, 'dz-s'), 'The brand', '/brand/', attr(f, 'src'),
                 ' '.join([attr(f, 'alt'), attr(f, 'data-cap'), 'sticker brand DS mark']), find_product(attr(f, 'data-buy')))
+    # 24 Dec 2026: the Coming soon page (/coming-soon/, tools/coming_soon_page.py): shown, not open for orders
+    if os.path.exists(f'{SITE}/coming-soon/index.html'):
+        for f in figures('coming-soon'):
+            add(attr(f, 'data-slug'), attr(f, 'alt'), 'Coming soon', 'Coming soon', '/coming-soon/', attr(f, 'src'),
+                ' '.join([inner(f, 'dz-s'), attr(f, 'data-line').replace('-', ' ')]), None)
     # 8 Dec 2026: the luggage covers (/luggage-covers/)
     if os.path.exists(f'{SITE}/luggage-covers/index.html'):
         for f in figures('luggage-covers'):
