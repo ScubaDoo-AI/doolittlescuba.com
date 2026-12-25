@@ -35,7 +35,11 @@ TEES = [(SHOP + 'tees', 'All tees', 'nav-tees'),
         ('/1n73ll1g3nc3/', '1N73LL1G3NC3', 'nav-n73'),
         ('/off-world/', 'Off-World Hunt Club', 'nav-off-world')]
 CAPS = [('/caps/', 'Caps &amp; beanies', 'nav-hats'),
-        (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs')]
+        (SHOP + 'pairs', 'Cap &amp; tee pairs', 'nav-pairs'),
+        (None, 'Coming soon', ''),   # 24 Dec 2026: shown, not open for orders (tools/coming_soon_page.py)
+        ('/coming-soon/#shoes', 'Shoes', 'nav-soon-shoes'),
+        ('/coming-soon/#scarves-gear', 'Scarves &amp; small gear', 'nav-soon-scarves'),
+        ('/coming-soon/#wrapping-paper', 'Wrapping paper', 'nav-soon-paper')]
 SWIM = [('/swim/', 'His &amp; hers sets', 'nav-swim'),
         ('/swim/?style=op', 'One-piece swimsuits', 'nav-swim-one-piece'),   # 8 Dec 2026: swim by style
         ('/swim/?style=rop', 'Ruffle one-pieces', 'nav-swim-ruffle'),   # 11 Dec 2026: the three PrintKK pieces, coming soon

@@ -1,0 +1,684 @@
+[
+ {
+  "id": "mesh-sneakers",
+  "part": "shoes",
+  "name": "Mesh sneakers",
+  "sub": "",
+  "kind": "mesh sneakers",
+  "items": [
+   {
+    "name": "Depth Chart",
+    "desc": "Shallow sand at the toe, deeper water toward the heel.",
+    "slug": "depth-chart-mesh-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Flag Heel",
+    "desc": "Navy, turning into the dive flag at the heel.",
+    "slug": "flag-heel-mesh-sneakers",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "low-tops",
+  "part": "shoes",
+  "name": "Low-top sneakers",
+  "sub": "",
+  "kind": "low-top sneakers",
+  "items": [
+   {
+    "name": "Dive Flag Court",
+    "desc": "A red sash down both sides, red toe, navy trim.",
+    "slug": "dive-flag-court-low-top-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Descent",
+    "desc": "Surface blue at the toe, deep navy at the heel.",
+    "slug": "descent-low-top-sneakers",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "retro-sneakers",
+  "part": "shoes",
+  "name": "Retro sneakers",
+  "sub": "",
+  "kind": "retro sneakers",
+  "items": [
+   {
+    "name": "1970s Dive Shop",
+    "desc": "White, with navy toe and heel and twin side stripes.",
+    "slug": "1970s-dive-shop-retro-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Night Chart",
+    "desc": "A dark sea chart with a navy toe and red heel.",
+    "slug": "night-chart-retro-sneakers",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "air-cushion-sneakers",
+  "part": "shoes",
+  "name": "Air cushion sneakers",
+  "sub": "",
+  "kind": "air cushion sneakers",
+  "items": [
+   {
+    "name": "Descent",
+    "desc": "Light water at the collar, deep navy at the toe.",
+    "slug": "descent-air-cushion-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Flag Toss",
+    "desc": "Four dive flags on each side, on navy.",
+    "slug": "flag-toss-air-cushion-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Bottom Time",
+    "desc": "Dive gauges on plum.",
+    "slug": "bottom-time-air-cushion-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Descent Fade",
+    "desc": "Descent with no steps between the blues.",
+    "slug": "descent-fade-air-cushion-sneakers",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "womens-high-tops",
+  "part": "shoes",
+  "name": "Women’s high tops",
+  "sub": "",
+  "kind": "women’s high tops",
+  "items": [
+   {
+    "name": "Reef Wall",
+    "desc": "Layered blue waves, dark blue tongue.",
+    "slug": "reef-wall-womens-high-tops",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Big Flag",
+    "desc": "One huge dive flag on each side.",
+    "slug": "big-flag-womens-high-tops",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Depth Chart",
+    "desc": "Shallow at the top, deep at the sole.",
+    "slug": "depth-chart-womens-high-tops",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "mens-high-tops",
+  "part": "shoes",
+  "name": "Men’s high tops",
+  "sub": "",
+  "kind": "men’s high tops",
+  "items": [
+   {
+    "name": "Big Flag",
+    "desc": "One huge dive flag on each side.",
+    "slug": "big-flag-mens-high-tops",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Depth Chart",
+    "desc": "Shallow at the top, deep at the sole.",
+    "slug": "depth-chart-mens-high-tops",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "womens-clogs",
+  "part": "shoes",
+  "name": "Women’s clogs",
+  "sub": "",
+  "kind": "women’s clogs",
+  "items": [
+   {
+    "name": "Pearl Diver",
+    "desc": "Shells and pearl strands, navy scale strap.",
+    "slug": "pearl-diver-womens-clogs",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Shell Game",
+    "desc": "Pastel shells on pink, pink scale strap.",
+    "slug": "shell-game-womens-clogs",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Suit Optional",
+    "desc": "Night swim waves, layered blue strap.",
+    "slug": "suit-optional-womens-clogs",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "mens-clogs",
+  "part": "shoes",
+  "name": "Men’s clogs",
+  "sub": "",
+  "kind": "men’s clogs",
+  "items": [
+   {
+    "name": "Night Chart",
+    "desc": "A dark sea chart with depths, navy strap.",
+    "slug": "night-chart-mens-clogs",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "cloud-slides",
+  "part": "shoes",
+  "name": "Cloud slides",
+  "sub": "",
+  "kind": "cloud slides",
+  "items": [
+   {
+    "name": "Flag Slide",
+    "desc": "Navy, with a red band and the DS mark on top.",
+    "slug": "flag-slide-cloud-slides",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Wave Line",
+    "desc": "Layered blue waves.",
+    "slug": "wave-line-cloud-slides",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Palm Shade",
+    "desc": "Palm fronds on deep green.",
+    "slug": "palm-shade-cloud-slides",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "plush-slippers",
+  "part": "shoes",
+  "name": "Plush house slippers",
+  "sub": "",
+  "kind": "plush house slippers",
+  "items": [
+   {
+    "name": "Surface Interval",
+    "desc": "The rest between dives, spelled out over fading blue.",
+    "slug": "surface-interval-plush-house-slippers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Skeleton Key",
+    "desc": "Gold keys and pink locks on midnight.",
+    "slug": "skeleton-key-plush-house-slippers",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "furry-slippers",
+  "part": "shoes",
+  "name": "Furry collar slippers",
+  "sub": "",
+  "kind": "furry collar slippers",
+  "items": [
+   {
+    "name": "Pressed Kisses",
+    "desc": "Kisses, cherries and hearts on plum.",
+    "slug": "pressed-kisses-furry-collar-slippers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Surface Interval",
+    "desc": "Surface blue fading to deep navy.",
+    "slug": "surface-interval-furry-collar-slippers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Snow Chart",
+    "desc": "A pale sea chart to match the white fur.",
+    "slug": "snow-chart-furry-collar-slippers",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "snow-boots",
+  "part": "shoes",
+  "name": "Snow boots",
+  "sub": "",
+  "kind": "snow boots",
+  "items": [
+   {
+    "name": "Descent",
+    "desc": "Icy surface at the cuff, deep navy at the toe.",
+    "slug": "descent-snow-boots",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Flag and Chart",
+    "desc": "A dark chart, with a dive flag at each ankle.",
+    "slug": "flag-and-chart-snow-boots",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Dune Lines",
+    "desc": "Warm dune layers.",
+    "slug": "dune-lines-snow-boots",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "fringed-scarves",
+  "part": "scarves-gear",
+  "name": "Fringed scarves",
+  "sub": "28 × 77 in, printed, with fringe. The first nine take their patterns from the reefs and islands of Indonesia.",
+  "kind": "fringed scarf",
+  "items": [
+   {
+    "name": "Mola Season",
+    "desc": "Mola and gold reef fish, frangipani borders.",
+    "slug": "mola-season-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Manta Point",
+    "desc": "Mantas from a coral sunset into teal water.",
+    "slug": "manta-point-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Reef Diamond",
+    "desc": "A manta in every diamond.",
+    "slug": "reef-diamond-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Gold Vine",
+    "desc": "Gold flowering scrollwork on deep maroon.",
+    "slug": "gold-vine-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Island Channels",
+    "desc": "Green islands, mantas in the deep channels.",
+    "slug": "island-channels-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Night Walkers",
+    "desc": "Epaulette sharks walking the reef at night.",
+    "slug": "night-walkers-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Wobbegong",
+    "desc": "One hides near each end.",
+    "slug": "wobbegong-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Pandanus Plait",
+    "desc": "Mantas and diamonds in a plaited-look print.",
+    "slug": "pandanus-plait-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Canoe Prow",
+    "desc": "Scrollwork with rows of canoes.",
+    "slug": "canoe-prow-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Flag Ends, Blue Waves",
+    "desc": "Dive-flag ends, layered blue waves.",
+    "slug": "flag-ends-blue-waves-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Flag Ends, DS Mark",
+    "desc": "Dive-flag ends, the mark and little flags.",
+    "slug": "flag-ends-ds-mark-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Dune Lines",
+    "desc": "Warm dune layers. Art shown flat, without the fringe.",
+    "slug": "dune-lines-fringed-scarf",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Night Chart",
+    "desc": "A dark sea chart with soundings. Art shown flat, without the fringe.",
+    "slug": "night-chart-fringed-scarf",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "hooded-blankets",
+  "part": "scarves-gear",
+  "name": "Hooded wearable blankets",
+  "sub": "Flannel, 50 × 60 in.",
+  "kind": "hooded wearable blanket",
+  "items": [
+   {
+    "name": "Night Chart",
+    "desc": "A dark sea chart to wrap up in. Back and front.",
+    "slug": "night-chart-hooded-wearable-blanket",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Descent",
+    "desc": "Surface light at the hood, deep navy at the hem. Back and front.",
+    "slug": "descent-hooded-wearable-blanket",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "folding-fans",
+  "part": "scarves-gear",
+  "name": "Folding fans",
+  "sub": "24.4 in wide open.",
+  "kind": "folding fan",
+  "items": [
+   {
+    "name": "Do A Little Scuba",
+    "desc": "The whole fan opens into a dive flag.",
+    "slug": "do-a-little-scuba-folding-fan",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Descent Rings",
+    "desc": "Rings of blue, deeper toward the handle.",
+    "slug": "descent-rings-folding-fan",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Pearl Diver",
+    "desc": "Shells and pearl strands. Art shown flat.",
+    "slug": "pearl-diver-folding-fan",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "small-gear",
+  "part": "scarves-gear",
+  "name": "Small gear",
+  "sub": "",
+  "kind": "small gear",
+  "items": [
+   {
+    "name": "DS Mark clippers",
+    "desc": "Nail clippers, bottle opener and keychain.",
+    "slug": "ds-mark-clippers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Dive Flag clippers",
+    "desc": "Nail clippers, bottle opener and keychain.",
+    "slug": "dive-flag-clippers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Contour watch band",
+    "desc": "Copper contour lines. Fits Apple Watch 38/40 and 42/44 mm.",
+    "slug": "contour-watch-band",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Holographic brand sheet",
+    "desc": "Nine stickers on one 11.4 × 8.3 in sheet.",
+    "slug": "holographic-brand-sheet",
+    "w": 600,
+    "h": 450
+   }
+  ]
+ },
+ {
+  "id": "paper-seasons",
+  "part": "wrapping-paper",
+  "name": "Seasons and events",
+  "sub": "",
+  "kind": "wrapping paper",
+  "items": [
+   {
+    "name": "Deck the Hulls",
+    "desc": "Christmas.",
+    "slug": "deck-the-hulls-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Ice Dive",
+    "desc": "Winter.",
+    "slug": "ice-dive-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Buddy Check",
+    "desc": "Valentine’s Day.",
+    "slug": "buddy-check-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Egg Hunt",
+    "desc": "Spring and Easter.",
+    "slug": "egg-hunt-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Dock Days",
+    "desc": "Summer.",
+    "slug": "dock-days-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Red, White and Bubbles",
+    "desc": "Fourth of July.",
+    "slug": "red-white-and-bubbles-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Night Dive",
+    "desc": "Halloween.",
+    "slug": "night-dive-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Fall Current",
+    "desc": "Fall and Thanksgiving.",
+    "slug": "fall-current-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Another Lap Around the Reef",
+    "desc": "Birthdays.",
+    "slug": "another-lap-around-the-reef-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Buddies for Life",
+    "desc": "Weddings and anniversaries.",
+    "slug": "buddies-for-life-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Small Fry",
+    "desc": "A new baby.",
+    "slug": "small-fry-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "First Logbook",
+    "desc": "New divers and graduation.",
+    "slug": "first-logbook-wrapping-paper",
+    "w": 600,
+    "h": 600
+   }
+  ]
+ },
+ {
+  "id": "paper-brand",
+  "part": "wrapping-paper",
+  "name": "The brand",
+  "sub": "",
+  "kind": "wrapping paper",
+  "items": [
+   {
+    "name": "Signature Navy",
+    "desc": "The DS mark and dive flags.",
+    "slug": "signature-navy-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "The Seal",
+    "desc": "The Doolittle Scuba seal.",
+    "slug": "the-seal-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Big Stripe",
+    "desc": "Red, white and navy.",
+    "slug": "big-stripe-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Do A Little Scuba",
+    "desc": "The tagline, end to end.",
+    "slug": "do-a-little-scuba-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Flag Toss",
+    "desc": "Dive flags on navy.",
+    "slug": "flag-toss-wrapping-paper",
+    "w": 600,
+    "h": 600
+   }
+  ]
+ },
+ {
+  "id": "paper-dressed-up",
+  "part": "wrapping-paper",
+  "name": "Dressed up",
+  "sub": "",
+  "kind": "wrapping paper",
+  "items": [
+   {
+    "name": "Black Tie",
+    "desc": "Gold-colored helmets and marks.",
+    "slug": "black-tie-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Seahorse Court",
+    "desc": "Seahorses on deep green.",
+    "slug": "seahorse-court-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Soundings",
+    "desc": "Contour lines on cream.",
+    "slug": "soundings-wrapping-paper",
+    "w": 600,
+    "h": 600
+   },
+   {
+    "name": "Reef Toile",
+    "desc": "The reef in navy and cream.",
+    "slug": "reef-toile-wrapping-paper",
+    "w": 600,
+    "h": 600
+   }
+  ]
+ }
+]
