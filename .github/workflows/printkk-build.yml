@@ -1,19 +1,19 @@
 name: PrintKK build
-# Creates designs in the PrintKK account (backup copies of our products). Writes to PrintKK only:
-# nothing is published to Shopify, nothing is ordered or paid. tools/printkk.py design.
+# This branch only: saves the 22 wrapping papers at Printful (file library and mockups) and PrintKK (unpublished designs).
+# Nothing is published to Shopify, nothing is ordered or paid. tools/wrapping_paper.py.
 on:
   workflow_dispatch:
     inputs:
       args:
-        description: 'batch [N]  |  bpcovers [NN ...]  |  design <productCode> <Area>=<url> ... tag=<tag> [fill=contain|cover|fill]'
+        description: 'pubkey  |  printful <reply pubkey> [NN ...]  |  printkk <reply pubkey> [NN ...]'
         required: true
 permissions:
-  contents: write
-concurrency: printkk
+  contents: read
+concurrency: wrapping-paper-${{ inputs.args }}
 jobs:
   build:
     runs-on: ubuntu-24.04
-    timeout-minutes: 350
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -22,25 +22,17 @@ jobs:
         env:
           PRINTKK_KEY: ${{ secrets.PRINTKK_KEY }}
           PRINTKK_SECRET: ${{ secrets.PRINTKK_SECRET }}
-          PRINTKK_WRITE: '1'
+          PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           A: ${{ inputs.args }}
         run: |
-          re='^(batch( [0-9]+)?|bpcovers( [0-9]+)*|retag [A-Za-z0-9]+( [A-Za-z0-9-]+)+|design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
-          set -o pipefail
-          command -v pdftoppm >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null
-          pip install -q pillow
-          python -u tools/printkk.py $A 2>&1 | tee out.log
-      - name: Save the design list
-        if: always()
-        run: |
-          git config user.name printkk-build; git config user.email actions@users.noreply.github.com
-          for f in tools/data/printkk_designs.json tools/data/printkk_bp_covers_v2.json; do [ -f $f ] && git add $f; done
-          git diff --cached --quiet && exit 0
-          git commit -qm "PrintKK backup designs: state after run $GITHUB_RUN_ID"
-          for k in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep $((k*10)); done; exit 1
+          re='^(pubkey|(printful|printkk) [A-Za-z0-9+/=]{44}( [0-9]{2})*)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
+          pip install -q pillow cryptography
+          set -- $A; m=$1; shift
+          if [ "$m" = pubkey ]; then python -u tools/wrapping_paper.py pubkey; else python -u tools/wrapping_paper.py "$m" tools/data/wrapping_paper.json "$@"; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: printkk-build
-          path: out.log
-          retention-days: 30
+          name: wrapping-paper
+          path: wrap.bin
+          if-no-files-found: ignore
+          retention-days: 7
