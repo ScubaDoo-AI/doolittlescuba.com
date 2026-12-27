@@ -1,0 +1,7779 @@
+{
+ "51113119514810": {
+  "handle": "the-mark-under-armour-womens-tech-polo",
+  "variant": "Black / 2XL",
+  "sku": "5932189_19706",
+  "old": 87.0,
+  "new": 88.0
+ },
+ "51113119678650": {
+  "handle": "the-mark-under-armour-womens-tech-polo",
+  "variant": "Navy / 2XL",
+  "sku": "5932189_19709",
+  "old": 87.0,
+  "new": 88.0
+ },
+ "51113119842490": {
+  "handle": "the-mark-under-armour-womens-tech-polo",
+  "variant": "Forest Green / 2XL",
+  "sku": "5932189_19707",
+  "old": 87.0,
+  "new": 88.0
+ },
+ "51113120006330": {
+  "handle": "the-mark-under-armour-womens-tech-polo",
+  "variant": "Grey / 2XL",
+  "sku": "5932189_19708",
+  "old": 87.0,
+  "new": 88.0
+ },
+ "51113120170170": {
+  "handle": "the-mark-under-armour-womens-tech-polo",
+  "variant": "White / 2XL",
+  "sku": "5932189_19710",
+  "old": 87.0,
+  "new": 88.0
+ },
+ "51136832012474": {
+  "handle": "bali-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BAL-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136832635066": {
+  "handle": "bali-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BAL-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136833192122": {
+  "handle": "bali-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BAL-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136833224890": {
+  "handle": "bali-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BAL-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136834961594": {
+  "handle": "bali-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BAL-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136835453114": {
+  "handle": "bali-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BAL-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136836010170": {
+  "handle": "bali-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BAL-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136836042938": {
+  "handle": "bali-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BAL-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136837910714": {
+  "handle": "black-bart-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BBT-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136838238394": {
+  "handle": "black-bart-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BBT-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136838795450": {
+  "handle": "black-bart-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BBT-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136838828218": {
+  "handle": "black-bart-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BBT-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136841023674": {
+  "handle": "black-bart-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BBT-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136841547962": {
+  "handle": "black-bart-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BBT-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136842268858": {
+  "handle": "black-bart-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BBT-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136842301626": {
+  "handle": "black-bart-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BBT-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136844234938": {
+  "handle": "blue-grotto-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BGR-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136844857530": {
+  "handle": "blue-grotto-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BGR-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136845349050": {
+  "handle": "blue-grotto-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BGR-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136845381818": {
+  "handle": "blue-grotto-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BGR-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136847806650": {
+  "handle": "blue-grotto-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BGR-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136848494778": {
+  "handle": "blue-grotto-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BGR-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136849838266": {
+  "handle": "blue-grotto-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BGR-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136849871034": {
+  "handle": "blue-grotto-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BGR-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136851738810": {
+  "handle": "bridge-span-14-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BSP-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136852426938": {
+  "handle": "bridge-span-14-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BSP-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136852820154": {
+  "handle": "bridge-span-14-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BSP-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136852852922": {
+  "handle": "bridge-span-14-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BSP-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136854819002": {
+  "handle": "bridge-span-14-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BSP-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136855343290": {
+  "handle": "bridge-span-14-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BSP-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136856719546": {
+  "handle": "bridge-span-14-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BSP-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136856752314": {
+  "handle": "bridge-span-14-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BSP-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136859603130": {
+  "handle": "blue-water-park-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BWP-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136861143226": {
+  "handle": "blue-water-park-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BWP-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136861601978": {
+  "handle": "blue-water-park-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BWP-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136861634746": {
+  "handle": "blue-water-park-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BWP-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136864059578": {
+  "handle": "blue-water-park-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BWP-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136865173690": {
+  "handle": "blue-water-park-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BWP-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136865534138": {
+  "handle": "blue-water-park-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-BWP-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136865566906": {
+  "handle": "blue-water-park-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-BWP-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136868286650": {
+  "handle": "dampier-strait-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DAM-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136868974778": {
+  "handle": "dampier-strait-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DAM-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136869531834": {
+  "handle": "dampier-strait-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-DAM-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136869564602": {
+  "handle": "dampier-strait-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DAM-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136871661754": {
+  "handle": "dampier-strait-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DAM-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136873070778": {
+  "handle": "dampier-strait-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DAM-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136873496762": {
+  "handle": "dampier-strait-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-DAM-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136873529530": {
+  "handle": "dampier-strait-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DAM-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136876150970": {
+  "handle": "dive-land-park-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DLP-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136877166778": {
+  "handle": "dive-land-park-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DLP-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136877822138": {
+  "handle": "dive-land-park-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-DLP-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136877854906": {
+  "handle": "dive-land-park-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DLP-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136880640186": {
+  "handle": "dive-land-park-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DLP-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136881262778": {
+  "handle": "dive-land-park-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DLP-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136882245818": {
+  "handle": "dive-land-park-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-DLP-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136882278586": {
+  "handle": "dive-land-park-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-DLP-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136884506810": {
+  "handle": "navy-llcat-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-NAV-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136885194938": {
+  "handle": "navy-llcat-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-NAV-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136885751994": {
+  "handle": "navy-llcat-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-NAV-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136885784762": {
+  "handle": "navy-llcat-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-NAV-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136889618618": {
+  "handle": "navy-llcat-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-NAV-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136891027642": {
+  "handle": "navy-llcat-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-NAV-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136891846842": {
+  "handle": "navy-llcat-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-NAV-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136891879610": {
+  "handle": "navy-llcat-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-NAV-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136895254714": {
+  "handle": "rainbow-reef-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRF-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136896696506": {
+  "handle": "rainbow-reef-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRF-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136898138298": {
+  "handle": "rainbow-reef-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-RRF-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136898171066": {
+  "handle": "rainbow-reef-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRF-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136901808314": {
+  "handle": "rainbow-reef-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRF-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136903250106": {
+  "handle": "rainbow-reef-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRF-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136904954042": {
+  "handle": "rainbow-reef-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-RRF-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136904986810": {
+  "handle": "rainbow-reef-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRF-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136907051194": {
+  "handle": "rainbow-river-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRV-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136907444410": {
+  "handle": "rainbow-river-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRV-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136908001466": {
+  "handle": "rainbow-river-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-RRV-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136908034234": {
+  "handle": "rainbow-river-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRV-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136909836474": {
+  "handle": "rainbow-river-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRV-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136910721210": {
+  "handle": "rainbow-river-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRV-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136911179962": {
+  "handle": "rainbow-river-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-RRV-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136911212730": {
+  "handle": "rainbow-river-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-RRV-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136913342650": {
+  "handle": "somosomo-strait-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-SOM-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136913998010": {
+  "handle": "somosomo-strait-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-SOM-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136914686138": {
+  "handle": "somosomo-strait-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-SOM-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136914718906": {
+  "handle": "somosomo-strait-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-SOM-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136917766330": {
+  "handle": "somosomo-strait-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-SOM-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136918225082": {
+  "handle": "somosomo-strait-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-SOM-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136919535802": {
+  "handle": "somosomo-strait-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-SOM-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136919568570": {
+  "handle": "somosomo-strait-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-SOM-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136922091706": {
+  "handle": "thurmond-dam-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THD-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136922648762": {
+  "handle": "thurmond-dam-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THD-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136923304122": {
+  "handle": "thurmond-dam-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-THD-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136923336890": {
+  "handle": "thurmond-dam-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THD-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136925925562": {
+  "handle": "thurmond-dam-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THD-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136926515386": {
+  "handle": "thurmond-dam-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THD-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136926974138": {
+  "handle": "thurmond-dam-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-THD-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136927006906": {
+  "handle": "thurmond-dam-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THD-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136928907450": {
+  "handle": "thistlegorm-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THI-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136929398970": {
+  "handle": "thistlegorm-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THI-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136929890490": {
+  "handle": "thistlegorm-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-THI-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136929923258": {
+  "handle": "thistlegorm-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THI-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136933068986": {
+  "handle": "thistlegorm-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THI-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136933527738": {
+  "handle": "thistlegorm-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THI-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136933888186": {
+  "handle": "thistlegorm-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-THI-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136933920954": {
+  "handle": "thistlegorm-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-THI-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136935788730": {
+  "handle": "vuna-reef-signature-series-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-VUN-RGMLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136936575162": {
+  "handle": "vuna-reef-signature-series-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-VUN-RGWLS-L-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136937132218": {
+  "handle": "vuna-reef-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-VUN-RGMSS-L-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136937164986": {
+  "handle": "vuna-reef-signature-series-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-VUN-RGMSS-L-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51136939589818": {
+  "handle": "vuna-reef-signature-series-dark-rash-guard-men-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-VUN-RGMLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136940212410": {
+  "handle": "vuna-reef-signature-series-dark-rash-guard-women-s-long-sleeve",
+  "variant": "3XL",
+  "sku": "DS-VUN-RGWLS-D-3XL",
+  "old": 75.0,
+  "new": 72.0
+ },
+ "51136941916346": {
+  "handle": "vuna-reef-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "2XL",
+  "sku": "DS-VUN-RGMSS-D-2XL",
+  "old": 64.0,
+  "new": 65.0
+ },
+ "51136941949114": {
+  "handle": "vuna-reef-signature-series-dark-rash-guard-men-s-short-sleeve",
+  "variant": "3XL",
+  "sku": "DS-VUN-RGMSS-D-3XL",
+  "old": 66.0,
+  "new": 65.0
+ },
+ "51338848043194": {
+  "handle": "mermaid-treasury-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1093300_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51338848075962": {
+  "handle": "mermaid-treasury-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1093300_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51338861379770": {
+  "handle": "buccaneer-flash-swim-trunks",
+  "variant": "2XL",
+  "sku": "5522894_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51338861412538": {
+  "handle": "buccaneer-flash-swim-trunks",
+  "variant": "3XL",
+  "sku": "5522894_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339019649210": {
+  "handle": "buccaneer-flash-board-shorts",
+  "variant": "2XL",
+  "sku": "7445402_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339019681978": {
+  "handle": "buccaneer-flash-board-shorts",
+  "variant": "3XL",
+  "sku": "7445402_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339030560954": {
+  "handle": "hold-fast-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "9730723_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339030593722": {
+  "handle": "hold-fast-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "9730723_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339077222586": {
+  "handle": "release-the-kraken-swim-trunks",
+  "variant": "2XL",
+  "sku": "3264757_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339077255354": {
+  "handle": "release-the-kraken-swim-trunks",
+  "variant": "3XL",
+  "sku": "3264757_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339084693690": {
+  "handle": "guiding-light-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "4046110_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339084726458": {
+  "handle": "guiding-light-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "4046110_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339088593082": {
+  "handle": "release-the-kraken-board-shorts",
+  "variant": "2XL",
+  "sku": "1690821_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339088625850": {
+  "handle": "release-the-kraken-board-shorts",
+  "variant": "3XL",
+  "sku": "1690821_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339089445050": {
+  "handle": "night-squall-swim-trunks",
+  "variant": "2XL",
+  "sku": "4564921_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339089477818": {
+  "handle": "night-squall-swim-trunks",
+  "variant": "3XL",
+  "sku": "4564921_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339090198714": {
+  "handle": "jelly-bloom-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "8727792_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339090231482": {
+  "handle": "jelly-bloom-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "8727792_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339091476666": {
+  "handle": "night-squall-board-shorts",
+  "variant": "2XL",
+  "sku": "6786866_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339091509434": {
+  "handle": "night-squall-board-shorts",
+  "variant": "3XL",
+  "sku": "6786866_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339094393018": {
+  "handle": "anglerfish-swim-trunks",
+  "variant": "2XL",
+  "sku": "1284354_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339094425786": {
+  "handle": "anglerfish-swim-trunks",
+  "variant": "3XL",
+  "sku": "1284354_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339102421178": {
+  "handle": "pilot-fish-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "6814328_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339102453946": {
+  "handle": "pilot-fish-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "6814328_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339115364538": {
+  "handle": "anglerfish-board-shorts",
+  "variant": "2XL",
+  "sku": "5988680_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339115397306": {
+  "handle": "anglerfish-board-shorts",
+  "variant": "3XL",
+  "sku": "5988680_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339127685306": {
+  "handle": "shark-patrol-swim-trunks",
+  "variant": "2XL",
+  "sku": "8973296_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339127718074": {
+  "handle": "shark-patrol-swim-trunks",
+  "variant": "3XL",
+  "sku": "8973296_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339132698810": {
+  "handle": "anemone-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "7289596_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339132731578": {
+  "handle": "anemone-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "7289596_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339135779002": {
+  "handle": "shark-patrol-board-shorts",
+  "variant": "2XL",
+  "sku": "9662764_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339135811770": {
+  "handle": "shark-patrol-board-shorts",
+  "variant": "3XL",
+  "sku": "9662764_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339141120186": {
+  "handle": "x-marks-the-spot-board-shorts",
+  "variant": "2XL",
+  "sku": "7549069_46365",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339141152954": {
+  "handle": "x-marks-the-spot-board-shorts",
+  "variant": "3XL",
+  "sku": "7549069_46367",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339151999162": {
+  "handle": "clownfish-swim-trunks",
+  "variant": "2XL",
+  "sku": "4783283_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339152031930": {
+  "handle": "clownfish-swim-trunks",
+  "variant": "3XL",
+  "sku": "4783283_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339157831866": {
+  "handle": "deco-siren-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1760055_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339157864634": {
+  "handle": "deco-siren-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1760055_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339164745914": {
+  "handle": "clownfish-board-shorts",
+  "variant": "2XL",
+  "sku": "4383337_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339164778682": {
+  "handle": "clownfish-board-shorts",
+  "variant": "3XL",
+  "sku": "4383337_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339193024698": {
+  "handle": "copper-helmet-swim-trunks",
+  "variant": "2XL",
+  "sku": "8113753_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339193057466": {
+  "handle": "copper-helmet-swim-trunks",
+  "variant": "3XL",
+  "sku": "8113753_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339271536826": {
+  "handle": "the-loot-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "3878911_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339271569594": {
+  "handle": "the-loot-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "3878911_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339347132602": {
+  "handle": "copper-helmet-board-shorts",
+  "variant": "2XL",
+  "sku": "7876440_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339347165370": {
+  "handle": "copper-helmet-board-shorts",
+  "variant": "3XL",
+  "sku": "7876440_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339362730170": {
+  "handle": "x-marks-the-spot-swim-trunks",
+  "variant": "2XL",
+  "sku": "8723241_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339362762938": {
+  "handle": "x-marks-the-spot-swim-trunks",
+  "variant": "3XL",
+  "sku": "8723241_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339363483834": {
+  "handle": "moon-phases-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1428007_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339363516602": {
+  "handle": "moon-phases-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1428007_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339368857786": {
+  "handle": "great-wave-swim-trunks",
+  "variant": "2XL",
+  "sku": "2262977_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339368890554": {
+  "handle": "great-wave-swim-trunks",
+  "variant": "3XL",
+  "sku": "2262977_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339376558266": {
+  "handle": "coral-garden-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "7759550_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339376591034": {
+  "handle": "coral-garden-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "7759550_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339380162746": {
+  "handle": "great-wave-board-shorts",
+  "variant": "2XL",
+  "sku": "8139050_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339380195514": {
+  "handle": "great-wave-board-shorts",
+  "variant": "3XL",
+  "sku": "8139050_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339383767226": {
+  "handle": "octopus-swim-trunks",
+  "variant": "2XL",
+  "sku": "1845334_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339383799994": {
+  "handle": "octopus-swim-trunks",
+  "variant": "3XL",
+  "sku": "1845334_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339385733306": {
+  "handle": "hibiscus-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "8721901_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339385766074": {
+  "handle": "hibiscus-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "8721901_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339394482362": {
+  "handle": "octopus-board-shorts",
+  "variant": "2XL",
+  "sku": "7276701_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339394515130": {
+  "handle": "octopus-board-shorts",
+  "variant": "3XL",
+  "sku": "7276701_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339402215610": {
+  "handle": "tiki-bar-swim-trunks",
+  "variant": "2XL",
+  "sku": "6943967_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339402248378": {
+  "handle": "tiki-bar-swim-trunks",
+  "variant": "3XL",
+  "sku": "6943967_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339403034810": {
+  "handle": "plankton-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "4501101_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339403067578": {
+  "handle": "plankton-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "4501101_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339405590714": {
+  "handle": "tiki-bar-board-shorts",
+  "variant": "2XL",
+  "sku": "6549771_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339405623482": {
+  "handle": "tiki-bar-board-shorts",
+  "variant": "3XL",
+  "sku": "6549771_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339407196346": {
+  "handle": "manta-swim-trunks",
+  "variant": "2XL",
+  "sku": "8635646_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339407229114": {
+  "handle": "manta-swim-trunks",
+  "variant": "3XL",
+  "sku": "8635646_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339410342074": {
+  "handle": "manta-board-shorts",
+  "variant": "2XL",
+  "sku": "6118895_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339410374842": {
+  "handle": "manta-board-shorts",
+  "variant": "3XL",
+  "sku": "6118895_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339413684410": {
+  "handle": "selkie-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "2731482_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339413717178": {
+  "handle": "selkie-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "2731482_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339416633530": {
+  "handle": "longship-swim-trunks",
+  "variant": "2XL",
+  "sku": "4038411_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339416666298": {
+  "handle": "longship-swim-trunks",
+  "variant": "3XL",
+  "sku": "4038411_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339419943098": {
+  "handle": "nile-lotus-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "5686378_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339419975866": {
+  "handle": "nile-lotus-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "5686378_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339422105786": {
+  "handle": "longship-board-shorts",
+  "variant": "2XL",
+  "sku": "3575826_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339422138554": {
+  "handle": "longship-board-shorts",
+  "variant": "3XL",
+  "sku": "3575826_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339428659386": {
+  "handle": "black-figure-swim-trunks",
+  "variant": "2XL",
+  "sku": "6820108_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339428692154": {
+  "handle": "black-figure-swim-trunks",
+  "variant": "3XL",
+  "sku": "6820108_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339436064954": {
+  "handle": "nebula-jelly-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "8547757_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339436097722": {
+  "handle": "nebula-jelly-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "8547757_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339447337146": {
+  "handle": "black-figure-board-shorts",
+  "variant": "2XL",
+  "sku": "2781482_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339447369914": {
+  "handle": "black-figure-board-shorts",
+  "variant": "3XL",
+  "sku": "2781482_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339451433146": {
+  "handle": "astro-diver-swim-trunks",
+  "variant": "2XL",
+  "sku": "9095205_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339451465914": {
+  "handle": "astro-diver-swim-trunks",
+  "variant": "3XL",
+  "sku": "9095205_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339452448954": {
+  "handle": "the-letter-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "2521114_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339452481722": {
+  "handle": "the-letter-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "2521114_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339454185658": {
+  "handle": "koi-peony-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "3723663_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339454218426": {
+  "handle": "koi-peony-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "3723663_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339455856826": {
+  "handle": "astro-diver-board-shorts",
+  "variant": "2XL",
+  "sku": "9212499_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339455889594": {
+  "handle": "astro-diver-board-shorts",
+  "variant": "3XL",
+  "sku": "9212499_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339457855674": {
+  "handle": "sea-dragon-swim-trunks",
+  "variant": "2XL",
+  "sku": "4476932_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339457888442": {
+  "handle": "sea-dragon-swim-trunks",
+  "variant": "3XL",
+  "sku": "4476932_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339459985594": {
+  "handle": "the-bottle-swim-trunks",
+  "variant": "2XL",
+  "sku": "9861448_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339460018362": {
+  "handle": "the-bottle-swim-trunks",
+  "variant": "3XL",
+  "sku": "9861448_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339462312122": {
+  "handle": "sea-fan-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "9623379_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339462344890": {
+  "handle": "sea-fan-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "9623379_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339464048826": {
+  "handle": "sea-dragon-board-shorts",
+  "variant": "2XL",
+  "sku": "6588594_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339464081594": {
+  "handle": "sea-dragon-board-shorts",
+  "variant": "3XL",
+  "sku": "6588594_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339467653306": {
+  "handle": "the-bottle-board-shorts",
+  "variant": "2XL",
+  "sku": "7279338_46365",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339467686074": {
+  "handle": "the-bottle-board-shorts",
+  "variant": "3XL",
+  "sku": "7279338_46367",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339469979834": {
+  "handle": "la-sirena-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1933274_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339470012602": {
+  "handle": "la-sirena-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1933274_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339472371898": {
+  "handle": "lionfish-swim-trunks",
+  "variant": "2XL",
+  "sku": "6168917_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339472404666": {
+  "handle": "lionfish-swim-trunks",
+  "variant": "3XL",
+  "sku": "6168917_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339476795578": {
+  "handle": "skeleton-divers-swim-trunks",
+  "variant": "2XL",
+  "sku": "9951831_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339476828346": {
+  "handle": "skeleton-divers-swim-trunks",
+  "variant": "3XL",
+  "sku": "9951831_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339478335674": {
+  "handle": "star-chart-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "4785214_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339478368442": {
+  "handle": "star-chart-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "4785214_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339482890426": {
+  "handle": "lionfish-board-shorts",
+  "variant": "2XL",
+  "sku": "2669089_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339482923194": {
+  "handle": "lionfish-board-shorts",
+  "variant": "3XL",
+  "sku": "2669089_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339490328762": {
+  "handle": "skeleton-divers-board-shorts",
+  "variant": "2XL",
+  "sku": "7185586_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339490361530": {
+  "handle": "skeleton-divers-board-shorts",
+  "variant": "3XL",
+  "sku": "7185586_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339494457530": {
+  "handle": "the-reef-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "2799079_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339494490298": {
+  "handle": "the-reef-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "2799079_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339499339962": {
+  "handle": "whale-shark-swim-trunks",
+  "variant": "2XL",
+  "sku": "3830230_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339499372730": {
+  "handle": "whale-shark-swim-trunks",
+  "variant": "3XL",
+  "sku": "3830230_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339500454074": {
+  "handle": "moon-jelly-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "3236357_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339500486842": {
+  "handle": "moon-jelly-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "3236357_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339506188474": {
+  "handle": "the-wreck-swim-trunks",
+  "variant": "2XL",
+  "sku": "4292780_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339506221242": {
+  "handle": "the-wreck-swim-trunks",
+  "variant": "3XL",
+  "sku": "4292780_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339510907066": {
+  "handle": "whale-shark-board-shorts",
+  "variant": "2XL",
+  "sku": "2024193_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339510939834": {
+  "handle": "whale-shark-board-shorts",
+  "variant": "3XL",
+  "sku": "2024193_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339516838074": {
+  "handle": "turtle-shell-swim-trunks",
+  "variant": "2XL",
+  "sku": "4313258_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339516870842": {
+  "handle": "turtle-shell-swim-trunks",
+  "variant": "3XL",
+  "sku": "4313258_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339519525050": {
+  "handle": "the-wreck-board-shorts",
+  "variant": "2XL",
+  "sku": "9201381_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339519557818": {
+  "handle": "the-wreck-board-shorts",
+  "variant": "3XL",
+  "sku": "9201381_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339520999610": {
+  "handle": "aurora-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1632459_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339521032378": {
+  "handle": "aurora-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1632459_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339526734010": {
+  "handle": "bait-ball-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "6439390_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339526766778": {
+  "handle": "bait-ball-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "6439390_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339530600634": {
+  "handle": "turtle-shell-board-shorts",
+  "variant": "2XL",
+  "sku": "4308681_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339530633402": {
+  "handle": "turtle-shell-board-shorts",
+  "variant": "3XL",
+  "sku": "4308681_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339540758714": {
+  "handle": "narwhal-swim-trunks",
+  "variant": "2XL",
+  "sku": "6416934_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339540791482": {
+  "handle": "narwhal-swim-trunks",
+  "variant": "3XL",
+  "sku": "6416934_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339545477306": {
+  "handle": "hammerhead-school-swim-trunks",
+  "variant": "2XL",
+  "sku": "1102199_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339545510074": {
+  "handle": "hammerhead-school-swim-trunks",
+  "variant": "3XL",
+  "sku": "1102199_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339547771066": {
+  "handle": "clockwork-reef-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "9686205_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339547803834": {
+  "handle": "clockwork-reef-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "9686205_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339553603770": {
+  "handle": "narwhal-board-shorts",
+  "variant": "2XL",
+  "sku": "5923679_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339553636538": {
+  "handle": "narwhal-board-shorts",
+  "variant": "3XL",
+  "sku": "5923679_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339561599162": {
+  "handle": "caustics-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "3635692_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339561631930": {
+  "handle": "caustics-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "3635692_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339564843194": {
+  "handle": "hammerhead-school-board-shorts",
+  "variant": "2XL",
+  "sku": "3370314_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339564875962": {
+  "handle": "hammerhead-school-board-shorts",
+  "variant": "3XL",
+  "sku": "3370314_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339569070266": {
+  "handle": "brass-sub-swim-trunks",
+  "variant": "2XL",
+  "sku": "2868525_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339569103034": {
+  "handle": "brass-sub-swim-trunks",
+  "variant": "3XL",
+  "sku": "2868525_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339570675898": {
+  "handle": "blue-rings-swim-trunks",
+  "variant": "2XL",
+  "sku": "7979228_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339570708666": {
+  "handle": "blue-rings-swim-trunks",
+  "variant": "3XL",
+  "sku": "7979228_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339577393338": {
+  "handle": "got-away-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "8514466_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339577426106": {
+  "handle": "got-away-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "8514466_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339581227194": {
+  "handle": "brass-sub-board-shorts",
+  "variant": "2XL",
+  "sku": "5582250_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339581259962": {
+  "handle": "brass-sub-board-shorts",
+  "variant": "3XL",
+  "sku": "5582250_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339584078010": {
+  "handle": "seagrass-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "4169623_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339584110778": {
+  "handle": "seagrass-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "4169623_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339588337850": {
+  "handle": "blue-rings-board-shorts",
+  "variant": "2XL",
+  "sku": "1154192_46365",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339588370618": {
+  "handle": "blue-rings-board-shorts",
+  "variant": "3XL",
+  "sku": "1154192_46367",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339592695994": {
+  "handle": "the-lure-swim-trunks",
+  "variant": "2XL",
+  "sku": "4043359_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339592728762": {
+  "handle": "the-lure-swim-trunks",
+  "variant": "3XL",
+  "sku": "4043359_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339598299322": {
+  "handle": "seahorse-swim-trunks",
+  "variant": "2XL",
+  "sku": "5848977_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339598332090": {
+  "handle": "seahorse-swim-trunks",
+  "variant": "3XL",
+  "sku": "5848977_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339599642810": {
+  "handle": "lemon-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "5575003_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339599675578": {
+  "handle": "lemon-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "5575003_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339604132026": {
+  "handle": "the-lure-board-shorts",
+  "variant": "2XL",
+  "sku": "6981620_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339604164794": {
+  "handle": "the-lure-board-shorts",
+  "variant": "3XL",
+  "sku": "6981620_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339606753466": {
+  "handle": "seahorse-board-shorts",
+  "variant": "2XL",
+  "sku": "8568177_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339606786234": {
+  "handle": "seahorse-board-shorts",
+  "variant": "3XL",
+  "sku": "8568177_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339610325178": {
+  "handle": "lobster-swim-trunks",
+  "variant": "2XL",
+  "sku": "4810665_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339610357946": {
+  "handle": "lobster-swim-trunks",
+  "variant": "3XL",
+  "sku": "4810665_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339616420026": {
+  "handle": "pearl-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "8246884_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339616452794": {
+  "handle": "pearl-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "8246884_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339619565754": {
+  "handle": "lobster-board-shorts",
+  "variant": "2XL",
+  "sku": "9281016_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339619598522": {
+  "handle": "lobster-board-shorts",
+  "variant": "3XL",
+  "sku": "9281016_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339625562298": {
+  "handle": "oyster-swim-trunks",
+  "variant": "2XL",
+  "sku": "3360033_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339625595066": {
+  "handle": "oyster-swim-trunks",
+  "variant": "3XL",
+  "sku": "3360033_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339629559994": {
+  "handle": "oyster-board-shorts",
+  "variant": "2XL",
+  "sku": "5356027_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339629592762": {
+  "handle": "oyster-board-shorts",
+  "variant": "3XL",
+  "sku": "5356027_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339633590458": {
+  "handle": "sea-star-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1707120_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339633623226": {
+  "handle": "sea-star-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1707120_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339639783610": {
+  "handle": "urchin-swim-trunks",
+  "variant": "2XL",
+  "sku": "5542101_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339639816378": {
+  "handle": "urchin-swim-trunks",
+  "variant": "3XL",
+  "sku": "5542101_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339643551930": {
+  "handle": "urchin-board-shorts",
+  "variant": "2XL",
+  "sku": "2927329_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339643584698": {
+  "handle": "urchin-board-shorts",
+  "variant": "3XL",
+  "sku": "2927329_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339647320250": {
+  "handle": "flamingo-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "8291607_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339647353018": {
+  "handle": "flamingo-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "8291607_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339651383482": {
+  "handle": "gator-swim-trunks",
+  "variant": "2XL",
+  "sku": "6721027_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339651416250": {
+  "handle": "gator-swim-trunks",
+  "variant": "3XL",
+  "sku": "6721027_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339652759738": {
+  "handle": "ink-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "3874152_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339652792506": {
+  "handle": "ink-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "3874152_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339658494138": {
+  "handle": "gator-board-shorts",
+  "variant": "2XL",
+  "sku": "7913487_46365",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339658526906": {
+  "handle": "gator-board-shorts",
+  "variant": "3XL",
+  "sku": "7913487_46367",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339660689594": {
+  "handle": "reef-squid-swim-trunks",
+  "variant": "2XL",
+  "sku": "9283922_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339660722362": {
+  "handle": "reef-squid-swim-trunks",
+  "variant": "3XL",
+  "sku": "9283922_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339667079354": {
+  "handle": "reef-squid-board-shorts",
+  "variant": "2XL",
+  "sku": "5214519_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339667112122": {
+  "handle": "reef-squid-board-shorts",
+  "variant": "3XL",
+  "sku": "5214519_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339671208122": {
+  "handle": "kelp-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "5568245_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339671240890": {
+  "handle": "kelp-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "5568245_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339674484922": {
+  "handle": "otter-raft-swim-trunks",
+  "variant": "2XL",
+  "sku": "2114028_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339674517690": {
+  "handle": "otter-raft-swim-trunks",
+  "variant": "3XL",
+  "sku": "2114028_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339676713146": {
+  "handle": "sailor-knots-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1408849_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339676745914": {
+  "handle": "sailor-knots-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1408849_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339685003450": {
+  "handle": "otter-raft-board-shorts",
+  "variant": "2XL",
+  "sku": "4573265_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339685036218": {
+  "handle": "otter-raft-board-shorts",
+  "variant": "3XL",
+  "sku": "4573265_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339688018106": {
+  "handle": "anchor-chain-swim-trunks",
+  "variant": "2XL",
+  "sku": "4771222_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339688050874": {
+  "handle": "anchor-chain-swim-trunks",
+  "variant": "3XL",
+  "sku": "4771222_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339690115258": {
+  "handle": "signal-flags-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "6955371_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339690148026": {
+  "handle": "signal-flags-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "6955371_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339694670010": {
+  "handle": "anchor-chain-board-shorts",
+  "variant": "2XL",
+  "sku": "6018037_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339694702778": {
+  "handle": "anchor-chain-board-shorts",
+  "variant": "3XL",
+  "sku": "6018037_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339697946810": {
+  "handle": "sea-chart-swim-trunks",
+  "variant": "2XL",
+  "sku": "4701901_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339697979578": {
+  "handle": "sea-chart-swim-trunks",
+  "variant": "3XL",
+  "sku": "4701901_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339703910586": {
+  "handle": "bubbles-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "1959786_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339703943354": {
+  "handle": "bubbles-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "1959786_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339708006586": {
+  "handle": "dive-gauges-swim-trunks",
+  "variant": "2XL",
+  "sku": "9001723_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339708039354": {
+  "handle": "dive-gauges-swim-trunks",
+  "variant": "3XL",
+  "sku": "9001723_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339713544378": {
+  "handle": "sea-chart-board-shorts",
+  "variant": "2XL",
+  "sku": "8720864_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339713577146": {
+  "handle": "sea-chart-board-shorts",
+  "variant": "3XL",
+  "sku": "8720864_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339715379386": {
+  "handle": "sea-glass-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "5950096_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339715412154": {
+  "handle": "sea-glass-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "5950096_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339716985018": {
+  "handle": "dive-gauges-board-shorts",
+  "variant": "2XL",
+  "sku": "3187966_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339717017786": {
+  "handle": "dive-gauges-board-shorts",
+  "variant": "3XL",
+  "sku": "3187966_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339719049402": {
+  "handle": "shark-teeth-swim-trunks",
+  "variant": "2XL",
+  "sku": "9847588_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339719082170": {
+  "handle": "shark-teeth-swim-trunks",
+  "variant": "3XL",
+  "sku": "9847588_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339720327354": {
+  "handle": "batik-bloom-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "3055861_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339720360122": {
+  "handle": "batik-bloom-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "3055861_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339723669690": {
+  "handle": "shark-teeth-board-shorts",
+  "variant": "2XL",
+  "sku": "4259210_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339723702458": {
+  "handle": "shark-teeth-board-shorts",
+  "variant": "3XL",
+  "sku": "4259210_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339908546746": {
+  "handle": "batik-tide-swim-trunks",
+  "variant": "2XL",
+  "sku": "2736057_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339908579514": {
+  "handle": "batik-tide-swim-trunks",
+  "variant": "3XL",
+  "sku": "2736057_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339924897978": {
+  "handle": "fan-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "6037661_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339924930746": {
+  "handle": "fan-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "6037661_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339932991674": {
+  "handle": "batik-tide-board-shorts",
+  "variant": "2XL",
+  "sku": "6847969_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339933024442": {
+  "handle": "batik-tide-board-shorts",
+  "variant": "3XL",
+  "sku": "6847969_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339938169018": {
+  "handle": "spanish-dancer-swim-trunks",
+  "variant": "2XL",
+  "sku": "7664289_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339938201786": {
+  "handle": "spanish-dancer-swim-trunks",
+  "variant": "3XL",
+  "sku": "7664289_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339943444666": {
+  "handle": "spanish-dancer-board-shorts",
+  "variant": "2XL",
+  "sku": "6100928_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339943477434": {
+  "handle": "spanish-dancer-board-shorts",
+  "variant": "3XL",
+  "sku": "6100928_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51339948196026": {
+  "handle": "cleaner-shrimp-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "8396474_9019",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51339948228794": {
+  "handle": "cleaner-shrimp-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "8396474_9020",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51339952980154": {
+  "handle": "moray-swim-trunks",
+  "variant": "2XL",
+  "sku": "7787628_14642",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51339953012922": {
+  "handle": "moray-swim-trunks",
+  "variant": "3XL",
+  "sku": "7787628_14643",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51339955077306": {
+  "handle": "moray-board-shorts",
+  "variant": "2XL",
+  "sku": "3023068_46364",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51339955110074": {
+  "handle": "moray-board-shorts",
+  "variant": "3XL",
+  "sku": "3023068_46366",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51360404537530": {
+  "handle": "mermaid-treasury-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "1527689_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360404570298": {
+  "handle": "mermaid-treasury-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "1527689_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360413286586": {
+  "handle": "mermaid-treasury-string-bikini",
+  "variant": "2XL",
+  "sku": "5382645_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360413319354": {
+  "handle": "mermaid-treasury-string-bikini",
+  "variant": "3XL",
+  "sku": "5382645_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360427540666": {
+  "handle": "pilot-fish-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "9704999_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360427573434": {
+  "handle": "pilot-fish-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "9704999_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360435372218": {
+  "handle": "mermaid-treasury-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "4635819_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360435404986": {
+  "handle": "mermaid-treasury-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "4635819_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360439730362": {
+  "handle": "hold-fast-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "2878854_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360439763130": {
+  "handle": "hold-fast-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "2878854_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360447922362": {
+  "handle": "hold-fast-string-bikini",
+  "variant": "2XL",
+  "sku": "3013838_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360447955130": {
+  "handle": "hold-fast-string-bikini",
+  "variant": "3XL",
+  "sku": "3013838_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360454017210": {
+  "handle": "hold-fast-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "6474962_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360454049978": {
+  "handle": "hold-fast-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "6474962_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360460406970": {
+  "handle": "guiding-light-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5013806_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360460439738": {
+  "handle": "guiding-light-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5013806_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360469582010": {
+  "handle": "guiding-light-string-bikini",
+  "variant": "2XL",
+  "sku": "9558026_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360469614778": {
+  "handle": "guiding-light-string-bikini",
+  "variant": "3XL",
+  "sku": "9558026_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360478986426": {
+  "handle": "guiding-light-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "5127355_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360479019194": {
+  "handle": "guiding-light-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "5127355_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360483082426": {
+  "handle": "jelly-bloom-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8112281_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360483115194": {
+  "handle": "jelly-bloom-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8112281_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360490356922": {
+  "handle": "jelly-bloom-string-bikini",
+  "variant": "2XL",
+  "sku": "3088831_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360490389690": {
+  "handle": "jelly-bloom-string-bikini",
+  "variant": "3XL",
+  "sku": "3088831_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360496713914": {
+  "handle": "jelly-bloom-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1480275_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360496746682": {
+  "handle": "jelly-bloom-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1480275_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360504152250": {
+  "handle": "pilot-fish-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5685325_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360504185018": {
+  "handle": "pilot-fish-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5685325_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360512278714": {
+  "handle": "pilot-fish-string-bikini",
+  "variant": "2XL",
+  "sku": "4012252_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360512311482": {
+  "handle": "pilot-fish-string-bikini",
+  "variant": "3XL",
+  "sku": "4012252_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360520831162": {
+  "handle": "anemone-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "9922058_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360520863930": {
+  "handle": "anemone-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "9922058_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360528007354": {
+  "handle": "anemone-string-bikini",
+  "variant": "2XL",
+  "sku": "7613709_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360528040122": {
+  "handle": "anemone-string-bikini",
+  "variant": "3XL",
+  "sku": "7613709_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360539345082": {
+  "handle": "anemone-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "3364908_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360539377850": {
+  "handle": "anemone-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "3364908_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360544850106": {
+  "handle": "deco-siren-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5810388_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360544882874": {
+  "handle": "deco-siren-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5810388_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360553173178": {
+  "handle": "deco-siren-string-bikini",
+  "variant": "2XL",
+  "sku": "8007546_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360553205946": {
+  "handle": "deco-siren-string-bikini",
+  "variant": "3XL",
+  "sku": "8007546_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360559759546": {
+  "handle": "deco-siren-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "6653332_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360559792314": {
+  "handle": "deco-siren-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "6653332_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360565199034": {
+  "handle": "the-loot-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "9819635_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360565231802": {
+  "handle": "the-loot-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "9819635_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360565657786": {
+  "handle": "the-loot-string-bikini",
+  "variant": "2XL",
+  "sku": "1616930_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360565690554": {
+  "handle": "the-loot-string-bikini",
+  "variant": "3XL",
+  "sku": "1616930_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360566247610": {
+  "handle": "the-loot-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "5276683_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360566280378": {
+  "handle": "the-loot-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "5276683_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360566870202": {
+  "handle": "moon-phases-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5395149_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360566902970": {
+  "handle": "moon-phases-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5395149_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360567492794": {
+  "handle": "moon-phases-string-bikini",
+  "variant": "2XL",
+  "sku": "4390383_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360567525562": {
+  "handle": "moon-phases-string-bikini",
+  "variant": "3XL",
+  "sku": "4390383_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360568049850": {
+  "handle": "moon-phases-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "9913462_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360568082618": {
+  "handle": "moon-phases-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "9913462_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360568705210": {
+  "handle": "coral-garden-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "6503431_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360568737978": {
+  "handle": "coral-garden-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "6503431_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360569491642": {
+  "handle": "coral-garden-string-bikini",
+  "variant": "2XL",
+  "sku": "4628333_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360569524410": {
+  "handle": "coral-garden-string-bikini",
+  "variant": "3XL",
+  "sku": "4628333_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360570048698": {
+  "handle": "coral-garden-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1857546_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360570081466": {
+  "handle": "coral-garden-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1857546_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360570507450": {
+  "handle": "hibiscus-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8125635_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360570540218": {
+  "handle": "hibiscus-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8125635_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360573227194": {
+  "handle": "hibiscus-string-bikini",
+  "variant": "2XL",
+  "sku": "9353056_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360573259962": {
+  "handle": "hibiscus-string-bikini",
+  "variant": "3XL",
+  "sku": "9353056_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360578928826": {
+  "handle": "hibiscus-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "3691579_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360578961594": {
+  "handle": "hibiscus-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "3691579_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360583188666": {
+  "handle": "plankton-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "1937064_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360583221434": {
+  "handle": "plankton-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "1937064_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360590364858": {
+  "handle": "plankton-string-bikini",
+  "variant": "2XL",
+  "sku": "9512444_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360590397626": {
+  "handle": "plankton-string-bikini",
+  "variant": "3XL",
+  "sku": "9512444_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360593477818": {
+  "handle": "plankton-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1278126_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360593510586": {
+  "handle": "plankton-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1278126_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360600916154": {
+  "handle": "selkie-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "9475167_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360600948922": {
+  "handle": "selkie-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "9475167_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360612843706": {
+  "handle": "selkie-string-bikini",
+  "variant": "2XL",
+  "sku": "3599217_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360612876474": {
+  "handle": "selkie-string-bikini",
+  "variant": "3XL",
+  "sku": "3599217_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360622674106": {
+  "handle": "selkie-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "6131524_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360622706874": {
+  "handle": "selkie-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "6131524_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360636502202": {
+  "handle": "nile-lotus-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "3928615_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360636534970": {
+  "handle": "nile-lotus-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "3928615_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360645611706": {
+  "handle": "nile-lotus-string-bikini",
+  "variant": "2XL",
+  "sku": "5727265_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360645644474": {
+  "handle": "nile-lotus-string-bikini",
+  "variant": "3XL",
+  "sku": "5727265_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360655147194": {
+  "handle": "nile-lotus-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "8105461_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360655179962": {
+  "handle": "nile-lotus-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "8105461_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360667631802": {
+  "handle": "nebula-jelly-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8726741_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360667664570": {
+  "handle": "nebula-jelly-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8726741_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360679559354": {
+  "handle": "nebula-jelly-string-bikini",
+  "variant": "2XL",
+  "sku": "9245780_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360679592122": {
+  "handle": "nebula-jelly-string-bikini",
+  "variant": "3XL",
+  "sku": "9245780_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360695058618": {
+  "handle": "nebula-jelly-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "8803367_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360695091386": {
+  "handle": "nebula-jelly-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "8803367_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360708591802": {
+  "handle": "koi-peony-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "7110681_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360708624570": {
+  "handle": "koi-peony-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "7110681_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360722256058": {
+  "handle": "koi-peony-string-bikini",
+  "variant": "2XL",
+  "sku": "8929283_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360722288826": {
+  "handle": "koi-peony-string-bikini",
+  "variant": "3XL",
+  "sku": "8929283_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360735166650": {
+  "handle": "koi-peony-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "6839448_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360735199418": {
+  "handle": "koi-peony-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "6839448_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360747716794": {
+  "handle": "la-sirena-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8813208_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360747749562": {
+  "handle": "la-sirena-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8813208_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360756629690": {
+  "handle": "la-sirena-string-bikini",
+  "variant": "2XL",
+  "sku": "1699970_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360756662458": {
+  "handle": "la-sirena-string-bikini",
+  "variant": "3XL",
+  "sku": "1699970_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360765018298": {
+  "handle": "la-sirena-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "9356213_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360765051066": {
+  "handle": "la-sirena-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "9356213_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360773341370": {
+  "handle": "the-reef-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5687844_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360773374138": {
+  "handle": "the-reef-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5687844_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360779403450": {
+  "handle": "the-reef-string-bikini",
+  "variant": "2XL",
+  "sku": "7663470_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360779436218": {
+  "handle": "the-reef-string-bikini",
+  "variant": "3XL",
+  "sku": "7663470_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360786612410": {
+  "handle": "the-reef-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "3767706_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360786645178": {
+  "handle": "the-reef-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "3767706_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360791003322": {
+  "handle": "aurora-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8144106_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360791036090": {
+  "handle": "aurora-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8144106_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360795623610": {
+  "handle": "aurora-string-bikini",
+  "variant": "2XL",
+  "sku": "1821298_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360795656378": {
+  "handle": "aurora-string-bikini",
+  "variant": "3XL",
+  "sku": "1821298_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360800669882": {
+  "handle": "aurora-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "5261450_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360800702650": {
+  "handle": "aurora-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "5261450_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360808698042": {
+  "handle": "clockwork-reef-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "6396616_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360808730810": {
+  "handle": "clockwork-reef-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "6396616_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360814006458": {
+  "handle": "clockwork-reef-string-bikini",
+  "variant": "2XL",
+  "sku": "9848110_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360814039226": {
+  "handle": "clockwork-reef-string-bikini",
+  "variant": "3XL",
+  "sku": "9848110_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360819609786": {
+  "handle": "clockwork-reef-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "3125883_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360819642554": {
+  "handle": "clockwork-reef-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "3125883_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360825934010": {
+  "handle": "got-away-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "9157672_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360825966778": {
+  "handle": "got-away-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "9157672_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360835764410": {
+  "handle": "got-away-string-bikini",
+  "variant": "2XL",
+  "sku": "1252981_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360835797178": {
+  "handle": "got-away-string-bikini",
+  "variant": "3XL",
+  "sku": "1252981_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360846119098": {
+  "handle": "got-away-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1748707_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360846151866": {
+  "handle": "got-away-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1748707_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360854016186": {
+  "handle": "the-letter-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "1747798_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360854048954": {
+  "handle": "the-letter-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "1747798_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360861520058": {
+  "handle": "the-letter-string-bikini",
+  "variant": "2XL",
+  "sku": "8786565_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360861552826": {
+  "handle": "the-letter-string-bikini",
+  "variant": "3XL",
+  "sku": "8786565_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360874037434": {
+  "handle": "the-letter-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "5051569_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360874070202": {
+  "handle": "the-letter-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "5051569_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360882917562": {
+  "handle": "sea-fan-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "4739643_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360882950330": {
+  "handle": "sea-fan-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "4739643_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360888750266": {
+  "handle": "sea-fan-string-bikini",
+  "variant": "2XL",
+  "sku": "9587968_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360888783034": {
+  "handle": "sea-fan-string-bikini",
+  "variant": "3XL",
+  "sku": "9587968_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360889274554": {
+  "handle": "sea-fan-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "8866543_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360889307322": {
+  "handle": "sea-fan-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "8866543_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360889897146": {
+  "handle": "star-chart-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "1910309_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360889929914": {
+  "handle": "star-chart-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "1910309_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360891470010": {
+  "handle": "star-chart-string-bikini",
+  "variant": "2XL",
+  "sku": "3490749_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360891502778": {
+  "handle": "star-chart-string-bikini",
+  "variant": "3XL",
+  "sku": "3490749_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360891994298": {
+  "handle": "star-chart-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "9969746_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360892027066": {
+  "handle": "star-chart-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "9969746_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360892420282": {
+  "handle": "moon-jelly-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "9330708_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360892453050": {
+  "handle": "moon-jelly-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "9330708_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360892780730": {
+  "handle": "moon-jelly-string-bikini",
+  "variant": "2XL",
+  "sku": "9849101_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360892813498": {
+  "handle": "moon-jelly-string-bikini",
+  "variant": "3XL",
+  "sku": "9849101_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360893239482": {
+  "handle": "moon-jelly-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1319229_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360893272250": {
+  "handle": "moon-jelly-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1319229_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360893698234": {
+  "handle": "bait-ball-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "4326184_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360893731002": {
+  "handle": "bait-ball-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "4326184_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360894058682": {
+  "handle": "bait-ball-string-bikini",
+  "variant": "2XL",
+  "sku": "9545540_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360894091450": {
+  "handle": "bait-ball-string-bikini",
+  "variant": "3XL",
+  "sku": "9545540_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360894550202": {
+  "handle": "bait-ball-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "5323693_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360894582970": {
+  "handle": "bait-ball-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "5323693_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360894976186": {
+  "handle": "caustics-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "2441838_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360895008954": {
+  "handle": "caustics-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "2441838_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360895402170": {
+  "handle": "caustics-string-bikini",
+  "variant": "2XL",
+  "sku": "1396454_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360895434938": {
+  "handle": "caustics-string-bikini",
+  "variant": "3XL",
+  "sku": "1396454_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360895926458": {
+  "handle": "caustics-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "4014515_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360895959226": {
+  "handle": "caustics-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "4014515_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360896417978": {
+  "handle": "seagrass-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "4619325_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360896450746": {
+  "handle": "seagrass-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "4619325_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360897204410": {
+  "handle": "seagrass-string-bikini",
+  "variant": "2XL",
+  "sku": "3482061_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360897237178": {
+  "handle": "seagrass-string-bikini",
+  "variant": "3XL",
+  "sku": "3482061_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360897663162": {
+  "handle": "seagrass-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "2500653_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360897695930": {
+  "handle": "seagrass-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "2500653_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360898187450": {
+  "handle": "lemon-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "6981501_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360898220218": {
+  "handle": "lemon-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "6981501_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360898744506": {
+  "handle": "lemon-string-bikini",
+  "variant": "2XL",
+  "sku": "8211967_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360898777274": {
+  "handle": "lemon-string-bikini",
+  "variant": "3XL",
+  "sku": "8211967_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360899268794": {
+  "handle": "lemon-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1082078_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360899301562": {
+  "handle": "lemon-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1082078_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360899825850": {
+  "handle": "pearl-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5569860_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360899858618": {
+  "handle": "pearl-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5569860_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360900677818": {
+  "handle": "pearl-string-bikini",
+  "variant": "2XL",
+  "sku": "8178683_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360900710586": {
+  "handle": "pearl-string-bikini",
+  "variant": "3XL",
+  "sku": "8178683_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360901300410": {
+  "handle": "pearl-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "4285501_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360901333178": {
+  "handle": "pearl-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "4285501_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360901759162": {
+  "handle": "sea-star-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8424747_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360901791930": {
+  "handle": "sea-star-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8424747_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360902348986": {
+  "handle": "sea-star-string-bikini",
+  "variant": "2XL",
+  "sku": "8314971_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360902381754": {
+  "handle": "sea-star-string-bikini",
+  "variant": "3XL",
+  "sku": "8314971_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360902906042": {
+  "handle": "sea-star-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1740736_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360902938810": {
+  "handle": "sea-star-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1740736_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360903364794": {
+  "handle": "flamingo-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "9666099_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360903397562": {
+  "handle": "flamingo-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "9666099_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360904085690": {
+  "handle": "flamingo-string-bikini",
+  "variant": "2XL",
+  "sku": "8934519_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360904118458": {
+  "handle": "flamingo-string-bikini",
+  "variant": "3XL",
+  "sku": "8934519_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360905363642": {
+  "handle": "flamingo-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "6741060_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360905396410": {
+  "handle": "flamingo-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "6741060_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360906379450": {
+  "handle": "ink-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "9712178_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360906412218": {
+  "handle": "ink-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "9712178_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360907329722": {
+  "handle": "ink-string-bikini",
+  "variant": "2XL",
+  "sku": "9299567_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360907362490": {
+  "handle": "ink-string-bikini",
+  "variant": "3XL",
+  "sku": "9299567_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360908083386": {
+  "handle": "ink-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "3531977_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360908116154": {
+  "handle": "ink-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "3531977_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360909492410": {
+  "handle": "kelp-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "2803316_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360909525178": {
+  "handle": "kelp-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "2803316_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360910442682": {
+  "handle": "kelp-string-bikini",
+  "variant": "2XL",
+  "sku": "6194513_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360910475450": {
+  "handle": "kelp-string-bikini",
+  "variant": "3XL",
+  "sku": "6194513_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360912048314": {
+  "handle": "kelp-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "2822211_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360912081082": {
+  "handle": "kelp-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "2822211_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360913129658": {
+  "handle": "sailor-knots-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "2740750_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360913162426": {
+  "handle": "sailor-knots-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "2740750_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360914571450": {
+  "handle": "sailor-knots-string-bikini",
+  "variant": "2XL",
+  "sku": "7018942_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360914604218": {
+  "handle": "sailor-knots-string-bikini",
+  "variant": "3XL",
+  "sku": "7018942_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360916013242": {
+  "handle": "sailor-knots-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "6459515_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360916046010": {
+  "handle": "sailor-knots-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "6459515_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360918143162": {
+  "handle": "signal-flags-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8898226_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360918175930": {
+  "handle": "signal-flags-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8898226_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360921747642": {
+  "handle": "signal-flags-string-bikini",
+  "variant": "2XL",
+  "sku": "4798004_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360921780410": {
+  "handle": "signal-flags-string-bikini",
+  "variant": "3XL",
+  "sku": "4798004_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360925548730": {
+  "handle": "signal-flags-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "3189034_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360925581498": {
+  "handle": "signal-flags-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "3189034_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360926564538": {
+  "handle": "bubbles-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5504018_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360926597306": {
+  "handle": "bubbles-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5504018_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360927219898": {
+  "handle": "bubbles-string-bikini",
+  "variant": "2XL",
+  "sku": "4367850_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360927252666": {
+  "handle": "bubbles-string-bikini",
+  "variant": "3XL",
+  "sku": "4367850_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360928334010": {
+  "handle": "bubbles-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "1246729_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360928366778": {
+  "handle": "bubbles-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "1246729_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360929710266": {
+  "handle": "sea-glass-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5447341_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360929743034": {
+  "handle": "sea-glass-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5447341_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360931217594": {
+  "handle": "sea-glass-string-bikini",
+  "variant": "2XL",
+  "sku": "4793690_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360931250362": {
+  "handle": "sea-glass-string-bikini",
+  "variant": "3XL",
+  "sku": "4793690_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360932266170": {
+  "handle": "sea-glass-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "7374567_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360932298938": {
+  "handle": "sea-glass-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "7374567_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360933839034": {
+  "handle": "batik-bloom-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "8031133_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360933871802": {
+  "handle": "batik-bloom-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "8031133_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360935739578": {
+  "handle": "batik-bloom-string-bikini",
+  "variant": "2XL",
+  "sku": "4297409_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360935772346": {
+  "handle": "batik-bloom-string-bikini",
+  "variant": "3XL",
+  "sku": "4297409_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360937181370": {
+  "handle": "batik-bloom-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "9289955_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360937214138": {
+  "handle": "batik-bloom-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "9289955_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360941768890": {
+  "handle": "fan-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "5607446_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360941801658": {
+  "handle": "fan-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "5607446_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360946847930": {
+  "handle": "fan-string-bikini",
+  "variant": "2XL",
+  "sku": "2077920_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360946880698": {
+  "handle": "fan-string-bikini",
+  "variant": "3XL",
+  "sku": "2077920_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360953827514": {
+  "handle": "fan-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "6828517_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360953860282": {
+  "handle": "fan-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "6828517_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51360955138234": {
+  "handle": "cleaner-shrimp-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "6521976_12033",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51360955171002": {
+  "handle": "cleaner-shrimp-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "6521976_12034",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51360956383418": {
+  "handle": "cleaner-shrimp-string-bikini",
+  "variant": "2XL",
+  "sku": "1271531_16559",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51360956416186": {
+  "handle": "cleaner-shrimp-string-bikini",
+  "variant": "3XL",
+  "sku": "1271531_16560",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51360957792442": {
+  "handle": "cleaner-shrimp-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "2268201_22677",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51360957825210": {
+  "handle": "cleaner-shrimp-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "2268201_22678",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51377485381818": {
+  "handle": "make-it-yours-swim-shirt",
+  "variant": "Men's long sleeve / 3XL",
+  "sku": "DS-MYR-MLS-3XL",
+  "old": 80.0,
+  "new": 77.0
+ },
+ "51377485611194": {
+  "handle": "make-it-yours-swim-shirt",
+  "variant": "Women's long sleeve / 3XL",
+  "sku": "DS-MYR-WLS-3XL",
+  "old": 80.0,
+  "new": 77.0
+ },
+ "51377485840570": {
+  "handle": "make-it-yours-swim-shirt",
+  "variant": "Men's short sleeve / 2XL",
+  "sku": "DS-MYR-MSS-2XL",
+  "old": 69.0,
+  "new": 70.0
+ },
+ "51377485873338": {
+  "handle": "make-it-yours-swim-shirt",
+  "variant": "Men's short sleeve / 3XL",
+  "sku": "DS-MYR-MSS-3XL",
+  "old": 71.0,
+  "new": 70.0
+ },
+ "51457738309818": {
+  "handle": "mermaid-treasury-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-01-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457738571962": {
+  "handle": "mermaid-treasury-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-01-ROPD-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457757380794": {
+  "handle": "hold-fast-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-02-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457757642938": {
+  "handle": "guiding-light-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-03-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457757872314": {
+  "handle": "hold-fast-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-02-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457758101690": {
+  "handle": "guiding-light-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-03-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457758494906": {
+  "handle": "jelly-bloom-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-04-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457758822586": {
+  "handle": "jelly-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-04-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457759019194": {
+  "handle": "pilot-fish-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-05-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457759248570": {
+  "handle": "pilot-fish-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-05-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457759576250": {
+  "handle": "anemone-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-06-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457759936698": {
+  "handle": "anemone-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-06-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457760198842": {
+  "handle": "deco-siren-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-07-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457760395450": {
+  "handle": "deco-siren-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-07-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457761116346": {
+  "handle": "the-loot-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-08-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457761378490": {
+  "handle": "the-loot-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-08-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457761738938": {
+  "handle": "moon-phases-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-09-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457761968314": {
+  "handle": "moon-phases-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-09-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457762394298": {
+  "handle": "coral-garden-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-10-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457762590906": {
+  "handle": "coral-garden-ruffle-one-piece-swimsuit-all-over",
+  "variant": "2XL",
+  "sku": "DS-SWIM-10-ROPA-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457762951354": {
+  "handle": "hibiscus-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-11-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457763147962": {
+  "handle": "hibiscus-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-11-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457763541178": {
+  "handle": "plankton-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-12-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457763770554": {
+  "handle": "plankton-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-12-ROPD-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457764589754": {
+  "handle": "selkie-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-13-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457764851898": {
+  "handle": "selkie-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-13-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457765638330": {
+  "handle": "nile-lotus-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-14-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457765867706": {
+  "handle": "nile-lotus-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-14-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457766064314": {
+  "handle": "nile-lotus-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-14-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457766424762": {
+  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-16-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457766621370": {
+  "handle": "nebula-jelly-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-16-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457766817978": {
+  "handle": "nebula-jelly-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-16-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457768554682": {
+  "handle": "koi-peony-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-17-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457770782906": {
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-18-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457771110586": {
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-18-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457771765946": {
+  "handle": "la-sirena-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-18-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457772028090": {
+  "handle": "la-sirena-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-18-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457772519610": {
+  "handle": "the-reef-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-19-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457772748986": {
+  "handle": "the-reef-ruffle-one-piece-swimsuit-ghost-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-19-ROPG-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457772912826": {
+  "handle": "the-reef-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-19-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457776025786": {
+  "handle": "aurora-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-20-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457776746682": {
+  "handle": "aurora-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-20-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457776943290": {
+  "handle": "aurora-ruffle-one-piece-swimsuit-ghost-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-20-ROPG-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457780613306": {
+  "handle": "clockwork-reef-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-21-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457781956794": {
+  "handle": "clockwork-reef-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-21-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457788870842": {
+  "handle": "got-away-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-22-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457789264058": {
+  "handle": "got-away-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-22-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457791492282": {
+  "handle": "got-away-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-22-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457793491130": {
+  "handle": "the-letter-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-23-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457793851578": {
+  "handle": "the-letter-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-23-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457795129530": {
+  "handle": "the-letter-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-23-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457797521594": {
+  "handle": "sea-fan-ruffle-one-piece-swimsuit-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-26-ROPD-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457798340794": {
+  "handle": "sea-fan-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-26-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457798504634": {
+  "handle": "sea-fan-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-26-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457801650362": {
+  "handle": "star-chart-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-27-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457803026618": {
+  "handle": "star-chart-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-27-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457804304570": {
+  "handle": "star-chart-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-27-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457810038970": {
+  "handle": "moon-jelly-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-28-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457810268346": {
+  "handle": "moon-jelly-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-28-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457811579066": {
+  "handle": "moon-jelly-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-28-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457814069434": {
+  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-29-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457814823098": {
+  "handle": "bait-ball-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-29-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457815642298": {
+  "handle": "bait-ball-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-29-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457818656954": {
+  "handle": "caustics-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-30-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457818984634": {
+  "handle": "caustics-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-30-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457822916794": {
+  "handle": "seagrass-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-31-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457823146170": {
+  "handle": "seagrass-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-31-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457823965370": {
+  "handle": "seagrass-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-31-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457827799226": {
+  "handle": "lemon-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-35-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457827995834": {
+  "handle": "lemon-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-35-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457829961914": {
+  "handle": "lemon-ruffle-one-piece-swimsuit-ghost-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-35-ROPG-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457830682810": {
+  "handle": "lemon-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-35-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457833369786": {
+  "handle": "pearl-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-36-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457833697466": {
+  "handle": "pearl-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-36-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457833894074": {
+  "handle": "pearl-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-36-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457838219450": {
+  "handle": "pearl-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-36-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457841660090": {
+  "handle": "sea-star-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-38-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457843560634": {
+  "handle": "sea-star-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-38-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457844445370": {
+  "handle": "sea-star-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-38-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457845166266": {
+  "handle": "sea-star-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-38-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457852899514": {
+  "handle": "flamingo-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-39-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457853554874": {
+  "handle": "flamingo-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-39-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457854406842": {
+  "handle": "flamingo-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-39-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457855684794": {
+  "handle": "flamingo-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-39-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457858109626": {
+  "handle": "ink-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-41-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457858502842": {
+  "handle": "ink-ruffle-one-piece-swimsuit-his-print-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-41-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457858699450": {
+  "handle": "ink-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-41-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457859616954": {
+  "handle": "ink-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-41-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457862533306": {
+  "handle": "kelp-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-42-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457863450810": {
+  "handle": "kelp-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-42-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457863647418": {
+  "handle": "kelp-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-42-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457866170554": {
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-43-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457867972794": {
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-43-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457868234938": {
+  "handle": "sailor-knots-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-43-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457874428090": {
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-44-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457878458554": {
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-ghost-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-44-ROPG-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457884160186": {
+  "handle": "signal-flags-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-44-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457887371450": {
+  "handle": "signal-flags-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-44-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457906475194": {
+  "handle": "koi-peony-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-17-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457906704570": {
+  "handle": "bubbles-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-45-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457908834490": {
+  "handle": "bubbles-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-45-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457909489850": {
+  "handle": "bubbles-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-45-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457913061562": {
+  "handle": "sea-glass-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-46-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457913225402": {
+  "handle": "sea-glass-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-46-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457914011834": {
+  "handle": "sea-glass-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-46-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457916108986": {
+  "handle": "batik-bloom-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-47-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457916403898": {
+  "handle": "batik-bloom-ruffle-one-piece-swimsuit-his-ghost-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-47-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457917616314": {
+  "handle": "batik-bloom-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-47-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457919221946": {
+  "handle": "fan-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-48-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457919451322": {
+  "handle": "fan-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-48-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457924726970": {
+  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-49-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51457926594746": {
+  "handle": "cleaner-shrimp-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-SWIM-49-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51457926430906": {
+  "handle": "cleaner-shrimp-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-49-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51458002059450": {
+  "handle": "koi-peony-ruffle-one-piece-swimsuit-ghost-body",
+  "variant": "2XL",
+  "sku": "DS-SWIM-17-ROPG-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51458207023290": {
+  "handle": "sailor-knots-ruffle-one-piece-swimsuit-accent-ruffle",
+  "variant": "2XL",
+  "sku": "DS-SWIM-43-ROPC-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51631055700154": {
+  "handle": "keyhole-ruffle-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-ROP-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51631055863994": {
+  "handle": "keyhole-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51631056060602": {
+  "handle": "keyhole-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51631076507834": {
+  "handle": "keyhole-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-OP-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51631076540602": {
+  "handle": "keyhole-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-09-OP-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51631076737210": {
+  "handle": "keyhole-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-HW-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51631076769978": {
+  "handle": "keyhole-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-09-HW-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51631076999354": {
+  "handle": "keyhole-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-BD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51631077032122": {
+  "handle": "keyhole-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-09-BD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51631077392570": {
+  "handle": "keyhole-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-ST-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51631077425338": {
+  "handle": "keyhole-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-09-ST-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51633095606458": {
+  "handle": "jelly-bloom-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-04-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633095770298": {
+  "handle": "hold-fast-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-02-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633096097978": {
+  "handle": "pilot-fish-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-05-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633095934138": {
+  "handle": "guiding-light-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-03-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633096261818": {
+  "handle": "mermaid-treasury-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-01-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633096458426": {
+  "handle": "anemone-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-06-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633096622266": {
+  "handle": "coral-garden-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-10-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633096786106": {
+  "handle": "the-loot-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-08-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633096949946": {
+  "handle": "deco-siren-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-07-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633097113786": {
+  "handle": "moon-phases-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-09-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633097277626": {
+  "handle": "selkie-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-13-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633097441466": {
+  "handle": "hibiscus-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-11-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633097605306": {
+  "handle": "plankton-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-12-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633097769146": {
+  "handle": "nile-lotus-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-14-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633097932986": {
+  "handle": "nebula-jelly-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-16-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633098096826": {
+  "handle": "koi-peony-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-17-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633098260666": {
+  "handle": "the-reef-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-19-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633098424506": {
+  "handle": "la-sirena-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-18-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633098588346": {
+  "handle": "aurora-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-20-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633098752186": {
+  "handle": "clockwork-reef-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-21-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633098916026": {
+  "handle": "got-away-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-22-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633099112634": {
+  "handle": "the-letter-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-23-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633099276474": {
+  "handle": "sea-fan-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-26-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633099440314": {
+  "handle": "star-chart-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-27-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633099604154": {
+  "handle": "moon-jelly-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-28-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633099833530": {
+  "handle": "bait-ball-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-29-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633099997370": {
+  "handle": "caustics-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-30-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633100357818": {
+  "handle": "pearl-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-36-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633100193978": {
+  "handle": "seagrass-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-31-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633100521658": {
+  "handle": "lemon-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-35-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633100718266": {
+  "handle": "sea-star-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-38-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633100882106": {
+  "handle": "ink-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-41-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633101045946": {
+  "handle": "kelp-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-42-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633101209786": {
+  "handle": "flamingo-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-39-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633101373626": {
+  "handle": "sailor-knots-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-43-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633101570234": {
+  "handle": "signal-flags-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-44-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633101734074": {
+  "handle": "bubbles-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-45-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633101897914": {
+  "handle": "batik-bloom-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-47-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633102061754": {
+  "handle": "sea-glass-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-46-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633102258362": {
+  "handle": "fan-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-48-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51633102454970": {
+  "handle": "cleaner-shrimp-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-SWIM-49-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639159095482": {
+  "handle": "daydream-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639158931642": {
+  "handle": "pressed-kisses-ruffle-one-piece-swimsuit-ghost-body",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639159324858": {
+  "handle": "cherry-fuse-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639159357626": {
+  "handle": "cherry-fuse-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639159816378": {
+  "handle": "cherry-fuse-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639159849146": {
+  "handle": "cherry-fuse-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639160144058": {
+  "handle": "cherry-kiss-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639160176826": {
+  "handle": "cherry-kiss-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639160340666": {
+  "handle": "hourglass-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639160570042": {
+  "handle": "hourglass-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-BDC-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639160602810": {
+  "handle": "hourglass-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-BDC-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639193895098": {
+  "handle": "pressed-kisses-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639193927866": {
+  "handle": "pressed-kisses-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639194157242": {
+  "handle": "straight-arrow-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639194190010": {
+  "handle": "straight-arrow-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639194517690": {
+  "handle": "straight-arrow-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639194550458": {
+  "handle": "straight-arrow-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639194845370": {
+  "handle": "pressed-kisses-one-piece-swimsuit-ghost-hearts",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-OPG-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639194878138": {
+  "handle": "pressed-kisses-one-piece-swimsuit-ghost-hearts",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-OPG-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639195074746": {
+  "handle": "pressed-kisses-one-piece-swimsuit-pinstripe",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-OPP-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639195107514": {
+  "handle": "pressed-kisses-one-piece-swimsuit-pinstripe",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-OPP-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639195926714": {
+  "handle": "pressed-kisses-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-BD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639195959482": {
+  "handle": "pressed-kisses-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-BD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639195304122": {
+  "handle": "pressed-kisses-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-HW-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639195336890": {
+  "handle": "pressed-kisses-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-HW-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639195566266": {
+  "handle": "pressed-kisses-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-ST-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639195599034": {
+  "handle": "pressed-kisses-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-01-ST-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639196287162": {
+  "handle": "pressed-kisses-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639196451002": {
+  "handle": "pressed-kisses-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639196680378": {
+  "handle": "pressed-kisses-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-01-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639196909754": {
+  "handle": "palm-shade-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639196942522": {
+  "handle": "palm-shade-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-02-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639197270202": {
+  "handle": "palm-shade-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639197302970": {
+  "handle": "palm-shade-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-02-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639197597882": {
+  "handle": "wild-petals-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639197630650": {
+  "handle": "wild-petals-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-02-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639197827258": {
+  "handle": "wild-petals-one-piece-swimsuit-small-flowers",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-OPC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639197860026": {
+  "handle": "wild-petals-one-piece-swimsuit-small-flowers",
+  "variant": "3XL",
+  "sku": "DS-PAT-02-OPC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639198056634": {
+  "handle": "wild-petals-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-HW-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639198089402": {
+  "handle": "wild-petals-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-02-HW-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639198318778": {
+  "handle": "wild-petals-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-BD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639198351546": {
+  "handle": "wild-petals-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-02-BD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639198711994": {
+  "handle": "wild-petals-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-ST-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639198744762": {
+  "handle": "wild-petals-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-02-ST-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639199236282": {
+  "handle": "wild-petals-ruffle-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-ROP-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639199400122": {
+  "handle": "wild-petals-long-sleeve-two-piece-swimsuit-small-flower-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639199563962": {
+  "handle": "wild-petals-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-LS2E-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639199793338": {
+  "handle": "wild-petals-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-02-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639200022714": {
+  "handle": "mind-bender-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639200055482": {
+  "handle": "mind-bender-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-03-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639200383162": {
+  "handle": "mind-bender-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639200415930": {
+  "handle": "mind-bender-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-03-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639200743610": {
+  "handle": "daydream-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639200776378": {
+  "handle": "daydream-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-03-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639200972986": {
+  "handle": "daydream-one-piece-swimsuit-swirls",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-OPC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639201005754": {
+  "handle": "daydream-one-piece-swimsuit-swirls",
+  "variant": "3XL",
+  "sku": "DS-PAT-03-OPC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639201202362": {
+  "handle": "daydream-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-HW-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639201235130": {
+  "handle": "daydream-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-03-HW-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639201464506": {
+  "handle": "daydream-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-BD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639201497274": {
+  "handle": "daydream-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-03-BD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639201824954": {
+  "handle": "daydream-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-ST-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639201857722": {
+  "handle": "daydream-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-03-ST-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639202185402": {
+  "handle": "daydream-ruffle-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-ROP-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639202349242": {
+  "handle": "daydream-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-03-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639202644154": {
+  "handle": "contour-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639202676922": {
+  "handle": "contour-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639203004602": {
+  "handle": "dune-lines-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639203037370": {
+  "handle": "dune-lines-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639203266746": {
+  "handle": "contour-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639203299514": {
+  "handle": "contour-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639203594426": {
+  "handle": "dune-lines-one-piece-swimsuit-wavy-stripes",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-OPC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639203627194": {
+  "handle": "dune-lines-one-piece-swimsuit-wavy-stripes",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-OPC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639203823802": {
+  "handle": "dune-lines-high-waisted-bikini-wavy-stripe-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-HWB-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639203856570": {
+  "handle": "dune-lines-high-waisted-bikini-wavy-stripe-top",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-HWB-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639204085946": {
+  "handle": "dune-lines-bandeau-bikini-wavy-stripe-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-BDB-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639204118714": {
+  "handle": "dune-lines-bandeau-bikini-wavy-stripe-top",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-BDB-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639204446394": {
+  "handle": "dune-lines-string-bikini-wavy-stripe-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-STB-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639204479162": {
+  "handle": "dune-lines-string-bikini-wavy-stripe-top",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-STB-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639204806842": {
+  "handle": "dune-lines-high-waisted-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-HWF-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639204839610": {
+  "handle": "dune-lines-high-waisted-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-HWF-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639205068986": {
+  "handle": "dune-lines-bandeau-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-BDF-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639205101754": {
+  "handle": "dune-lines-bandeau-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-BDF-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639205396666": {
+  "handle": "dune-lines-ruffle-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-ROP-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639205626042": {
+  "handle": "dune-lines-string-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-STF-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639205658810": {
+  "handle": "dune-lines-string-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-04-STF-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639205920954": {
+  "handle": "dune-lines-long-sleeve-two-piece-swimsuit-wavy-stripe-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639206117562": {
+  "handle": "dune-lines-long-sleeve-two-piece-swimsuit-ghost-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-LS2F-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639206346938": {
+  "handle": "dune-lines-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-04-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639206576314": {
+  "handle": "shucked-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639206609082": {
+  "handle": "shucked-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-05-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639206969530": {
+  "handle": "shucked-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639207002298": {
+  "handle": "shucked-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-05-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639207297210": {
+  "handle": "shell-game-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639207329978": {
+  "handle": "shell-game-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-05-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639207526586": {
+  "handle": "shell-game-one-piece-swimsuit-ghost-scales",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-OPG-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639207559354": {
+  "handle": "shell-game-one-piece-swimsuit-ghost-scales",
+  "variant": "3XL",
+  "sku": "DS-PAT-05-OPG-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639207755962": {
+  "handle": "shell-game-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-HW-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639207788730": {
+  "handle": "shell-game-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-05-HW-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639208050874": {
+  "handle": "shell-game-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-BD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639208083642": {
+  "handle": "shell-game-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-05-BD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639208411322": {
+  "handle": "shell-game-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-ST-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639208444090": {
+  "handle": "shell-game-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-05-ST-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639208739002": {
+  "handle": "shell-game-ruffle-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-ROP-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639208902842": {
+  "handle": "shell-game-long-sleeve-two-piece-swimsuit-scale-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639209066682": {
+  "handle": "shell-game-long-sleeve-two-piece-swimsuit-scale-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-LS2B-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639209263290": {
+  "handle": "shell-game-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-LS2E-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639209459898": {
+  "handle": "shell-game-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-05-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639209689274": {
+  "handle": "sailors-swallow-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639209722042": {
+  "handle": "sailors-swallow-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639210082490": {
+  "handle": "sailors-swallow-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639210115258": {
+  "handle": "sailors-swallow-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639210410170": {
+  "handle": "unbound-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639210442938": {
+  "handle": "unbound-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639210639546": {
+  "handle": "unbound-one-piece-swimsuit-ghost-dots",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-OPG-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639210672314": {
+  "handle": "unbound-one-piece-swimsuit-ghost-dots",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-OPG-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639210868922": {
+  "handle": "unbound-one-piece-swimsuit-pinstripe",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-OPP-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639210901690": {
+  "handle": "unbound-one-piece-swimsuit-pinstripe",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-OPP-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639211098298": {
+  "handle": "unbound-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-HW-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639211131066": {
+  "handle": "unbound-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-HW-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639211491514": {
+  "handle": "unbound-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-BD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639211524282": {
+  "handle": "unbound-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-BD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639211884730": {
+  "handle": "unbound-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-ST-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639211917498": {
+  "handle": "unbound-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-06-ST-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639212212410": {
+  "handle": "unbound-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639212409018": {
+  "handle": "unbound-ruffle-one-piece-swimsuit-ghost-body",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-ROPH-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639212605626": {
+  "handle": "unbound-long-sleeve-two-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-LS2-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639212802234": {
+  "handle": "unbound-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-06-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639212998842": {
+  "handle": "cherry-kiss-one-piece-swimsuit-dots",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-OPC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639213031610": {
+  "handle": "cherry-kiss-one-piece-swimsuit-dots",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-OPC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639213228218": {
+  "handle": "cherry-kiss-one-piece-swimsuit-pinstripe",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-OPP-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639213260986": {
+  "handle": "cherry-kiss-one-piece-swimsuit-pinstripe",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-OPP-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639213457594": {
+  "handle": "cherry-kiss-one-piece-swimsuit-cherry-red",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-OPS-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639213490362": {
+  "handle": "cherry-kiss-one-piece-swimsuit-cherry-red",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-OPS-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639213686970": {
+  "handle": "cherry-kiss-high-waisted-bikini-dot-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-HWA-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639213719738": {
+  "handle": "cherry-kiss-high-waisted-bikini-dot-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-HWA-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639213981882": {
+  "handle": "cherry-kiss-bandeau-bikini-dot-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-BDA-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639214014650": {
+  "handle": "cherry-kiss-bandeau-bikini-dot-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-BDA-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639214342330": {
+  "handle": "cherry-kiss-string-bikini-dot-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-STA-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639214375098": {
+  "handle": "cherry-kiss-string-bikini-dot-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-STA-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639214670010": {
+  "handle": "cherry-kiss-high-waisted-bikini-dot-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-HWB-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639214702778": {
+  "handle": "cherry-kiss-high-waisted-bikini-dot-top",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-HWB-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639214932154": {
+  "handle": "cherry-kiss-bandeau-bikini-dot-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-BDB-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639214964922": {
+  "handle": "cherry-kiss-bandeau-bikini-dot-top",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-BDB-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639215292602": {
+  "handle": "cherry-kiss-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-HWC-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639215325370": {
+  "handle": "cherry-kiss-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-HWC-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639215554746": {
+  "handle": "cherry-kiss-string-bikini-dot-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-STB-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639215587514": {
+  "handle": "cherry-kiss-string-bikini-dot-top",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-STB-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639215915194": {
+  "handle": "cherry-kiss-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-BDC-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639215947962": {
+  "handle": "cherry-kiss-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-BDC-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639216275642": {
+  "handle": "cherry-kiss-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-STC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639216308410": {
+  "handle": "cherry-kiss-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-STC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639216668858": {
+  "handle": "cherry-kiss-bandeau-bikini-dots",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-BDD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639216701626": {
+  "handle": "cherry-kiss-bandeau-bikini-dots",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-BDD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639217029306": {
+  "handle": "cherry-kiss-string-bikini-dots",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-STD-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639217062074": {
+  "handle": "cherry-kiss-string-bikini-dots",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-STD-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639217356986": {
+  "handle": "cherry-kiss-high-waisted-bikini-dots",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-HWD-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639217389754": {
+  "handle": "cherry-kiss-high-waisted-bikini-dots",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-HWD-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639217586362": {
+  "handle": "cherry-kiss-high-waisted-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-HWF-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639217619130": {
+  "handle": "cherry-kiss-high-waisted-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-HWF-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639217848506": {
+  "handle": "cherry-kiss-bandeau-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-BDF-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639217881274": {
+  "handle": "cherry-kiss-bandeau-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-BDF-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639218208954": {
+  "handle": "cherry-kiss-string-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-STF-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639218241722": {
+  "handle": "cherry-kiss-string-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-07-STF-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639218569402": {
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-dot-body",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639218766010": {
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-dot-ruffle",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-ROPA-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639218962618": {
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639219323066": {
+  "handle": "cherry-kiss-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639219126458": {
+  "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639219519674": {
+  "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-dot-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-LS2B-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639219716282": {
+  "handle": "cherry-kiss-long-sleeve-two-piece-swimsuit-ghost-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-LS2F-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639219978426": {
+  "handle": "cherry-kiss-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-07-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639220207802": {
+  "handle": "fig-leaf-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639220240570": {
+  "handle": "fig-leaf-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639220568250": {
+  "handle": "fig-leaf-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639220601018": {
+  "handle": "fig-leaf-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639220895930": {
+  "handle": "forbidden-fruit-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639220928698": {
+  "handle": "forbidden-fruit-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639221158074": {
+  "handle": "forbidden-fruit-one-piece-swimsuit-leaves",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-OPC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639221190842": {
+  "handle": "forbidden-fruit-one-piece-swimsuit-leaves",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-OPC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639221387450": {
+  "handle": "forbidden-fruit-one-piece-swimsuit-pinstripe",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-OPP-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639221420218": {
+  "handle": "forbidden-fruit-one-piece-swimsuit-pinstripe",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-OPP-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639221616826": {
+  "handle": "forbidden-fruit-high-waisted-bikini-leaves",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-HWD-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639221649594": {
+  "handle": "forbidden-fruit-high-waisted-bikini-leaves",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-HWD-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639221878970": {
+  "handle": "forbidden-fruit-bandeau-bikini-leaves",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-BDD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639221911738": {
+  "handle": "forbidden-fruit-bandeau-bikini-leaves",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-BDD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639222272186": {
+  "handle": "forbidden-fruit-string-bikini-leaves",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-STD-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639222304954": {
+  "handle": "forbidden-fruit-string-bikini-leaves",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-STD-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639222599866": {
+  "handle": "forbidden-fruit-high-waisted-bikini-ghost-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-HWE-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639222632634": {
+  "handle": "forbidden-fruit-high-waisted-bikini-ghost-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-HWE-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639222894778": {
+  "handle": "forbidden-fruit-bandeau-bikini-ghost-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-BDE-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639222927546": {
+  "handle": "forbidden-fruit-bandeau-bikini-ghost-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-BDE-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639223255226": {
+  "handle": "forbidden-fruit-string-bikini-ghost-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-STE-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639223287994": {
+  "handle": "forbidden-fruit-string-bikini-ghost-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-STE-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639223779514": {
+  "handle": "forbidden-fruit-high-waisted-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-HWF-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639223812282": {
+  "handle": "forbidden-fruit-high-waisted-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-HWF-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639224041658": {
+  "handle": "forbidden-fruit-bandeau-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-BDF-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639224074426": {
+  "handle": "forbidden-fruit-bandeau-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-BDF-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639224402106": {
+  "handle": "forbidden-fruit-string-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-STF-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639224434874": {
+  "handle": "forbidden-fruit-string-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-08-STF-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639224729786": {
+  "handle": "forbidden-fruit-ruffle-one-piece-swimsuit-leaf-body",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-ROPB-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639224959162": {
+  "handle": "forbidden-fruit-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639225123002": {
+  "handle": "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639225286842": {
+  "handle": "forbidden-fruit-long-sleeve-two-piece-swimsuit-leaf-top",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-LS2G-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639225548986": {
+  "handle": "forbidden-fruit-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-08-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639225778362": {
+  "handle": "skeleton-key-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639225811130": {
+  "handle": "skeleton-key-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-09-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639226138810": {
+  "handle": "skeleton-key-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-09-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639226171578": {
+  "handle": "skeleton-key-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-09-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639226564794": {
+  "handle": "bottom-time-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639226597562": {
+  "handle": "bottom-time-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639226925242": {
+  "handle": "bottom-time-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639226958010": {
+  "handle": "bottom-time-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639227252922": {
+  "handle": "hourglass-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639227285690": {
+  "handle": "hourglass-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639227482298": {
+  "handle": "hourglass-one-piece-swimsuit-pinstripe",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-OPP-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639227515066": {
+  "handle": "hourglass-one-piece-swimsuit-pinstripe",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-OPP-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639227777210": {
+  "handle": "hourglass-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-HWC-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639227809978": {
+  "handle": "hourglass-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-HWC-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639228006586": {
+  "handle": "hourglass-one-piece-swimsuit-cream",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-OPS-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639228039354": {
+  "handle": "hourglass-one-piece-swimsuit-cream",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-OPS-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639228268730": {
+  "handle": "hourglass-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-STC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639228301498": {
+  "handle": "hourglass-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-STC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639228596410": {
+  "handle": "hourglass-high-waisted-bikini-wavy-stripes",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-HWD-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639228629178": {
+  "handle": "hourglass-high-waisted-bikini-wavy-stripes",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-HWD-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639228858554": {
+  "handle": "hourglass-bandeau-bikini-wavy-stripes",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-BDD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639228891322": {
+  "handle": "hourglass-bandeau-bikini-wavy-stripes",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-BDD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639229219002": {
+  "handle": "hourglass-high-waisted-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-HWF-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639229251770": {
+  "handle": "hourglass-high-waisted-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-HWF-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639229481146": {
+  "handle": "hourglass-string-bikini-wavy-stripes",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-STD-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639229513914": {
+  "handle": "hourglass-string-bikini-wavy-stripes",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-STD-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639229841594": {
+  "handle": "hourglass-bandeau-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-BDF-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639229874362": {
+  "handle": "hourglass-bandeau-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-BDF-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639230529722": {
+  "handle": "hourglass-string-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-STF-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639230562490": {
+  "handle": "hourglass-string-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-10-STF-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639230300346": {
+  "handle": "hourglass-ruffle-one-piece-swimsuit-pinstripe-ruffle",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-ROPE-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639230890170": {
+  "handle": "hourglass-ruffle-one-piece-swimsuit-solid-body",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-ROPF-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639231119546": {
+  "handle": "hourglass-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-LS2E-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639231316154": {
+  "handle": "hourglass-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-10-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639231578298": {
+  "handle": "hard-hat-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639231611066": {
+  "handle": "hard-hat-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639231971514": {
+  "handle": "hard-hat-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639232004282": {
+  "handle": "hard-hat-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639232299194": {
+  "handle": "pearl-diver-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639232331962": {
+  "handle": "pearl-diver-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639232528570": {
+  "handle": "pearl-diver-one-piece-swimsuit-pinstripe",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-OPP-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639232561338": {
+  "handle": "pearl-diver-one-piece-swimsuit-pinstripe",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-OPP-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639232757946": {
+  "handle": "pearl-diver-high-waisted-bikini-scales",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-HWD-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639232790714": {
+  "handle": "pearl-diver-high-waisted-bikini-scales",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-HWD-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639233249466": {
+  "handle": "pearl-diver-bandeau-bikini-scales",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-BDD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639233282234": {
+  "handle": "pearl-diver-bandeau-bikini-scales",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-BDD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639233609914": {
+  "handle": "pearl-diver-string-bikini-scales",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-STD-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639233642682": {
+  "handle": "pearl-diver-string-bikini-scales",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-STD-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639233937594": {
+  "handle": "pearl-diver-high-waisted-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-HWF-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639233970362": {
+  "handle": "pearl-diver-high-waisted-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-HWF-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639234199738": {
+  "handle": "pearl-diver-bandeau-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-BDF-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639234232506": {
+  "handle": "pearl-diver-bandeau-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-BDF-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639234789562": {
+  "handle": "pearl-diver-string-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-STF-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639234822330": {
+  "handle": "pearl-diver-string-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-11-STF-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639234560186": {
+  "handle": "pearl-diver-ruffle-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-ROP-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639235084474": {
+  "handle": "pearl-diver-long-sleeve-two-piece-swimsuit-scale-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639235248314": {
+  "handle": "pearl-diver-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-LS2E-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639235477690": {
+  "handle": "pearl-diver-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-11-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639235707066": {
+  "handle": "trunks-overboard-swim-trunks",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-TR-2XL",
+  "old": 70.0,
+  "new": 71.0
+ },
+ "51639235739834": {
+  "handle": "trunks-overboard-swim-trunks",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-TR-3XL",
+  "old": 72.0,
+  "new": 71.0
+ },
+ "51639236067514": {
+  "handle": "trunks-overboard-board-shorts",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-BS-2XL",
+  "old": 74.0,
+  "new": 75.0
+ },
+ "51639236100282": {
+  "handle": "trunks-overboard-board-shorts",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-BS-3XL",
+  "old": 76.0,
+  "new": 75.0
+ },
+ "51639236395194": {
+  "handle": "suit-optional-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-OPM-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639236427962": {
+  "handle": "suit-optional-one-piece-swimsuit",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-OPM-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639236657338": {
+  "handle": "suit-optional-one-piece-swimsuit-waves",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-OPC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639236690106": {
+  "handle": "suit-optional-one-piece-swimsuit-waves",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-OPC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639237247162": {
+  "handle": "suit-optional-high-waisted-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-HWC-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639237279930": {
+  "handle": "suit-optional-high-waisted-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-HWC-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639236919482": {
+  "handle": "suit-optional-bandeau-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-BDC-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639236952250": {
+  "handle": "suit-optional-bandeau-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-BDC-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639237509306": {
+  "handle": "suit-optional-string-bikini",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-STC-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639237542074": {
+  "handle": "suit-optional-string-bikini",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-STC-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639237836986": {
+  "handle": "suit-optional-high-waisted-bikini-waves",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-HWD-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639237869754": {
+  "handle": "suit-optional-high-waisted-bikini-waves",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-HWD-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639238099130": {
+  "handle": "suit-optional-bandeau-bikini-waves",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-BDD-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639238131898": {
+  "handle": "suit-optional-bandeau-bikini-waves",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-BDD-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639238492346": {
+  "handle": "suit-optional-string-bikini-waves",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-STD-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639238525114": {
+  "handle": "suit-optional-string-bikini-waves",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-STD-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639238820026": {
+  "handle": "suit-optional-high-waisted-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-HWF-2XL",
+  "old": 61.0,
+  "new": 62.0
+ },
+ "51639238852794": {
+  "handle": "suit-optional-high-waisted-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-HWF-3XL",
+  "old": 63.0,
+  "new": 62.0
+ },
+ "51639239082170": {
+  "handle": "suit-optional-bandeau-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-BDF-2XL",
+  "old": 57.0,
+  "new": 58.0
+ },
+ "51639239114938": {
+  "handle": "suit-optional-bandeau-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-BDF-3XL",
+  "old": 59.0,
+  "new": 58.0
+ },
+ "51639239442618": {
+  "handle": "suit-optional-string-bikini-solid-bottoms",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-STF-2XL",
+  "old": 51.0,
+  "new": 52.0
+ },
+ "51639239475386": {
+  "handle": "suit-optional-string-bikini-solid-bottoms",
+  "variant": "3XL",
+  "sku": "DS-PAT-12-STF-3XL",
+  "old": 53.0,
+  "new": 52.0
+ },
+ "51639239770298": {
+  "handle": "suit-optional-ruffle-one-piece-swimsuit",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-ROP-2XL",
+  "old": 49.0,
+  "new": 52.0
+ },
+ "51639239966906": {
+  "handle": "suit-optional-long-sleeve-two-piece-swimsuit-wave-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-LS2A-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639240261818": {
+  "handle": "suit-optional-long-sleeve-two-piece-swimsuit-solid-sleeves",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-LS2E-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51639240523962": {
+  "handle": "suit-optional-swim-dress",
+  "variant": "2XL",
+  "sku": "DS-PAT-12-SDR-2XL",
+  "old": 59.0,
+  "new": 62.0
+ },
+ "51113093988538": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Black / 2XL",
+  "sku": "1424602_9902",
+  "old": 44.0,
+  "new": 45.0
+ },
+ "51113094021306": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Black / 3XL",
+  "sku": "1424602_15427",
+  "old": 46.0,
+  "new": 45.0
+ },
+ "51113094250682": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Red / 2XL",
+  "sku": "1424602_17490",
+  "old": 44.0,
+  "new": 45.0
+ },
+ "51113094283450": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Red / 3XL",
+  "sku": "1424602_17491",
+  "old": 46.0,
+  "new": 45.0
+ },
+ "51113094512826": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Navy / 2XL",
+  "sku": "1424602_15437",
+  "old": 44.0,
+  "new": 45.0
+ },
+ "51113094545594": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Navy / 3XL",
+  "sku": "1424602_15438",
+  "old": 46.0,
+  "new": 45.0
+ },
+ "51113094774970": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Steel Grey / 2XL",
+  "sku": "1424602_11070",
+  "old": 44.0,
+  "new": 45.0
+ },
+ "51113094807738": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Steel Grey / 3XL",
+  "sku": "1424602_15640",
+  "old": 46.0,
+  "new": 45.0
+ },
+ "51113095037114": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Cool Heather / 2XL",
+  "sku": "1424602_11071",
+  "old": 44.0,
+  "new": 45.0
+ },
+ "51113095069882": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Cool Heather / 3XL",
+  "sku": "1424602_15429",
+  "old": 46.0,
+  "new": 45.0
+ },
+ "51113095299258": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Stone / 2XL",
+  "sku": "1424602_15444",
+  "old": 44.0,
+  "new": 45.0
+ },
+ "51113095332026": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "Stone / 3XL",
+  "sku": "1424602_15445",
+  "old": 46.0,
+  "new": 45.0
+ },
+ "51113095561402": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "White / 2XL",
+  "sku": "1424602_9907",
+  "old": 44.0,
+  "new": 45.0
+ },
+ "51113095594170": {
+  "handle": "the-mark-port-authority-premium-polo",
+  "variant": "White / 3XL",
+  "sku": "1424602_15431",
+  "old": 46.0,
+  "new": 45.0
+ },
+ "51113109815482": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Black Melange / 2XL",
+  "sku": "5389468_19662",
+  "old": 90.0,
+  "new": 91.0
+ },
+ "51113109848250": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Black Melange / 3XL",
+  "sku": "5389468_19663",
+  "old": 92.0,
+  "new": 91.0
+ },
+ "51113110044858": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Collegiate Navy Melange / 2XL",
+  "sku": "5389468_19669",
+  "old": 90.0,
+  "new": 91.0
+ },
+ "51113110077626": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Collegiate Navy Melange / 3XL",
+  "sku": "5389468_19670",
+  "old": 92.0,
+  "new": 91.0
+ },
+ "51113110274234": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Collegiate Royal Melange / 2XL",
+  "sku": "5389468_19676",
+  "old": 90.0,
+  "new": 91.0
+ },
+ "51113110307002": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Collegiate Royal Melange / 3XL",
+  "sku": "5389468_19677",
+  "old": 92.0,
+  "new": 91.0
+ },
+ "51113110503610": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Grey One Heather / 2XL",
+  "sku": "5389468_19683",
+  "old": 90.0,
+  "new": 91.0
+ },
+ "51113110536378": {
+  "handle": "the-mark-adidas-space-dyed-polo",
+  "variant": "Grey One Heather / 3XL",
+  "sku": "5389468_19684",
+  "old": 92.0,
+  "new": 91.0
+ },
+ "51113137668282": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Black / 2XL",
+  "sku": "7637559_19533",
+  "old": 72.0,
+  "new": 73.0
+ },
+ "51113137701050": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Black / 3XL",
+  "sku": "7637559_19534",
+  "old": 74.0,
+  "new": 73.0
+ },
+ "51113137897658": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Collegiate Navy / 2XL",
+  "sku": "7637559_19540",
+  "old": 72.0,
+  "new": 73.0
+ },
+ "51113137930426": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Collegiate Navy / 3XL",
+  "sku": "7637559_19541",
+  "old": 74.0,
+  "new": 73.0
+ },
+ "51113138127034": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Collegiate Royal / 2XL",
+  "sku": "7637559_19547",
+  "old": 72.0,
+  "new": 73.0
+ },
+ "51113138159802": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Collegiate Royal / 3XL",
+  "sku": "7637559_19548",
+  "old": 74.0,
+  "new": 73.0
+ },
+ "51113138356410": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Grey Three / 2XL",
+  "sku": "7637559_19554",
+  "old": 72.0,
+  "new": 73.0
+ },
+ "51113138389178": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "Grey Three / 3XL",
+  "sku": "7637559_19555",
+  "old": 74.0,
+  "new": 73.0
+ },
+ "51113138585786": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "White / 2XL",
+  "sku": "7637559_19561",
+  "old": 72.0,
+  "new": 73.0
+ },
+ "51113138618554": {
+  "handle": "the-mark-adidas-sport-polo",
+  "variant": "White / 3XL",
+  "sku": "7637559_19562",
+  "old": 74.0,
+  "new": 73.0
+ },
+ "51113153921210": {
+  "handle": "the-mark-columbia-pfg-tamiami-shirt",
+  "variant": "Black / 2XL",
+  "sku": "1503613_19615",
+  "old": 100.0,
+  "new": 101.0
+ },
+ "51113153953978": {
+  "handle": "the-mark-columbia-pfg-tamiami-shirt",
+  "variant": "Black / 3XL",
+  "sku": "1503613_19621",
+  "old": 102.0,
+  "new": 101.0
+ },
+ "51113154117818": {
+  "handle": "the-mark-columbia-pfg-tamiami-shirt",
+  "variant": "Collegiate Navy / 2XL",
+  "sku": "1503613_19616",
+  "old": 100.0,
+  "new": 101.0
+ },
+ "51113154150586": {
+  "handle": "the-mark-columbia-pfg-tamiami-shirt",
+  "variant": "Collegiate Navy / 3XL",
+  "sku": "1503613_19622",
+  "old": 102.0,
+  "new": 101.0
+ },
+ "51113163751610": {
+  "handle": "the-mark-columbia-fleece-jacket",
+  "variant": "Black / 2XL",
+  "sku": "6987610_17436",
+  "old": 107.0,
+  "new": 108.0
+ },
+ "51113163915450": {
+  "handle": "the-mark-columbia-fleece-jacket",
+  "variant": "Collegiate Navy / 2XL",
+  "sku": "6987610_17446",
+  "old": 107.0,
+  "new": 108.0
+ },
+ "51113164079290": {
+  "handle": "the-mark-columbia-fleece-jacket",
+  "variant": "Charcoal Heather / 2XL",
+  "sku": "6987610_17441",
+  "old": 107.0,
+  "new": 108.0
+ }
+}
