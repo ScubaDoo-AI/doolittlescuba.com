@@ -110,7 +110,7 @@ def main():
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'beach blanket towel illusion']), None)
             continue
         if attr(f, 'data-line') == 'dive-seek':  # 16 Dec 2026: Dive & Seek seek-and-find beach towels on /towels/ (coming soon)
-            add(attr(f, 'data-slug'), 'Dive & Seek: ' + name, 'Seek-and-find beach towel · coming soon', 'Dive & Seek beach towels', '/towels/#dive-and-seek', attr(f, 'src'),
+            add(attr(f, 'data-slug'), 'Dive & Seek™: ' + name, 'Seek-and-find beach towel · coming soon', 'Dive & Seek™ beach towels', '/towels/#dive-and-seek', attr(f, 'src'),
                 ' '.join([sub, attr(f, 'alt'), attr(f, 'data-cap'), attr(f, 'data-code'), 'dive and seek seek-and-find hidden object beach towel']), None)
             continue
         if attr(f, 'data-line') == 'coastal-map':  # 16 Dec 2026: coastal map beach towels (Satellite + Night Lights) on /towels/ (coming soon)
