@@ -79,6 +79,17 @@ def show(path):
     print(json.dumps(r)[:4000])
 
 
+def order_items(oid):
+    """orderitems:<id> — what one Printful order holds: product, size and print file names. The recipient is never read out
+    (this repo's job logs are public)."""
+    r = get(f'/orders/{oid}').get('result') or {}
+    print(f"\n== order {oid}: {r.get('status', 'not found')} ==")
+    for i in r.get('items', []):
+        print('ITEM', json.dumps({'q': i.get('quantity'), 'name': i.get('name'), 'variant': i.get('variant_id'), 'sku': i.get('sku'),
+                                  'shop_variant': i.get('external_variant_id'), 'product': (i.get('product') or {}).get('name'),
+                                  'files': sorted({f.get('filename') or '' for f in i.get('files', []) if f.get('type') != 'preview'})}))
+
+
 def post(path, body, tries=4):
     for _ in range(tries):   # the mockup generator allows ~10 tasks a minute: wait out a 429 and try again
         r = _post(path, body)
@@ -190,6 +201,7 @@ def mockup(spec, width=None, quiet=False):
 
 if __name__ == '__main__':
     for p in sys.argv[1:]:
+        if p.startswith('orderitems:'): order_items(p.split(':', 1)[1]); continue
         if p.startswith('/'): show(p)
         elif p.startswith('mockup:'):
             try: mockup(p)

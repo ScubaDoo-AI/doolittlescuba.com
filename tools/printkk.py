@@ -107,6 +107,20 @@ def get(path, extra=None):
     return call('GET', path, extra)
 
 
+def order_items(ids):
+    """orderitems <id> ... — what our own PrintKK orders hold: design and size only. The recipient is never read out
+    (this repo's job logs are public)."""
+    for kid in ids:
+        st, r = call('GET', f'/api/v1/order/{kid}')
+        d = (r.get('data') if isinstance(r, dict) else None) or {}
+        print(f"== order {kid}: {st} {d.get('orderStatus')}")
+        for p in d.get('orderProducts') or []:
+            code = p.get('designCode'); g = get(f'/api/v1/design/{code}')[1] if code else {}
+            g = (g.get('data') if isinstance(g, dict) else None) or {}
+            print('ITEM', json.dumps({'q': p.get('quantity'), 'design': code, 'size': p.get('designSpecificationName'),
+                                      'name': p.get('designName') or g.get('designName'), 'tags': g.get('designTags'), 'fields': sorted(p)}))
+
+
 def catalog(out='printkk_catalog.json', detail_words=None):
     """Product list (all pages) → out; with detail_words, also the detail of every product whose name holds one."""
     prods, cur = [], 1
@@ -441,6 +455,7 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'checklink': check_link(*sys.argv[2:])
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
+    elif sys.argv[1] == 'orderitems': order_items(sys.argv[2:])
     elif sys.argv[1] == 'catalog': catalog(detail_words=sys.argv[2:] or None)
     elif sys.argv[1] == 'get':
         code, r = get(sys.argv[2], dict(a.split('=', 1) for a in sys.argv[3:]))
