@@ -118,7 +118,7 @@ def order_items(ids):
             code = p.get('designCode'); g = get(f'/api/v1/design/{code}')[1] if code else {}
             g = (g.get('data') if isinstance(g, dict) else None) or {}
             print('ITEM', json.dumps({'q': p.get('quantity'), 'design': code, 'size': p.get('designSpecificationName'),
-                                      'name': p.get('designName') or g.get('designName'), 'tags': g.get('designTags'), 'fields': sorted(p)}))
+                                      'name': p.get('designName') or g.get('designName'), 'tags': g.get('designTags'), 'code': p.get('code'), 'title': p.get('name'), 'picture': p.get('mainImageUrl')}))
 
 
 def catalog(out='printkk_catalog.json', detail_words=None):

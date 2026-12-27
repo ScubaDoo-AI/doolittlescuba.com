@@ -82,8 +82,8 @@ def show(path):
 def order_items(oid):
     """orderitems:<id> — what one Printful order holds: product, size and print file names. The recipient is never read out
     (this repo's job logs are public)."""
-    r = get(f'/orders/{oid}').get('result') or {}
-    print(f"\n== order {oid}: {r.get('status', 'not found')} ==")
+    a = get(f'/orders/{oid}'); r = a.get('result'); r = r if isinstance(r, dict) else {}
+    print(f"\n== order {oid}: {r.get('status') or a.get('error', {})} ==")
     for i in r.get('items', []):
         print('ITEM', json.dumps({'q': i.get('quantity'), 'name': i.get('name'), 'variant': i.get('variant_id'), 'sku': i.get('sku'),
                                   'shop_variant': i.get('external_variant_id'), 'product': (i.get('product') or {}).get('name'),
