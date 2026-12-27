@@ -25,8 +25,8 @@ SEEK, MAZES, FINDS = load('seek_towels.json'), load('woven_mazes.json'), load('p
 SIZES = [('37x52', '37 × 52 in'), ('50x60', '50 × 60 in'), ('60x80', '60 × 80 in')]
 MAZE_TOWELS = [('hyper-maze', 'Hyper Maze', 'hyper-maze-beach-towel', 'Start at 130 ft, finish at the surface. One route, 4,877 squares long.'),
                ('sea-turtle-maze', 'Sea Turtle Maze', 'sea-turtle-maze-beach-towel', 'In at the back flipper, out at the top of the head. One route, 1,151 squares long.')]
-TITLE = 'Puzzle answers: Dive & Seek and the mazes · Doolittle Scuba'
-DESC = 'Spoilers. Answers to the Dive & Seek beach towels, all forty finds on each, and the solved routes for the maze blankets and maze beach towels. Nothing shows until you ask for it.'
+TITLE = 'Puzzle answers: Dive & Seek™ and the mazes · Doolittle Scuba'
+DESC = 'Spoilers. Answers to the Dive & Seek™ beach towels, all forty finds on each, and the solved routes for the maze blankets and maze beach towels. Nothing shows until you ask for it.'
 
 STYLE = '''<style>
 /* Puzzle answers */
@@ -151,9 +151,9 @@ def main_block():
       <div class="hero-copy">
         <p class="eyebrow">Doolittle Scuba &middot; Puzzle answers</p>
         <h1>Spoilers below.</h1>
-        <p class="lede">The answers to the Dive &amp; Seek towels and the mazes. Nothing is given away until you tap it, so you can look up the one thing you can&rsquo;t find and leave the rest hidden.</p>
+        <p class="lede">The answers to the Dive &amp; Seek™ towels and the mazes. Nothing is given away until you tap it, so you can look up the one thing you can&rsquo;t find and leave the rest hidden.</p>
         <div class="cta">
-          <a class="btn" href="#dive-and-seek" data-umami-event="answers-jump-seek">Dive &amp; Seek</a>
+          <a class="btn" href="#dive-and-seek" data-umami-event="answers-jump-seek">Dive &amp; Seek™</a>
           <a class="btn ghost" href="#mazes" data-umami-event="answers-jump-mazes">Mazes</a>
         </div>
       </div>
@@ -162,7 +162,7 @@ def main_block():
   <div class="wrap">
     <noscript><p class="an-note">The answers need JavaScript. Email shop@doolittlescuba.com and we&rsquo;ll send the one you need.</p></noscript>
     <section id="dive-and-seek" aria-labelledby="as-h">
-      <div class="head"><h2 id="as-h">Dive &amp; Seek</h2>
+      <div class="head"><h2 id="as-h">Dive &amp; Seek™</h2>
         <p>{len(SEEK)} towels, forty finds on each. Open yours, then tap a find for a close-up and its spot on the towel.</p></div>
       <div class="an-list">{seek}</div>
     </section>
@@ -173,7 +173,7 @@ def main_block():
     </section>
     <section id="get-one" aria-labelledby="ag-h">
       <div class="head"><h2 id="ag-h">Haven&rsquo;t got one yet?</h2></div>
-      <div class="cta"><a class="btn" href="/towels/#dive-and-seek" data-umami-event="answers-to-towels">See the Dive &amp; Seek towels</a>
+      <div class="cta"><a class="btn" href="/towels/#dive-and-seek" data-umami-event="answers-to-towels">See the Dive &amp; Seek™ towels</a>
         <a class="btn ghost" href="/blankets-pillows/#wv-mazes" data-umami-event="answers-to-blankets">See the maze blankets</a></div>
     </section>
   </div>
@@ -189,7 +189,7 @@ def build():
     head = re.sub(r'<title>.*?</title>', lambda m: f'<title>{E(TITLE)}</title>', head)
     head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + E(DESC), head)
     head = head.replace('https://doolittlescuba.com/stickers/', url)
-    head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + 'Puzzle answers: Dive &amp; Seek and the mazes', head)
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + 'Puzzle answers: Dive &amp; Seek™ and the mazes', head)
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', r'\1https://doolittlescuba.com/img/og/towels.jpg', head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1Doolittle Scuba towels on navy', head)
     ld = json.dumps({'@context': 'https://schema.org', '@type': 'WebPage', 'name': TITLE, 'url': url, 'description': DESC}, ensure_ascii=False)
