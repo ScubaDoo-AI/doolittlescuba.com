@@ -133,8 +133,8 @@ TEXT = [
      'Tap a picture to see it large, then switch the view. The house designs, with their pillows and sets, are in ' + BRAND_LINK.format('#woven', 'woven-brand', 'The brand') + '.'),
     ('blankets-pillows/index.html', '>Shop the blankets and pillows</a>', '>Shop the blankets</a>'),
     ('blankets-pillows/index.html', '        <dt>Pillows</dt><dd>17 &times; 18 in woven tapestry fabric (58% cotton, 42% polyester), the same design front and back, poly-filled and sewn closed. $44.99 each.</dd>\n', ''),
-    ('blankets-pillows/index.html', '        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $179. Bought on its own, the set ships free in the continental US.</dd>\n', ''),
-    ('blankets-pillows/index.html', 'aria-label="12 designs; blankets from $64.99, pillows $44.99, sets $179">12 DESIGNS &nbsp;&middot;&nbsp; BLANKETS FROM $64.99 &nbsp;&middot;&nbsp; SETS $179<',
+    ('blankets-pillows/index.html', '        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $175. Bought on its own, the set ships free in the continental US.</dd>\n', ''),
+    ('blankets-pillows/index.html', 'aria-label="12 designs; blankets from $64.99, pillows $44.99, sets $175">12 DESIGNS &nbsp;&middot;&nbsp; BLANKETS FROM $64.99 &nbsp;&middot;&nbsp; SETS $175<',
      'aria-label="10 designs, 3 sizes, blankets from $64.99">10 DESIGNS &nbsp;&middot;&nbsp; 3 SIZES &nbsp;&middot;&nbsp; FROM $64.99<'),
     ('blankets-pillows/index.html', 'alt="Argyle woven set: blanket with pillows A and B" width="1200"', 'alt="Classic maze woven blanket, woven preview" width="1200"'),
     ('blankets-pillows/index.html', '<meta property="og:image:alt" content="Argyle woven set: blanket with pillows A and B">', '<meta property="og:image:alt" content="Classic maze woven blanket, woven preview">'),
@@ -358,7 +358,7 @@ def build():
         <dt>Blanket</dt><dd>100% cotton, the design woven in coloured yarn, with a 2 in fringe. The back shows the colour negative of the front.</dd>
         <dt>Blanket sizes</dt><dd>37 &times; 52, 50 &times; 60 and 60 &times; 80 in: $64.99 to $119.99. Finished size can vary by about 0.5&ndash;1 in after washing.</dd>
         <dt>Pillows</dt><dd>17 &times; 18 in woven tapestry fabric (58% cotton, 42% polyester), the same design front and back, poly-filled and sewn closed. $44.99 each.</dd>
-        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $179. Bought on its own, the set ships free in the continental US.</dd>
+        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $175. Bought on its own, the set ships free in the continental US.</dd>
       </dl>
     </section>
 

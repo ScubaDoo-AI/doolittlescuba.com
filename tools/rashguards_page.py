@@ -23,9 +23,9 @@ E = html.escape
 
 # style key, name, handle suffix, sizes, price line (Shopify, 25 Nov 2026)
 PRICES = [
-    ('mls', 'Men’s long sleeve', 'men-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL · $75 in 3XL'),
-    ('wls', 'Women’s long sleeve', 'women-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL · $75 in 3XL'),
-    ('mss', 'Men’s short sleeve', 'men-s-short-sleeve', '2XS–6XL', 62, '$62 · $2 more for each size above XL, up to $72'),
+    ('mls', 'Men’s long sleeve', 'men-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL and 3XL'),
+    ('wls', 'Women’s long sleeve', 'women-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL and 3XL'),
+    ('mss', 'Men’s short sleeve', 'men-s-short-sleeve', '2XS–6XL', 62, '$62 · $65 in 2XL and 3XL, up to $72 in 6XL'),
     ('yth', 'Youth long sleeve', 'youth-long-sleeve', '8–20', 45, '$45'),
     ('kid', 'Kids long sleeve', 'kids-long-sleeve', '2T–7', 39, '$39'),
 ]

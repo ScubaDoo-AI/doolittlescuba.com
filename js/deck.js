@@ -290,7 +290,7 @@ window.DS=(function(){
   // The Signature Series rash guards (/rash-guards/, 25 Nov 2026): one card per site and tone, the Light and Dark tabs as the
   // deck's lines. The open card carries a style picker: five cuts, each its own Shopify product, with its price and its photos.
   // Prices are Shopify's (tools/rashguards_page.py keeps the same table): [base, the price line].
-  DS.RG_PRICE={mls:[69,'$69 · $72 in 2XL · $75 in 3XL'],wls:[69,'$69 · $72 in 2XL · $75 in 3XL'],mss:[62,'$62 · $2 more for each size above XL, up to $72'],yth:[45,'$45'],kid:[39,'$39']};
+  DS.RG_PRICE={mls:[69,'$69 · $72 in 2XL and 3XL'],wls:[69,'$69 · $72 in 2XL and 3XL'],mss:[62,'$62 · $65 in 2XL and 3XL, up to $72 in 6XL'],yth:[45,'$45'],kid:[39,'$39']};
   DS.RG_STYLES=[['mls','Men’s long sleeve','men-s-long-sleeve','XS–3XL'],['wls','Women’s long sleeve','women-s-long-sleeve','XS–3XL'],['mss','Men’s short sleeve','men-s-short-sleeve','2XS–6XL'],['yth','Youth long sleeve','youth-long-sleeve','8–20'],['kid','Kids long sleeve','kids-long-sleeve','2T–7']];
   DS.rgStyle='mls';
   DS.RG_SKU={mls:'RGMLS',wls:'RGWLS',mss:'RGMSS',yth:'RGYTH',kid:'RGKID'};   // SKU part of each cut: DS-<site>-RGMLS-L-XS
