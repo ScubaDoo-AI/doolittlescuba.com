@@ -11,8 +11,7 @@ PQ = """query($a: String) { products(first: 10, after: $a) { nodes {
   category { id fullName } mediaCount { count } featuredMedia { id } descriptionPlain: description
   seo { title description }
   variants(first: 100) { nodes { id sku barcode title price compareAtPrice inventoryQuantity inventoryPolicy availableForSale
-    deliveryProfile { name } inventoryItem { tracked requiresShipping measurement { weight { value unit } }
-      inventoryLevels(first: 4) { nodes { location { name } } } } } }
+    deliveryProfile { name } inventoryItem { tracked requiresShipping measurement { weight { value unit } } } } }
 } pageInfo { hasNextPage endCursor } } }"""
 
 
@@ -25,6 +24,7 @@ def shop():
                                  {'X-Shopify-Access-Token': S.shopify_token(), 'Content-Type': 'application/json'},
                                  {'query': PQ, 'variables': {'a': after}})
                 if code == 200 and isinstance(r, dict) and not r.get('errors'): break
+                if 'ACCESS_DENIED' in str(r): sys.exit('products: ' + str(r)[:300])
                 print('retry', code, str(r)[:300], flush=True); time.sleep(5 * (k + 1))
             else: sys.exit('products: gave up')
             d = r['data']['products']
@@ -55,4 +55,7 @@ def printful():
 
 
 if __name__ == '__main__':
-    shop(); printful()
+    import threading
+    t = threading.Thread(target=printful); t.start()      # Printful allows 120 reads a minute, so run the two side by side
+    try: shop()
+    finally: t.join()
