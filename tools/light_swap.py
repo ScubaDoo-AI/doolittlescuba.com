@@ -75,6 +75,7 @@ def light(x):
             name = x['stem']                                 # a light photo named in the list is a poor first try, made again from the navy one
             if REDO.search(name): name = REDO.sub('', name)
             if name in P.table(): im = P.make(name, lambda s: F.fetch(f'{FILE}{s}.jpg'))
+            elif name in P.shared(): im = P.single(name, F.fetch(x['url']))
             else: im = F.make(F.fetch(x['url']), F.copy(name), OK[x['stem']])
             if im is None: raise RuntimeError(f'{x["stem"]}: shapes differ')
             src = upload(name + '-light.jpg', cv2.imencode('.jpg', im, [cv2.IMWRITE_JPEG_QUALITY, 92])[1].tobytes())

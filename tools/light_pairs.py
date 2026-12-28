@@ -24,11 +24,11 @@ def png(name):
     return _mem[name]
 
 
-def wall():
-    if 'w' not in _mem:
+def wall(w=W, h=H):
+    if (w, h) not in _mem:
         import light
-        _mem['w'] = light.light_wallpaper(W, H).astype(np.float32)
-    return _mem['w']
+        _mem[w, h] = light.light_wallpaper(w, h).astype(np.float32)
+    return _mem[w, h]
 
 
 def soft(m, s=1.1):
@@ -61,9 +61,30 @@ def make(stem, get):
         c = soft(png('cap-side'))[..., None]; b = bleed(original(r['cap'], get), png('cap-side'))
         k = soft(cv2.erode(png('cap-side'), np.ones((9, 9), np.uint8)))[..., None]; src = original(r['cap'], get)
         a = (a * (1 - c) + (src * k + b * (1 - k)) * c).astype(np.uint8)
+    return compose(a, m)
+
+
+def compose(a, m):
+    """The product inside outline m (0/255, same size as a), on the light ground with a soft shadow."""
+    h, w = m.shape; k = max(w, h) / 2000
     A = soft(m)[..., None]; e = soft(cv2.erode(m, np.ones((9, 9), np.uint8)))[..., None]
     p = a * e + bleed(a, m) * (1 - e)
-    s = cv2.resize(m, (W // 4, H // 4), interpolation=cv2.INTER_AREA); T = np.float32([[1, 0, 2], [0, 1, 6]])
-    s = cv2.GaussianBlur(cv2.warpAffine(s, T, (W // 4, H // 4)), (0, 0), 7); s = cv2.resize(s, (W, H), interpolation=cv2.INTER_CUBIC)[..., None] / 255.
-    g = wall() * (1 - .17 * s * np.array([.85, .95, 1.0], np.float32))
+    s = cv2.resize(m, (w // 4, h // 4), interpolation=cv2.INTER_AREA); T = np.float32([[1, 0, 2 * k], [0, 1, 6 * k]])
+    s = cv2.GaussianBlur(cv2.warpAffine(s, T, (w // 4, h // 4), borderMode=cv2.BORDER_REPLICATE), (0, 0), 7 * k); s = cv2.resize(s, (w, h), interpolation=cv2.INTER_CUBIC)[..., None] / 255.
+    g = wall(w, h) * (1 - .17 * s * np.array([.85, .95, 1.0], np.float32))
     return np.clip(p * A + g * (1 - A), 0, 255).astype(np.uint8)
+
+
+def shared():
+    """photo name -> number of its outline in tools/data/outlines/ (one per photo layout: the average of every cut-out in that layout)."""
+    if 's' not in _mem: _mem['s'] = json.load(open(os.path.join(HERE, 'data', 'outlines', 'photos.json')))
+    return _mem['s']
+
+
+def single(stem, a):
+    """One garment or cap, cut with the outline all photos of its layout share."""
+    n = shared()[stem]; key = ('o', n)
+    if key not in _mem: _mem[key] = cv2.imread(os.path.join(HERE, 'data', 'outlines', f'{n}.png'), 0)
+    h, w = a.shape[:2]; m = cv2.resize(_mem[key].astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
+    m = cv2.GaussianBlur(m, (0, 0), 1.2 * w / _mem[key].shape[1])
+    return compose(a, ((m > 127) * 255).astype(np.uint8))
