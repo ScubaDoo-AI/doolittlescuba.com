@@ -19,6 +19,27 @@
     "slug": "flag-heel-mesh-sneakers",
     "w": 600,
     "h": 450
+   },
+   {
+    "name": "Midnight Monogram",
+    "desc": "Our monogram in blue, fanned around the toe.",
+    "slug": "midnight-monogram-mesh-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Gold Soundings",
+    "desc": "Fine gold-colored depth lines on midnight.",
+    "slug": "gold-soundings-mesh-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Pearl",
+    "desc": "Ivory, with champagne scallops toward the heel.",
+    "slug": "pearl-mesh-sneakers",
+    "w": 600,
+    "h": 450
    }
   ]
  },
@@ -42,6 +63,27 @@
     "slug": "descent-low-top-sneakers",
     "w": 600,
     "h": 450
+   },
+   {
+    "name": "Monogram Court",
+    "desc": "Ivory, with a light gold monogram and midnight heel.",
+    "slug": "monogram-court-low-top-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Black Tie",
+    "desc": "Gold-colored scallops and mermaids on midnight.",
+    "slug": "black-tie-low-top-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Regatta Club",
+    "desc": "Ivory, with racing green trim and one green stripe.",
+    "slug": "regatta-club-low-top-sneakers",
+    "w": 600,
+    "h": 450
    }
   ]
  },
@@ -63,6 +105,27 @@
     "name": "Night Chart",
     "desc": "A dark sea chart with a navy toe and red heel.",
     "slug": "night-chart-retro-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Reef Toile",
+    "desc": "Reef art in pale blue on pale blue, navy toe and heel.",
+    "slug": "reef-toile-retro-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Seahorse Court",
+    "desc": "Pale sage seahorses on champagne, deep green toe.",
+    "slug": "seahorse-court-retro-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Oxblood",
+    "desc": "Ivory, with an oxblood toe and one oxblood stripe.",
+    "slug": "oxblood-retro-sneakers",
     "w": 600,
     "h": 450
    }
