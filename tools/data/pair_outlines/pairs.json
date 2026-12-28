@@ -1,0 +1,515 @@
+{
+"bali-dark": {
+"layout": "C0"
+},
+"bali-dark-back": {
+"layout": "C2"
+},
+"bali-dark-side": {
+"layout": "C1f"
+},
+"bali-light": {
+"layout": "C0"
+},
+"bali-light-back": {
+"layout": "C2"
+},
+"bali-light-side": {
+"layout": "C1s"
+},
+"black-bart-dark": {
+"layout": "C0"
+},
+"black-bart-dark-back": {
+"layout": "C2"
+},
+"black-bart-dark-side": {
+"layout": "C1s"
+},
+"black-bart-light": {
+"layout": "C0"
+},
+"black-bart-light-back": {
+"layout": "C2"
+},
+"black-bart-light-side": {
+"layout": "C1s"
+},
+"blue-grotto-dark": {
+"layout": "C0"
+},
+"blue-grotto-dark-back": {
+"layout": "C2"
+},
+"blue-grotto-dark-side": {
+"layout": "C1f"
+},
+"blue-grotto-light": {
+"layout": "C0"
+},
+"blue-grotto-light-back": {
+"layout": "C2"
+},
+"blue-grotto-light-side": {
+"layout": "C1f"
+},
+"blue-water-park-dark": {
+"layout": "C0b"
+},
+"blue-water-park-dark-back": {
+"layout": "C2"
+},
+"blue-water-park-dark-side": {
+"layout": "C1s"
+},
+"blue-water-park-light": {
+"layout": "C0b"
+},
+"blue-water-park-light-back": {
+"layout": "C2"
+},
+"blue-water-park-light-side": {
+"layout": "C1s"
+},
+"bridge-span-14-dark": {
+"layout": "C0"
+},
+"bridge-span-14-dark-back": {
+"layout": "C2"
+},
+"bridge-span-14-dark-side": {
+"cap": "bridge-span-14-light-side",
+"layout": "C1f",
+"tee": "bridge-span-14-dark"
+},
+"bridge-span-14-light": {
+"layout": "C0"
+},
+"bridge-span-14-light-back": {
+"layout": "C2"
+},
+"bridge-span-14-light-side": {
+"box": [
+139.5,
+83.9,
+1721.6,
+1032.2
+],
+"layout": "C1s"
+},
+"dampier-strait-dark": {
+"layout": "C0"
+},
+"dampier-strait-dark-back": {
+"layout": "C2"
+},
+"dampier-strait-dark-side": {
+"layout": "C1s"
+},
+"dampier-strait-light": {
+"layout": "C0"
+},
+"dampier-strait-light-back": {
+"layout": "C2"
+},
+"dampier-strait-light-side": {
+"layout": "C1s"
+},
+"dive-land-park-dark": {
+"layout": "C0b"
+},
+"dive-land-park-dark-back": {
+"layout": "C2"
+},
+"dive-land-park-dark-side": {
+"cap": "dive-land-park-light-side",
+"layout": "C1f"
+},
+"dive-land-park-light": {
+"layout": "C0b"
+},
+"dive-land-park-light-back": {
+"layout": "C2"
+},
+"dive-land-park-light-side": {
+"layout": "C1f"
+},
+"ds-organic-pair": {
+"layout": "O2"
+},
+"ds-organic-pair_0159fa35-187e-491d-bb4a-764fedee0f79": {
+"layout": "O1"
+},
+"ds-organic-pair_01b21a51-7931-4771-a60b-6d494a3e24fd": {
+"layout": "O2"
+},
+"ds-organic-pair_09057abe-bdf3-4ed3-8750-94c54fb60079": {
+"layout": "O0"
+},
+"ds-organic-pair_0c31ee02-9622-4f96-8dd3-191d22e71a8c": {
+"layout": "O1"
+},
+"ds-organic-pair_0d13b92e-8966-452b-bb09-5e223a7d6dba": {
+"layout": "O1"
+},
+"ds-organic-pair_0e066858-adf8-4947-82a3-6a42a41d5b3b": {
+"layout": "O2"
+},
+"ds-organic-pair_0f086ffc-9bfe-47b3-b36c-819a919e0b68": {
+"layout": "O2"
+},
+"ds-organic-pair_168e8ce4-4215-4591-bdf0-083ccd6684a9": {
+"layout": "O1"
+},
+"ds-organic-pair_1962ffa0-0f9c-4c91-b050-27dca2da8cb4": {
+"layout": "O2"
+},
+"ds-organic-pair_1ac74a9f-9242-4c97-895b-86fad0a13433": {
+"layout": "O0"
+},
+"ds-organic-pair_1e9233e5-f9a9-47a7-bff0-34be6ac2dee3": {
+"layout": "O2"
+},
+"ds-organic-pair_21d8b5fd-2221-4d25-97ec-c908c7833f7f": {
+"layout": "O2"
+},
+"ds-organic-pair_23f83ba7-a760-4467-9f35-80e137476a19": {
+"layout": "O2"
+},
+"ds-organic-pair_2a33a482-e4dd-4ef5-8c3a-77bb95e03bd5": {
+"layout": "O1"
+},
+"ds-organic-pair_2ac1ae2d-386c-455a-ab74-bf77cc2f82c9": {
+"layout": "O2"
+},
+"ds-organic-pair_2b3b9e4b-c472-45aa-b6c0-cdb08a051cde": {
+"layout": "O2"
+},
+"ds-organic-pair_2c0cc8ff-f0b7-48c2-9103-8c053a21cf20": {
+"layout": "O0"
+},
+"ds-organic-pair_2f61400a-e36f-4fc9-a8c1-23069767851d": {
+"layout": "O1"
+},
+"ds-organic-pair_314ded95-6ced-4278-b374-ef980ff4dfb7": {
+"layout": "O1"
+},
+"ds-organic-pair_31936f28-28f3-45d0-9979-4a8a4eea70c4": {
+"layout": "O2"
+},
+"ds-organic-pair_373689e2-23fe-4f0a-98ad-cd31da4be89d": {
+"layout": "O1"
+},
+"ds-organic-pair_42b50c8c-f1ce-47c3-be1c-49e3ca688db5": {
+"layout": "O2"
+},
+"ds-organic-pair_4bd47a10-4a3b-463a-9eee-d8d48eb2e722": {
+"layout": "O0"
+},
+"ds-organic-pair_4fa94be9-a403-4eb1-b9fd-1949408c5d51": {
+"layout": "O2"
+},
+"ds-organic-pair_516072ee-b657-4cff-bd3a-5dcba4726e3c": {
+"layout": "O0"
+},
+"ds-organic-pair_525f474b-f39e-47bd-b4b8-990407af7f15": {
+"layout": "O0"
+},
+"ds-organic-pair_5358a297-f751-4f08-942f-e672619891d1": {
+"layout": "O2"
+},
+"ds-organic-pair_5443f044-d0c3-4c29-b02b-283eac11ddf3": {
+"layout": "O1"
+},
+"ds-organic-pair_58a8a6e0-e1a4-4ec1-8cc3-c5acf8f66586": {
+"layout": "O0"
+},
+"ds-organic-pair_5eb84793-899c-4c3d-9b51-8d6a871e0891": {
+"layout": "O2"
+},
+"ds-organic-pair_61e93a9c-d853-4de5-848f-bf740cd7a1d2": {
+"layout": "O0"
+},
+"ds-organic-pair_64d137be-54ea-419b-974b-3b56925a138c": {
+"layout": "O0"
+},
+"ds-organic-pair_656386b9-9e38-4663-a08e-501e7640d04a": {
+"layout": "O1"
+},
+"ds-organic-pair_675815f3-a665-4d26-8aae-f7cc925be5c9": {
+"layout": "O2"
+},
+"ds-organic-pair_6e443c0a-9343-4bb2-8a43-e0d8fec94097": {
+"layout": "O1"
+},
+"ds-organic-pair_759a1622-417a-4c18-a83b-8d32bacdfb0d": {
+"layout": "O1"
+},
+"ds-organic-pair_7716a261-9676-4bbe-ba7a-d967471b9ff7": {
+"layout": "O1"
+},
+"ds-organic-pair_77d02b5c-cee3-4430-8f3a-a50f082c318c": {
+"layout": "O1"
+},
+"ds-organic-pair_7cd0f562-6060-4e2b-98b6-1a072f9386b0": {
+"layout": "O1"
+},
+"ds-organic-pair_8678d89d-4ae5-4529-812c-7615fbb7df00": {
+"layout": "O0"
+},
+"ds-organic-pair_8757e427-3170-4e34-a56e-e6251a4b1e1a": {
+"layout": "O0"
+},
+"ds-organic-pair_87eeabc4-bb40-4dac-916a-5b918f15f23d": {
+"layout": "O2"
+},
+"ds-organic-pair_8fbea8f8-e355-4c72-81bb-866ffd0d0db5": {
+"layout": "O1"
+},
+"ds-organic-pair_9092b81b-3858-4391-b102-1188a0f14f73": {
+"layout": "O1"
+},
+"ds-organic-pair_91083a42-6803-4025-964b-19bc47b3c823": {
+"layout": "O1"
+},
+"ds-organic-pair_963d1e4e-5ba6-4519-8b23-0142c0e36a3a": {
+"layout": "O0"
+},
+"ds-organic-pair_96d127b3-0cbe-47d6-a42f-347b18bb3ca1": {
+"layout": "O2"
+},
+"ds-organic-pair_9922583b-36a5-4ae5-8229-8f02644e7e0e": {
+"layout": "O1"
+},
+"ds-organic-pair_998c45b0-444c-41ce-8083-a3d128f70857": {
+"layout": "O0"
+},
+"ds-organic-pair_9a1315db-e1d5-4e74-99f0-f07fc8c51c09": {
+"layout": "O0"
+},
+"ds-organic-pair_9b62f84b-35b7-491c-8971-7d1a6f9b14a3": {
+"layout": "O0"
+},
+"ds-organic-pair_a7fb17a6-6347-4959-8968-2657f4429979": {
+"layout": "O1"
+},
+"ds-organic-pair_a902aed8-8857-4a14-a466-041968b8071d": {
+"layout": "O0"
+},
+"ds-organic-pair_aca08a70-be30-40b9-9174-1d42fd48776e": {
+"layout": "O1"
+},
+"ds-organic-pair_adef1bc2-03b4-40ad-8bfd-a9e15172a049": {
+"layout": "O1"
+},
+"ds-organic-pair_aeaab93c-378e-4b38-a1dd-59c8284a028f": {
+"layout": "O1"
+},
+"ds-organic-pair_b26ac7bc-bcc4-4311-a70c-7b5241014fdf": {
+"layout": "O0"
+},
+"ds-organic-pair_b4a61b05-1979-4790-9e39-6426662e3a06": {
+"layout": "O2"
+},
+"ds-organic-pair_b6791d33-b937-46cb-8a9b-f4e7e886d2b5": {
+"layout": "O1"
+},
+"ds-organic-pair_b76abdc1-5bbb-4f84-895c-cf70e710fba0": {
+"layout": "O0"
+},
+"ds-organic-pair_b81a1d7f-5b0e-4e44-a862-cc331b25ac6e": {
+"layout": "O0"
+},
+"ds-organic-pair_ba1975dd-5a6a-4ce4-8e08-1ae0c601616e": {
+"layout": "O2"
+},
+"ds-organic-pair_c25c667e-151e-4702-a596-cf671da96577": {
+"layout": "O2"
+},
+"ds-organic-pair_d07dc0c1-66af-46fd-8723-18f28d24e461": {
+"layout": "O1"
+},
+"ds-organic-pair_d1c03a00-9721-4632-922c-d3eff6802189": {
+"layout": "O0"
+},
+"ds-organic-pair_d378dc7c-781a-4dce-ad85-c04589bc18aa": {
+"layout": "O2"
+},
+"ds-organic-pair_d5f2f08a-0a01-4258-958c-0dea58e695fd": {
+"layout": "O2"
+},
+"ds-organic-pair_db6ccfd0-c803-42fe-b479-6326df6f4ed4": {
+"layout": "O2"
+},
+"ds-organic-pair_db88d0ba-8260-4093-b549-cd7a9d83f539": {
+"layout": "O0"
+},
+"ds-organic-pair_dded81e7-ac0c-46bb-bd8e-5bc0ca49d9d1": {
+"layout": "O2"
+},
+"ds-organic-pair_df2e62a6-95f0-4011-9f6d-9ecb8a72a8d4": {
+"layout": "O2"
+},
+"ds-organic-pair_e08a8db0-52ca-43db-b47e-227cbd77fb34": {
+"layout": "O2"
+},
+"ds-organic-pair_e1551f12-07df-4e0a-bad2-cf877decff98": {
+"layout": "O0"
+},
+"ds-organic-pair_e2937767-82d9-4fcf-aeca-90a43f92aecb": {
+"layout": "O2"
+},
+"ds-organic-pair_e3dc96eb-3d9c-461a-9c02-8e9c4602519f": {
+"layout": "O0"
+},
+"ds-organic-pair_e801caae-e4be-4866-a6e1-c815b45e7695": {
+"layout": "O0"
+},
+"ds-organic-pair_e92d369c-7e1c-4f41-81b2-b298e9adc5b4": {
+"layout": "O0"
+},
+"ds-organic-pair_eb37661d-5fe6-498a-b819-5c8d6650a1ac": {
+"layout": "O1"
+},
+"ds-organic-pair_ed51cbd8-4533-41bb-aef4-4ecd01441946": {
+"layout": "O0"
+},
+"ds-organic-pair_edb720ac-1c11-4f08-8802-a8b06aa354bf": {
+"layout": "O1"
+},
+"ds-organic-pair_ee5fb25b-7b4a-4d6f-b67e-8d47ca1ce2a4": {
+"layout": "O1"
+},
+"ds-organic-pair_f74fd32f-98d5-4408-a159-fa3fabb9759e": {
+"layout": "O0"
+},
+"ds-organic-pair_f7685b5c-5fc2-427d-a841-31eb748dfa6a": {
+"layout": "O0"
+},
+"navy-llcat-dark": {
+"layout": "C0b"
+},
+"navy-llcat-dark-back": {
+"layout": "C2"
+},
+"navy-llcat-dark-side": {
+"layout": "C1f"
+},
+"navy-llcat-light": {
+"layout": "C0b"
+},
+"navy-llcat-light-back": {
+"layout": "C2"
+},
+"navy-llcat-light-side": {
+"layout": "C1s"
+},
+"rainbow-reef-dark": {
+"layout": "C0b"
+},
+"rainbow-reef-dark-back": {
+"layout": "C2"
+},
+"rainbow-reef-dark-side": {
+"layout": "C1f"
+},
+"rainbow-reef-light": {
+"layout": "C0b"
+},
+"rainbow-reef-light-back": {
+"layout": "C2"
+},
+"rainbow-reef-light-side": {
+"layout": "C1f"
+},
+"rainbow-river-dark": {
+"layout": "C0"
+},
+"rainbow-river-dark-back": {
+"layout": "C2"
+},
+"rainbow-river-dark-side": {
+"layout": "C1f"
+},
+"rainbow-river-light": {
+"layout": "C0"
+},
+"rainbow-river-light-back": {
+"layout": "C2"
+},
+"rainbow-river-light-side": {
+"layout": "C1s"
+},
+"somosomo-strait-dark": {
+"layout": "C0"
+},
+"somosomo-strait-dark-back": {
+"layout": "C2"
+},
+"somosomo-strait-dark-side": {
+"layout": "C1f"
+},
+"somosomo-strait-light": {
+"layout": "C0"
+},
+"somosomo-strait-light-back": {
+"layout": "C2"
+},
+"somosomo-strait-light-side": {
+"layout": "C1s"
+},
+"thistlegorm-dark": {
+"layout": "C0b"
+},
+"thistlegorm-dark-back": {
+"layout": "C2"
+},
+"thistlegorm-dark-side": {
+"layout": "C1s"
+},
+"thistlegorm-light": {
+"layout": "C0b"
+},
+"thistlegorm-light-back": {
+"layout": "C2"
+},
+"thistlegorm-light-side": {
+"layout": "C1f"
+},
+"thurmond-dam-dark": {
+"layout": "C0"
+},
+"thurmond-dam-dark-back": {
+"layout": "C2"
+},
+"thurmond-dam-dark-side": {
+"layout": "C1f"
+},
+"thurmond-dam-light": {
+"layout": "C0"
+},
+"thurmond-dam-light-back": {
+"layout": "C2"
+},
+"thurmond-dam-light-side": {
+"layout": "C1s"
+},
+"vuna-reef-dark": {
+"layout": "C0"
+},
+"vuna-reef-dark-back": {
+"layout": "C2"
+},
+"vuna-reef-dark-side": {
+"layout": "C1s"
+},
+"vuna-reef-light": {
+"layout": "C0"
+},
+"vuna-reef-light-back": {
+"layout": "C2"
+},
+"vuna-reef-light-side": {
+"layout": "C1s"
+}
+}
