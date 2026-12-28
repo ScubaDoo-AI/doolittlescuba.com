@@ -1,19 +1,20 @@
 name: System audit
-# Read-only dump of the Shopify catalog, orders, shipping and the Printful store (tools/system_audit.py). Nothing is written.
+# Read-only dump of the Shopify catalog, orders, shipping and the Printful store (tools/system_audit.py). Nothing is written, except by the modes pfpreview and swimlight with apply.
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'all = catalog, orders, Printful store · pffiles = every Printful print file'
+        description: 'all = catalog, orders, Printful store · pffiles = every Printful print file · listings = every product next to its Printful link · pfpictures = the pictures Printful shows for each swimsuit'
         type: choice
-        options: [all, pffiles]
+        options: [all, pffiles, listings, pfpictures, pfpreview, swimlight]
         default: all
+      args: { description: 'pfpreview and swimlight only: dry (default), apply, with a limit or names', default: 'dry' }
 permissions:
   contents: read
 jobs:
   audit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -24,8 +25,10 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           MODE: ${{ inputs.mode }}
+          ARGS: ${{ inputs.args }}
         run: |
-          if [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
+          [[ "$ARGS" =~ ^[a-z0-9\ -]*$ ]] || { echo "::error::bad args"; exit 1; }
+          if [ "$MODE" = listings ]; then python tools/listing_audit.py; elif [ "$MODE" = pfpreview ]; then python tools/pf_preview.py $ARGS; elif [ "$MODE" = swimlight ]; then python tools/swim_light_only.py $ARGS; elif [ "$MODE" = pfpictures ]; then python tools/pf_pictures.py; elif [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
