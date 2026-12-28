@@ -73,7 +73,7 @@ def main():
                 p = todo.pop(0)
             r = one(p); rep.append(r); print(r['name'], r['done'], r['errors'] or '', r.get('preview', ''), flush=True)
 
-    ts = [threading.Thread(target=work) for _ in range(4)]; [t.start() for t in ts]; [t.join() for t in ts]
+    ts = [threading.Thread(target=work) for _ in range(8)]; [t.start() for t in ts]; [t.join() for t in ts]
     json.dump(rep, open('audit/pf_preview.json', 'w'), indent=1)
     bad = [r for r in rep if r['errors']]; print('sizes done', sum(r['done'] for r in rep), 'products with a problem', len(bad))
     if bad: sys.exit(1)
