@@ -37,8 +37,8 @@
   function shown(u) {
     if (!LIGHT) return 'src="' + esc(sized(u)) + '"';
     var f = u.split('?')[0].split('/').pop().replace(/\.\w+$/, ''), bare = f.replace(/_[0-9a-f]{8}-[0-9a-f-]{27}$/, '');
-    return 'src="/img/light/cdn/' + esc(f) + '.webp" onerror="var n=this.dataset.next||this.dataset.own;if(!this.dataset.next)this.onerror=null;this.removeAttribute(\'data-next\');this.src=n"'
-      + (bare === f ? '' : ' data-next="/img/light/cdn/' + esc(bare) + '.webp"') + ' data-own="' + esc(sized(u)) + '"';
+    return 'src="/img/light/cdn/' + esc(f) + '.webp?v=2" onerror="var n=this.dataset.next||this.dataset.own;if(!this.dataset.next)this.onerror=null;this.removeAttribute(\'data-next\');this.src=n"'
+      + (bare === f ? '' : ' data-next="/img/light/cdn/' + esc(bare) + '.webp?v=2"') + ' data-own="' + esc(sized(u)) + '"';
   }
   function sized(u) { return u + (u.indexOf('?') < 0 ? '?' : '&') + 'width=600'; }
   function store(k, v) { try { localStorage.setItem(k, JSON.stringify({ t: Date.now(), v: v })); } catch (e) {} }
