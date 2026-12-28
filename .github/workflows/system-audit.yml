@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'all = catalog, orders, Printful store · pffiles = every Printful print file'
+        description: 'all = catalog, orders, Printful store · pffiles = every Printful print file · listings = every product next to its Printful link'
         type: choice
-        options: [all, pffiles]
+        options: [all, pffiles, listings]
         default: all
 permissions:
   contents: read
@@ -25,7 +25,7 @@ jobs:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           MODE: ${{ inputs.mode }}
         run: |
-          if [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
+          if [ "$MODE" = listings ]; then python tools/listing_audit.py; elif [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
