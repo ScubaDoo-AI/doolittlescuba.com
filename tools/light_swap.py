@@ -4,7 +4,7 @@
 Only photos named in tools/data/light_full.json (looked at one by one) are touched. The new photo takes the navy one's place, words and sizes;
 the navy file comes off the listing but stays in Shopify Files. A rerun skips what is done.
 
-  light_swap.py dry|apply [limit|handle ...]      light_swap.py undo REPORT.json      Run: Actions, System audit, mode lightswap
+  light_swap.py dry|apply [limit|kind ...|handle ...]      light_swap.py undo REPORT.json      Run: Actions, System audit, mode lightswap
 """
 import json, os, sys, threading, time, urllib.request, uuid
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -13,6 +13,7 @@ import system_audit as S
 
 OK = json.load(open(os.path.join(HERE, 'data', 'light_full.json')))          # photo name -> kind of product
 MEDIA = 'media(first: 100) { nodes { id alt status ... on MediaImage { image { url } } } } variants(first: 100) { nodes { id media(first: 5) { nodes { id } } } }'
+FILE = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 Q = 'query($a: String) { products(first: 10, after: $a, query: "status:active") { nodes { id handle %s } pageInfo { hasNextPage endCursor } } }' % MEDIA
 ONE = 'query($i: ID!) { product(id: $i) { %s } }' % MEDIA
 STAGE = 'mutation($f: [StagedUploadInput!]!) { stagedUploadsCreate(input: $f) { stagedTargets { url resourceUrl parameters { name value } } userErrors { message } } }'
@@ -69,10 +70,12 @@ def light(x):
     with guard: lk = locks.setdefault(x['id'], threading.Lock())
     with lk:
         if x['id'] not in made:
-            import cv2, light_full as F
-            im = F.make(F.fetch(x['url']), F.copy(x['stem']), OK[x['stem']])
+            import cv2, light_full as F, light_pairs as P
+            name = x['stem'].removesuffix('-light')          # a light photo named in the list is a poor first try, made again from the navy one
+            if name in P.table(): im = P.make(name, lambda s: F.fetch(f'{FILE}{s}.jpg'))
+            else: im = F.make(F.fetch(x['url']), F.copy(name), OK[x['stem']])
             if im is None: raise RuntimeError(f'{x["stem"]}: shapes differ')
-            src = upload(x['stem'] + '-light.jpg', cv2.imencode('.jpg', im, [cv2.IMWRITE_JPEG_QUALITY, 92])[1].tobytes())
+            src = upload(name + '-light.jpg', cv2.imencode('.jpg', im, [cv2.IMWRITE_JPEG_QUALITY, 92])[1].tobytes())
             i = gql(MAKE, {'f': [{'originalSource': src, 'contentType': 'IMAGE', 'alt': x['alt'], 'duplicateResolutionMode': 'APPEND_UUID'}]})['fileCreate']['files'][0]['id']
             for _ in range(60):
                 time.sleep(2); st = (gql(READY, {'i': [i]})['nodes'][0] or {}).get('fileStatus')
@@ -129,7 +132,9 @@ def main():
         d = gql(Q, {'a': a})['products']; rows += [plan(p) for p in d['nodes']]; a = d['pageInfo']['endCursor']
         if not d['pageInfo']['hasNextPage']: break
     rows = [r for r in rows if r['old']]
-    if args: rows = rows[:int(args[0])] if args[0].isdigit() else [r for r in rows if r['handle'] in args]
+    kinds = set(args) & set(OK.values())
+    if kinds: rows = [r for r in rows if any(OK[x['stem']] in kinds for x in r['old'])]
+    elif args: rows = rows[:int(args[0])] if args[0].isdigit() else [r for r in rows if r['handle'] in args]
     print(mode, len(rows), 'listings,', sum(len(r['old']) for r in rows), 'photos,', sum(len(r['variants']) for r in rows), 'size pictures', flush=True)
     todo, n = list(rows), [0]
 
