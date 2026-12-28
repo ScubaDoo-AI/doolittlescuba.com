@@ -207,6 +207,26 @@ def check_link(plan='tools/data/printkk_link.json'):
     print('checked:', len(P), 'suits,', len(skus), 'sizes, problems:', len(bad))
 
 
+def designs(out='printkk_catalog.json'):
+    """Read-only: every design in our PrintKK account: code, name, tags, base product, sizes."""
+    from concurrent.futures import ThreadPoolExecutor
+
+    def page(n):
+        st, r = call('GET', '/api/v1/design/page', {'current': n, 'size': 50})
+        if st != 200: sys.exit(f'design page {n}: {st} {str(r)[:200]}')
+        print('page', n, len(r['data']['records']), 'of', r['data']['total'], flush=True)
+        return r['data']
+    first = page(1); recs = first['records'][:]
+    print('fields', sorted(recs[0]) if recs else None)
+    with ThreadPoolExecutor(4) as ex:
+        for d in ex.map(page, range(2, -(-first['total'] // 50) + 1)): recs += d['records']
+    keep = [{'code': r.get('designCode'), 'name': r.get('designName'), 'tags': r.get('designTags'), 'product': r.get('productCode'),
+             'productName': r.get('productName'), 'status': r.get('status') or r.get('publishStatus'),
+             'created': r.get('createTime') or r.get('createdAt'),
+             'sizes': [x.get('designSpecificationName') for x in r.get('designSpecifications') or []]} for r in recs]
+    json.dump(keep, open(out, 'w'), indent=1, ensure_ascii=False); print('designs', len(keep))
+
+
 def shrink(raw, name, max_side=3000, max_bytes=8 * 1024 * 1024):
     """Big files outlast PrintKK's 60 s signature window in transit (slow link, then 400). Scale down to max_side and
     re-encode: PNG (keeps transparency, optimized) or JPEG q90; smaller again until under max_bytes."""
@@ -453,6 +473,7 @@ if __name__ == '__main__':
                 json.dump(out, open('printkk_catalog.json', 'w'), indent=1)          # saved as it goes: a timeout keeps what is done
         json.dump(out, open('printkk_catalog.json', 'w'), indent=1)
     elif sys.argv[1] == 'checklink': check_link(*sys.argv[2:])
+    elif sys.argv[1] == 'designs': designs()
     elif sys.argv[1] == 'details': details(sys.argv[2:])
     elif sys.argv[1] == 'search': search(sys.argv[2:])
     elif sys.argv[1] == 'orderitems': order_items(sys.argv[2:])
