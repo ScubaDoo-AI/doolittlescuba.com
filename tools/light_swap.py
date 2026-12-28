@@ -71,7 +71,8 @@ def light(x):
     with lk:
         if x['id'] not in made:
             import cv2, light_full as F, light_pairs as P
-            name = x['stem'].removesuffix('-light')          # a light photo named in the list is a poor first try, made again from the navy one
+            name = x['stem']                                 # a light photo named in the list is a poor first try, made again from the navy one
+            if name.endswith('-light') and name[:-6] in OK: name = name[:-6]
             if name in P.table(): im = P.make(name, lambda s: F.fetch(f'{FILE}{s}.jpg'))
             else: im = F.make(F.fetch(x['url']), F.copy(name), OK[x['stem']])
             if im is None: raise RuntimeError(f'{x["stem"]}: shapes differ')
