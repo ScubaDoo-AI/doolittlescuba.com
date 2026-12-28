@@ -4,6 +4,9 @@
 Only photos named in tools/data/light_full.json (looked at one by one) are touched. The new photo takes the navy one's place, words and sizes;
 the navy file comes off the listing but stays in Shopify Files. A rerun skips what is done.
 
+tools/data/light_match.json lists the second round (cream, white, grey and navy photos made by tools/light_ground.py; Eric: "All images on generic
+backgrounds, not scenes, should match"); its kinds are swim, white, navy, plain, card and file.
+
   light_swap.py dry|apply [limit|kind ...|handle ...]      light_swap.py undo REPORT.json      Run: Actions, System audit, mode lightswap
 """
 import json, os, re, sys, threading, time, urllib.request, uuid
@@ -12,6 +15,8 @@ os.makedirs('audit', exist_ok=True)
 import system_audit as S
 
 OK = json.load(open(os.path.join(HERE, 'data', 'light_full.json')))          # photo name -> kind of product
+HOW = json.load(open(os.path.join(HERE, 'data', 'light_match.json')))        # photo name -> how light_ground.py makes it light
+OK.update({k: v.split(':')[0].replace('cream', 'swim') for k, v in HOW.items()})
 MEDIA = 'media(first: 100) { nodes { id alt status ... on MediaImage { image { url } } } } variants(first: 100) { nodes { id media(first: 5) { nodes { id } } } }'
 FILE = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 REDO = re.compile(r'(?<=_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})-light$')
@@ -74,7 +79,10 @@ def light(x):
             import cv2, light_full as F, light_pairs as P
             name = x['stem']                                 # a light photo named in the list is a poor first try, made again from the navy one
             if REDO.search(name): name = REDO.sub('', name)
-            if name in P.table(): im = P.make(name, lambda s: F.fetch(f'{FILE}{s}.jpg'))
+            if x['stem'] in HOW:
+                import light_ground as G
+                name = re.sub(r'[-_]light$', '', name); im = G.build(x['stem'], HOW[x['stem']], lambda: F.fetch(x['url']))
+            elif name in P.table(): im = P.make(name, lambda s: F.fetch(f'{FILE}{s}.jpg'))
             elif name in P.shared(): im = P.single(name, F.fetch(x['url']))
             else: im = F.make(F.fetch(x['url']), F.copy(name), OK[x['stem']])
             if im is None: raise RuntimeError(f'{x["stem"]}: shapes differ')
