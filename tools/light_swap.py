@@ -6,7 +6,7 @@ the navy file comes off the listing but stays in Shopify Files. A rerun skips wh
 
   light_swap.py dry|apply [limit|kind ...|handle ...]      light_swap.py undo REPORT.json      Run: Actions, System audit, mode lightswap
 """
-import json, os, sys, threading, time, urllib.request, uuid
+import json, os, re, sys, threading, time, urllib.request, uuid
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 os.makedirs('audit', exist_ok=True)
 import system_audit as S
@@ -14,6 +14,7 @@ import system_audit as S
 OK = json.load(open(os.path.join(HERE, 'data', 'light_full.json')))          # photo name -> kind of product
 MEDIA = 'media(first: 100) { nodes { id alt status ... on MediaImage { image { url } } } } variants(first: 100) { nodes { id media(first: 5) { nodes { id } } } }'
 FILE = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
+REDO = re.compile(r'(?<=_[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})-light$')
 Q = 'query($a: String) { products(first: 10, after: $a, query: "status:active") { nodes { id handle %s } pageInfo { hasNextPage endCursor } } }' % MEDIA
 ONE = 'query($i: ID!) { product(id: $i) { %s } }' % MEDIA
 STAGE = 'mutation($f: [StagedUploadInput!]!) { stagedUploadsCreate(input: $f) { stagedTargets { url resourceUrl parameters { name value } } userErrors { message } } }'
@@ -72,7 +73,7 @@ def light(x):
         if x['id'] not in made:
             import cv2, light_full as F, light_pairs as P
             name = x['stem']                                 # a light photo named in the list is a poor first try, made again from the navy one
-            if name.endswith('-light') and name[:-6] in OK: name = name[:-6]
+            if REDO.search(name): name = REDO.sub('', name)
             if name in P.table(): im = P.make(name, lambda s: F.fetch(f'{FILE}{s}.jpg'))
             else: im = F.make(F.fetch(x['url']), F.copy(name), OK[x['stem']])
             if im is None: raise RuntimeError(f'{x["stem"]}: shapes differ')
