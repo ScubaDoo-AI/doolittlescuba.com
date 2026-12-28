@@ -12,12 +12,13 @@ Groups (active products only):
   stickers   achievement stickers                                     Eric 9 Dec: "on hold stickers"
 
   python tools/launch_hold.py dry|apply [group ...]        add the tag (all groups by default)
-  python tools/launch_hold.py release <group|handle> [...] take the tag off once a sample passes
+  python tools/launch_hold.py release <group|handle> [...] take the tag off once a sample passes, and put the item on every sales channel
 Writes launch-hold-report.json.
 """
 import json, sys, time
 sys.path.insert(0, 'tools')
 from store_seo_audit import gql
+from channels import publish
 
 TAG = 'hold:coming-soon'
 GROUPS = {
@@ -68,6 +69,9 @@ if mode == 'release':
         if not p: rep['errors'].append([h, 'not found']); continue
         e = write(M_DEL, p['id']) if TAG in p['tags'] else None
         rep['groups'].setdefault('released', []).append(h)
+        if e: rep['errors'].append([h, e]); continue
+        added, e = publish(p['id'])
+        if added: rep.setdefault('channels', {})[h] = added
         if e: rep['errors'].append([h, e])
 else:
     for g in (args or GROUPS):
