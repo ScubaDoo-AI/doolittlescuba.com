@@ -67,7 +67,7 @@ def spec_for(line, code):
 
 def pick(res):
     """Printful's task result → {view: image URL}. Front/back: the placement's own mockup, else the extra view of that
-    name. Side: the right sleeve's mockup, else the extra 'Right' view, else 'Left'."""
+    name. Side: the extra 'Right' view, else the right sleeve's mockup, else 'Left'."""
     ms = res['mockups']; extra = {}
     for m in ms:
         for e in m.get('extra', []): extra.setdefault(e.get('title', '').lower(), e.get('url'))
@@ -75,7 +75,8 @@ def pick(res):
     out = {}
     out['front'] = own.get('front') or own.get('default') or extra.get('front')
     out['back'] = own.get('back') or extra.get('back')
-    out['side'] = own.get('sleeve_right') or extra.get('right') or extra.get('left')
+    out['side'] = extra.get('right') or own.get('sleeve_right') or extra.get('left')   # Printful may answer the sleeve with the front picture
+    if out['side'] == out['front']: out['side'] = None
     if out['back'] and out['back'] == out['front']: out['back'] = extra.get('back')   # a front-only task repeats the front for 'back'
     return {k: v for k, v in out.items() if v}
 

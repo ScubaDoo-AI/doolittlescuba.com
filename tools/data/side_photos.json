@@ -1,0 +1,782 @@
+{
+"hd-bali-dark-side": {
+"spec": "mockup:signature:DS-BAL-TD-M",
+"live": [
+"hd-bali-dark-side-light"
+]
+},
+"hd-blue-grotto-dark-side": {
+"spec": "mockup:signature:DS-BGR-TD-M",
+"live": [
+"hd-blue-grotto-dark-side-light"
+]
+},
+"hd-blue-grotto-plates-side": {
+"spec": "mockup:signature:DS-BGR-T-M",
+"live": [
+"hd-blue-grotto-plates-side-light"
+]
+},
+"hd-bridge-span-14-dark-side": {
+"spec": "mockup:signature:DS-BSP-TD-M",
+"live": [
+"hd-bridge-span-14-dark-side-light"
+]
+},
+"hd-cert-buoyancy-ci-aqua-side": {
+"spec": "ci:BUO:aqua",
+"live": [
+"hd-cert-buoyancy-ci-aqua-side-light"
+]
+},
+"hd-cert-cave-diver-ci-graphite-side": {
+"spec": "ci:CAV:graphite",
+"live": [
+"hd-cert-cave-diver-ci-graphite-side-light"
+]
+},
+"hd-cert-drift-diver-ci-mint-side": {
+"spec": "ci:DRI:mint",
+"live": [
+"hd-cert-drift-diver-ci-mint-side-light"
+]
+},
+"hd-cert-fish-id-ci-lavender-side": {
+"spec": "ci:FSH:lavender",
+"live": [
+"hd-cert-fish-id-ci-lavender-side-light"
+]
+},
+"hd-cert-nitrox-ci-neon-lemon-side": {
+"spec": "ci:NTX:neon-lemon",
+"live": [
+"hd-cert-nitrox-ci-neon-lemon-side-light"
+]
+},
+"hd-dive-land-park-dark-side": {
+"spec": "mockup:signature:DS-DLP-TD-M",
+"live": [
+"hd-dive-land-park-dark-side-light"
+]
+},
+"hd-dive-land-park-plates-side": {
+"spec": "mockup:signature:DS-DLP-T-M",
+"live": [
+"hd-dive-land-park-plates-side-light"
+]
+},
+"hd-ds-alt-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-ALT-TDO-M",
+"live": [
+"hd-ds-alt-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-alt-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-ALT-TO-M",
+"live": [
+"hd-ds-alt-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-aow-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-AOW-TDO-M",
+"live": [
+"hd-ds-aow-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-aow-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-AOW-TO-M",
+"live": [
+"hd-ds-aow-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-bal-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-BAL-TDO-M",
+"live": [
+"hd-ds-bal-tdo-org-signature-side-light"
+]
+},
+"hd-ds-bal-to-org-signature-side": {
+"spec": "mockup:organic:DS-BAL-TO-M",
+"live": [
+"hd-ds-bal-to-org-signature-side-light"
+]
+},
+"hd-ds-bbt-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-BBT-TDO-M",
+"live": [
+"hd-ds-bbt-tdo-org-signature-side-light"
+]
+},
+"hd-ds-bbt-to-org-signature-side": {
+"spec": "mockup:organic:DS-BBT-TO-M",
+"live": [
+"hd-ds-bbt-to-org-signature-side-light"
+]
+},
+"hd-ds-bgr-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-BGR-TDO-M",
+"live": [
+"hd-ds-bgr-tdo-org-signature-side-light"
+]
+},
+"hd-ds-bgr-to-org-signature-side": {
+"spec": "mockup:organic:DS-BGR-TO-M",
+"live": [
+"hd-ds-bgr-to-org-signature-side-light"
+]
+},
+"hd-ds-boa-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-BOA-TDO-M",
+"live": [
+"hd-ds-boa-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-boa-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-BOA-TO-M",
+"live": [
+"hd-ds-boa-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-bsp-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-BSP-TDO-M",
+"live": [
+"hd-ds-bsp-tdo-org-signature-side-light"
+]
+},
+"hd-ds-bsp-to-org-signature-side": {
+"spec": "mockup:organic:DS-BSP-TO-M",
+"live": [
+"hd-ds-bsp-to-org-signature-side-light"
+]
+},
+"hd-ds-buo-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-BUO-TDO-M",
+"live": [
+"hd-ds-buo-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-buo-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-BUO-TO-M",
+"live": [
+"hd-ds-buo-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-bwp-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-BWP-TDO-M",
+"live": [
+"hd-ds-bwp-tdo-org-signature-side-light"
+]
+},
+"hd-ds-bwp-to-org-signature-side": {
+"spec": "mockup:organic:DS-BWP-TO-M",
+"live": [
+"hd-ds-bwp-to-org-signature-side-light"
+]
+},
+"hd-ds-cav-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-CAV-TDO-M",
+"live": [
+"hd-ds-cav-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-cav-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-CAV-TO-M",
+"live": [
+"hd-ds-cav-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-dam-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-DAM-TDO-M",
+"live": [
+"hd-ds-dam-tdo-org-signature-side-light"
+]
+},
+"hd-ds-dam-to-org-signature-side": {
+"spec": "mockup:organic:DS-DAM-TO-M",
+"live": [
+"hd-ds-dam-to-org-signature-side-light"
+]
+},
+"hd-ds-dee-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-DEE-TDO-M",
+"live": [
+"hd-ds-dee-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-dee-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-DEE-TO-M",
+"live": [
+"hd-ds-dee-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-dlp-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-DLP-TDO-M",
+"live": [
+"hd-ds-dlp-tdo-org-signature-side-light"
+]
+},
+"hd-ds-dlp-to-org-signature-side": {
+"spec": "mockup:organic:DS-DLP-TO-M",
+"live": [
+"hd-ds-dlp-to-org-signature-side-light"
+]
+},
+"hd-ds-dpv-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-DPV-TDO-M",
+"live": [
+"hd-ds-dpv-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-dpv-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-DPV-TO-M",
+"live": [
+"hd-ds-dpv-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-dri-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-DRI-TDO-M",
+"live": [
+"hd-ds-dri-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-dri-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-DRI-TO-M",
+"live": [
+"hd-ds-dri-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-fsh-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-FSH-TDO-M",
+"live": [
+"hd-ds-fsh-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-fsh-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-FSH-TO-M",
+"live": [
+"hd-ds-fsh-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-ice-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-ICE-TDO-M",
+"live": [
+"hd-ds-ice-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-ice-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-ICE-TO-M",
+"live": [
+"hd-ds-ice-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-n01-to-org-n73-side": {
+"spec": "mockup:organic:DS-N01-TO-M",
+"live": [
+"hd-ds-n01-to-org-n73-side-light"
+]
+},
+"hd-ds-n02-to-org-n73-side": {
+"spec": "mockup:organic:DS-N02-TO-M",
+"live": [
+"hd-ds-n02-to-org-n73-side-light"
+]
+},
+"hd-ds-n03-to-org-n73-side": {
+"spec": "mockup:organic:DS-N03-TO-M",
+"live": [
+"hd-ds-n03-to-org-n73-side-light"
+]
+},
+"hd-ds-n04-to-org-n73-side": {
+"spec": "mockup:organic:DS-N04-TO-M",
+"live": [
+"hd-ds-n04-to-org-n73-side-light"
+]
+},
+"hd-ds-n05-to-org-n73-side": {
+"spec": "mockup:organic:DS-N05-TO-M",
+"live": [
+"hd-ds-n05-to-org-n73-side-light"
+]
+},
+"hd-ds-n06-to-org-n73-side": {
+"spec": "mockup:organic:DS-N06-TO-M",
+"live": [
+"hd-ds-n06-to-org-n73-side-light"
+]
+},
+"hd-ds-n07-to-org-n73-side": {
+"spec": "mockup:organic:DS-N07-TO-M",
+"live": [
+"hd-ds-n07-to-org-n73-side-light"
+]
+},
+"hd-ds-n08-to-org-n73-side": {
+"spec": "mockup:organic:DS-N08-TO-M",
+"live": [
+"hd-ds-n08-to-org-n73-side-light"
+]
+},
+"hd-ds-n09-to-org-n73-side": {
+"spec": "mockup:organic:DS-N09-TO-M",
+"live": [
+"hd-ds-n09-to-org-n73-side-light"
+]
+},
+"hd-ds-n10-to-org-n73-side": {
+"spec": "mockup:organic:DS-N10-TO-M",
+"live": [
+"hd-ds-n10-to-org-n73-side-light"
+]
+},
+"hd-ds-n11-to-org-n73-side": {
+"spec": "mockup:organic:DS-N11-TO-M",
+"live": [
+"hd-ds-n11-to-org-n73-side-light"
+]
+},
+"hd-ds-n12-to-org-n73-side": {
+"spec": "mockup:organic:DS-N12-TO-M",
+"live": [
+"hd-ds-n12-to-org-n73-side-light"
+]
+},
+"hd-ds-n13-to-org-n73-side": {
+"spec": "mockup:organic:DS-N13-TO-M",
+"live": [
+"hd-ds-n13-to-org-n73-side-light"
+]
+},
+"hd-ds-n14-to-org-n73-side": {
+"spec": "mockup:organic:DS-N14-TO-M",
+"live": [
+"hd-ds-n14-to-org-n73-side-light"
+]
+},
+"hd-ds-n15-to-org-n73-side": {
+"spec": "mockup:organic:DS-N15-TO-M",
+"live": [
+"hd-ds-n15-to-org-n73-side-light"
+]
+},
+"hd-ds-n16-to-org-n73-side": {
+"spec": "mockup:organic:DS-N16-TO-M",
+"live": [
+"hd-ds-n16-to-org-n73-side-light"
+]
+},
+"hd-ds-n17-to-org-n73-side": {
+"spec": "mockup:organic:DS-N17-TO-M",
+"live": [
+"hd-ds-n17-to-org-n73-side-light"
+]
+},
+"hd-ds-n18-to-org-n73-side": {
+"spec": "mockup:organic:DS-N18-TO-M",
+"live": [
+"hd-ds-n18-to-org-n73-side-light"
+]
+},
+"hd-ds-n19-to-org-n73-side": {
+"spec": "mockup:organic:DS-N19-TO-M",
+"live": [
+"hd-ds-n19-to-org-n73-side-light"
+]
+},
+"hd-ds-n20-to-org-n73-side": {
+"spec": "mockup:organic:DS-N20-TO-M",
+"live": [
+"hd-ds-n20-to-org-n73-side-light"
+]
+},
+"hd-ds-n21-to-org-n73-side": {
+"spec": "mockup:organic:DS-N21-TO-M",
+"live": [
+"hd-ds-n21-to-org-n73-side-light"
+]
+},
+"hd-ds-n22-to-org-n73-side": {
+"spec": "mockup:organic:DS-N22-TO-M",
+"live": [
+"hd-ds-n22-to-org-n73-side-light"
+]
+},
+"hd-ds-n23-to-org-n73-side": {
+"spec": "mockup:organic:DS-N23-TO-M",
+"live": [
+"hd-ds-n23-to-org-n73-side-light"
+]
+},
+"hd-ds-n24-to-org-n73-side": {
+"spec": "mockup:organic:DS-N24-TO-M",
+"live": [
+"hd-ds-n24-to-org-n73-side-light"
+]
+},
+"hd-ds-n25-to-org-n73-side": {
+"spec": "mockup:organic:DS-N25-TO-M",
+"live": [
+"hd-ds-n25-to-org-n73-side-light"
+]
+},
+"hd-ds-n26-to-org-n73-side": {
+"spec": "mockup:organic:DS-N26-TO-M",
+"live": [
+"hd-ds-n26-to-org-n73-side-light"
+]
+},
+"hd-ds-n27-to-org-n73-side": {
+"spec": "mockup:organic:DS-N27-TO-M",
+"live": [
+"hd-ds-n27-to-org-n73-side-light"
+]
+},
+"hd-ds-n28-to-org-n73-side": {
+"spec": "mockup:organic:DS-N28-TO-M",
+"live": [
+"hd-ds-n28-to-org-n73-side-light"
+]
+},
+"hd-ds-n29-to-org-n73-side": {
+"spec": "mockup:organic:DS-N29-TO-M",
+"live": [
+"hd-ds-n29-to-org-n73-side-light"
+]
+},
+"hd-ds-n30-to-org-n73-side": {
+"spec": "mockup:organic:DS-N30-TO-M",
+"live": [
+"hd-ds-n30-to-org-n73-side-light"
+]
+},
+"hd-ds-n31-to-org-n73-side": {
+"spec": "mockup:organic:DS-N31-TO-M",
+"live": [
+"hd-ds-n31-to-org-n73-side-light"
+]
+},
+"hd-ds-n32-to-org-n73-side": {
+"spec": "mockup:organic:DS-N32-TO-M",
+"live": [
+"hd-ds-n32-to-org-n73-side-light"
+]
+},
+"hd-ds-n33-to-org-n73-side": {
+"spec": "mockup:organic:DS-N33-TO-M",
+"live": [
+"hd-ds-n33-to-org-n73-side-light"
+]
+},
+"hd-ds-n34-to-org-n73-side": {
+"spec": "mockup:organic:DS-N34-TO-M",
+"live": [
+"hd-ds-n34-to-org-n73-side-light"
+]
+},
+"hd-ds-n35-to-org-n73-side": {
+"spec": "mockup:organic:DS-N35-TO-M",
+"live": [
+"hd-ds-n35-to-org-n73-side-light"
+]
+},
+"hd-ds-n36-to-org-n73-side": {
+"spec": "mockup:organic:DS-N36-TO-M",
+"live": [
+"hd-ds-n36-to-org-n73-side-light"
+]
+},
+"hd-ds-nav-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-NAV-TDO-M",
+"live": [
+"hd-ds-nav-tdo-org-signature-side-light"
+]
+},
+"hd-ds-nav-to-org-signature-side": {
+"spec": "mockup:organic:DS-NAV-TO-M",
+"live": [
+"hd-ds-nav-to-org-signature-side-light"
+]
+},
+"hd-ds-ngt-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-NGT-TDO-M",
+"live": [
+"hd-ds-ngt-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-ngt-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-NGT-TO-M",
+"live": [
+"hd-ds-ngt-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-ntx-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-NTX-TDO-M",
+"live": [
+"hd-ds-ntx-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-ntx-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-NTX-TO-M",
+"live": [
+"hd-ds-ntx-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-owd-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-OWD-TDO-M",
+"live": [
+"hd-ds-owd-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-owd-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-OWD-TO-M",
+"live": [
+"hd-ds-owd-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-reb-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-REB-TDO-M",
+"live": [
+"hd-ds-reb-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-reb-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-REB-TO-M",
+"live": [
+"hd-ds-reb-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-rrf-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-RRF-TDO-M",
+"live": [
+"hd-ds-rrf-tdo-org-signature-side-light"
+]
+},
+"hd-ds-rrf-to-org-signature-side": {
+"spec": "mockup:organic:DS-RRF-TO-M",
+"live": [
+"hd-ds-rrf-to-org-signature-side-light"
+]
+},
+"hd-ds-rrv-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-RRV-TDO-M",
+"live": [
+"hd-ds-rrv-tdo-org-signature-side-light"
+]
+},
+"hd-ds-rrv-to-org-signature-side": {
+"spec": "mockup:organic:DS-RRV-TO-M",
+"live": [
+"hd-ds-rrv-to-org-signature-side-light"
+]
+},
+"hd-ds-sar-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-SAR-TDO-M",
+"live": [
+"hd-ds-sar-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-sar-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-SAR-TO-M",
+"live": [
+"hd-ds-sar-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-smb-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-SMB-TDO-M",
+"live": [
+"hd-ds-smb-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-smb-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-SMB-TO-M",
+"live": [
+"hd-ds-smb-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-som-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-SOM-TDO-M",
+"live": [
+"hd-ds-som-tdo-org-signature-side-light"
+]
+},
+"hd-ds-som-to-org-signature-side": {
+"spec": "mockup:organic:DS-SOM-TO-M",
+"live": [
+"hd-ds-som-to-org-signature-side-light"
+]
+},
+"hd-ds-srd-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-SRD-TDO-M",
+"live": [
+"hd-ds-srd-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-srd-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-SRD-TO-M",
+"live": [
+"hd-ds-srd-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-tec-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-TEC-TDO-M",
+"live": [
+"hd-ds-tec-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-tec-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-TEC-TO-M",
+"live": [
+"hd-ds-tec-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-thd-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-THD-TDO-M",
+"live": [
+"hd-ds-thd-tdo-org-signature-side-light"
+]
+},
+"hd-ds-thd-to-org-signature-side": {
+"spec": "mockup:organic:DS-THD-TO-M",
+"live": [
+"hd-ds-thd-to-org-signature-side-light"
+]
+},
+"hd-ds-thi-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-THI-TDO-M",
+"live": [
+"hd-ds-thi-tdo-org-signature-side-light"
+]
+},
+"hd-ds-thi-to-org-signature-side": {
+"spec": "mockup:organic:DS-THI-TO-M",
+"live": [
+"hd-ds-thi-to-org-signature-side-light"
+]
+},
+"hd-ds-uwp-tdo-org-certifiedish-side": {
+"spec": "mockup:organic:DS-UWP-TDO-M",
+"live": [
+"hd-ds-uwp-tdo-org-certifiedish-side-light"
+]
+},
+"hd-ds-uwp-to-org-certifiedish-side": {
+"spec": "mockup:organic:DS-UWP-TO-M",
+"live": [
+"hd-ds-uwp-to-org-certifiedish-side-light"
+]
+},
+"hd-ds-vun-tdo-org-signature-side": {
+"spec": "mockup:organic:DS-VUN-TDO-M",
+"live": [
+"hd-ds-vun-tdo-org-signature-side-light"
+]
+},
+"hd-ds-vun-to-org-signature-side": {
+"spec": "mockup:organic:DS-VUN-TO-M",
+"live": [
+"hd-ds-vun-to-org-signature-side-light"
+]
+},
+"hd-n73-altitude-n73-side": {
+"spec": "mockup:n73:DS-N19-T-M",
+"live": [
+"hd-n73-altitude-n73-side-light"
+]
+},
+"hd-n73-cleared-for-takeoff-n73-side": {
+"spec": "mockup:n73:DS-N23-T-M",
+"live": [
+"hd-n73-cleared-for-takeoff-n73-side-light"
+]
+},
+"hd-n73-commit-to-it-n73-side": {
+"spec": "mockup:n73:DS-N26-T-M",
+"live": [
+"hd-n73-commit-to-it-n73-side-light"
+]
+},
+"hd-n73-find-your-depth-n73-side": {
+"spec": "mockup:n73:DS-N05-T-M",
+"live": [
+"hd-n73-find-your-depth-n73-side-light"
+]
+},
+"hd-n73-infinite-loop-n73-side": {
+"spec": "mockup:n73:DS-N29-T-M",
+"live": [
+"hd-n73-infinite-loop-n73-side-light"
+]
+},
+"hd-n73-loading-wisdom-n73-side": {
+"spec": "mockup:n73:DS-N28-T-M",
+"live": [
+"hd-n73-loading-wisdom-n73-side-light"
+]
+},
+"hd-n73-mesh-matters-n73-side": {
+"spec": "mockup:n73:DS-N33-T-M",
+"live": [
+"hd-n73-mesh-matters-n73-side-light"
+]
+},
+"hd-n73-plan-your-dive-n73-side": {
+"spec": "mockup:n73:DS-N02-T-M",
+"live": [
+"hd-n73-plan-your-dive-n73-side-light"
+]
+},
+"hd-n73-root-cause-n73-side": {
+"spec": "mockup:n73:DS-N12-T-M",
+"live": [
+"hd-n73-root-cause-n73-side-light"
+]
+},
+"hd-n73-wander-n73-side": {
+"spec": "mockup:n73:DS-N14-T-M",
+"live": [
+"hd-n73-wander-n73-side-light"
+]
+},
+"hd-navy-llcat-dark-side": {
+"spec": "mockup:signature:DS-NAV-TD-M",
+"live": [
+"hd-navy-llcat-dark-side-light"
+]
+},
+"hd-rainbow-reef-dark-side": {
+"spec": "mockup:signature:DS-RRF-TD-M",
+"live": [
+"hd-rainbow-reef-dark-side-light"
+]
+},
+"hd-rainbow-reef-plates-side": {
+"spec": "mockup:signature:DS-RRF-T-M",
+"live": [
+"hd-rainbow-reef-plates-side-light"
+]
+},
+"hd-rainbow-river-dark-side": {
+"spec": "mockup:signature:DS-RRV-TD-M",
+"live": [
+"hd-rainbow-river-dark-side-light"
+]
+},
+"hd-somosomo-strait-dark-side": {
+"spec": "mockup:signature:DS-SOM-TD-M",
+"live": [
+"hd-somosomo-strait-dark-side-light"
+]
+},
+"hd-thistlegorm-plates-side": {
+"spec": "mockup:signature:DS-THI-T-M",
+"live": [
+"hd-thistlegorm-plates-side-light"
+]
+},
+"hd-thurmond-dam-dark-side": {
+"spec": "mockup:signature:DS-THD-TD-M",
+"live": [
+"hd-thurmond-dam-dark-side-light"
+]
+}
+}
