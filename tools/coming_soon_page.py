@@ -5,6 +5,8 @@ any of them, so the page shows none, and nothing on it can be ordered.
 
 The list is tools/coming_soon.json: groups (part, name, note) and their items (name, description, slug, thumb size).
 Pictures: img/coming-soon/<slug>.webp and <slug>-t.webp, already on the light ground, so they need no copy in img/light/.
+Shoes also have single views, <slug>-1.webp, -2.webp ... (and -1-t.webp ...): the card turns through them by itself while it is on
+screen (Eric, 29 Dec 2026: "Shoes should rotate like shirts and caps"). The shop page and search keep <slug>.webp.
 When a product goes on sale, give it its real listing and page, then take it out of the list and run this again.
 
   tools/coming_soon_page.py          # coming-soon/index.html, then site_nav.py, search_extra.py, bust.py, light_site.py
@@ -41,12 +43,41 @@ main section[id],.cs-set{scroll-margin-top:90px}
 .cs .sh-img{aspect-ratio:4/3;border:1px solid var(--rule);border-radius:8px;background:#F4F5F9}
 .cs .sh-img img{border-radius:7px;object-fit:cover}
 .four .cs .sh-img{aspect-ratio:1}
+.cs-turn{position:relative;display:block;width:100%;height:100%;perspective:1100px;overflow:hidden;border-radius:7px;background:#F4F5F9}
+.cs-turn img{position:absolute;inset:0;width:100%;height:100%}
 .cs-soon{display:block;margin-top:4px;font-weight:700;color:#C8202A}
 </style>'''
 
 
 def count(part):
     return sum(len(g['items']) for g in GROUPS if g['part'] == part)
+
+
+# Shoe cards turn like the shirt and cap decks: the same swing (42 degrees and a fade) and pace, only while on screen and never with reduced motion
+TURN = '''<script>
+(function(){
+  if(!window.IntersectionObserver||!Element.prototype.animate||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var lb=document.getElementById('sh-lb');
+  document.querySelectorAll('.sh-img[data-views]').forEach(function(b,n){
+    var box=b.querySelector('.cs-turn'), v=b.dataset.views.split(' '), k=0, t=0, on=false, busy=false;
+    function next(){ clearTimeout(t); if(on) t=setTimeout(turn,2800); }
+    function turn(){
+      if(!on||busy) return; if(document.hidden||(lb&&lb.open)) return next();
+      var j=(k+1)%v.length, old=box.querySelector('img'), im=old.cloneNode(); busy=true;
+      im.removeAttribute('loading'); im.style.opacity=0;
+      im.onerror=function(){ im.remove(); busy=false; };
+      im.onload=function(){ im.onload=null;
+        var go={duration:900,easing:'ease-in-out',fill:'both'};
+        box.appendChild(im);
+        old.animate([{opacity:1,transform:'rotateY(0)'},{opacity:0,transform:'rotateY(42deg)'}],go);
+        im.animate([{opacity:0,transform:'rotateY(-42deg)'},{opacity:1,transform:'rotateY(0)'}],go).onfinish=function(){ im.style.opacity=''; this.cancel(); old.remove(); k=j; b.dataset.front=v[j].replace('-t.webp','.webp').split('?')[0]; busy=false; next(); };
+      };
+      im.src=v[j];
+    }
+    new IntersectionObserver(function(e){ var was=on; on=e[e.length-1].isIntersecting; clearTimeout(t); if(on&&!was) t=setTimeout(turn,1200+(n%3)*500); },{threshold:.35}).observe(b);
+  });
+})();
+</script>'''
 
 
 TOTAL = sum(len(g['items']) for g in GROUPS)
@@ -56,11 +87,23 @@ def n_designs(n):
     return f'{n} design' + ('' if n == 1 else 's')
 
 
+def sha(f):
+    return hashlib.sha1(open(os.path.join(ROOT, f), 'rb').read()).hexdigest()[:8]
+
+
 def card(g, it):
     s, name = it['slug'], it['name'] + ('' if g['id'] == 'small-gear' else ' ' + g['kind'])
+    img = lambda t, w, h: f'<img src="/img/coming-soon/{t}-t.webp" width="{w}" height="{h}" loading="lazy" decoding="async" draggable="false" alt="{E(name)}">'
+    n = 0
+    while os.path.exists(os.path.join(ROOT, 'img', 'coming-soon', f'{s}-{n + 1}-t.webp')):
+        n += 1
+    full, views, pic = s, '', img(s, it['w'], it['h'])
+    if n > 1:
+        full, pic = s + '-1', '<span class="cs-turn">' + img(s + '-1', 600, 450) + '</span>'
+        views = ' data-views="' + ' '.join(f'/img/coming-soon/{s}-{i}-t.webp?v=' + sha(f'img/coming-soon/{s}-{i}-t.webp') for i in range(1, n + 1)) + '"'
     return (f'<figure class="sh cs" id="d-{s}" data-kind="coming-soon" data-line="{g["part"]}" data-slug="{s}">'
-            f'<button type="button" class="sh-img" data-front="/img/coming-soon/{s}.webp" data-cap="{E(name)} · coming soon" data-umami-event="soon-open" data-umami-event-piece="{s}">'
-            f'<img src="/img/coming-soon/{s}-t.webp" width="{it["w"]}" height="{it["h"]}" loading="lazy" decoding="async" draggable="false" alt="{E(name)}"></button>'
+            f'<button type="button" class="sh-img" data-front="/img/coming-soon/{full}.webp"{views} data-cap="{E(name)} · coming soon" data-umami-event="soon-open" data-umami-event-piece="{s}">'
+            f'{pic}</button>'
             f'<figcaption><span class="dz-row"><span class="dz-t">{E(it["name"])}</span></span><span class="dz-s">{E(it["desc"])}</span>'
             f'<span class="cs-soon">Coming soon</span></figcaption></figure>')
 
@@ -117,7 +160,7 @@ def page():
   </div>
 </main>'''
     os.makedirs(os.path.join(ROOT, 'coming-soon'), exist_ok=True)
-    open(os.path.join(ROOT, 'coming-soon', 'index.html'), 'w', encoding='utf-8').write(head + main + tail)
+    open(os.path.join(ROOT, 'coming-soon', 'index.html'), 'w', encoding='utf-8').write(head + main + tail.replace('</body>', TURN + '\n</body>', 1))
     p = os.path.join(ROOT, 'sitemap.xml'); s = open(p, encoding='utf-8').read()
     if '/coming-soon/' not in s:
         open(p, 'w', encoding='utf-8').write(s.replace('</urlset>', f'  <url><loc>{SITE}/coming-soon/</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>\n</urlset>'))
