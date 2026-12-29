@@ -6,7 +6,7 @@ on:
       mode:
         description: 'all = catalog, orders, Printful store · pffiles = every Printful print file · listings = every product next to its Printful link · pfpictures = the pictures Printful shows for each swimsuit'
         type: choice
-        options: [all, pffiles, listings, pfpictures, pfpreview, swimlight, lightswap, rgsleeve]
+        options: [all, pffiles, listings, pfpictures, pfpreview, swimlight, lightswap, sides, rgsleeve]
         default: all
       args: { description: 'pfpreview, swimlight and lightswap only (rgsleeve = dry|apply, the two mockup run numbers, one product): dry (default), apply, with a limit or names', default: 'dry' }
 permissions:
@@ -25,12 +25,12 @@ jobs:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
-          GH_TOKEN: ${{ github.token }}
           MODE: ${{ inputs.mode }}
           ARGS: ${{ inputs.args }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           [[ "$ARGS" =~ ^[a-z0-9\ -]*$ ]] || { echo "::error::bad args"; exit 1; }
-          if [ "$MODE" = listings ]; then python tools/listing_audit.py; elif [ "$MODE" = pfpreview ]; then python tools/pf_preview.py $ARGS; elif [ "$MODE" = swimlight ]; then python tools/swim_light_only.py $ARGS; elif [ "$MODE" = lightswap ]; then pip install -q opencv-python-headless numpy pillow scipy && python tools/light_swap.py $ARGS; elif [ "$MODE" = rgsleeve ]; then
+          if [ "$MODE" = listings ]; then python tools/listing_audit.py; elif [ "$MODE" = pfpreview ]; then python tools/pf_preview.py $ARGS; elif [ "$MODE" = swimlight ]; then python tools/swim_light_only.py $ARGS; elif [ "$MODE" = lightswap ]; then pip install -q opencv-python-headless numpy pillow scipy && python tools/light_swap.py $ARGS; elif [ "$MODE" = sides ]; then pip install -q opencv-python-headless numpy pillow scipy scikit-image && python tools/side_photos.py render audit/sides ${ARGS//[^0-9]/}; elif [ "$MODE" = rgsleeve ]; then
             read -r what runa runb only <<< "$ARGS"; pip install -q opencv-python-headless numpy pillow scipy
             gh run download "$runa" -n rg-sleeve-mocks -D mocks & gh run download "$runb" -n rg-sleeve-mocks -D left & wait
             python tools/rg_sleeve_photos.py "$what" mocks left ${only^^}

@@ -390,6 +390,7 @@
  "index.html|coll|organic": {
   "data-back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-front.webp",
   "data-front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-back.webp",
+  "data-sleeve": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-side.webp",
   "src": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-back.webp?width=600"
  },
  "index.html|coll|signature": {

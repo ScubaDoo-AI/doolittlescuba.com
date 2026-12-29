@@ -69,6 +69,20 @@ def upload(name, b):
 
 
 AGAIN = {}
+SIDES = os.path.join(HERE, '..', 'audit_sides')          # pictures made by tools/side_photos.py
+
+
+def sides(run):
+    """The looked-at pictures of a finished `sides` run, from its artifact."""
+    import io, subprocess, zipfile
+    R = os.environ['GITHUB_REPOSITORY']
+    a = [x for x in json.loads(subprocess.check_output(['gh', 'api', f'repos/{R}/actions/runs/{int(run)}/artifacts']))['artifacts'] if x['name'] == 'system-audit'][0]
+    z = zipfile.ZipFile(io.BytesIO(subprocess.check_output(['gh', 'api', f'repos/{R}/actions/artifacts/{a["id"]}/zip'])))
+    os.makedirs(SIDES, exist_ok=True)
+    for n in z.namelist():
+        if n.startswith('sides/') and n.endswith('.jpg'): open(os.path.join(SIDES, os.path.basename(n)), 'wb').write(z.read(n))
+
+
 made, locks, guard = {}, {}, threading.Lock()
 
 
@@ -80,9 +94,10 @@ def light(x):
             import cv2, light_full as F, light_pairs as P
             name = x['stem']                                 # a light photo named in the list is a poor first try, made again from the navy one
             if REDO.search(name): name = REDO.sub('', name)
-            if x['stem'] in AGAIN:                           # already light, made again (light_redo.json: from:<navy file> or patch:<opening>)
+            if x['stem'] in AGAIN:                           # already light, made again (light_redo.json: from:<navy file>, patch:<opening> or file:<side photo>)
                 how, what = AGAIN[x['stem']].split(':', 1); name = re.sub(r'-light(_[0-9a-f-]{36})?$', '', x['stem'])
                 if how == 'patch': im = P.patch(F.fetch(x['url']), what)
+                elif how == 'file': im = cv2.imread(os.path.join(SIDES, what)); assert im is not None and im.shape == (2000, 2000, 3), what
                 else:
                     g = os.path.splitext(what)[0]; im = P.make(g, lambda s: F.fetch(f'{FILE}{s}.jpg')) if g in P.table() else P.single(g, F.fetch(FILE + what)); name = g
             elif x['stem'] in HOW:
@@ -145,7 +160,9 @@ def main():
             if r.get('ok'): undo(r)
         return
     if 'redo' in args:                                       # only the light photos listed in light_redo.json, each made again
-        args.remove('redo'); AGAIN.update(json.load(open(os.path.join(HERE, 'data', 'light_redo.json')))); OK.clear(); OK.update({k: 'redo' for k in AGAIN})
+        args.remove('redo'); AGAIN.update(json.load(open(os.path.join(HERE, 'data', 'light_redo.json')))); OK.clear()
+        if AGAIN.get('run'): sides(AGAIN.pop('run'))
+        OK.update({k: 'redo' for k in AGAIN})
     rows, a = [], None
     while True:
         d = gql(Q, {'a': a})['products']; rows += [plan(p) for p in d['nodes']]; a = d['pageInfo']['endCursor']
