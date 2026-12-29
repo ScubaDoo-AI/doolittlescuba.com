@@ -1,0 +1,898 @@
+[
+{
+"key": "BAL-D-KID",
+"file": "DS-RG-SIG-DK_BAL_Bali_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "170a8efb0ce5976c9358dab0c4e4dc88",
+"id": 1161870756
+},
+{
+"key": "BAL-D-MLS",
+"file": "DS-RG-SIG-DK_BAL_Bali_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "ea283f4e40c0e8309641f7c2bbd00cc7",
+"id": 1161870778
+},
+{
+"key": "BAL-D-WLS",
+"file": "DS-RG-SIG-DK_BAL_Bali_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "da7a88f99a19098ce0868e82197a3ce8",
+"id": 1161870790
+},
+{
+"key": "BAL-D-YTH",
+"file": "DS-RG-SIG-DK_BAL_Bali_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "9cbaa080813db551b9dff72da30e77dc",
+"id": 1161870810
+},
+{
+"key": "BBT-D-KID",
+"file": "DS-RG-SIG-DK_BBT_Black_Bart_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "fc287b7b25b13e1ac62c8665f5919058",
+"id": 1161870830
+},
+{
+"key": "BBT-D-MLS",
+"file": "DS-RG-SIG-DK_BBT_Black_Bart_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "5347b297a379ad318c7dc0c092651b0f",
+"id": 1161870844
+},
+{
+"key": "BBT-D-WLS",
+"file": "DS-RG-SIG-DK_BBT_Black_Bart_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "dae80aeaf72481bd121f2b24e63e3016",
+"id": 1161870857
+},
+{
+"key": "BBT-D-YTH",
+"file": "DS-RG-SIG-DK_BBT_Black_Bart_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "d441d31769a40acd0a4af1febc5a55e1",
+"id": 1161870882
+},
+{
+"key": "BGR-D-KID",
+"file": "DS-RG-SIG-DK_BGR_Blue_Grotto_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "903ba6365478458c5d48555866c7b4b5",
+"id": 1161870912
+},
+{
+"key": "BGR-D-MLS",
+"file": "DS-RG-SIG-DK_BGR_Blue_Grotto_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "17891d3374c65eacc72e43fdc4b041a0",
+"id": 1161870924
+},
+{
+"key": "BGR-D-WLS",
+"file": "DS-RG-SIG-DK_BGR_Blue_Grotto_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "873bd6783399903dffc8fb81fb28a826",
+"id": 1161870938
+},
+{
+"key": "BGR-D-YTH",
+"file": "DS-RG-SIG-DK_BGR_Blue_Grotto_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "4d1e16937e881eac6747442a2bdca340",
+"id": 1161870958
+},
+{
+"key": "BSP-D-KID",
+"file": "DS-RG-SIG-DK_BSP_Bridge_Span_14_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "442ed0764865f5dd51ff82ea4707e59e",
+"id": 1161870976
+},
+{
+"key": "BSP-D-MLS",
+"file": "DS-RG-SIG-DK_BSP_Bridge_Span_14_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "ba6f453410a99ddd2401ca81b79c05b6",
+"id": 1161871000
+},
+{
+"key": "BSP-D-WLS",
+"file": "DS-RG-SIG-DK_BSP_Bridge_Span_14_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "07835477288846c719070c39680571b6",
+"id": 1161871018
+},
+{
+"key": "BSP-D-YTH",
+"file": "DS-RG-SIG-DK_BSP_Bridge_Span_14_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "a823c066be491a1c204e000f050a1988",
+"id": 1161871039
+},
+{
+"key": "BWP-D-KID",
+"file": "DS-RG-SIG-DK_BWP_Blue_Water_Park_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "9fa80c235beec60b5ca5c3e0bf577c24",
+"id": 1161871071
+},
+{
+"key": "BWP-D-MLS",
+"file": "DS-RG-SIG-DK_BWP_Blue_Water_Park_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "f4bd8216930f215b77d357373ee58ad2",
+"id": 1161871082
+},
+{
+"key": "BWP-D-WLS",
+"file": "DS-RG-SIG-DK_BWP_Blue_Water_Park_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "c3779c0c493433beaaabc750e07fdd4c",
+"id": 1161871098
+},
+{
+"key": "BWP-D-YTH",
+"file": "DS-RG-SIG-DK_BWP_Blue_Water_Park_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "73a1a0dea9c3aab47def4e84ae1402ce",
+"id": 1161871117
+},
+{
+"key": "DAM-D-KID",
+"file": "DS-RG-SIG-DK_DAM_Dampier_Strait_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "58ca23e31f5961dde8c636f4cdb38b9f",
+"id": 1161871128
+},
+{
+"key": "DAM-D-MLS",
+"file": "DS-RG-SIG-DK_DAM_Dampier_Strait_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "615de7274d7d5cec12692480ee3eb5d2",
+"id": 1161871141
+},
+{
+"key": "DAM-D-WLS",
+"file": "DS-RG-SIG-DK_DAM_Dampier_Strait_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "39496ff72359482afb48c83c60f0b79c",
+"id": 1161871165
+},
+{
+"key": "DAM-D-YTH",
+"file": "DS-RG-SIG-DK_DAM_Dampier_Strait_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "0f38c7d2a7a983853e1afcd016257cc1",
+"id": 1161871187
+},
+{
+"key": "DLP-D-KID",
+"file": "DS-RG-SIG-DK_DLP_Dive_Land_Park_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "fff49b57feafb557f8894b020a62d6df",
+"id": 1161871196
+},
+{
+"key": "DLP-D-MLS",
+"file": "DS-RG-SIG-DK_DLP_Dive_Land_Park_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "ab78db716351790dde70c5a48cfbf922",
+"id": 1161871210
+},
+{
+"key": "DLP-D-WLS",
+"file": "DS-RG-SIG-DK_DLP_Dive_Land_Park_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "585d6c83dc7e914c2d11b55bfbf60e2f",
+"id": 1161871224
+},
+{
+"key": "DLP-D-YTH",
+"file": "DS-RG-SIG-DK_DLP_Dive_Land_Park_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "3491e5d40ead60bfb7ff1a126108b0f7",
+"id": 1161871237
+},
+{
+"key": "NAV-D-KID",
+"file": "DS-RG-SIG-DK_NAV_Navy_LLCAT_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "8889370156b021eb20966999c755af27",
+"id": 1161871249
+},
+{
+"key": "NAV-D-MLS",
+"file": "DS-RG-SIG-DK_NAV_Navy_LLCAT_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "429e6ec52b7dd3aab292567ddd180bb9",
+"id": 1161871265
+},
+{
+"key": "NAV-D-WLS",
+"file": "DS-RG-SIG-DK_NAV_Navy_LLCAT_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "e60c5007951dc323b7b481224464e2eb",
+"id": 1161871293
+},
+{
+"key": "NAV-D-YTH",
+"file": "DS-RG-SIG-DK_NAV_Navy_LLCAT_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "cde5b0683edfecf9fe543a40ebc9b622",
+"id": 1161871303
+},
+{
+"key": "RRF-D-KID",
+"file": "DS-RG-SIG-DK_RRF_Rainbow_Reef_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "efbe6abc50c5f52f01eabc1d8b9a0fac",
+"id": 1161871319
+},
+{
+"key": "RRF-D-MLS",
+"file": "DS-RG-SIG-DK_RRF_Rainbow_Reef_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "c94db3beacbb541bb0c8b40f6712f6d9",
+"id": 1161871331
+},
+{
+"key": "RRF-D-WLS",
+"file": "DS-RG-SIG-DK_RRF_Rainbow_Reef_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "b8c74df0d3a33d99ac4d3d6bb0df8439",
+"id": 1161871350
+},
+{
+"key": "RRF-D-YTH",
+"file": "DS-RG-SIG-DK_RRF_Rainbow_Reef_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "f927239ab59c7ea5ac3b0117dc850a6c",
+"id": 1161871383
+},
+{
+"key": "RRV-D-KID",
+"file": "DS-RG-SIG-DK_RRV_Rainbow_River_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "2e5227ace90e759111fe85b16601fcf4",
+"id": 1161871429
+},
+{
+"key": "RRV-D-MLS",
+"file": "DS-RG-SIG-DK_RRV_Rainbow_River_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "03082ee4680e669176e61e12efe08764",
+"id": 1161871446
+},
+{
+"key": "RRV-D-WLS",
+"file": "DS-RG-SIG-DK_RRV_Rainbow_River_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "d4085618f0f06fc350cc42bce8b36cd8",
+"id": 1161871459
+},
+{
+"key": "RRV-D-YTH",
+"file": "DS-RG-SIG-DK_RRV_Rainbow_River_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "9f90c580746677a1cd5cdf99d13a6269",
+"id": 1161871474
+},
+{
+"key": "SOM-D-KID",
+"file": "DS-RG-SIG-DK_SOM_Somosomo_Strait_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "b80cf63e8670e34467faf8e901792994",
+"id": 1161871515
+},
+{
+"key": "SOM-D-MLS",
+"file": "DS-RG-SIG-DK_SOM_Somosomo_Strait_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "dfa39674c288e7772454e6c4825e3b42",
+"id": 1161871534
+},
+{
+"key": "SOM-D-WLS",
+"file": "DS-RG-SIG-DK_SOM_Somosomo_Strait_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "80c29e8c830adedfffeec3eea233d235",
+"id": 1161871542
+},
+{
+"key": "SOM-D-YTH",
+"file": "DS-RG-SIG-DK_SOM_Somosomo_Strait_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "c1712084733711720a290ef74481f60c",
+"id": 1161871555
+},
+{
+"key": "THD-D-KID",
+"file": "DS-RG-SIG-DK_THD_Thurmond_Dam_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "5c15dfa7ceb71c4109607652b59fb7dc",
+"id": 1161871566
+},
+{
+"key": "THD-D-MLS",
+"file": "DS-RG-SIG-DK_THD_Thurmond_Dam_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "26b7b8fc8e8e8d4b74879ade226d3950",
+"id": 1161871577
+},
+{
+"key": "THD-D-WLS",
+"file": "DS-RG-SIG-DK_THD_Thurmond_Dam_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "b3903d68e5ffb47c1edf54ce531b550e",
+"id": 1161871591
+},
+{
+"key": "THD-D-YTH",
+"file": "DS-RG-SIG-DK_THD_Thurmond_Dam_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "6a378949093a6d82c7a52241787259d1",
+"id": 1161871603
+},
+{
+"key": "THI-D-KID",
+"file": "DS-RG-SIG-DK_THI_Thistlegorm_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "3f4256c2d70d38ab12678b2d838a1bec",
+"id": 1161871616
+},
+{
+"key": "THI-D-MLS",
+"file": "DS-RG-SIG-DK_THI_Thistlegorm_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "443192849245124b6750acf36d888cfa",
+"id": 1161871622
+},
+{
+"key": "THI-D-WLS",
+"file": "DS-RG-SIG-DK_THI_Thistlegorm_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "cda2f0fe3cfa5adf44c2e3adca75ccc4",
+"id": 1161871628
+},
+{
+"key": "THI-D-YTH",
+"file": "DS-RG-SIG-DK_THI_Thistlegorm_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "29b70e13705abb29b1863eb2429d446f",
+"id": 1161871634
+},
+{
+"key": "VUN-D-KID",
+"file": "DS-RG-SIG-DK_VUN_Vuna_Reef_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "daf3fcd8a2df769f6eb87961c2fab4a0",
+"id": 1161871641
+},
+{
+"key": "VUN-D-MLS",
+"file": "DS-RG-SIG-DK_VUN_Vuna_Reef_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "74e306e778389903aafd7227c3b2f198",
+"id": 1161871649
+},
+{
+"key": "VUN-D-WLS",
+"file": "DS-RG-SIG-DK_VUN_Vuna_Reef_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "e4887807ce37ded39aecc9e6aea39464",
+"id": 1161871661
+},
+{
+"key": "VUN-D-YTH",
+"file": "DS-RG-SIG-DK_VUN_Vuna_Reef_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "f65ec0f78338d55c6a399b67bdbb8349",
+"id": 1161871674
+},
+{
+"key": "BAL-L-KID",
+"file": "DS-RG-SIG-LT_BAL_Bali_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "9b24c6fa50e5bb704e6771601944bc3d",
+"id": 1161871680
+},
+{
+"key": "BAL-L-MLS",
+"file": "DS-RG-SIG-LT_BAL_Bali_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "1b8de771c686ce206a0bc06f2e8c62c3",
+"id": 1161871692
+},
+{
+"key": "BAL-L-WLS",
+"file": "DS-RG-SIG-LT_BAL_Bali_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "b061c8e7ee414cea22cac48f9cdc9591",
+"id": 1161871696
+},
+{
+"key": "BAL-L-YTH",
+"file": "DS-RG-SIG-LT_BAL_Bali_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "b0d73ef1ad2d9d2da5218bfcdaea5c54",
+"id": 1161871709
+},
+{
+"key": "BBT-L-KID",
+"file": "DS-RG-SIG-LT_BBT_Black_Bart_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "9e4cfdbe586ab1f48cb9e508d25653f2",
+"id": 1161871726
+},
+{
+"key": "BBT-L-MLS",
+"file": "DS-RG-SIG-LT_BBT_Black_Bart_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "1f1acf568df95729b603a99041f6561d",
+"id": 1161871745
+},
+{
+"key": "BBT-L-WLS",
+"file": "DS-RG-SIG-LT_BBT_Black_Bart_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "21e1ab37103cd2f36ff053125743f30f",
+"id": 1161871753
+},
+{
+"key": "BBT-L-YTH",
+"file": "DS-RG-SIG-LT_BBT_Black_Bart_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "4d37bb5210e4af85b49ce1344cc2cdca",
+"id": 1161871772
+},
+{
+"key": "BGR-L-KID",
+"file": "DS-RG-SIG-LT_BGR_Blue_Grotto_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "732aeba576be8fa25892e26f2746f87e",
+"id": 1161871786
+},
+{
+"key": "BGR-L-MLS",
+"file": "DS-RG-SIG-LT_BGR_Blue_Grotto_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "2e75de37a7633458c101fd522ccc1dd8",
+"id": 1161871806
+},
+{
+"key": "BGR-L-WLS",
+"file": "DS-RG-SIG-LT_BGR_Blue_Grotto_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "f78f12e555534b3a1a027d2db0463c58",
+"id": 1161871827
+},
+{
+"key": "BGR-L-YTH",
+"file": "DS-RG-SIG-LT_BGR_Blue_Grotto_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "6388cb727a8b6e0c33ee382cbe6aab07",
+"id": 1161871847
+},
+{
+"key": "BSP-L-KID",
+"file": "DS-RG-SIG-LT_BSP_Bridge_Span_14_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "3432be6a8d040059a0efdfd8294f0805",
+"id": 1161871856
+},
+{
+"key": "BSP-L-MLS",
+"file": "DS-RG-SIG-LT_BSP_Bridge_Span_14_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "cbd7e7ae0a50b1e1f59c6d9ccc4cc895",
+"id": 1161871870
+},
+{
+"key": "BSP-L-WLS",
+"file": "DS-RG-SIG-LT_BSP_Bridge_Span_14_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "2447a9a66402717bbfc521381a302624",
+"id": 1161871881
+},
+{
+"key": "BSP-L-YTH",
+"file": "DS-RG-SIG-LT_BSP_Bridge_Span_14_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "049eaf3c5f9368ce4d26b965fd4c7804",
+"id": 1161871897
+},
+{
+"key": "BWP-L-KID",
+"file": "DS-RG-SIG-LT_BWP_Blue_Water_Park_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "e5f4ef92acedfd99f8861bfe1ffd5971",
+"id": 1161871905
+},
+{
+"key": "BWP-L-MLS",
+"file": "DS-RG-SIG-LT_BWP_Blue_Water_Park_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "4bb0a9a57ff15e2284249fe83c32536f",
+"id": 1161871944
+},
+{
+"key": "BWP-L-WLS",
+"file": "DS-RG-SIG-LT_BWP_Blue_Water_Park_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "a576f4752cb03c595d1951004a85e2e3",
+"id": 1161871955
+},
+{
+"key": "BWP-L-YTH",
+"file": "DS-RG-SIG-LT_BWP_Blue_Water_Park_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "ff0f069af75f5f5a172d5ea708ba2184",
+"id": 1161871977
+},
+{
+"key": "DAM-L-KID",
+"file": "DS-RG-SIG-LT_DAM_Dampier_Strait_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "539b2f3ce06d85341424db64be083123",
+"id": 1161871989
+},
+{
+"key": "DAM-L-MLS",
+"file": "DS-RG-SIG-LT_DAM_Dampier_Strait_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "fcf7cbeae9ae41f207b29b851407f432",
+"id": 1161872006
+},
+{
+"key": "DAM-L-WLS",
+"file": "DS-RG-SIG-LT_DAM_Dampier_Strait_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "934efa519975e0d165b166abc1b01963",
+"id": 1161872021
+},
+{
+"key": "DAM-L-YTH",
+"file": "DS-RG-SIG-LT_DAM_Dampier_Strait_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "26687a0902b2574e25b2511b65e2b2d7",
+"id": 1161872038
+},
+{
+"key": "DLP-L-KID",
+"file": "DS-RG-SIG-LT_DLP_Dive_Land_Park_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "a3b1243863cdaec2808b8a151a4b9401",
+"id": 1161872047
+},
+{
+"key": "DLP-L-MLS",
+"file": "DS-RG-SIG-LT_DLP_Dive_Land_Park_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "cb507d1c760842935f42e532b8087f05",
+"id": 1161872061
+},
+{
+"key": "DLP-L-WLS",
+"file": "DS-RG-SIG-LT_DLP_Dive_Land_Park_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "8c54354c965706b61caec3817606f314",
+"id": 1161872076
+},
+{
+"key": "DLP-L-YTH",
+"file": "DS-RG-SIG-LT_DLP_Dive_Land_Park_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "cfb09877ad51d7c122299a383dac4fd5",
+"id": 1161872095
+},
+{
+"key": "NAV-L-KID",
+"file": "DS-RG-SIG-LT_NAV_Navy_LLCAT_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "c581d8dea707b1d3664eecb4262c726a",
+"id": 1161872109
+},
+{
+"key": "NAV-L-MLS",
+"file": "DS-RG-SIG-LT_NAV_Navy_LLCAT_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "0235c238ca6c80d4e5308ebb178c2773",
+"id": 1161872124
+},
+{
+"key": "NAV-L-WLS",
+"file": "DS-RG-SIG-LT_NAV_Navy_LLCAT_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "379a2966fbdb3086c01f7e7a7bdb76a5",
+"id": 1161872139
+},
+{
+"key": "NAV-L-YTH",
+"file": "DS-RG-SIG-LT_NAV_Navy_LLCAT_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "10611d01a966c1c3747fb3706ce0a659",
+"id": 1161872157
+},
+{
+"key": "RRF-L-KID",
+"file": "DS-RG-SIG-LT_RRF_Rainbow_Reef_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "e1aad45524b1339511dc23edec01b908",
+"id": 1161872183
+},
+{
+"key": "RRF-L-MLS",
+"file": "DS-RG-SIG-LT_RRF_Rainbow_Reef_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "b877135655c20f248294769bcec9f7e9",
+"id": 1161872211
+},
+{
+"key": "RRF-L-WLS",
+"file": "DS-RG-SIG-LT_RRF_Rainbow_Reef_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "3e5a0c6d0700f278fb1cbd5b373f5f94",
+"id": 1161872248
+},
+{
+"key": "RRF-L-YTH",
+"file": "DS-RG-SIG-LT_RRF_Rainbow_Reef_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "84e2eb7f56dcfcfd921be2ce358ad639",
+"id": 1161872275
+},
+{
+"key": "RRV-L-KID",
+"file": "DS-RG-SIG-LT_RRV_Rainbow_River_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "3d6359bc2580517ee93a0ee9f9b48e18",
+"id": 1161872297
+},
+{
+"key": "RRV-L-MLS",
+"file": "DS-RG-SIG-LT_RRV_Rainbow_River_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "830fd65a1a5e5dddd068c060a41f9dd5",
+"id": 1161872313
+},
+{
+"key": "RRV-L-WLS",
+"file": "DS-RG-SIG-LT_RRV_Rainbow_River_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "c60e973cf1895237dd8ce9e9ed8ecd20",
+"id": 1161872336
+},
+{
+"key": "RRV-L-YTH",
+"file": "DS-RG-SIG-LT_RRV_Rainbow_River_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "f9f70025c31e368d53cc8942de4a0f18",
+"id": 1161872366
+},
+{
+"key": "SOM-L-KID",
+"file": "DS-RG-SIG-LT_SOM_Somosomo_Strait_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "bb51e368aefbd6d159904d38931a2186",
+"id": 1161872398
+},
+{
+"key": "SOM-L-MLS",
+"file": "DS-RG-SIG-LT_SOM_Somosomo_Strait_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "5ebbf83d8d1e1f4499d04fd59786354c",
+"id": 1161872420
+},
+{
+"key": "SOM-L-WLS",
+"file": "DS-RG-SIG-LT_SOM_Somosomo_Strait_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "e4aa489f077ebd2e9e7055d4d56f893d",
+"id": 1161872438
+},
+{
+"key": "SOM-L-YTH",
+"file": "DS-RG-SIG-LT_SOM_Somosomo_Strait_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "b0606d25729dfa036f64221153970905",
+"id": 1161872456
+},
+{
+"key": "THD-L-KID",
+"file": "DS-RG-SIG-LT_THD_Thurmond_Dam_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "857c3b3d9128c476bfa86c02df9ce155",
+"id": 1161872481
+},
+{
+"key": "THD-L-MLS",
+"file": "DS-RG-SIG-LT_THD_Thurmond_Dam_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "f53418f191dca577b2fe273710a42ae4",
+"id": 1161872498
+},
+{
+"key": "THD-L-WLS",
+"file": "DS-RG-SIG-LT_THD_Thurmond_Dam_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "a5588e619adb2ea3891135a7171c7f86",
+"id": 1161872523
+},
+{
+"key": "THD-L-YTH",
+"file": "DS-RG-SIG-LT_THD_Thurmond_Dam_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "b248464e41600e17d8a33b7fa5c414b9",
+"id": 1161872554
+},
+{
+"key": "THI-L-KID",
+"file": "DS-RG-SIG-LT_THI_Thistlegorm_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "612a46740c68a5ba9998454ed4d665ed",
+"id": 1161872578
+},
+{
+"key": "THI-L-MLS",
+"file": "DS-RG-SIG-LT_THI_Thistlegorm_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "298f52020b1fc4b9cb679134cb531fdc",
+"id": 1161872593
+},
+{
+"key": "THI-L-WLS",
+"file": "DS-RG-SIG-LT_THI_Thistlegorm_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "8813163457a538d5bd67a57bb942679a",
+"id": 1161872613
+},
+{
+"key": "THI-L-YTH",
+"file": "DS-RG-SIG-LT_THI_Thistlegorm_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "f86783d6cb44025a65439240527348d4",
+"id": 1161872635
+},
+{
+"key": "VUN-L-KID",
+"file": "DS-RG-SIG-LT_VUN_Vuna_Reef_KID_LEFT-SLEEVE_15x24in_300dpi_up1-5in.png",
+"w": 4500,
+"h": 7200,
+"md5": "2cd9ef377b271d0d83ca476204b36808",
+"id": 1161872654
+},
+{
+"key": "VUN-L-MLS",
+"file": "DS-RG-SIG-LT_VUN_Vuna_Reef_MLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "670251146b8c467c623989c330a55c85",
+"id": 1161872667
+},
+{
+"key": "VUN-L-WLS",
+"file": "DS-RG-SIG-LT_VUN_Vuna_Reef_WLS_LEFT-SLEEVE_28x36in_300dpi_up1-5in.png",
+"w": 8400,
+"h": 10800,
+"md5": "3cb36b3ddf8fc5bc531414f661bd2ce6",
+"id": 1161872685
+},
+{
+"key": "VUN-L-YTH",
+"file": "DS-RG-SIG-LT_VUN_Vuna_Reef_YTH_LEFT-SLEEVE_20x30in_300dpi_up1-5in.png",
+"w": 6000,
+"h": 9000,
+"md5": "2e1dcf9017cd557817817f7c54d42ee2",
+"id": 1161872710
+}
+]
