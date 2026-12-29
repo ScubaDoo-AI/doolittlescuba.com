@@ -17,9 +17,6 @@ on:
       parts:
         description: 'FRONT, LEFT-SLEEVE or both (empty = both)'
         required: false
-      sources:
-        description: 'Asset of the draft release to build from'
-        default: 'rg_custom_sources.zip'
       upload:
         description: 'yes = store in the Printful library (no = build and check only)'
         type: choice
@@ -44,13 +41,14 @@ jobs:
       - name: Sources (draft release asset)
         env:
           GH_TOKEN: ${{ github.token }}
-          SRC: ${{ inputs.sources }}
         run: |
-          [[ "$SRC" =~ ^[A-Za-z0-9_.-]+$ ]] || exit 1
-          id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.tag_name=="rg-custom-sources") | .assets[] | select(.name==env.SRC) | .id][0]')
-          [ -n "$id" ] && [ "$id" != "null" ] || { echo "::error::draft release rg-custom-sources with $SRC not found"; exit 1; }
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.tag_name=="rg-custom-sources") | .assets[] | select(.name=="rg_custom_sources.zip") | .id][0]')
+          [ -n "$id" ] && [ "$id" != "null" ] || { echo "::error::draft release rg-custom-sources with rg_custom_sources.zip not found"; exit 1; }
           gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$id" > src.zip
           mkdir src && unzip -q -j src.zip -d src && ls src | wc -l
+          # the zip holds the 7 Dec sleeves; since 29 Dec 2026 the long sleeves print 1.5 in higher
+          python tools/rg_sleeve_swap.py build src up
+          find src -name '*_LEFT-SLEEVE_*' ! -name '*_MSS_*' -delete; mv up/*.png src/; [ "$(ls src | wc -l)" = 280 ]
       - name: Build
         env:
           D: ${{ matrix.design }}
