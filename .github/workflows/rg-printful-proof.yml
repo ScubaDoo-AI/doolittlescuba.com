@@ -43,8 +43,11 @@ jobs:
           python tools/rg_sleeve_swap.py build src out
           if [ "$MODE" != register ]; then python tools/rg_sleeve_mocks.py small src out small; rm out/*.png; mv small/*.png out/; fi
       - name: Public for a few minutes
-        if: contains('register probe mocks', inputs.mode)
+        if: contains('register probe mocks', inputs.mode)   # only = just those (mockup modes)
+        env: { ONLY: '${{ inputs.only }}' }
         run: |
+          [[ "$ONLY" =~ ^[A-Z0-9,-]*$ ]] || exit 1
+          if [ -n "$ONLY" ]; then mkdir some; for k in ${ONLY//,/ }; do mv out/"$k"_*.png some/; done; rm -r out; mv some out; fi
           gh release delete "$TAG" --cleanup-tag -y 2>/dev/null || true
           gh release create "$TAG" --latest=false --title "temporary" --notes "Temporary. Deleted by the same run."
           ls out/*.png | split -l 20 - chunk_

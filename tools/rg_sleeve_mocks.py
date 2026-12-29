@@ -56,7 +56,13 @@ if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'small': small(*a[1:4]); sys.exit()
     base, out = a[1].rstrip('/'), a[2]; os.makedirs(out, exist_ok=True); bad = 0
-    if a[0] == 'probe':
+    if a[0] == 'probe' and len(a) > 3 and a[3]:                              # which filters give which view, for the named products
+        for key in a[3].split(','):
+            for n, (g, op) in enumerate([([], []), (['Default'], []), ([], ['Left sleeve']), ([], ['Left']), (['Default'], ['Front', 'Back', 'Left', 'Left sleeve'])]):
+                try: tk = task(key, 'old', base, out, g, op)
+                except RuntimeError as e: print(key, n, g, op, str(e)[:120], flush=True); continue
+                d = os.path.join(out, str(n)); os.makedirs(d, exist_ok=True); print(n, g, op); bad += fetch(tk, key, 'old', d); time.sleep(5)
+    elif a[0] == 'probe':
         for cut in ('MLS', 'WLS', 'YTH', 'KID'):
             o = R.IDX[('BAL', 'D', cut)]; pf = R.call(f'/mockup-generator/printfiles/{o["product_id"]}')['result']
             print(cut, pf['option_groups'], pf['options'])
