@@ -68,6 +68,7 @@ def upload(name, b):
             time.sleep(3 * (k + 1))
 
 
+AGAIN = {}
 made, locks, guard = {}, {}, threading.Lock()
 
 
@@ -79,7 +80,12 @@ def light(x):
             import cv2, light_full as F, light_pairs as P
             name = x['stem']                                 # a light photo named in the list is a poor first try, made again from the navy one
             if REDO.search(name): name = REDO.sub('', name)
-            if x['stem'] in HOW:
+            if x['stem'] in AGAIN:                           # already light, made again (light_redo.json: from:<navy file> or patch:<opening>)
+                how, what = AGAIN[x['stem']].split(':', 1); name = re.sub(r'-light(_[0-9a-f-]{36})?$', '', x['stem'])
+                if how == 'patch': im = P.patch(F.fetch(x['url']), what)
+                else:
+                    g = os.path.splitext(what)[0]; im = P.make(g, lambda s: F.fetch(f'{FILE}{s}.jpg')) if g in P.table() else P.single(g, F.fetch(FILE + what)); name = g
+            elif x['stem'] in HOW:
                 import light_ground as G
                 name = re.sub(r'[-_]light$', '', name); im = G.build(x['stem'], HOW[x['stem']], lambda: F.fetch(x['url']))
             elif name in P.table(): im = P.make(name, lambda s: F.fetch(f'{FILE}{s}.jpg'))
@@ -138,6 +144,8 @@ def main():
         for r in json.load(open(args[0])):
             if r.get('ok'): undo(r)
         return
+    if 'redo' in args:                                       # only the light photos listed in light_redo.json, each made again
+        args.remove('redo'); AGAIN.update(json.load(open(os.path.join(HERE, 'data', 'light_redo.json')))); OK.clear(); OK.update({k: 'redo' for k in AGAIN})
     rows, a = [], None
     while True:
         d = gql(Q, {'a': a})['products']; rows += [plan(p) for p in d['nodes']]; a = d['pageInfo']['endCursor']
