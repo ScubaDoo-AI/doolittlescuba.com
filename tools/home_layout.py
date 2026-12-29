@@ -216,7 +216,7 @@ def main():
     # the map is where you shop by site now
     home = home.replace('<h2 id="map-h">The dive map</h2>', '<h2 id="map-h">Shop by dive site</h2>')
     home = home.replace('Every plate is a site we have dived. Tap a flag for the coordinates and one fact from the plate, or open a site guide for our photos and field notes.',
-                        'Every plate is a site we have dived. Tap a flag, or open a site&rsquo;s guide: our photos, the field notes and everything we make for that site.')
+                        'We have dived twelve of these fourteen sites. The other two, Bali and Dampier Strait, are next on the calendar. Tap a flag, or open a site&rsquo;s guide: our photos, the field notes and everything we make for that site.')
     home = home.replace('href="#lines">See the collections</a>', 'href="#start">Start shopping</a>')
     wr('index.html', home)
     # sitemap

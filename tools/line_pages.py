@@ -31,11 +31,11 @@ LINES = [
     dict(key='signature', dir='signature', name='Signature Series', short='Signature', tab='',
          deck=[('plates', 'Light tees'), ('dark', 'Dark tees')], dz=['plates'], og_img='img/shirts/black-bart-back.webp',
          tile='img/designs/blue-grotto.webp', tile_alt='Blue Grotto plate preview, watermarked',
-         title='Signature Series · dive sites, drawn by hand', desc='Fourteen wrecks, springs and reefs we have dived, drawn plate by plate with depths, landmarks and species, and printed to order on tees: black ink on soft pastels, white on the dark line.',
+         title='Signature Series · dive sites, drawn by hand', desc='Fourteen wrecks, springs and reefs, drawn plate by plate with depths, landmarks and species, and printed to order on tees: black ink on soft pastels, white on the dark line.',
          tagline='Dive sites, drawn by hand', count_note='designs',
          shirts_intro='Fourteen sites, each photographed on the shirt it ships on, and the same fourteen again as the dark line: white ink on a dark garment, shown as mockups built from those photographs. Every site has its own garment colour, so the deck is the palette of the line.',
          shirts_note='Colours are the garment colours each site was printed on; the final run may add or swap a colour per site. <a href="/#contact" data-umami-event="shirts-contact">Get the launch email</a> to hear when yours ships, or <a href="/custom/" data-umami-event="shirts-custom">make your own</a>: any design, any colour, your line or logo.',
-         designs_intro='Every plate, drawn by hand from the dive itself. Tap one for the full back print, facts and all. Previews are watermarked and low resolution; the shirts carry the full art.',
+         designs_intro='Every plate, drawn by hand. Tap one for the full back print, facts and all. Previews are watermarked and low resolution; the shirts carry the full art.',
          make_copy='Any plate on the garment colour you choose, with your own line on it: a date, a buddy, a boat.'),
     dict(key='certified-ish', dir='certified-ish', name='Certified-ish', short='Certified-ish', tab='certifiedish',
          deck=[('certifiedish', 'Light tees'), ('certifiedish-dark', 'Dark tees')], dz=['certifiedish'], og_img='img/designs/cert-night.webp',
@@ -92,11 +92,11 @@ HERO['signature'] = """
       <div class="hero-copy">
         <p class="eyebrow">Doolittle Scuba &middot; Signature Series</p>
         <h1>Dive sites, drawn by hand.</h1>
-        <p class="lede">Fourteen wrecks, springs and reefs we have actually dived, drawn plate by plate with their depths, landmarks and species, and printed in one colour: black on soft pastel tees, white on the dark line.</p>
+        <p class="lede">Fourteen wrecks, springs and reefs, twelve we have dived and two next on the calendar, drawn plate by plate with their depths, landmarks and species, and printed in one colour: black on soft pastel tees, white on the dark line.</p>
         <div class="cta">
           <a class="btn" data-umami-event="hero-shirts" href="#shirts">See the shirts</a>
           <a class="btn ghost" data-umami-event="hero-dark" href="#dark">The dark line</a>
-          <a class="txt" data-umami-event="hero-map" href="/#map">Where we dived &rarr;</a>
+          <a class="txt" data-umami-event="hero-map" href="/#map">See the map &rarr;</a>
         </div>
         {swatches}
       </div>
