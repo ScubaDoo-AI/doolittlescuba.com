@@ -12,7 +12,7 @@
             data-shop="https://shop.doolittlescuba.com" data-pill="Coming soon"> */
 (function () {
   var TOKEN = 'b048eedb23178c86ccff32db1f44d1f8', API = 'https://shop.doolittlescuba.com/api/2026-10/graphql.json';
-  var TURN = 3200, STAGGER = 450, FADE = 600, CACHE = 'ds-picks-pool-v2', TTL = 6 * 3600 * 1000;
+  var TURN = 3200, STAGGER = 450, FADE = 600, CACHE = 'ds-picks-pool-v3', TTL = 6 * 3600 * 1000;
   var SKIP = /make-it-yours|custom|personali[sz]ed|home-port/;   // the made-to-order pieces have their own spot (Make it yours)
   var LAUNCHED = true;   // 9 Dec 2026: the pill shows only on lines held as Coming soon (tag hold:coming-soon)
   var grid = document.querySelector('[data-ds-picks]');
