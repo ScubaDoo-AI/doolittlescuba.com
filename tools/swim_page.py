@@ -390,9 +390,9 @@ def build():
     head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + E(DESC), head)
     head = head.replace('https://doolittlescuba.com/stickers/', 'https://doolittlescuba.com/swim/')
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1His &amp; Hers Swim: matched swim pairs', head)
-    og = f'{CDN}{SETS[0]["p"]["op"]["img"]["front"]}&amp;width=1200'
+    og = f'{CDN}Mermaid-Treasury-One-Piece-Swimsuit_flat-front-light.jpg?v=1&amp;width=1200'
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
-    head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Mermaid Treasury one-piece swimsuit on navy', head)
+    head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Mermaid Treasury one-piece swimsuit', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
                   '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "His & Hers Swim · Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/swim/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)

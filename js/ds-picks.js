@@ -12,7 +12,7 @@
             data-shop="https://shop.doolittlescuba.com" data-pill="Coming soon"> */
 (function () {
   var TOKEN = 'b048eedb23178c86ccff32db1f44d1f8', API = 'https://shop.doolittlescuba.com/api/2026-10/graphql.json';
-  var TURN = 3200, STAGGER = 450, FADE = 600, CACHE = 'ds-picks-pool-v4', TTL = 6 * 3600 * 1000;
+  var TURN = 3200, STAGGER = 450, FADE = 600, CACHE = 'ds-picks-pool-v5', TTL = 6 * 3600 * 1000;
   var SKIP = /make-it-yours|custom|personali[sz]ed|home-port/;   // the made-to-order pieces have their own spot (Make it yours)
   var LAUNCHED = true;   // 9 Dec 2026: the pill shows only on lines held as Coming soon (tag hold:coming-soon)
   var grid = document.querySelector('[data-ds-picks]');
@@ -37,8 +37,8 @@
   function shown(u) {
     if (!LIGHT) return 'src="' + esc(sized(u)) + '"';
     var f = u.split('?')[0].split('/').pop().replace(/\.\w+$/, ''), bare = f.replace(/_[0-9a-f]{8}-[0-9a-f-]{27}$/, '');
-    return 'src="/img/light/cdn/' + esc(f) + '.webp?v=4" onerror="var n=this.dataset.next||this.dataset.own;if(!this.dataset.next)this.onerror=null;this.removeAttribute(\'data-next\');this.src=n"'
-      + (bare === f ? '' : ' data-next="/img/light/cdn/' + esc(bare) + '.webp?v=4"') + ' data-own="' + esc(sized(u)) + '"';
+    return 'src="/img/light/cdn/' + esc(f) + '.webp?v=5" onerror="var n=this.dataset.next||this.dataset.own;if(!this.dataset.next)this.onerror=null;this.removeAttribute(\'data-next\');this.src=n"'
+      + (bare === f ? '' : ' data-next="/img/light/cdn/' + esc(bare) + '.webp?v=5"') + ' data-own="' + esc(sized(u)) + '"';
   }
   function sized(u) { return u + (u.indexOf('?') < 0 ? '?' : '&') + 'width=600'; }
   function store(k, v) { try { localStorage.setItem(k, JSON.stringify({ t: Date.now(), v: v })); } catch (e) {} }
