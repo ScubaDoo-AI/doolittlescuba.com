@@ -61,7 +61,29 @@ def make(stem, get):
         c = soft(png('cap-side'))[..., None]; b = bleed(original(r['cap'], get), png('cap-side'))
         k = soft(cv2.erode(png('cap-side'), np.ones((9, 9), np.uint8)))[..., None]; src = original(r['cap'], get)
         a = (a * (1 - c) + (src * k + b * (1 - k)) * c).astype(np.uint8)
-    return compose(a, m)
+    return compose(a, opened(m, r['layout']))
+
+
+def _opening(layout):
+    f = os.path.join(HERE, 'data', 'openings', f'{layout}.png')
+    if ('h', layout) not in _mem: _mem['h', layout] = cv2.imread(f, 0) if os.path.exists(f) else None
+    return _mem['h', layout]
+
+
+def opened(m, layout):
+    """The outline with the see-through openings cut out (the arch above a cap's strap, a backpack handle), so the light ground shows there too
+    (29 Dec 2026, Eric: "Cap back hole has dark background"). tools/data/openings/<layout>.png, white where you see through."""
+    h = _opening(layout)
+    if h is None: return m
+    if h.shape != m.shape: h = ((cv2.resize(h, (m.shape[1], m.shape[0]), interpolation=cv2.INTER_CUBIC) > 127) * 255).astype(np.uint8)
+    return cv2.bitwise_and(m, cv2.bitwise_not(h))
+
+
+def patch(im, layout):
+    """The light ground in the opening of a picture that is already light (for the few with no navy original)."""
+    h = _opening(layout); h = h if h.shape == im.shape[:2] else ((cv2.resize(h, im.shape[1::-1], interpolation=cv2.INTER_CUBIC) > 127) * 255).astype(np.uint8)
+    n = compose(im, cv2.bitwise_not(h)); k = (cv2.dilate(h, np.ones((13, 13), np.uint8)) > 0)[..., None]
+    return np.where(k, n, im)
 
 
 def compose(a, m):
@@ -87,4 +109,4 @@ def single(stem, a):
     if key not in _mem: _mem[key] = cv2.imread(os.path.join(HERE, 'data', 'outlines', f'{n}.png'), 0)
     h, w = a.shape[:2]; m = cv2.resize(_mem[key].astype(np.float32), (w, h), interpolation=cv2.INTER_CUBIC)
     m = cv2.GaussianBlur(m, (0, 0), 1.2 * w / _mem[key].shape[1])
-    return compose(a, ((m > 127) * 255).astype(np.uint8))
+    return compose(a, opened(((m > 127) * 255).astype(np.uint8), n))
