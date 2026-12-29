@@ -6,11 +6,12 @@ on:
       mode:
         description: 'all = catalog, orders, Printful store · pffiles = every Printful print file · listings = every product next to its Printful link · pfpictures = the pictures Printful shows for each swimsuit'
         type: choice
-        options: [all, pffiles, listings, pfpictures, pfpreview, swimlight, lightswap]
+        options: [all, pffiles, listings, pfpictures, pfpreview, swimlight, lightswap, sides]
         default: all
       args: { description: 'pfpreview, swimlight and lightswap only: dry (default), apply, with a limit or names', default: 'dry' }
 permissions:
   contents: read
+  actions: read
 jobs:
   audit:
     runs-on: ubuntu-24.04
@@ -26,9 +27,10 @@ jobs:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           MODE: ${{ inputs.mode }}
           ARGS: ${{ inputs.args }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           [[ "$ARGS" =~ ^[a-z0-9\ -]*$ ]] || { echo "::error::bad args"; exit 1; }
-          if [ "$MODE" = listings ]; then python tools/listing_audit.py; elif [ "$MODE" = pfpreview ]; then python tools/pf_preview.py $ARGS; elif [ "$MODE" = swimlight ]; then python tools/swim_light_only.py $ARGS; elif [ "$MODE" = lightswap ]; then pip install -q opencv-python-headless numpy pillow scipy && python tools/light_swap.py $ARGS; elif [ "$MODE" = pfpictures ]; then python tools/pf_pictures.py; elif [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
+          if [ "$MODE" = listings ]; then python tools/listing_audit.py; elif [ "$MODE" = pfpreview ]; then python tools/pf_preview.py $ARGS; elif [ "$MODE" = swimlight ]; then python tools/swim_light_only.py $ARGS; elif [ "$MODE" = lightswap ]; then pip install -q opencv-python-headless numpy pillow scipy && python tools/light_swap.py $ARGS; elif [ "$MODE" = sides ]; then pip install -q opencv-python-headless numpy pillow scipy scikit-image && python tools/side_photos.py render audit/sides ${ARGS//[^0-9]/}; elif [ "$MODE" = pfpictures ]; then python tools/pf_pictures.py; elif [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
