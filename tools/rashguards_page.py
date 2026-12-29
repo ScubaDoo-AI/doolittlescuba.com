@@ -163,7 +163,7 @@ def main_block(D, S):
       <figure class="rg-owner" id="owner-fit">
         <h3>How Eric wears his</h3>
         <blockquote>These fit just as they look in the pictures. I normally wear an XL for a good fit that isn&rsquo;t snug, and I have a 17&frac12;&Prime; neck. As a rash guard, the XL works great and fits under my wetsuit. For the beach or a day on the boat, I go up to a 2XL for a more natural fit. I don&rsquo;t like feeling like I&rsquo;m hulking out of my shirt.</blockquote>
-        <figcaption>Eric Doolittle, owner and operator, on the men&rsquo;s long sleeve</figcaption>
+        <figcaption>Eric Doolittle, owner and operator, on the men&rsquo;s long and short sleeve</figcaption>
       </figure>
     </section>
 
