@@ -1,9 +1,10 @@
-# Rash guard fit note (tools/fit_note.py). Dispatch only.
+# Rash guard fit notes: the size-up line (tools/fit_note.py) and Eric's own note (tools/owner_fit_note.py). Dispatch only.
 name: Rash guard fit note
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'dry | apply', default: 'dry' }
+      mode: { description: 'dry | apply | undo (owner only)', default: 'dry' }
+      note: { description: 'size-up | owner', default: 'size-up' }
 permissions:
   contents: read
 concurrency: fit-note
@@ -20,9 +21,13 @@ jobs:
           SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           MODE: ${{ inputs.mode }}
+          NOTE: ${{ inputs.note }}
         run: |
-          [[ "$MODE" =~ ^(dry|apply)$ ]] || { echo "::error::bad mode"; exit 1; }
-          python tools/fit_note.py "$MODE"
+          case "$NOTE:$MODE" in
+            size-up:dry|size-up:apply) python tools/fit_note.py "$MODE" ;;
+            owner:dry|owner:apply|owner:undo) python tools/owner_fit_note.py "$MODE" ;;
+            *) echo "::error::bad note or mode"; exit 1 ;;
+          esac
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: fit-note, path: fit-note-report.json, retention-days: 90 }
