@@ -368,7 +368,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'His & Hers Swim: matched swim pairs · Doolittle Scuba'
+HEAD_TITLE = 'His & Hers Swim: matched swim pairs · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('Swim pairs for two: a one-piece or bikini for her and swim trunks or board shorts for him, in complementary '
         'patterns from pirates and mermaids to the wreck and the reef. Two series, A Tale Of and Freedom Of, printed edge to edge and made to order, from $49.')
 
@@ -394,7 +394,7 @@ def build():
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Mermaid Treasury one-piece swimsuit', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "His & Hers Swim · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "His & Hers Swim · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/swim/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     assert '.sw-pair' in head, 'page style not placed'

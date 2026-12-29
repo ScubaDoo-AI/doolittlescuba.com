@@ -168,7 +168,7 @@ MAIN = '''<main class="wrap">
 
 def build():
     h = open(os.path.join(ROOT, 'custom', 'hats', 'index.html'), encoding='utf-8').read()
-    title = 'Custom swim shirts · Make it yours · Doolittle Scuba'
+    title = 'Custom swim shirts · Make it yours · Do A Little Scuba @ Doolittle Scuba'
     desc = ('Build your own Doolittle Scuba swim shirt: choose one of 28 colour sets, put any Signature Series dive site on the chest, '
             'and pick from five rash guard cuts. Printed all over, to order.')
     og = 'Choose a colour set, a dive site for the chest and a cut. Printed all over, to order.'

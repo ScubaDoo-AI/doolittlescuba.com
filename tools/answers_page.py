@@ -25,7 +25,7 @@ SEEK, MAZES, FINDS = load('seek_towels.json'), load('woven_mazes.json'), load('p
 SIZES = [('37x52', '37 × 52 in'), ('50x60', '50 × 60 in'), ('60x80', '60 × 80 in')]
 MAZE_TOWELS = [('hyper-maze', 'Hyper Maze', 'hyper-maze-beach-towel', 'Start at 130 ft, finish at the surface. One route, 4,877 squares long.'),
                ('sea-turtle-maze', 'Sea Turtle Maze', 'sea-turtle-maze-beach-towel', 'In at the back flipper, out at the top of the head. One route, 1,151 squares long.')]
-TITLE = 'Puzzle answers: Dive & Seek™ and the mazes · Doolittle Scuba'
+TITLE = 'Puzzle answers: Dive & Seek™ and the mazes · Do A Little Scuba @ Doolittle Scuba'
 DESC = 'Spoilers. Answers to the Dive & Seek™ beach towels, all forty finds on each, and the solved routes for the maze blankets and maze beach towels. Nothing shows until you ask for it.'
 
 STYLE = '''<style>

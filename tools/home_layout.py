@@ -88,7 +88,7 @@ def build_pages(home):
     # caps
     i, j = section(home, 'hats'); hats = absolutise(home[i:j])
     m = re.search(r"DS\.deck\('hats','ht-grid',\{.*?\n  \}\);", home, re.S); cfg = m.group(0).replace("'#contact'", "'/#contact'")
-    head, tail = shell('caps', 'Caps · Doolittle Scuba', CAPS_DESC, 'Doolittle Scuba embroidered caps')
+    head, tail = shell('caps', 'Caps · Do A Little Scuba @ Doolittle Scuba', CAPS_DESC, 'Doolittle Scuba embroidered caps')
     cap_img = re.search(r'data-slug="cap-dark-vuna-reef".*?<img src="([^"]+)"', hats, re.S).group(1)
     body = hero('Caps', 'A cap for every site.', 'Every cap is embroidered on three sides: the site across the front, the DS mark on the side, '
                 '&ldquo;Do - A - Little Scuba&rdquo; across the back. Site caps $38, brand caps $36, Home Port $48 with your own coordinates.',
@@ -98,7 +98,7 @@ def build_pages(home):
     wr('caps/index.html', head + body + '    ' + hats + '\n  </div>\n</main>' + tail)
     # jackets
     i, j = section(home, 'jackets'); jk = absolutise(home[i:j])
-    head, tail = shell('jackets', 'Jackets · Doolittle Scuba', JACKETS_DESC, 'Doolittle Scuba jackets')
+    head, tail = shell('jackets', 'Jackets · Do A Little Scuba @ Doolittle Scuba', JACKETS_DESC, 'Doolittle Scuba jackets')
     jk_img = re.search(r'<img src="([^"]+)"', jk).group(1)
     body = hero('Jackets', 'For the boat ride home.', 'Two shells, Black or Navy, with one thing on them: the DS mark, embroidered on the left chest in white and red. '
                 'The Champion packable anorak, $85, and the SOL&rsquo;S windbreaker, $45. S to 2XL.',

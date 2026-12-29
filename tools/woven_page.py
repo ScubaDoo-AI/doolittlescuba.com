@@ -248,7 +248,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Blankets & pillows: woven, not printed · Doolittle Scuba'
+HEAD_TITLE = 'Blankets & pillows: woven, not printed · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('Twelve house designs in navy, white and red, woven in coloured yarn: a cotton blanket in three sizes, two '
         '17 × 18 in pillows, or the set of all three. From Argyle and Breton Stripe to Diver Down, plus eight maze blankets and six pirate treasure maps.')
 
@@ -266,7 +266,7 @@ def build():
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', lambda m: m.group(1) + E(lead['alt'][0]), head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Blankets & pillows · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Blankets & pillows · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/blankets-pillows/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     assert '.wv-grid' in head, 'page style not placed'
