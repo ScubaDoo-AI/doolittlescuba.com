@@ -1,0 +1,40 @@
+{
+"MLS": [
+[
+"Default",
+"Flat",
+"Men's 2"
+],
+[
+"Front",
+"Back",
+"Left",
+"Right"
+]
+],
+"WLS": [
+[
+"Default",
+"Flat",
+"Women's 2"
+],
+[
+"Front",
+"Back",
+"Left",
+"Right"
+]
+],
+"YTH": [
+[],
+[
+"Left"
+]
+],
+"KID": [
+[],
+[
+"Left"
+]
+]
+}
