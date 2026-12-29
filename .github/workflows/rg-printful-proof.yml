@@ -19,7 +19,7 @@ on:
         default: false
 permissions:
   contents: write   # the draft release (read) and the temporary release
-concurrency: printful
+concurrency: ${{ contains('probe mocks', inputs.mode) && 'rg-mocks' || 'printful' }}
 jobs:
   sleeves:
     runs-on: ubuntu-24.04
