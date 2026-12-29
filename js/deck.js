@@ -35,9 +35,10 @@ window.DS=(function(){
   // file. The card opens on the view its thumb shows; the others load only when the card is first pulled forward.
   function thumbOf(u){ if(!u) return ''; if(/\/img\/light\//.test(u)) return u; if(/cdn\.shopify\.com/.test(u)) return u.replace(/([?&])width=\d+&?/,'$1').replace(/[?&]$/,'')+(u.indexOf('?')>-1?'&':'?')+'width=600'; return /-t\.\w+(\?|$)/.test(u)?u:u.replace(/(\.\w+)(\?.*)?$/,'-t$1$2'); }
   function spinPic(it,cfg){
-    var path=function(u){ return String(u).split('?')[0]; }, shown=path(it.thumb), seen={}, views=[];
-    if(cfg.spin!==false) [it.front,it.side,it.back].forEach(function(u){ if(!u) return; var k=path(thumbOf(u)); if(seen[k]) return; seen[k]=1; views.push(u); });
-    var at=-1; views.forEach(function(u,i){ if(path(u)===shown||path(thumbOf(u))===shown) at=i; });
+    // one key per photo, whether it's the small -t file or the full one (29 Dec 2026: on the light pages the two counted as two views, so caps and pairs turned front, front, side and never showed the back)
+    var key=function(u){ return String(u).split('?')[0].replace(/-t(\.\w+)$/,'$1'); }, shown=key(it.thumb), seen={}, views=[];
+    if(cfg.spin!==false) [it.front,it.side,it.back].forEach(function(u){ if(!u) return; var k=key(u); if(seen[k]) return; seen[k]=1; views.push(u); });
+    var at=-1; views.forEach(function(u,i){ if(key(u)===shown) at=i; });
     if(at<0){ views.unshift(it.thumb); at=0; }
     views=views.slice(at).concat(views.slice(0,at)); var n=views.length;
     var cls=cfg.spin===false?'still':n>3?'n3':n>1?'n'+n:'one';
