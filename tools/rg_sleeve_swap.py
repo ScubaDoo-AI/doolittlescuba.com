@@ -5,11 +5,12 @@
   rg_sleeve_swap.py build SRC_DIR OUT_DIR           450 px shift at 300 dpi of every MLS / WLS / YTH / KID LEFT-SLEEVE
   rg_sleeve_swap.py register OUT_DIR BASE_URL       hand the files to Printful's library (hidden), check, write OUT_DIR/ids.json
   rg_sleeve_swap.py swap ids.json [--only BAL-L-MLS] [--apply]   sleeve_left on every sync variant; all else sent back as is
-  rg_sleeve_swap.py revert ids.json [--only ...] [--apply]   back to the 7 Dec files (their ids are in tools/data/rg_index.json)
+  rg_sleeve_swap.py revert ids.json [--only ...] [--apply]   back to the 7 Dec files (old_id in ids.json)
 """
 import glob, hashlib, json, os, re, sys, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+OLD = {tuple(e['key'].split('-')): e['old_md5'] for e in json.load(open(os.path.join(HERE, 'data', 'rg_sleeve_ids.json')))}     # the 7 Dec files
 STORE, SHIFT = '18960047', 450
 NAME = re.compile(r'^DS-RG-SIG-(LT|DK)_([A-Z0-9]+)_.*_(MLS|WLS|YTH|KID)_LEFT-SLEEVE_')
 IDX = {(o['code'], o['tone'], o['cut']): o for o in json.load(open(os.path.join(HERE, 'data', 'rg_index.json'))) if o['cut'] != 'MSS'}
@@ -36,7 +37,7 @@ def one(a):
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
     p, out, k = a
-    if hashlib.md5(open(p, 'rb').read()).hexdigest() != IDX[k]['files']['sleeve_left']['hash']: raise SystemExit(f'{p}: not the file Printful has')
+    if hashlib.md5(open(p, 'rb').read()).hexdigest() != OLD[k]: raise SystemExit(f'{p}: not the 7 Dec file')
     im = Image.open(p); s = np.asarray(im.convert('RGB')); bg = s[0, 0]
     if not (s[:SHIFT] == bg).all(): raise SystemExit(f'{p}: art in the top 1.5 in')
     n = np.empty_like(s); n[:-SHIFT] = s[SHIFT:]; n[-SHIFT:] = bg
@@ -108,8 +109,7 @@ if __name__ == '__main__':
     if a[0] == 'build': build(a[1], a[2])
     elif a[0] == 'register': register(a[1], a[2])
     else:
-        old = {'-'.join(k): o['files']['sleeve_left'] for k, o in IDX.items()}
         new = {e['key']: e for e in json.load(open(a[1]))}
-        if a[0] == 'swap': swap({k: dict(id=e['id'], md5=e['md5'], **{'from': [old[k]['hash']]}) for k, e in new.items()}, only, apply)
-        elif a[0] == 'revert': swap({k: dict(id=old[k]['id'], md5=old[k]['hash'], **{'from': [e['md5']]}) for k, e in new.items()}, only, apply)
+        if a[0] == 'swap': swap({k: dict(id=e['id'], md5=e['md5'], **{'from': [e['old_md5']]}) for k, e in new.items()}, only, apply)
+        elif a[0] == 'revert': swap({k: dict(id=e['old_id'], md5=e['old_md5'], **{'from': [e['md5']]}) for k, e in new.items()}, only, apply)
         else: sys.exit(__doc__)

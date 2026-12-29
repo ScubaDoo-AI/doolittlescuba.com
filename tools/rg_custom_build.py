@@ -15,7 +15,7 @@ Palettes: tools/data/rg_palettes.json (read from the print files). Flag colours 
 Sources: the 280 FRONT / LEFT-SLEEVE originals, each checked against Printful's md5 (tools/rg_index.py); the 28 men's
 short sleeve LEFT-SLEEVE files are the corrected _v4-3 ones. They are not in this public repo.
 
-  tools/rg_custom_build.py SRC_DIR OUT_DIR [--design BAL] [--sets BBT,VUN] [--cuts MLS] [--upload] [--index rg_index.json]
+  tools/rg_custom_build.py SRC_DIR OUT_DIR [--design BAL] [--sets BBT,VUN] [--cuts MLS] [--parts LEFT-SLEEVE] [--upload] [--index rg_index.json]
      writes OUT_DIR/DS-RGC-<LT|DK>_<SET>x<DESIGN>_<CUT>_<FRONT|LEFT-SLEEVE>.png and OUT_DIR/manifest_<DESIGN>.json
      --upload sends each file to Shopify Files (tools/aquatic_order.py upload) and records its URL in the manifest.
 """
@@ -84,6 +84,7 @@ def main():
     def opt(k, d=None): return a[a.index(k) + 1] if k in a else d
     src, out = a[0], a[1]; os.makedirs(out, exist_ok=True)
     only = opt('--design'); sets = (opt('--sets') or ','.join(sorted(BY_CODE))).split(','); cuts = (opt('--cuts') or 'MLS,WLS,MSS,YTH,KID').split(',')
+    parts = (opt('--parts') or 'FRONT,LEFT-SLEEVE').split(',')
     index = json.load(open(opt('--index'))) if opt('--index') else []
     own = {(o['code'], o['tone'], o['cut']): o for o in index}          # the colour set's own product: its back and right sleeve, variant ids
     files = {}
@@ -93,7 +94,7 @@ def main():
     designs = [only] if only else sorted({k[0] for k in files})
     want = {(o['code'], 'LT' if o['tone'] == 'L' else 'DK', o['cut'], part): o['files'][t]['hash'] for o in index for t, part in (('default', 'FRONT'), ('sleeve_left', 'LEFT-SLEEVE'))}
     for k, p in files.items():      # every source must be the very file Printful prints
-        if k[0] in designs and k[2] in cuts and k in want and hashlib.md5(open(p, 'rb').read()).hexdigest() != want[k]:
+        if k[0] in designs and k[2] in cuts and k[3] in parts and k in want and hashlib.md5(open(p, 'rb').read()).hexdigest() != want[k]:
             raise SystemExit(f'{os.path.basename(p)}: not the file Printful has (md5 differs)')
     upload = None; AO_ = None; a_ = a; checked = []
     if '--upload' in a:
@@ -102,7 +103,7 @@ def main():
         man, n = [], 0
         for tn in ('LT', 'DK'):
             for cut in cuts:
-                for part in ('FRONT', 'LEFT-SLEEVE'):
+                for part in parts:
                     p = files.get((d, tn, cut, part))
                     if not p: raise SystemExit(f'missing source {d} {tn} {cut} {part}')
                     for s in sets:
