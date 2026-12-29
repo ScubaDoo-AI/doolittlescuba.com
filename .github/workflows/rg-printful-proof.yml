@@ -1,59 +1,75 @@
-name: Custom swim shirt files · Printful library proof
-# One-off proof (8 Dec 2026): two built files are public for a few minutes in a release, Printful copies them into its
-# file library, the release is deleted, then a DRAFT order naming the dead URLs is created and deleted again.
+name: Rash guard sleeve swap
+# Long sleeve rash guards: left sleeve art 1.5 in up (tools/rg_sleeve_swap.py, 29 Dec 2026). Replaces the spent 8 Dec library proof.
+# register = build from the draft release rg-custom-sources, public for a few minutes in a temporary release while Printful
+# copies the files, then removed; the file ids come back as the artifact. swap / revert read tools/data/rg_sleeve_ids.json.
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'full, or order (only the draft order test; the files are already in the library)'
-        default: 'full'
-      ids:
-        description: 'order mode: front and left sleeve as Printful file ids, e.g. 1137366577,1137366639 (empty = by URL)'
+        type: choice
+        options: [register, swap, revert]
+        default: register
+      only:
+        description: 'Products as CODE-TONE-CUT, comma separated (empty = all 112)'
         required: false
+        default: ''
+      apply:
+        description: 'Apply (off = dry run)'
+        type: boolean
+        default: false
 permissions:
-  contents: write
+  contents: write   # the draft release (read) and the temporary release
+concurrency: printful
 jobs:
-  proof:
+  sleeves:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 120
     env:
       GH_TOKEN: ${{ github.token }}
       PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
-      TAG: rgc-proof
+      TAG: rg-sleeve-tmp
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
         with: { python-version: '3.12' }
-      - run: pip install -q pillow numpy scipy scikit-image
-      - name: Sources and build (Bali in the Chambray set, kids cut)
-        if: inputs.mode != 'order'
+      - name: Build
+        if: inputs.mode == 'register'
         run: |
+          pip install -q pillow numpy
           id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '[.[] | select(.tag_name=="rg-custom-sources") | .assets[] | select(.name=="rg_custom_sources.zip") | .id][0]')
           gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$id" > src.zip
           mkdir src && unzip -q -j src.zip -d src
-          python tools/rg_custom_build.py src out --design BAL --sets BBT --cuts KID --index tools/data/rg_index.json
-          ls -la out; md5sum out/*.png
+          python tools/rg_sleeve_swap.py build src out
       - name: Public for a few minutes
-        if: inputs.mode != 'order'
+        if: inputs.mode == 'register'
         run: |
           gh release delete "$TAG" --cleanup-tag -y 2>/dev/null || true
-          gh release create "$TAG" --latest=false --title "temporary" --notes "Temporary. Deleted by the same run." out/DS-RGC-LT_BBTxBAL_KID_FRONT.png out/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png
-          sleep 5
+          gh release create "$TAG" --latest=false --title "temporary" --notes "Temporary. Deleted by the same run."
+          ls out/*.png | split -l 20 - chunk_
+          for c in chunk_*; do
+            n=0
+            until xargs -a "$c" gh release upload "$TAG" --clobber; do n=$((n+1)); [ "$n" -lt 6 ] || exit 1; sleep $((60*n)); done
+            sleep 5
+          done
       - name: Printful copies them
-        if: inputs.mode != 'order'
-        run: |
-          B="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
-          python tools/rg_printful_proof.py add "$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png" "$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png"
+        if: inputs.mode == 'register'
+        run: python tools/rg_sleeve_swap.py register out "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
       - name: Remove the public copies
-        if: always() && inputs.mode != 'order'
+        if: always() && inputs.mode == 'register'
         run: |
-          gh release delete "$TAG" --cleanup-tag -y || true
-          sleep 20
-          curl -sS -o /dev/null -L -w "public URL now answers %{http_code}\n" "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/DS-RGC-LT_BBTxBAL_KID_FRONT.png"
-      - name: Draft order from the dead URLs, then delete it
+          gh release delete "$TAG" --cleanup-tag -y || gh release delete "$TAG" --cleanup-tag -y
+          sleep 10; f=$(basename "$(ls out/*.png | head -1)")
+          code=$(curl -sS -o /dev/null -L -w "%{http_code}" "https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/$f"); echo "public URL now answers $code"
+          [ "$code" = "404" ]
+      - if: inputs.mode == 'register'
+        uses: actions/upload-artifact@v4
+        with: { name: rg-sleeve-ids, path: out/ids.json, retention-days: 30 }
+      - name: Swap
+        if: inputs.mode != 'register'
         env:
-          IDS: ${{ inputs.ids }}
+          MODE: ${{ inputs.mode }}
+          ONLY: ${{ inputs.only }}
+          APPLY: ${{ inputs.apply }}
         run: |
-          B="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
-          if [[ "$IDS" =~ ^[0-9]+,[0-9]+$ ]]; then F="id:${IDS%,*}"; L="id:${IDS#*,}"; else F="$B/DS-RGC-LT_BBTxBAL_KID_FRONT.png"; L="$B/DS-RGC-LT_BBTxBAL_KID_LEFT-SLEEVE.png"; fi
-          python tools/rg_printful_proof.py order 10459 "front=$F" "sleeve_left=$L" "back=id:1121574320" "sleeve_right=id:1121574330"
+          [[ "$ONLY" =~ ^[A-Z0-9,-]*$ ]] || { echo "::error::bad only"; exit 1; }
+          python tools/rg_sleeve_swap.py "$MODE" tools/data/rg_sleeve_ids.json ${ONLY:+--only "$ONLY"} $([ "$APPLY" = true ] && echo --apply)
