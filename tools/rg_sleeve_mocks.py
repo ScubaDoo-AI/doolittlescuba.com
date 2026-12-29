@@ -8,7 +8,7 @@ compared to move the sleeve art in the shop's own photos (tools/rg_sleeve_photos
 import glob, json, os, re, sys, time, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rg_sleeve_swap as R
-VIEWS = {}      # cut -> [groups, options], filled from the probe
+VIEWS = {}      # cut -> [groups, options], filled from the probe; each result's first view is named 'main', so two views in one default group overwrite each other
 p = os.path.join(R.HERE, 'data', 'rg_sleeve_views.json')
 if os.path.exists(p): VIEWS = json.load(open(p))
 
