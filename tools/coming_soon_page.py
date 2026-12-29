@@ -23,7 +23,7 @@ GROUPS = json.load(open(os.path.join(ROOT, 'tools', 'coming_soon.json'), encodin
 PARTS = [('shoes', 'Shoes', 'Sneakers, high tops, clogs, slides, slippers and boots, from the seabed chart to the dive flag.'),
          ('scarves-gear', 'Scarves and small gear', 'For the ride home, the hot deck and the bottom of the dive bag.'),
          ('wrapping-paper', 'Wrapping paper', 'Papers for the seasons and the big days, then some for any day. Each pattern repeats down the roll.')]
-TITLE = 'Coming soon: shoes, scarves, small gear and wrapping paper · Doolittle Scuba'
+TITLE = 'Coming soon: shoes, scarves, small gear and wrapping paper · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('What is next from Doolittle Scuba: dive-flag and sea-chart shoes, fringed scarves, hooded blankets, folding fans and wrapping '
         'paper. Shown early, not open for orders yet.')
 STYLE = '''<style>
@@ -128,7 +128,7 @@ def page():
     for prop, val in (('og:title', 'Coming soon from Doolittle Scuba'), ('og:image', pic), ('og:image:width', '1200'), ('og:image:height', '900'),
                       ('og:image:alt', 'Dive Flag Court low-top sneakers')):
         head = re.sub(rf'(<meta property="{prop}" content=")[^"]*', lambda m: m.group(1) + val, head)
-    ld = json.dumps({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Coming soon · Doolittle Scuba',
+    ld = json.dumps({'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': 'Coming soon · Do A Little Scuba @ Doolittle Scuba',
                      'url': f'{SITE}/coming-soon/', 'description': DESC}, ensure_ascii=False)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: f'<script type="application/ld+json">{ld}</script>', head, flags=re.S)
     a = head.index('<style>'); z = head.index('</style>', a) + 8     # the bags page's own card styles

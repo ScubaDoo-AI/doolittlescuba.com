@@ -178,7 +178,7 @@ def main_block(D, S):
 </main>'''
 
 
-HEAD_TITLE = 'Signature Series rash guards · Doolittle Scuba'
+HEAD_TITLE = 'Signature Series rash guards · Do A Little Scuba @ Doolittle Scuba'
 DESC = 'The fourteen Signature Series dive-site plates, drawn by hand, printed to order on rash guards: the site across the chest, its coordinates down the sleeve. Light or dark, in men’s and women’s long sleeve, men’s short sleeve, youth and kids, $39 to $75.'
 
 

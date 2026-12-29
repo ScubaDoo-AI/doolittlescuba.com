@@ -114,7 +114,7 @@ TEXT = [
     ('organic/index.html', 'The caps are Econscious EC7000 organic cotton; the beanie is Atlantis 100% organic rib.',
      'The caps are Econscious EC7000 organic cotton. The organic caps and beanie that carry only our marks are in ' + BRAND_LINK.format('#organic-caps', 'organic-brand', 'The brand') + '.'),
     ('organic/index.html', '["org-hats", "Caps & beanie"]', '["org-hats", "Site caps"]'),
-    ('towels/index.html', 'Hanging hand towels: Water Hazard and House Colors · Doolittle Scuba', 'Hanging hand towels and beach towels · Doolittle Scuba'),
+    ('towels/index.html', 'Hanging hand towels: Water Hazard and House Colors · Do A Little Scuba @ Doolittle Scuba', 'Hanging hand towels and beach towels · Do A Little Scuba @ Doolittle Scuba'),
     ('towels/index.html', 'Hanging hand towels for the dive boat: Water Hazard and House Colors', 'Hanging hand towels for the dive boat: Water Hazard'),
     ('towels/index.html', 'from the briefing translated to the snot rag, and twelve House Colors designs in navy, white and red. 16 &times; 24 in', 'from the briefing translated to the snot rag. 16 &times; 24 in'),
     ('towels/index.html', '<a class="btn ghost" data-umami-event="hero-towels-house" href="#house-colors">House Colors</a>\n          ', ''),
@@ -242,7 +242,7 @@ DS.deck('organic-caps','sh-grid',DS.organicCfg({lines:[['org-hats','Organic caps
 DS.deck('packs','pk-grid',DS.packsCfg({lines:[['brand','Brand packs']],contact:'/#contact'}));
 </script>'''
 
-TITLE = 'The brand: caps, layers, towels, blankets and stickers with the DS mark · Doolittle Scuba'
+TITLE = 'The brand: caps, layers, towels, blankets and stickers with the DS mark · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('Everything that carries the Doolittle Scuba mark and nothing else: caps and beanies, a polo, a windbreaker, a backpack, House Colors '
         'hand towels, woven blankets and pillows in twelve house designs, and the brand stickers.')
 
@@ -250,7 +250,7 @@ DESC = ('Everything that carries the Doolittle Scuba mark and nothing else: caps
 def stub(p, name, frag):
     wr(p, f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>The brand · Doolittle Scuba</title>
+<title>The brand · Do A Little Scuba @ Doolittle Scuba</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://doolittlescuba.com/brand/">
 <meta http-equiv="refresh" content="0; url=/brand/{frag}">
@@ -392,7 +392,7 @@ def build():
     head = re.sub(r'(<meta property="og:image:height" content=")[^"]*', r'\g<1>1200', head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1Argyle woven set: blanket with pillows A and B', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  lambda m: '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "The brand · Doolittle Scuba", '
+                  lambda m: '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "The brand · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/brand/", "description": "' + DESC + '"}</script>', head, flags=re.S)
     head = head.replace('<!-- WIDE:START -->', STYLE + '\n<!-- WIDE:START -->', 1)
     tail = re.sub(r'<script>\s*DS\.lightbox\(\);.*?</script>', lambda m: SCRIPT, tail, count=1, flags=re.S)

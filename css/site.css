@@ -33,7 +33,7 @@ p{margin:0}
 .deep{background:var(--deep);color:var(--on-deep);margin-inline:calc(-1 * var(--gut));padding-inline:var(--gut);position:relative;z-index:1}
 .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding-block:18px 16px;border-bottom:1px solid rgba(255,255,255,.14)}
 .brand{display:block;line-height:0}
-.brand img{height:clamp(38px,5vw,52px);width:auto;max-width:100%}
+.brand img{width:clamp(280px,27vw,390px);height:auto;max-width:100%}
 .top nav{display:flex;gap:20px;flex-wrap:wrap}
 .top nav a{text-decoration:none;font-family:var(--f-data);font-size:var(--s-1);letter-spacing:.06em;text-transform:uppercase;color:var(--on-deep-muted)}
 .top nav a:hover{color:var(--on-deep)}

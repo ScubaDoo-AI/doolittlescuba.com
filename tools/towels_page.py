@@ -441,7 +441,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Hanging hand towels: Water Hazard and House Colors · Doolittle Scuba'
+HEAD_TITLE = 'Hanging hand towels: Water Hazard and House Colors · Do A Little Scuba @ Doolittle Scuba'
 DESC = '16 × 24 in hanging hand towels for the dive boat: Water Hazard (Dive Briefing Translated, Where the Air Went, Snot Rag and more) and House Colors (Breton Stripe, Diver Down, Tartan, Argyle and more). Sublimated edge to edge, gold grommet and ring, made to order, $28.'
 
 
@@ -457,7 +457,7 @@ def build():
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', r'\1https://doolittlescuba.com/img/og/towels.jpg', head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1Three Water Hazard towels on navy', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hanging hand towels · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hanging hand towels · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/towels/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)

@@ -394,7 +394,7 @@ def page(line, sh, dz, home_src):
     theme_color = {'off-world': '#050609', 'n73': '#0E1012', 'aquatic': '#141414', 'certified-ish': '#1E2F4D'}.get(line['key'], '#122A55')
     deck_lines = json.dumps([[k, n] for k, n in line['deck']], ensure_ascii=False)
     bar, cnt = chips(dz, line)
-    jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": f'{line["name"]} · Doolittle Scuba', "url": url,
+    jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": f'{line["name"]} · Do A Little Scuba @ Doolittle Scuba', "url": url,
                          "description": line['desc'], "isPartOf": {"@type": "WebSite", "name": "Doolittle Scuba", "url": ORIGIN + '/'},
                          "publisher": {"@type": "Organization", "name": "Doolittle Scuba L.L.C.", "url": ORIGIN + '/'}}, ensure_ascii=False)
     sites = block(home_src, '<!-- SITEDATA:START -->', '<!-- SITEDATA:END -->') if line['key'] == 'signature' else ''
@@ -405,11 +405,11 @@ def page(line, sh, dz, home_src):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{H.escape(line["name"])} · Doolittle Scuba</title>
+<title>{H.escape(line["name"])} · Do A Little Scuba @ Doolittle Scuba</title>
 <meta name="description" content="{H.escape(line["desc"], quote=True)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Doolittle Scuba">
+<meta property="og:site_name" content="Do A Little Scuba @ Doolittle Scuba">
 <meta property="og:title" content="{H.escape(line["title"], quote=True)}">
 <meta property="og:description" content="{H.escape(line["desc"], quote=True)}">
 <meta property="og:url" content="{url}">
@@ -435,7 +435,7 @@ def page(line, sh, dz, home_src):
 <div class="deep">
   <div class="wrap">
     <header class="top">
-      <a class="brand" data-umami-event="nav-logo" href="/" aria-label="Doolittle Scuba L.L.C., Do - A - Little Scuba, home"><img src="/img/brand/lockup-h-dark.png" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="900" height="193"></a>
+      <a class="brand" data-umami-event="nav-logo" href="/" aria-label="Do A Little Scuba @ Doolittle Scuba, home"><img src="/img/brand/tagline-name-h-dark.png" alt="Do A Little Scuba @ Doolittle Scuba" width="1400" height="212"></a>
       {nav(line["dir"])}
     </header>
   </div>
@@ -500,7 +500,7 @@ def page(line, sh, dz, home_src):
 
 <footer class="deep foot-band">
   <div class="wrap foot">
-    <img class="foot-lockup" src="/img/brand/lockup-stack-dark.png" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="760" height="485" loading="lazy">
+    <img class="foot-lockup" src="/img/brand/tagline-name-stack-dark.png" alt="Do A Little Scuba @ Doolittle Scuba" width="760" height="647" loading="lazy">
     <div class="foot-meta">
       <p>Based in Newnan, Georgia</p>
 {social}
@@ -579,7 +579,7 @@ def og_image(line):
     while max(d.textlength(w, font=f_n) for w in line['name'].split()) > W - 680 - 50 and f_n.size > 36: f_n = ImageFont.truetype(f_n.path, f_n.size - 2)
     f_t = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf', 28)
     f_u = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', 20)
-    tx = 680; d.text((tx, 150), 'DOOLITTLE SCUBA', font=f_e, fill=(169, 185, 207))
+    tx = 680; d.text((tx, 150), 'DO A LITTLE SCUBA @ DOOLITTLE SCUBA', font=f_e, fill=(169, 185, 207))
     def wrap(text, font, width):
         lines, cur = [], ''
         for w in text.split():

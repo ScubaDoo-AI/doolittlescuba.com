@@ -105,14 +105,14 @@ def page():
     n_tees = sum(1 for p in P if p['kind'] == 'tee')
     desc = (f'Every Doolittle Scuba design, also on 100% organic cotton: {n_tees} tees across the five series, the caps and the beanie, '
             'same art, a few dollars more.')
-    head = re.sub(r'<title>.*?</title>', '<title>The organic line · Doolittle Scuba</title>', head, flags=re.S)
+    head = re.sub(r'<title>.*?</title>', '<title>The organic line · Do A Little Scuba @ Doolittle Scuba</title>', head, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*', r'\g<1>' + H.escape(desc), head)
     head = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\g<1>' + H.escape(desc), head)
-    head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>The organic line · Doolittle Scuba', head)
+    head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\g<1>The organic line · Do A Little Scuba @ Doolittle Scuba', head)
     head = re.sub(r'(<meta property="og:url" content=")[^"]*', r'\g<1>https://doolittlescuba.com/organic/', head)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*', r'\g<1>https://doolittlescuba.com/organic/', head)
     ld = '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@type': 'CollectionPage',
-         'name': 'The organic line · Doolittle Scuba', 'url': 'https://doolittlescuba.com/organic/', 'description': desc}, ensure_ascii=False) + '</script>'
+         'name': 'The organic line · Do A Little Scuba @ Doolittle Scuba', 'url': 'https://doolittlescuba.com/organic/', 'description': desc}, ensure_ascii=False) + '</script>'
     head = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: ld, head, count=1, flags=re.S)
     head = head.replace('aria-current="page" ', '')
     head = coll_nav(head, current=True)
