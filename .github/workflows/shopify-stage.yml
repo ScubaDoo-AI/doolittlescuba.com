@@ -6,7 +6,7 @@ run-name: "Shopify stage files · ${{ inputs.mode }} ${{ inputs.tag }}"
 on:
   workflow_dispatch:
     inputs:
-      mode: { description: 'stage | create', default: 'stage' }
+      mode: { description: 'stage | create | replace', default: 'stage' }
       list_b64: { description: 'JSON list, gzip + base64', required: true }
       pubkey_b64: { description: 'Throwaway RSA public key (PEM), base64', required: true }
       tag: { description: 'Any id, so the caller can find its run', default: '' }
@@ -30,7 +30,7 @@ jobs:
           LIST_B64: ${{ inputs.list_b64 }}
           PUBKEY_B64: ${{ inputs.pubkey_b64 }}
         run: |
-          [[ "$MODE" =~ ^(stage|create)$ ]] || { echo "::error::bad mode"; exit 1; }
+          [[ "$MODE" =~ ^(stage|create|replace)$ ]] || { echo "::error::bad mode"; exit 1; }
           cd "$RUNNER_TEMP"
           printf '%s' "$PUBKEY_B64" | base64 -d > pub.pem
           openssl pkey -pubin -in pub.pem -noout || { echo "::error::bad public key"; exit 1; }
