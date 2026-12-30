@@ -1,0 +1,62 @@
+{
+ "_note": "30 Dec 2026, Eric's markup of the jellyfish suits (set 04): ruffle one-piece jellyfish moved off the crotch, long sleeve two-piece print shrunk to 55%. Tag rb31c: ruffle one-piece in the smaller print (the two-piece is rb31b; ruffle tries rb31 and rb31b are not used).",
+ "urls": {
+  "DS-SWIM-KK31C-01.pdf": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-KK31C-01.pdf"
+ },
+ "files": {
+  "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_RUFFLE-FRONT_PINSTRIPE_board3120.jpg": [
+   "DS-SWIM-KK31C-01.pdf",
+   1000,
+   355824,
+   "e64fa7f4665327b5f4d9d511e3bc385a"
+  ],
+  "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_RUFFLE-BACK_PINSTRIPE_board3120.jpg": [
+   "DS-SWIM-KK31C-01.pdf",
+   357238,
+   350243,
+   "719c96943faa45188c1e3031eec6ff00"
+  ],
+  "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_FRONT_HER_board4080.jpg": [
+   "DS-SWIM-KK31C-01.pdf",
+   707895,
+   3808224,
+   "e27598804cb86fba620344096228f1d8"
+  ],
+  "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_BACK_HER_board4080.jpg": [
+   "DS-SWIM-KK31C-01.pdf",
+   4516533,
+   3787031,
+   "6e1a856bdd5ccfa9705c88e287fe70a1"
+  ],
+  "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_SOLID_GROUND_board3120.jpg": [
+   "DS-SWIM-KK31C-01.pdf",
+   8303981,
+   272575,
+   "1e531cbd9679215cba04e0de805de521"
+  ]
+ },
+ "designs": [
+  {
+   "key": "R31CSWIM3-04-OPS-B",
+   "replaces": "R22SWIM3-04-OPS-B",
+   "product": "19CGMB",
+   "fill": "contain",
+   "name": "Ruffle One-Piece DS-SWIM-04 Jelly Bloom (Pinstripe Ruffle)",
+   "tags": [
+    "DS-SWIM-04",
+    "ruffle-one-piece",
+    "pinstripe-ruffle",
+    "womens-set",
+    "rb31c"
+   ],
+   "areas": {
+    "Front pleats": "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_RUFFLE-FRONT_PINSTRIPE_board3120.jpg",
+    "Back pleats": "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_RUFFLE-BACK_PINSTRIPE_board3120.jpg",
+    "Front": "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_FRONT_HER_board4080.jpg",
+    "Back": "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_BACK_HER_board4080.jpg",
+    "Left sleeve": "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_SOLID_GROUND_board3120.jpg",
+    "Right sleeve": "DS-SWIM-04/Ruffle one-piece/DS-SWIM-04_RUFFLE-ONE-PIECE_SOLID_GROUND_board3120.jpg"
+   }
+  }
+ ]
+}
