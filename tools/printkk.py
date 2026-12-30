@@ -312,7 +312,7 @@ def upload_raw(raw, name):
             return None
 
 
-def design(code, areas, tags, fill='contain', keep=False):
+def design(code, areas, tags, fill='contain'):
     """areas: {printAreaName: url}. Looks up the product's area codes, uploads each file, creates the design,
     waits for the task → design detail."""
     st, r = call('GET', f'/api/v1/product/{code}')
@@ -324,7 +324,7 @@ def design(code, areas, tags, fill='contain', keep=False):
     if not group: print('no print-area group has', list(areas), prod['productPrintAreas']); return None
     pa = []
     for n, url in areas.items():
-        img = url[4:] if url.startswith('img:') else upload(url, url.split('/')[-1].split('?')[0], keep=keep)   # img:<id> reuses an upload
+        img = url[4:] if url.startswith('img:') else upload(url, url.split('/')[-1].split('?')[0])   # img:<id> reuses an upload
         if not img: return None
         pa.append({'imageFillingMode': fill, 'imageId': img, 'printAreaCode': group[1][n]})
     body = {'designTags': tags[:10], 'isWhole': group[0], 'productCode': code, 'productPrintAreas': pa}
@@ -464,13 +464,12 @@ if __name__ == '__main__':
         for u in sys.argv[2:]:
             t = fetch(u if u.startswith('http') else DOCS + u); print(f'\n===== {u} ({len(t)} chars) =====\n{t[:400000]}')
     elif sys.argv[1] == 'docs': docs(sys.argv[2:])
-    elif sys.argv[1] == 'design':          # design <productCode> <Area>=<url> ... tag=<t> ... [fill=cover] [keep=1]
+    elif sys.argv[1] == 'design':          # design <productCode> <Area>=<url> ... tag=<t> ... [fill=cover]
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('design needs the PrintKK build job (writes to PrintKK)')
         a = dict(x.split('=', 1) for x in sys.argv[3:])
         tags = [v for k, v in [x.split('=', 1) for x in sys.argv[3:]] if k == 'tag']
-        fill = a.pop('fill', 'contain'); keep = a.pop('keep', '') == '1'      # keep=1 uploads full size, no shrink
-        a = {k: v for k, v in a.items() if k != 'tag'}
-        design(sys.argv[2], a, tags, fill, keep)
+        fill = a.pop('fill', 'contain'); a = {k: v for k, v in a.items() if k != 'tag'}
+        design(sys.argv[2], a, tags, fill)
     elif sys.argv[1] == 'batch':
         if os.environ.get('PRINTKK_WRITE') != '1': sys.exit('batch needs the PrintKK build job (writes to PrintKK)')
         batch(int(sys.argv[2]) if len(sys.argv) > 2 else 1000)
