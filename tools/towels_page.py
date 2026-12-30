@@ -125,7 +125,7 @@ def seek_card(b):
     hang = 'hung lengthwise' if b['kind'] == 'portrait' else 'hung sideways'
     return (f'<figure class="sh tw bt" id="s-{b["img"]}" data-kind="towel" data-line="dive-seek" data-slug="{b["handle"]}" data-code="{b["code"]}" data-price="{SEEK_PRICE}">'
             f'<button type="button" class="sh-img" data-front="{img(b["img"])}" data-back="{img(b["img"] + "-detail")}" '
-            f'data-cap="Dive &amp; Seek: {E(b["title"])} — seek-and-find beach towel · 36 × 72 in · {SEEK_PRICE}" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
+            f'data-cap="Dive &amp; Seek™: {E(b["title"])} — seek-and-find beach towel · 36 × 72 in · {SEEK_PRICE}" data-umami-event="towel-open" data-umami-event-towel="{b["code"]}">'
             f'<img src="{img(b["img"] + "-t")}" width="600" height="600" loading="lazy" decoding="async" draggable="false" alt="Dive &amp; Seek {E(b["title"])} seek-and-find beach towel artwork, {hang}"></button>'
             f'<figcaption><span class="dz-row"><span class="dz-t">{E(b["title"])}</span><span class="mono tw-code">{b["code"]}</span></span>'
             f'<span class="dz-s">{E(b["line"])}</span>'
@@ -279,7 +279,7 @@ def main_block():
           <a class="btn ghost" data-umami-event="hero-towels-house" href="#house-colors">House Colors</a>
           <a class="btn ghost" data-umami-event="hero-towels-signature" href="#signature-beach-towels">Signature beach towels</a>
           <a class="btn ghost" data-umami-event="hero-towels-beach" href="#beach-blanket-towels">Beach blanket towels</a>
-          <a class="btn ghost" data-umami-event="hero-towels-seek" href="#dive-and-seek">Dive &amp; Seek</a>
+          <a class="btn ghost" data-umami-event="hero-towels-seek" href="#dive-and-seek">Dive &amp; Seek™</a>
           <a class="btn ghost" data-umami-event="hero-towels-coastal" href="#coastal-map-towels">Coastal map towels</a>
           <a class="btn ghost" data-umami-event="hero-towels-goodlife" href="#good-life-towels">The Good Life</a>
           <a class="btn ghost" data-umami-event="hero-towels-classics" href="#classics-towels">Classics</a>
@@ -329,7 +329,7 @@ def main_block():
 
     <section id="dive-and-seek" aria-labelledby="seek-h">
       <div class="head">
-        <h2 id="seek-h">Dive &amp; Seek beach towels</h2>
+        <h2 id="seek-h">Dive &amp; Seek™ beach towels</h2>
         <p>Seek-and-find on a 36 &times; 72 in beach towel: a crowded dive scene with forty things hiding in it, and the list of what to find printed right on the towel. Twenty-four things, from a teapot to a garden gnome, and sixteen sea creatures in hats or holding something. {len(SEEK)} scenes, {SEEK_PRICE} each{"" if any(b["live"] for b in SEEK) else "; coming soon, while the samples are checked"}. Tap a towel to see it large; switch a card to <em>Close-up</em> to see how small the hiding gets. Stuck on the last one? <a href="/answers/#dive-and-seek" data-umami-event="towels-answers">The answers are here</a>, hidden until you tap.</p>
       </div>
       <h3 style="margin:26px 0 10px">Lengthwise</h3>
@@ -441,7 +441,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Hanging hand towels: Water Hazard and House Colors · Doolittle Scuba'
+HEAD_TITLE = 'Hanging hand towels: Water Hazard and House Colors · Do A Little Scuba @ Doolittle Scuba'
 DESC = '16 × 24 in hanging hand towels for the dive boat: Water Hazard (Dive Briefing Translated, Where the Air Went, Snot Rag and more) and House Colors (Breton Stripe, Diver Down, Tartan, Argyle and more). Sublimated edge to edge, gold grommet and ring, made to order, $28.'
 
 
@@ -457,7 +457,7 @@ def build():
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', r'\1https://doolittlescuba.com/img/og/towels.jpg', head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1Three Water Hazard towels on navy', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hanging hand towels · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Hanging hand towels · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/towels/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     tail = re.sub(r"<script>DS\.lightbox\(\);.*?</script>", '<script>DS.lightbox();</script>', tail)

@@ -114,7 +114,7 @@ TEXT = [
     ('organic/index.html', 'The caps are Econscious EC7000 organic cotton; the beanie is Atlantis 100% organic rib.',
      'The caps are Econscious EC7000 organic cotton. The organic caps and beanie that carry only our marks are in ' + BRAND_LINK.format('#organic-caps', 'organic-brand', 'The brand') + '.'),
     ('organic/index.html', '["org-hats", "Caps & beanie"]', '["org-hats", "Site caps"]'),
-    ('towels/index.html', 'Hanging hand towels: Water Hazard and House Colors · Doolittle Scuba', 'Hanging hand towels and beach towels · Doolittle Scuba'),
+    ('towels/index.html', 'Hanging hand towels: Water Hazard and House Colors · Do A Little Scuba @ Doolittle Scuba', 'Hanging hand towels and beach towels · Do A Little Scuba @ Doolittle Scuba'),
     ('towels/index.html', 'Hanging hand towels for the dive boat: Water Hazard and House Colors', 'Hanging hand towels for the dive boat: Water Hazard'),
     ('towels/index.html', 'from the briefing translated to the snot rag, and twelve House Colors designs in navy, white and red. 16 &times; 24 in', 'from the briefing translated to the snot rag. 16 &times; 24 in'),
     ('towels/index.html', '<a class="btn ghost" data-umami-event="hero-towels-house" href="#house-colors">House Colors</a>\n          ', ''),
@@ -133,8 +133,8 @@ TEXT = [
      'Tap a picture to see it large, then switch the view. The house designs, with their pillows and sets, are in ' + BRAND_LINK.format('#woven', 'woven-brand', 'The brand') + '.'),
     ('blankets-pillows/index.html', '>Shop the blankets and pillows</a>', '>Shop the blankets</a>'),
     ('blankets-pillows/index.html', '        <dt>Pillows</dt><dd>17 &times; 18 in woven tapestry fabric (58% cotton, 42% polyester), the same design front and back, poly-filled and sewn closed. $44.99 each.</dd>\n', ''),
-    ('blankets-pillows/index.html', '        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $179. Bought on its own, the set ships free in the continental US.</dd>\n', ''),
-    ('blankets-pillows/index.html', 'aria-label="12 designs; blankets from $64.99, pillows $44.99, sets $179">12 DESIGNS &nbsp;&middot;&nbsp; BLANKETS FROM $64.99 &nbsp;&middot;&nbsp; SETS $179<',
+    ('blankets-pillows/index.html', '        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $175. Bought on its own, the set ships free in the continental US.</dd>\n', ''),
+    ('blankets-pillows/index.html', 'aria-label="12 designs; blankets from $64.99, pillows $44.99, sets $175">12 DESIGNS &nbsp;&middot;&nbsp; BLANKETS FROM $64.99 &nbsp;&middot;&nbsp; SETS $175<',
      'aria-label="10 designs, 3 sizes, blankets from $64.99">10 DESIGNS &nbsp;&middot;&nbsp; 3 SIZES &nbsp;&middot;&nbsp; FROM $64.99<'),
     ('blankets-pillows/index.html', 'alt="Argyle woven set: blanket with pillows A and B" width="1200"', 'alt="Classic maze woven blanket, woven preview" width="1200"'),
     ('blankets-pillows/index.html', '<meta property="og:image:alt" content="Argyle woven set: blanket with pillows A and B">', '<meta property="og:image:alt" content="Classic maze woven blanket, woven preview">'),
@@ -242,7 +242,7 @@ DS.deck('organic-caps','sh-grid',DS.organicCfg({lines:[['org-hats','Organic caps
 DS.deck('packs','pk-grid',DS.packsCfg({lines:[['brand','Brand packs']],contact:'/#contact'}));
 </script>'''
 
-TITLE = 'The brand: caps, layers, towels, blankets and stickers with the DS mark · Doolittle Scuba'
+TITLE = 'The brand: caps, layers, towels, blankets and stickers with the DS mark · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('Everything that carries the Doolittle Scuba mark and nothing else: caps and beanies, a polo, a windbreaker, a backpack, House Colors '
         'hand towels, woven blankets and pillows in twelve house designs, and the brand stickers.')
 
@@ -250,7 +250,7 @@ DESC = ('Everything that carries the Doolittle Scuba mark and nothing else: caps
 def stub(p, name, frag):
     wr(p, f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>The brand · Doolittle Scuba</title>
+<title>The brand · Do A Little Scuba @ Doolittle Scuba</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://doolittlescuba.com/brand/">
 <meta http-equiv="refresh" content="0; url=/brand/{frag}">
@@ -358,7 +358,7 @@ def build():
         <dt>Blanket</dt><dd>100% cotton, the design woven in coloured yarn, with a 2 in fringe. The back shows the colour negative of the front.</dd>
         <dt>Blanket sizes</dt><dd>37 &times; 52, 50 &times; 60 and 60 &times; 80 in: $64.99 to $119.99. Finished size can vary by about 0.5&ndash;1 in after washing.</dd>
         <dt>Pillows</dt><dd>17 &times; 18 in woven tapestry fabric (58% cotton, 42% polyester), the same design front and back, poly-filled and sewn closed. $44.99 each.</dd>
-        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $179. Bought on its own, the set ships free in the continental US.</dd>
+        <dt>The set</dt><dd>The 50 &times; 60 in blanket with both of its pillows, $175. Bought on its own, the set ships free in the continental US.</dd>
       </dl>
     </section>
 
@@ -392,7 +392,7 @@ def build():
     head = re.sub(r'(<meta property="og:image:height" content=")[^"]*', r'\g<1>1200', head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1Argyle woven set: blanket with pillows A and B', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  lambda m: '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "The brand · Doolittle Scuba", '
+                  lambda m: '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "The brand · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/brand/", "description": "' + DESC + '"}</script>', head, flags=re.S)
     head = head.replace('<!-- WIDE:START -->', STYLE + '\n<!-- WIDE:START -->', 1)
     tail = re.sub(r'<script>\s*DS\.lightbox\(\);.*?</script>', lambda m: SCRIPT, tail, count=1, flags=re.S)

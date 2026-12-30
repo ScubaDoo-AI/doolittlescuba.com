@@ -11,6 +11,10 @@ on:
         description: 'Link new listings instead: a plan in tools/data (e.g. pat09_link.json)'
         required: false
         default: ''
+      only:
+        description: 'Only products whose new file name contains this (e.g. _v8)'
+        required: false
+        default: ''
 permissions:
   contents: read
 concurrency: printful
@@ -26,7 +30,9 @@ jobs:
           PRINTFUL_TOKEN: ${{ secrets.PRINTFUL_TOKEN }}
           APPLY: ${{ inputs.apply }}
           LINK: ${{ inputs.link }}
+          ONLY: ${{ inputs.only }}
         run: |
+          [[ "$ONLY" =~ ^[A-Za-z0-9_-]*$ ]] || { echo "::error::bad only"; exit 1; }
           set -o pipefail
           if [ "$APPLY" = "true" ]; then FLAG=--apply; else FLAG=; fi
           if [ -n "$LINK" ]; then

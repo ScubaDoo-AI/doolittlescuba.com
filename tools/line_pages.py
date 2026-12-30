@@ -31,11 +31,11 @@ LINES = [
     dict(key='signature', dir='signature', name='Signature Series', short='Signature', tab='',
          deck=[('plates', 'Light tees'), ('dark', 'Dark tees')], dz=['plates'], og_img='img/shirts/black-bart-back.webp',
          tile='img/designs/blue-grotto.webp', tile_alt='Blue Grotto plate preview, watermarked',
-         title='Signature Series · dive sites, drawn by hand', desc='Fourteen wrecks, springs and reefs we have dived, drawn plate by plate with depths, landmarks and species, and printed to order on tees: black ink on soft pastels, white on the dark line.',
+         title='Signature Series · dive sites, drawn by hand', desc='Fourteen wrecks, springs and reefs, drawn plate by plate with depths, landmarks and species, and printed to order on tees: black ink on soft pastels, white on the dark line.',
          tagline='Dive sites, drawn by hand', count_note='designs',
          shirts_intro='Fourteen sites, each photographed on the shirt it ships on, and the same fourteen again as the dark line: white ink on a dark garment, shown as mockups built from those photographs. Every site has its own garment colour, so the deck is the palette of the line.',
          shirts_note='Colours are the garment colours each site was printed on; the final run may add or swap a colour per site. <a href="/#contact" data-umami-event="shirts-contact">Get the launch email</a> to hear when yours ships, or <a href="/custom/" data-umami-event="shirts-custom">make your own</a>: any design, any colour, your line or logo.',
-         designs_intro='Every plate, drawn by hand from the dive itself. Tap one for the full back print, facts and all. Previews are watermarked and low resolution; the shirts carry the full art.',
+         designs_intro='Every plate, drawn by hand. Tap one for the full back print, facts and all. Previews are watermarked and low resolution; the shirts carry the full art.',
          make_copy='Any plate on the garment colour you choose, with your own line on it: a date, a buddy, a boat.'),
     dict(key='certified-ish', dir='certified-ish', name='Certified-ish', short='Certified-ish', tab='certifiedish',
          deck=[('certifiedish', 'Light tees'), ('certifiedish-dark', 'Dark tees')], dz=['certifiedish'], og_img='img/designs/cert-night.webp',
@@ -92,11 +92,11 @@ HERO['signature'] = """
       <div class="hero-copy">
         <p class="eyebrow">Doolittle Scuba &middot; Signature Series</p>
         <h1>Dive sites, drawn by hand.</h1>
-        <p class="lede">Fourteen wrecks, springs and reefs we have actually dived, drawn plate by plate with their depths, landmarks and species, and printed in one colour: black on soft pastel tees, white on the dark line.</p>
+        <p class="lede">Fourteen wrecks, springs and reefs, twelve we have dived and two next on the calendar, drawn plate by plate with their depths, landmarks and species, and printed in one colour: black on soft pastel tees, white on the dark line.</p>
         <div class="cta">
           <a class="btn" data-umami-event="hero-shirts" href="#shirts">See the shirts</a>
           <a class="btn ghost" data-umami-event="hero-dark" href="#dark">The dark line</a>
-          <a class="txt" data-umami-event="hero-map" href="/#map">Where we dived &rarr;</a>
+          <a class="txt" data-umami-event="hero-map" href="/#map">See the map &rarr;</a>
         </div>
         {swatches}
       </div>
@@ -394,7 +394,7 @@ def page(line, sh, dz, home_src):
     theme_color = {'off-world': '#050609', 'n73': '#0E1012', 'aquatic': '#141414', 'certified-ish': '#1E2F4D'}.get(line['key'], '#122A55')
     deck_lines = json.dumps([[k, n] for k, n in line['deck']], ensure_ascii=False)
     bar, cnt = chips(dz, line)
-    jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": f'{line["name"]} · Doolittle Scuba', "url": url,
+    jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": f'{line["name"]} · Do A Little Scuba @ Doolittle Scuba', "url": url,
                          "description": line['desc'], "isPartOf": {"@type": "WebSite", "name": "Doolittle Scuba", "url": ORIGIN + '/'},
                          "publisher": {"@type": "Organization", "name": "Doolittle Scuba L.L.C.", "url": ORIGIN + '/'}}, ensure_ascii=False)
     sites = block(home_src, '<!-- SITEDATA:START -->', '<!-- SITEDATA:END -->') if line['key'] == 'signature' else ''
@@ -405,11 +405,11 @@ def page(line, sh, dz, home_src):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{H.escape(line["name"])} · Doolittle Scuba</title>
+<title>{H.escape(line["name"])} · Do A Little Scuba @ Doolittle Scuba</title>
 <meta name="description" content="{H.escape(line["desc"], quote=True)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Doolittle Scuba">
+<meta property="og:site_name" content="Do A Little Scuba @ Doolittle Scuba">
 <meta property="og:title" content="{H.escape(line["title"], quote=True)}">
 <meta property="og:description" content="{H.escape(line["desc"], quote=True)}">
 <meta property="og:url" content="{url}">
@@ -435,7 +435,7 @@ def page(line, sh, dz, home_src):
 <div class="deep">
   <div class="wrap">
     <header class="top">
-      <a class="brand" data-umami-event="nav-logo" href="/" aria-label="Doolittle Scuba L.L.C., Do - A - Little Scuba, home"><img src="/img/brand/lockup-h-dark.png" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="900" height="193"></a>
+      <a class="brand" data-umami-event="nav-logo" href="/" aria-label="Do A Little Scuba @ Doolittle Scuba, home"><img src="/img/brand/tagline-name-h-dark.png" alt="Do A Little Scuba @ Doolittle Scuba" width="1400" height="212"></a>
       {nav(line["dir"])}
     </header>
   </div>
@@ -500,7 +500,7 @@ def page(line, sh, dz, home_src):
 
 <footer class="deep foot-band">
   <div class="wrap foot">
-    <img class="foot-lockup" src="/img/brand/lockup-stack-dark.png" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="760" height="485" loading="lazy">
+    <img class="foot-lockup" src="/img/brand/tagline-name-stack-dark.png" alt="Do A Little Scuba @ Doolittle Scuba" width="760" height="647" loading="lazy">
     <div class="foot-meta">
       <p>Based in Newnan, Georgia</p>
 {social}
@@ -579,7 +579,7 @@ def og_image(line):
     while max(d.textlength(w, font=f_n) for w in line['name'].split()) > W - 680 - 50 and f_n.size > 36: f_n = ImageFont.truetype(f_n.path, f_n.size - 2)
     f_t = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSerif-Italic.ttf', 28)
     f_u = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf', 20)
-    tx = 680; d.text((tx, 150), 'DOOLITTLE SCUBA', font=f_e, fill=(169, 185, 207))
+    tx = 680; d.text((tx, 150), 'DO A LITTLE SCUBA @ DOOLITTLE SCUBA', font=f_e, fill=(169, 185, 207))
     def wrap(text, font, width):
         lines, cur = [], ''
         for w in text.split():

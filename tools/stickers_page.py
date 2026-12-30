@@ -127,7 +127,7 @@ def page(home_src, page_src):
     policies = '      ' + LP.block(home_src, '<!-- POLICIES:START -->', '<!-- POLICIES:END -->')
     url = f'{LP.ORIGIN}/stickers/'
     desc = 'The Achievement Unlocked full set and thirty-seven packs of three kiss-cut stickers — themed sets, the classic die-cuts and the brand marks — plus the singles. Printed vinyl, waterproof, the DS mark on every one.'
-    jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": "Stickers · Doolittle Scuba", "url": url, "description": desc,
+    jsonld = json.dumps({"@context": "https://schema.org", "@type": "CollectionPage", "name": "Stickers · Do A Little Scuba @ Doolittle Scuba", "url": url, "description": desc,
                          "isPartOf": {"@type": "WebSite", "name": "Doolittle Scuba", "url": LP.ORIGIN + '/'},
                          "publisher": {"@type": "Organization", "name": "Doolittle Scuba L.L.C.", "url": LP.ORIGIN + '/'}}, ensure_ascii=False)
     n = n_packs()
@@ -136,11 +136,11 @@ def page(home_src, page_src):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Stickers · Doolittle Scuba</title>
+<title>Stickers · Do A Little Scuba @ Doolittle Scuba</title>
 <meta name="description" content="{H.escape(desc, quote=True)}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Doolittle Scuba">
+<meta property="og:site_name" content="Do A Little Scuba @ Doolittle Scuba">
 <meta property="og:title" content="Stickers · three to a sheet, or one at a time">
 <meta property="og:description" content="{H.escape(desc, quote=True)}">
 <meta property="og:url" content="{url}">
@@ -173,7 +173,7 @@ def page(home_src, page_src):
 <div class="deep">
   <div class="wrap">
     <header class="top">
-      <a class="brand" data-umami-event="nav-logo" href="/" aria-label="Doolittle Scuba L.L.C., Do - A - Little Scuba, home"><img src="/img/brand/lockup-h-dark.png" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="900" height="193"></a>
+      <a class="brand" data-umami-event="nav-logo" href="/" aria-label="Do A Little Scuba @ Doolittle Scuba, home"><img src="/img/brand/tagline-name-h-dark.png" alt="Do A Little Scuba @ Doolittle Scuba" width="1400" height="212"></a>
       {LP.nav('stickers')}
     </header>
   </div>
@@ -241,7 +241,7 @@ def page(home_src, page_src):
 
 <footer class="deep foot-band">
   <div class="wrap foot">
-    <img class="foot-lockup" src="/img/brand/lockup-stack-dark.png" alt="Doolittle Scuba L.L.C. — Do - A - Little Scuba" width="760" height="485" loading="lazy">
+    <img class="foot-lockup" src="/img/brand/tagline-name-stack-dark.png" alt="Do A Little Scuba @ Doolittle Scuba" width="760" height="647" loading="lazy">
     <div class="foot-meta">
       <p>Based in Newnan, Georgia</p>
 {social}

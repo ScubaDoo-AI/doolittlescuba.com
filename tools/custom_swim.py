@@ -25,10 +25,10 @@ VARIANT0, STEP = 51377485185210, 32768
 BIG = ['XS', 'S', 'M', 'L', 'XL', '2XL', '3XL']
 # key, name, sizes, catalog price, catalog prices that differ by size, how the page words the upcharge
 CUTS = [
-    ('mls', 'Men’s long sleeve', BIG, 69, {'2XL': 72, '3XL': 75}, '${a} in 2XL · ${b} in 3XL'),
-    ('wls', 'Women’s long sleeve', BIG, 69, {'2XL': 72, '3XL': 75}, '${a} in 2XL · ${b} in 3XL'),
-    ('mss', 'Men’s short sleeve', ['2XS'] + BIG + ['4XL', '5XL', '6XL'], 62, {'2XL': 64, '3XL': 66, '4XL': 68, '5XL': 70, '6XL': 72},
-     '$2 more for each size above XL'),
+    ('mls', 'Men’s long sleeve', BIG, 69, {'2XL': 72, '3XL': 72}, '${a} in 2XL and 3XL'),
+    ('wls', 'Women’s long sleeve', BIG, 69, {'2XL': 72, '3XL': 72}, '${a} in 2XL and 3XL'),
+    ('mss', 'Men’s short sleeve', ['2XS'] + BIG + ['4XL', '5XL', '6XL'], 62, {'2XL': 65, '3XL': 65, '4XL': 68, '5XL': 70, '6XL': 72},
+     '$70 in 2XL and 3XL, up to $77 in 6XL'),
     ('yth', 'Youth long sleeve', ['8', '10', '12', '14', '16', '18', '20'], 45, {}, ''),
     ('kid', 'Kids long sleeve', ['2T', '3T', '4T', '5T', '6', '6X', '7'], 39, {}, ''),
 ]
@@ -168,7 +168,7 @@ MAIN = '''<main class="wrap">
 
 def build():
     h = open(os.path.join(ROOT, 'custom', 'hats', 'index.html'), encoding='utf-8').read()
-    title = 'Custom swim shirts · Make it yours · Doolittle Scuba'
+    title = 'Custom swim shirts · Make it yours · Do A Little Scuba @ Doolittle Scuba'
     desc = ('Build your own Doolittle Scuba swim shirt: choose one of 28 colour sets, put any Signature Series dive site on the chest, '
             'and pick from five rash guard cuts. Printed all over, to order.')
     og = 'Choose a colour set, a dive site for the chest and a cut. Printed all over, to order.'

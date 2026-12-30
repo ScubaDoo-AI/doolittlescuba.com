@@ -8,16 +8,16 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: 'run = daily check · dry = report in the log only · accept = keep today''s price · restore = put the approved price back'
+        description: 'run = daily check · dry = report in the log only · accept = keep today''s price · restore = put the approved price back · plan = set the prices in tools/data/d21_prices.json · plan-undo = take them back'
         type: choice
-        options: [run, dry, accept, restore]
+        options: [run, dry, accept, restore, plan, plan-undo]
         default: run
       skus:
-        description: 'For accept / restore: flagged · new · all · or SKUs / prefixes, comma separated (e.g. DS-MRK-BN)'
+        description: 'For accept / restore: flagged · new · all · or SKUs / prefixes, comma separated (e.g. DS-MRK-BN). For plan: shopify = shop only, a number = Printful from that row on'
         required: false
         default: flagged
       apply:
-        description: 'restore only: actually change the prices (off = show the plan)'
+        description: 'restore and plan only: actually change the prices (off = show the plan)'
         type: boolean
         default: false
 permissions:
@@ -27,7 +27,7 @@ concurrency: price-stock-watch
 jobs:
   watch:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 170
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6
@@ -50,4 +50,6 @@ jobs:
             dry)     python tools/price_stock_watch.py --dry ;;
             accept)  python tools/price_stock_watch.py --accept "$SKUS" ;;
             restore) python tools/price_stock_watch.py --restore "$SKUS" $APPLY ;;
+            plan)    python tools/price_plan.py $APPLY $([[ "$SKUS" =~ ^[0-9]+$ ]] && echo "--from $SKUS") $([ "$SKUS" = shopify ] && echo --shopify-only) ;;
+            plan-undo) python tools/price_plan.py --undo $APPLY ;;
           esac

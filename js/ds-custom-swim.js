@@ -50,12 +50,12 @@
       el('image',{href:src,x:x,y:y,width:w,height:h,preserveAspectRatio:'xMidYMid meet'},m); el('rect',{x:x,y:y,width:w,height:h,fill:fill,mask:'url(#'+id+')'},svg); }
     if(!back){
       var w=320, h=Math.round(w*p.h/p.w); art('m-plate',D.art+p.slug+'.webp'+(D.av[p.slug]?'?v='+D.av[p.slug]:''),500-w/2,268,w,h,ink);
-      if(!short){ var t=el('text',{x:0,y:0,'text-anchor':'middle',transform:'translate(806,520) rotate(76)',fill:c.hex,style:'font:700 33px "Almendra","Palatino Linotype",Georgia,serif;letter-spacing:.02em'},svg); t.textContent=p.coords.replace(/\s{2,}/g,'   '); }
+      if(!short){ var t=el('text',{x:0,y:0,'text-anchor':'middle',transform:'translate(784,477) rotate(76)',fill:c.hex,style:'font:700 33px "Almendra","Palatino Linotype",Georgia,serif;letter-spacing:.02em'},svg); t.textContent=p.coords.replace(/\s{2,}/g,'   '); }
     } else {
       art('m-mark',D.art+'ds-mark.webp'+(D.av['ds-mark']?'?v='+D.av['ds-mark']:''),500-52,186,104,113,ink);
       var tg=el('text',{x:500,y:352,'text-anchor':'middle',fill:ink,style:'font:700 40px "Almendra","Palatino Linotype",Georgia,serif;letter-spacing:.06em'},svg); tg.textContent='DO · A · LITTLE'; var tg2=el('text',{x:500,y:392,'text-anchor':'middle',fill:ink,style:'font:700 30px "Almendra","Palatino Linotype",Georgia,serif;letter-spacing:.22em'},svg); tg2.textContent='SCUBA';
       if(short){ var gs=el('g',{transform:'translate(232,268) rotate(-18)'},svg); flag(gs,p.flag,-22,-15); }
-      else { var g=el('g',{transform:'translate(206,410) rotate(104)'},svg); flag(g,p.flag,-150,-17); var n=el('text',{x:-92,y:11,fill:c.hex,style:'font:700 34px "Almendra","Palatino Linotype",Georgia,serif'},g); n.textContent=p.name; }
+      else { var g=el('g',{transform:'translate(228,367) rotate(104)'},svg); flag(g,p.flag,-150,-17); var n=el('text',{x:-92,y:11,fill:c.hex,style:'font:700 34px "Almendra","Palatino Linotype",Georgia,serif'},g); n.textContent=p.name; }
     }
     var lab=el('text',{x:500,y:1040,'text-anchor':'middle',class:'mock-label'},svg); lab.textContent='Illustration · not a proof · © 2026 Doolittle Scuba L.L.C.';
     svg.setAttribute('aria-label',CUT[S.cut].name+' swim shirt in '+c.name+' ('+S.tone+'), '+p.name+' on the chest, '+(back?'back':'front')+' view');

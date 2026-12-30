@@ -154,7 +154,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Luggage covers for the dive bag · Doolittle Scuba'
+HEAD_TITLE = 'Luggage covers for the dive bag · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('Stretch luggage covers for divers, printed front and back: a live specimen crate, a 49.9 lb heavy tag, a security '
         'scan with an undeclared octopus, coral, sharks and the Certified-ish drawings. Sizes S to XL.')
 
@@ -170,7 +170,7 @@ def build():
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', r'\1https://doolittlescuba.com/img/lc/ds-lc-01-cover.webp', head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Live Specimen luggage cover on a suitcase', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Luggage covers · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Luggage covers · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/luggage-covers/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     assert '.bp-grid' in head, 'page style not placed'

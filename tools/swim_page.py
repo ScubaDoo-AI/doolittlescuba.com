@@ -35,8 +35,8 @@ SHOP = 'https://shop.doolittlescuba.com'
 CDN = 'https://cdn.shopify.com/s/files/1/0787/3350/8794/files/'
 SETS = json.load(open(os.path.join(ROOT, 'tools', 'swim.json'), encoding='utf-8'))
 # key, garment, price from, price to, sizes
-KINDS = [('op', 'One-piece swimsuit', '$49', '$53', 'XS–3XL'),
-         ('hw', 'High-waisted bikini', '$59', '$63', 'XS–3XL'),
+KINDS = [('op', 'One-piece swimsuit', '$49', '$52', 'XS–3XL'),
+         ('hw', 'High-waisted bikini', '$59', '$62', 'XS–3XL'),
          ('st', 'String bikini', '$49', '$59', '2XS–6XL'),
          ('bd', 'Bandeau bikini', '$55', '$65', '2XS–6XL'),
          ('tr', 'Swim trunks', '$68', '$78', '2XS–6XL'),
@@ -257,7 +257,7 @@ def main_block():
             <dt>Sizes</dt><dd>XS to 3XL</dd>
             <dt>Fit</dt><dd>Scoop neck, low scoop back, cheeky cut</dd>
             <dt>Fabric</dt><dd>Polyester and elastane, four-way stretch, chlorine-resistant; double-layer front</dd>
-            <dt>Price</dt><dd>$49 (2XL $51, 3XL $53)</dd>
+            <dt>Price</dt><dd>$49 ($52 in 2XL and 3XL)</dd>
           </dl>
         </div>
         <div>
@@ -266,7 +266,7 @@ def main_block():
             <dt>Sizes</dt><dd>XS to 3XL</dd>
             <dt>Fit</dt><dd>Scoop top with removable pads, high-waisted bottom</dd>
             <dt>Fabric</dt><dd>Polyester and elastane, double-layered</dd>
-            <dt>Price</dt><dd>$59 (2XL $61, 3XL $63)</dd>
+            <dt>Price</dt><dd>$59 ($62 in 2XL and 3XL)</dd>
           </dl>
         </div>
         <div>
@@ -275,7 +275,7 @@ def main_block():
             <dt>Sizes</dt><dd>2XS to 6XL</dd>
             <dt>Fit</dt><dd>Triangle top with removable pads; ties you can style several ways</dd>
             <dt>Fabric</dt><dd>Polyester and elastane, double-layered, UPF 50+</dd>
-            <dt>Price</dt><dd>$49, plus $2 a size above XL</dd>
+            <dt>Price</dt><dd>$49 ($52 in 2XL and 3XL, up to $59 in 6XL)</dd>
           </dl>
         </div>
         <div>
@@ -284,7 +284,7 @@ def main_block():
             <dt>Sizes</dt><dd>2XS to 6XL</dd>
             <dt>Fit</dt><dd>Strapless top, V-cut bottom with a high leg</dd>
             <dt>Fabric</dt><dd>Polyester and elastane, soft and stretchy, UPF 50+</dd>
-            <dt>Price</dt><dd>$55, plus $2 a size above XL</dd>
+            <dt>Price</dt><dd>$55 ($58 in 2XL and 3XL, up to $65 in 6XL)</dd>
           </dl>
         </div>
         <div>
@@ -293,7 +293,7 @@ def main_block():
             <dt>Sizes</dt><dd>2XS to 6XL</dd>
             <dt>Fit</dt><dd>Elastic waist with drawcord, mesh liner, mesh pockets</dd>
             <dt>Fabric</dt><dd>Recycled polyester and spandex, quick-drying, UPF 50+</dd>
-            <dt>Price</dt><dd>$68, plus $2 a size above XL</dd>
+            <dt>Price</dt><dd>$68 ($71 in 2XL and 3XL, up to $78 in 6XL)</dd>
           </dl>
         </div>
         <div>
@@ -302,7 +302,7 @@ def main_block():
             <dt>Sizes</dt><dd>2XS to 6XL</dd>
             <dt>Fit</dt><dd>Longer leg, drawcord waist, side pockets and a flap pocket at the back</dd>
             <dt>Fabric</dt><dd>Polyester and spandex, quick-drying</dd>
-            <dt>Price</dt><dd>$72, plus $2 a size above XL</dd>
+            <dt>Price</dt><dd>$72 ($75 in 2XL and 3XL, up to $82 in 6XL)</dd>
           </dl>
         </div>
       </div>
@@ -315,7 +315,7 @@ def main_block():
             <dt>Fit</dt><dd>Off the shoulder, with a ruffle across the neckline front and back</dd>
             <dt>Styles</dt><dd>One to three styles a pair, such as a pinstripe ruffle, an accent-colour ruffle, his print on the ruffle or a solid body</dd>
             <dt>Fabric</dt><dd>Polyester swim fabric</dd>
-            <dt>Price</dt><dd>$49</dd>
+            <dt>Price</dt><dd>$49 ($52 in 2XL)</dd>
           </dl>
         </div>
         <div>
@@ -324,7 +324,7 @@ def main_block():
             <dt>Sizes</dt><dd>S to 2XL</dd>
             <dt>Fit</dt><dd>Long sleeve swim top cropped at the waist, with high-waisted bottoms</dd>
             <dt>Fabric</dt><dd>Polyester and spandex</dd>
-            <dt>Price</dt><dd>$59</dd>
+            <dt>Price</dt><dd>$59 ($62 in 2XL)</dd>
           </dl>
         </div>
         <div>
@@ -332,7 +332,7 @@ def main_block():
           <dl class="sw-specs">
             <dt>Sizes</dt><dd>S to 2XL</dd>
             <dt>Fit</dt><dd>Cross-back swim dress with a cutout at the waist and a tie at the back</dd>
-            <dt>Price</dt><dd>$59</dd>
+            <dt>Price</dt><dd>$59 ($62 in 2XL)</dd>
           </dl>
         </div>
         <div>
@@ -368,7 +368,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'His & Hers Swim: matched swim pairs · Doolittle Scuba'
+HEAD_TITLE = 'His & Hers Swim: matched swim pairs · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('Swim pairs for two: a one-piece or bikini for her and swim trunks or board shorts for him, in complementary '
         'patterns from pirates and mermaids to the wreck and the reef. Two series, A Tale Of and Freedom Of, printed edge to edge and made to order, from $49.')
 
@@ -390,11 +390,11 @@ def build():
     head = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content=")[^"]*', lambda m: m.group(1) + E(DESC), head)
     head = head.replace('https://doolittlescuba.com/stickers/', 'https://doolittlescuba.com/swim/')
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1His &amp; Hers Swim: matched swim pairs', head)
-    og = f'{CDN}{SETS[0]["p"]["op"]["img"]["front"]}&amp;width=1200'
+    og = f'{CDN}Mermaid-Treasury-One-Piece-Swimsuit_flat-front-light.jpg?v=1&amp;width=1200'
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
-    head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Mermaid Treasury one-piece swimsuit on navy', head)
+    head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Mermaid Treasury one-piece swimsuit', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "His & Hers Swim · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "His & Hers Swim · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/swim/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     assert '.sw-pair' in head, 'page style not placed'

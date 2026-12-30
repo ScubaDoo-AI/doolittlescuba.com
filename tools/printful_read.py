@@ -6,9 +6,11 @@
 Known paths get a compact summary; anything else is printed as JSON, trimmed to 4,000 characters.
   /mockup-generator/printfiles/<product>   print-file sizes (px, dpi, fill mode) and which placement uses which file
   /mockup-generator/templates/<product>    the mockup templates, one line per placement, with the print-area box
+  templates                                every saved product template with its date and picture
+  live:<name>                              print files on each size of matching store products (_ for a space)
   /products/<product>                       blank name, model and its variant count
 """
-import time, json, os, re, sys, urllib.request, urllib.error
+import time, json, os, re, sys, urllib.request, urllib.error, urllib.parse
 
 TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'
@@ -22,6 +24,36 @@ def get(path):
             return json.load(r)
     except urllib.error.HTTPError as e:
         return {'code': e.code, 'error': e.read().decode()[:300]}
+
+
+def templates():
+    """Every saved product template: id, title, blank, date and picture (My Products > Product templates). Read-only."""
+    import datetime
+    off = 0
+    while True:
+        r = get(f'/product-templates?limit=100&offset={off}')
+        if 'result' not in r: print('templates failed', json.dumps(r)[:400]); return
+        items = r['result'].get('items', [])
+        if off == 0: print('template fields:', sorted(items[0]) if items else 'none', '| paging', json.dumps(r.get('paging')))
+        for t in items:
+            d = lambda k: datetime.datetime.fromtimestamp(t.get(k) or 0, datetime.timezone.utc).strftime('%Y-%m-%d')
+            print('TPL', t.get('id'), t.get('product_id'), d('created_at'), d('updated_at'), t.get('external_product_id'), t.get('title'), t.get('mockup_file_url'), sep='|')
+        off += 100
+        if len(items) < 100: return
+
+
+def live(word):
+    """Print files on every size of the sync products whose name contains the word (_ for a space)."""
+    r = get(f'/sync/products?limit=100&search={urllib.parse.quote(word.replace("_", " "))}')
+    for p in r.get('result', []):
+        det = get(f'/sync/products/{p["id"]}').get('result', {})
+        seen = {}
+        for v in det.get('sync_variants', []):
+            key = json.dumps([[f.get('type'), f.get('filename'), f.get('id'), f.get('hash'), str(f.get('created')), f.get('preview_url')]
+                              for f in v.get('files', [])])
+            seen.setdefault(key, []).append(v['name'].rsplit('/', 1)[-1].strip())
+        for k, sizes in seen.items():
+            print('LIVE', p['id'], p['name'], ','.join(sizes), k, sep='|')
 
 
 def show(path):
@@ -77,6 +109,17 @@ def show(path):
                 print(f"   parcel {sh.get('id')} {sh.get('carrier')} {sh.get('service')} shipped {sh.get('ship_date')} tracking {sh.get('tracking_number')} items {[x.get('item_id') for x in sh.get('items', [])]}")
         return
     print(json.dumps(r)[:4000])
+
+
+def order_items(oid):
+    """orderitems:<id> — what one Printful order holds: product, size and print file names. The recipient is never read out
+    (this repo's job logs are public)."""
+    a = get(f'/orders/{oid}'); r = a.get('result'); r = r if isinstance(r, dict) else {}
+    print(f"\n== order {oid}: {r.get('status') or a.get('error', {})} ==")
+    for i in r.get('items', []):
+        print('ITEM', json.dumps({'q': i.get('quantity'), 'name': i.get('name'), 'variant': i.get('variant_id'), 'sku': i.get('sku'),
+                                  'shop_variant': i.get('external_variant_id'), 'product': (i.get('product') or {}).get('name'),
+                                  'files': sorted({f.get('filename') or '' for f in i.get('files', []) if f.get('type') != 'preview'})}))
 
 
 def post(path, body, tries=4):
@@ -190,6 +233,9 @@ def mockup(spec, width=None, quiet=False):
 
 if __name__ == '__main__':
     for p in sys.argv[1:]:
+        if p.startswith('orderitems:'): order_items(p.split(':', 1)[1]); continue
+        if p == 'templates': templates(); continue
+        if p.startswith('live:'): live(p.split(':', 1)[1]); continue
         if p.startswith('/'): show(p)
         elif p.startswith('mockup:'):
             try: mockup(p)

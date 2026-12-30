@@ -388,9 +388,10 @@
   "src": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/ow-cloaked-back_a9c23660-e6f9-431b-958b-96199f941c3e.webp?v=1795100000&width=600"
  },
  "index.html|coll|organic": {
-  "data-back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/thistlegorm-dark-front.webp?v=1795031979",
-  "data-front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/thistlegorm-dark-back.webp?v=1795031979",
-  "src": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/thistlegorm-dark-back.webp?v=1795031979&width=600"
+  "data-back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-front.webp",
+  "data-front": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-back.webp",
+  "data-sleeve": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-side.webp",
+  "src": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/hd-ds-thi-tdo-org-signature-back.webp?width=600"
  },
  "index.html|coll|signature": {
   "data-back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/black-bart-front.webp?v=1795034209",

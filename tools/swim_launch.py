@@ -5,7 +5,7 @@
   tools/swim_launch.py ship             the PrintKK suits go on their own shipping profile (on the General one the shop page says sold out);
                                         every suit weighs 1 lb, which is how the shipping rates count items (tools/ship_units.py)
   tools/swim_launch.py check [handle..] what a buyer's product page data says: can it be bought, is it still held
-  tools/swim_launch.py open [handle..]  the PrintKK suits may sell at zero stock (made to order), then the hold comes off
+  tools/swim_launch.py open [handle..]  the PrintKK suits may sell at zero stock (made to order), then the hold comes off and they go on every sales channel
   tools/swim_launch.py hold [handle..]  the undo: the hold goes back on, and those suits stop selling at zero stock
 Stock itself is not written: this app has no inventory scope, and these suits are made to order. Writes swim-launch-report.json.
 """
@@ -13,6 +13,7 @@ import collections, json, os, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from store_seo_audit import gql
+from channels import publish
 
 TAG = 'hold:coming-soon'
 KK = {o['handle'] for o in json.load(open(os.path.join(HERE, 'data', 'printkk_link.json'), encoding='utf-8'))}
@@ -105,7 +106,8 @@ def change(P, on):
             want = 'CONTINUE' if on else 'DENY'
             v = [{'id': x['id'], 'inventoryPolicy': want} for x in p['variants']['nodes'] if x['inventoryPolicy'] != want]
             if v: e = do(POLICY, {'p': p['id'], 'v': v})
-        return p['handle'], e or do(DROP if on else ADD, {'id': p['id'], 't': [TAG]})
+        e = e or do(DROP if on else ADD, {'id': p['id'], 't': [TAG]})
+        return p['handle'], e or (publish(p['id'])[1] if on else None)
     with ThreadPoolExecutor(4) as ex: R = list(ex.map(one, P))
     bad = [r for r in R if r[1]]
     print('changed', len(R) - len(bad), 'of', len(P)); [print('  error:', *r) for r in bad]

@@ -9,6 +9,8 @@ tools/shopify_upload.py, which also does the upload in between:
   tools/shopify_stage.py create LIST OUT    LIST = JSON [{filename, resourceUrl}] (the uploads done). fileCreate (FILE) in
                                             chunks of 50, waits for READY → OUT (JSON {filename: CDN url}). Names are kept;
                                             an existing name gets a suffix, so the URL is read back, not guessed.
+  tools/shopify_stage.py replace LIST OUT   LIST = JSON [{id, resourceUrl}] (media id, upload done). New content for pictures that
+                                            exist (fileUpdate): place, name and alt text stay. OUT = {id: CDN url}.
 """
 import os, sys, json, time
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
@@ -54,9 +56,29 @@ def create(items):
     return urls
 
 
+UPDATE = 'mutation($f: [FileUpdateInput!]!) { fileUpdate(files: $f) { files { id } userErrors { field message } } }'
+IMAGE = 'query($ids: [ID!]!) { nodes(ids: $ids) { ... on MediaImage { id fileStatus image { url } } } }'
+
+
+def replace(items):
+    done = {}
+    for i in range(0, len(items), 25):
+        part = items[i:i + 25]; ids = [it['id'] for it in part]
+        r = AO.shopify(UPDATE, {'f': [{'id': it['id'], 'originalSource': it['resourceUrl']} for it in part]})['fileUpdate']
+        if r['userErrors']: print('NOT REPLACED', ids, r['userErrors'], flush=True); continue
+        for _ in range(60):
+            time.sleep(4); nodes = AO.shopify(IMAGE, {'ids': ids})['nodes']
+            if all(n and n['fileStatus'] in ('READY', 'FAILED') for n in nodes): break
+        for n in nodes:
+            if n and n['fileStatus'] == 'READY' and n['image']: done[n['id']] = n['image']['url']
+            else: print('NOT READY', n, flush=True)
+        print('replaced', len(done), flush=True)
+    return done
+
+
 if __name__ == '__main__':
     mode, src, dst = sys.argv[1:4]
     items = json.load(open(src))
-    res = stage(items) if mode == 'stage' else create(items) if mode == 'create' else sys.exit('mode: stage | create')
+    res = stage(items) if mode == 'stage' else create(items) if mode == 'create' else replace(items) if mode == 'replace' else sys.exit('mode: stage | create | replace')
     json.dump(res, open(dst, 'w'))
     print('done', len(res))

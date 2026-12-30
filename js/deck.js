@@ -35,9 +35,10 @@ window.DS=(function(){
   // file. The card opens on the view its thumb shows; the others load only when the card is first pulled forward.
   function thumbOf(u){ if(!u) return ''; if(/\/img\/light\//.test(u)) return u; if(/cdn\.shopify\.com/.test(u)) return u.replace(/([?&])width=\d+&?/,'$1').replace(/[?&]$/,'')+(u.indexOf('?')>-1?'&':'?')+'width=600'; return /-t\.\w+(\?|$)/.test(u)?u:u.replace(/(\.\w+)(\?.*)?$/,'-t$1$2'); }
   function spinPic(it,cfg){
-    var path=function(u){ return String(u).split('?')[0]; }, shown=path(it.thumb), seen={}, views=[];
-    if(cfg.spin!==false) [it.front,it.side,it.back].forEach(function(u){ if(!u) return; var k=path(thumbOf(u)); if(seen[k]) return; seen[k]=1; views.push(u); });
-    var at=-1; views.forEach(function(u,i){ if(path(u)===shown||path(thumbOf(u))===shown) at=i; });
+    // one key per photo, whether it's the small -t file or the full one (29 Dec 2026: on the light pages the two counted as two views, so caps and pairs turned front, front, side and never showed the back)
+    var key=function(u){ return String(u).split('?')[0].replace(/-t(\.\w+)$/,'$1'); }, shown=key(it.thumb), seen={}, views=[];
+    if(cfg.spin!==false) [it.front,it.side,it.back].forEach(function(u){ if(!u) return; var k=key(u); if(seen[k]) return; seen[k]=1; views.push(u); });
+    var at=-1; views.forEach(function(u,i){ if(key(u)===shown) at=i; });
     if(at<0){ views.unshift(it.thumb); at=0; }
     views=views.slice(at).concat(views.slice(0,at)); var n=views.length;
     var cls=cfg.spin===false?'still':n>3?'n3':n>1?'n'+n:'one';
@@ -290,7 +291,7 @@ window.DS=(function(){
   // The Signature Series rash guards (/rash-guards/, 25 Nov 2026): one card per site and tone, the Light and Dark tabs as the
   // deck's lines. The open card carries a style picker: five cuts, each its own Shopify product, with its price and its photos.
   // Prices are Shopify's (tools/rashguards_page.py keeps the same table): [base, the price line].
-  DS.RG_PRICE={mls:[69,'$69 · $72 in 2XL · $75 in 3XL'],wls:[69,'$69 · $72 in 2XL · $75 in 3XL'],mss:[62,'$62 · $2 more for each size above XL, up to $72'],yth:[45,'$45'],kid:[39,'$39']};
+  DS.RG_PRICE={mls:[69,'$69 · $72 in 2XL and 3XL'],wls:[69,'$69 · $72 in 2XL and 3XL'],mss:[62,'$62 · $65 in 2XL and 3XL, up to $72 in 6XL'],yth:[45,'$45'],kid:[39,'$39']};
   DS.RG_STYLES=[['mls','Men’s long sleeve','men-s-long-sleeve','XS–3XL'],['wls','Women’s long sleeve','women-s-long-sleeve','XS–3XL'],['mss','Men’s short sleeve','men-s-short-sleeve','2XS–6XL'],['yth','Youth long sleeve','youth-long-sleeve','8–20'],['kid','Kids long sleeve','kids-long-sleeve','2T–7']];
   DS.rgStyle='mls';
   DS.RG_SKU={mls:'RGMLS',wls:'RGWLS',mss:'RGMSS',yth:'RGYTH',kid:'RGKID'};   // SKU part of each cut: DS-<site>-RGMLS-L-XS

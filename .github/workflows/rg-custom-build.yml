@@ -14,6 +14,9 @@ on:
       cuts:
         description: 'Cuts, comma separated (empty = all five)'
         required: false
+      parts:
+        description: 'FRONT, LEFT-SLEEVE or both (empty = both)'
+        required: false
       upload:
         description: 'yes = store in the Printful library (no = build and check only)'
         type: choice
@@ -43,14 +46,18 @@ jobs:
           [ -n "$id" ] && [ "$id" != "null" ] || { echo "::error::draft release rg-custom-sources with rg_custom_sources.zip not found"; exit 1; }
           gh api -H "Accept: application/octet-stream" "repos/$GITHUB_REPOSITORY/releases/assets/$id" > src.zip
           mkdir src && unzip -q -j src.zip -d src && ls src | wc -l
+          # the zip holds the 7 Dec sleeves; since 29 Dec 2026 the long sleeves print 1.5 in higher
+          python tools/rg_sleeve_swap.py build src up
+          find src -name '*_LEFT-SLEEVE_*' ! -name '*_MSS_*' -delete; mv up/*.png src/; [ "$(ls src | wc -l)" = 280 ]
       - name: Build
         env:
           D: ${{ matrix.design }}
           SETS: ${{ inputs.sets }}
           CUTS: ${{ inputs.cuts }}
+          PARTS: ${{ inputs.parts }}
         run: |
-          [[ "$D" =~ ^[A-Z0-9]{3}$ && "$SETS" =~ ^[A-Z0-9,]*$ && "$CUTS" =~ ^[A-Z,]*$ ]] || { echo "::error::bad design, sets or cuts"; exit 1; }
-          FLAG=""; [ -n "$SETS" ] && FLAG="$FLAG --sets $SETS"; [ -n "$CUTS" ] && FLAG="$FLAG --cuts $CUTS"
+          [[ "$D" =~ ^[A-Z0-9]{3}$ && "$SETS" =~ ^[A-Z0-9,]*$ && "$CUTS" =~ ^[A-Z,]*$ && "$PARTS" =~ ^[A-Z,-]*$ ]] || { echo "::error::bad design, sets or cuts"; exit 1; }
+          FLAG=""; [ -n "$SETS" ] && FLAG="$FLAG --sets $SETS"; [ -n "$CUTS" ] && FLAG="$FLAG --cuts $CUTS"; [ -n "$PARTS" ] && FLAG="$FLAG --parts $PARTS"
           python tools/rg_custom_build.py src out --design "$D" --index tools/data/rg_index.json $FLAG
           ls out/*.png | wc -l; du -sh out
       - name: Public for a few minutes (temporary release)

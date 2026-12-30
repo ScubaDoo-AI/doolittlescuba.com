@@ -129,7 +129,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Polos: the embroidered DS mark polo · Doolittle Scuba'
+HEAD_TITLE = 'Polos: the embroidered DS mark polo · Do A Little Scuba @ Doolittle Scuba'
 DESC = ("The Under Armour women's tech polo with the Doolittle Scuba DS mark embroidered on the left chest, in Black, "
         'Navy, Forest Green, Grey and White, S to 2XL.')
 
@@ -147,7 +147,7 @@ def build():
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The Under Armour women\'s tech polo in Black with the DS mark, front', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Polos · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Polos · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/polos/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     assert '.bg-grid' in head, 'page style not placed'

@@ -23,9 +23,9 @@ E = html.escape
 
 # style key, name, handle suffix, sizes, price line (Shopify, 25 Nov 2026)
 PRICES = [
-    ('mls', 'Men’s long sleeve', 'men-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL · $75 in 3XL'),
-    ('wls', 'Women’s long sleeve', 'women-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL · $75 in 3XL'),
-    ('mss', 'Men’s short sleeve', 'men-s-short-sleeve', '2XS–6XL', 62, '$62 · $2 more for each size above XL, up to $72'),
+    ('mls', 'Men’s long sleeve', 'men-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL and 3XL'),
+    ('wls', 'Women’s long sleeve', 'women-s-long-sleeve', 'XS–3XL', 69, '$69 · $72 in 2XL and 3XL'),
+    ('mss', 'Men’s short sleeve', 'men-s-short-sleeve', '2XS–6XL', 62, '$62 · $65 in 2XL and 3XL, up to $72 in 6XL'),
     ('yth', 'Youth long sleeve', 'youth-long-sleeve', '8–20', 45, '$45'),
     ('kid', 'Kids long sleeve', 'kids-long-sleeve', '2T–7', 39, '$39'),
 ]
@@ -91,6 +91,10 @@ STYLE = '''<style>
 .rg-specs{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;max-width:72ch}
 .rg-specs dt{font-family:var(--f-data,ui-monospace,monospace);font-size:var(--s-1);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .rg-specs dd{margin:0}
+.rg-owner{margin:26px 0 0;padding:18px 22px;max-width:72ch;border:1px solid var(--rule);border-left:4px solid #B8862B;border-radius:8px}
+.rg-owner h3{margin:0 0 6px}
+.rg-owner blockquote{margin:0}
+.rg-owner figcaption{margin-top:8px;color:var(--muted);font-size:var(--s-1)}
 </style>'''
 
 
@@ -156,6 +160,11 @@ def main_block(D, S):
         <dt>Fit</dt><dd>Runs about one size small. Eric is 6 ft, 210 lb, 33&ndash;34 in waist: his usual XL fits close like the photos, and a 2XL is comfortable in the torso and under the arms. Allie usually wears a small and was comfortable in a medium. For a relaxed fit, size up one.</dd>
         <dt>Prices</dt><dd>Men&rsquo;s and women&rsquo;s long sleeve $69 &middot; men&rsquo;s short sleeve $62 &middot; youth $45 &middot; kids $39 (larger adult sizes cost a little more)</dd>
       </dl>
+      <figure class="rg-owner" id="owner-fit">
+        <h3>How Eric wears his</h3>
+        <blockquote>These fit just as they look in the pictures. I normally wear an XL for a good fit that isn&rsquo;t snug, and I have a 17&frac12;&Prime; neck. As a rash guard, the XL works great and fits under my wetsuit. For the beach or a day on the boat, I go up to a 2XL for a more natural fit. I don&rsquo;t like feeling like I&rsquo;m hulking out of my shirt.</blockquote>
+        <figcaption>Eric Doolittle, owner and operator, on the men&rsquo;s long and short sleeve</figcaption>
+      </figure>
     </section>
 
     <section id="make" aria-labelledby="make-h">
@@ -178,7 +187,7 @@ def main_block(D, S):
 </main>'''
 
 
-HEAD_TITLE = 'Signature Series rash guards · Doolittle Scuba'
+HEAD_TITLE = 'Signature Series rash guards · Do A Little Scuba @ Doolittle Scuba'
 DESC = 'The fourteen Signature Series dive-site plates, drawn by hand, printed to order on rash guards: the site across the chest, its coordinates down the sleeve. Light or dark, in men’s and women’s long sleeve, men’s short sleeve, youth and kids, $39 to $75.'
 
 

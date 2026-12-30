@@ -143,7 +143,7 @@ def main_block():
 </main>'''
 
 
-HEAD_TITLE = 'Body pillows: sea life at full length · Doolittle Scuba'
+HEAD_TITLE = 'Body pillows: sea life at full length · Do A Little Scuba @ Doolittle Scuba'
 DESC = ('Two-sided 20 × 54 in body pillows: a manatee, a whale shark, a giant Pacific octopus, a scuba tank, a hard-hat '
         'diver, a mermaid tail and more. Printed edge to edge on both sides, with a hidden DS mark on every front.')
 
@@ -160,7 +160,7 @@ def build():
     head = re.sub(r'(<meta property="og:image" content=")[^"]*', lambda m: m.group(1) + og, head)
     head = re.sub(r'(<meta property="og:image:alt" content=")[^"]*', r'\1The West Indian Manatee body pillow, front and back, on navy', head)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',
-                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Body pillows · Doolittle Scuba", '
+                  '<script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Body pillows · Do A Little Scuba @ Doolittle Scuba", '
                   '"url": "https://doolittlescuba.com/body-pillows/", "description": "' + DESC.replace('"', '\\"') + '"}</script>', head, flags=re.S)
     head = re.sub(r'<style>\n/\* Stickers:.*?</style>', lambda m: STYLE, head, flags=re.S)
     assert '.bp-grid' in head, 'page style not placed'

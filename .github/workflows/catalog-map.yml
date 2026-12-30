@@ -18,11 +18,13 @@ jobs:
         with: { python-version: '3.12' }
       - name: Refresh catalog and card links
         run: |
+          python tools/light_site.py --undo
           python tools/catalog_map.py
           python tools/site_counts.py
           python tools/home_collections.py
           python tools/site_nav.py
           python tools/bust.py
+          python tools/light_site.py
       - name: Commit if changed
         run: |
           git config user.name 'catalog-map'
