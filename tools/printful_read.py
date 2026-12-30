@@ -115,6 +115,19 @@ def show(path):
     print(json.dumps(r)[:4000])
 
 
+def order_files(word):
+    """orderfiles:<word> — print files of order items whose name holds the word. No recipient, cost or parcel is read out."""
+    for off in (0, 100, 200, 300):
+        rows = get(f'/orders?limit=100&offset={off}').get('result') or []
+        for o in rows:
+            for i in o.get('items', []):
+                if word.lower() not in (i.get('name') or '').lower(): continue
+                print('ITEM', i.get('name')); 
+                for f in i.get('files', []):
+                    print('  FILE', f.get('type'), f.get('id'), f.get('filename'), f.get('width'), f.get('height'), f.get('url'), f.get('preview_url'))
+        if len(rows) < 100: return
+
+
 def order_items(oid):
     """orderitems:<id> — what one Printful order holds: product, size and print file names. The recipient is never read out
     (this repo's job logs are public)."""
@@ -238,6 +251,7 @@ def mockup(spec, width=None, quiet=False):
 if __name__ == '__main__':
     for p in sys.argv[1:]:
         if p.startswith('orderitems:'): order_items(p.split(':', 1)[1]); continue
+        if p.startswith('orderfiles:'): order_files(p.split(':', 1)[1]); continue
         if p == 'templates': templates(); continue
         if p.startswith('live:'): live(p.split(':', 1)[1]); continue
         if p.startswith('/'): show(p)
