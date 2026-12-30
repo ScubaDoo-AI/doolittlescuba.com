@@ -3288,5 +3288,76 @@
    "back": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-07_TR_back_v6.pdf",
    "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-SWIM-07_TR_pocket_v6.pdf"
   }
+ },
+ "_picture_pockets": {
+  "@51639159619770": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-07_BS_pocket_smk.jpg"
+  },
+  "@51639159128250": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-07_TR_pocket_smk.jpg"
+  },
+  "@51639193960634": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-01_BS_pocket_smk.jpg"
+  },
+  "@51639194321082": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-01_TR_pocket_smk.jpg"
+  },
+  "@51639197073594": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-02_BS_pocket_smk.jpg"
+  },
+  "@51639196713146": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-02_TR_pocket_smk.jpg"
+  },
+  "@51639200186554": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-03_BS_pocket_smk.jpg"
+  },
+  "@51639199826106": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-03_TR_pocket_smk.jpg"
+  },
+  "@51639202447546": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-04_TR_pocket_smk.jpg"
+  },
+  "@51639206772922": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-05_BS_pocket_smk.jpg"
+  },
+  "@51639206379706": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-05_TR_pocket_smk.jpg"
+  },
+  "@51639209885882": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-06_BS_pocket_smk.jpg"
+  },
+  "@51639209492666": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-06_TR_pocket_smk.jpg"
+  },
+  "@51639220371642": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-08_BS_pocket_smk.jpg"
+  },
+  "@51639220011194": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-08_TR_pocket_smk.jpg"
+  },
+  "@51639225942202": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-09_BS_pocket_smk.jpg"
+  },
+  "@51639225581754": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-09_TR_pocket_smk.jpg"
+  },
+  "@51639226728634": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-10_BS_pocket_smk.jpg"
+  },
+  "@51639226368186": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-10_TR_pocket_smk.jpg"
+  },
+  "@51639231774906": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-11_BS_pocket_smk.jpg"
+  },
+  "@51639231381690": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-11_TR_pocket_smk.jpg"
+  },
+  "@51639235870906": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-12_BS_pocket_smk.jpg"
+  },
+  "@51639235510458": {
+   "pocket": "https://cdn.shopify.com/s/files/1/0787/3350/8794/files/DS-PAT-12_TR_pocket_smk.jpg"
+  }
  }
 }
