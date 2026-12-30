@@ -12,6 +12,8 @@ import os, sys, json, time, urllib.request, urllib.error
 TOKEN = os.environ.get('PRINTFUL_TOKEN') or sys.exit('PRINTFUL_TOKEN not set')
 STORE = '18960047'; APPLY = '--apply' in sys.argv
 PLAN = {k: v for k, v in json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data', 'swim_swaps.json'))).items() if not k.startswith('_')}
+ONLY = os.environ.get('ONLY', '')          # e.g. _v8: only the products whose plan has a file name containing this
+if ONLY: PLAN = {k: v for k, v in PLAN.items() if any(ONLY in u.rsplit('/', 1)[-1] for u in v.values())}
 
 def call(path, method='GET', body=None):
     req = urllib.request.Request('https://api.printful.com' + path, method=method,

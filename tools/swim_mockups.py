@@ -89,7 +89,7 @@ for at, (key, plan) in enumerate(PLAN.items()):
         if t in ('preview', 'mockup') or t not in plan: continue
         w, h = A[vid][t]
         url = plan[t].replace('_clean.pdf', '_mk.jpg')
-        url = re.sub(r'_(rb|v[567])\.pdf$', r'_\1_mk.jpg', url)
+        url = re.sub(r'_(rb|v[5678])\.pdf$', r'_\1_mk.jpg', url)
         files.append({'placement': t, 'image_url': url,
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])
