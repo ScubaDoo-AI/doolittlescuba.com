@@ -29,8 +29,13 @@ def call(path, method='GET', body=None):
             return {'code': e.code, 'error': e.read().decode()[:600]}
     return {'code': 429, 'error': 'rate limited'}
 
+def there(url):   # is the new file up yet?
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'doolittlescuba-tools/1.0'}), timeout=60) as r: return r.status == 200
+    except urllib.error.URLError: return False
+
 SIZES = '2XS XS S M L XL 2XL 3XL 4XL 5XL 6XL'.split()
-done = fail = skipped = 0
+done = fail = skipped = waiting = 0
 for pid, plan in PLAN.items():
     if pid.startswith('@'):   # a Shopify variant id: resolve its Printful sync product
         r = call(f'/sync/variant/{pid}')
@@ -51,6 +56,8 @@ for pid, plan in PLAN.items():
         if all(t in cur and cur[t] == plan[t].rsplit('/', 1)[-1] for t in plan if t in cur):   # resumable: already on the planned files
             print('    (already done)'); skipped += 1; continue
         if not APPLY: continue
+        if base is not plan and any('{size}' in u for u in base.values()) and not all(there(u) for u in plan.values()):
+            waiting += 1; print('    (new files not uploaded yet, left alone; run again later)'); continue
         body = {'files': new, 'options': v.get('options') or []}
         res = call(f"/sync/variant/{v['id']}", 'PUT', body)
         if 'result' in res:
@@ -58,4 +65,4 @@ for pid, plan in PLAN.items():
             print('    -> ' + ', '.join(f"{f.get('type')}={f.get('filename')} {f.get('width')}x{f.get('height')} {f.get('status')}" for f in res['result'].get('files', []) if f.get('type') not in ('preview', 'mockup')))
         else:
             fail += 1; print('    -> ERROR', res)
-print('\nupdated variants:', done, 'failed:', fail, 'already done:', skipped) if APPLY else print('\n(dry run) already done:', skipped)
+print('\nupdated variants:', done, 'failed:', fail, 'already done:', skipped, 'waiting for files:', waiting) if APPLY else print('\n(dry run) already done:', skipped)
