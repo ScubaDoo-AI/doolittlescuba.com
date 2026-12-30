@@ -6,6 +6,7 @@
 
 Plan: tools/data/swim_swaps.json, {sync_product_id or "@<shopify variant id>": {placement type: file URL}}. Placements not in the plan keep their
 current file (sent back by id); options (stitch colour etc.) are sent back unchanged. Previews and mockups are left alone.
+A file URL may hold {size}: each size then gets its own file (men's shorts with lined-up center seams, 30 Dec 2026).
 Added 19 Dec 2026 for the cleaned DS-SWIM-35 lobster repeat (Lobster Swim Trunks, Lobster Board Shorts).
 """
 import os, sys, json, time, urllib.request, urllib.error
@@ -28,15 +29,24 @@ def call(path, method='GET', body=None):
             return {'code': e.code, 'error': e.read().decode()[:600]}
     return {'code': 429, 'error': 'rate limited'}
 
-done = fail = skipped = 0
+def there(url):   # is the new file up yet?
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, method='HEAD', headers={'User-Agent': 'doolittlescuba-tools/1.0'}), timeout=60) as r: return r.status == 200
+    except urllib.error.URLError: return False
+
+SIZES = '2XS XS S M L XL 2XL 3XL 4XL 5XL 6XL'.split()
+done = fail = skipped = waiting = 0
 for pid, plan in PLAN.items():
     if pid.startswith('@'):   # a Shopify variant id: resolve its Printful sync product
         r = call(f'/sync/variant/{pid}')
         if 'result' not in r: print('cannot resolve', pid, r); fail += 1; continue
         pid = str(r['result']['sync_variant']['sync_product_id'])
-    det = call(f'/sync/products/{pid}')['result']
+    det = call(f'/sync/products/{pid}')['result']; base = plan
     print(f"\n== {det['sync_product']['name']} ({pid}) ==")
     for v in det['sync_variants']:
+        size = v['name'].rsplit('/', 1)[-1].strip()
+        if any('{size}' in u for u in base.values()) and size not in SIZES: print('    !! unknown size, left alone:', v['name']); fail += 1; continue
+        plan = {t: u.replace('{size}', size) for t, u in base.items()}
         # the sync API reports the front placement as 'default' but only accepts 'front' on write
         files = [dict(f, type='front' if f.get('type') == 'default' else f.get('type')) for f in (v.get('files') or []) if f.get('type') not in ('preview', 'mockup')]
         new = [{'type': f['type'], 'url': plan[f['type']]} if f['type'] in plan else {'type': f['type'], 'id': f['id']} for f in files]
@@ -46,6 +56,8 @@ for pid, plan in PLAN.items():
         if all(t in cur and cur[t] == plan[t].rsplit('/', 1)[-1] for t in plan if t in cur):   # resumable: already on the planned files
             print('    (already done)'); skipped += 1; continue
         if not APPLY: continue
+        if base is not plan and any('{size}' in u for u in base.values()) and not all(there(u) for u in plan.values()):
+            waiting += 1; print('    (new files not uploaded yet, left alone; run again later)'); continue
         body = {'files': new, 'options': v.get('options') or []}
         res = call(f"/sync/variant/{v['id']}", 'PUT', body)
         if 'result' in res:
@@ -53,4 +65,4 @@ for pid, plan in PLAN.items():
             print('    -> ' + ', '.join(f"{f.get('type')}={f.get('filename')} {f.get('width')}x{f.get('height')} {f.get('status')}" for f in res['result'].get('files', []) if f.get('type') not in ('preview', 'mockup')))
         else:
             fail += 1; print('    -> ERROR', res)
-print('\nupdated variants:', done, 'failed:', fail, 'already done:', skipped) if APPLY else print('\n(dry run) already done:', skipped)
+print('\nupdated variants:', done, 'failed:', fail, 'already done:', skipped, 'waiting for files:', waiting) if APPLY else print('\n(dry run) already done:', skipped)
