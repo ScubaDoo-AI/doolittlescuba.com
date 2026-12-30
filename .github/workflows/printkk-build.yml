@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       args:
-        description: 'sets <manifest.json> [N]  |  batch [N]  |  bpcovers [NN ...]  |  design <productCode> <Area>=<url> ... tag=<tag> [fill=contain|cover|fill]'
+        description: 'sets <manifest.json> [N]  |  tags <plan.json> [N]  |  batch [N]  |  bpcovers [NN ...]  |  design <productCode> <Area>=<url> ... tag=<tag> [fill=contain|cover|fill]'
         required: true
 permissions:
   contents: write
@@ -26,12 +26,12 @@ jobs:
           PRINTKK_WRITE: '1'
           A: ${{ inputs.args }}
         run: |
-          re='^(batch( [0-9]+)?|sets [a-z0-9/_.-]+\.json( [0-9]+)?|bpcovers( [0-9]+)*|retag [A-Za-z0-9]+( [A-Za-z0-9-]+)+|design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
+          re='^(batch( [0-9]+)?|tags [a-z0-9/_.-]+\.json( [0-9]+)?|sets [a-z0-9/_.-]+\.json( [0-9]+)?|bpcovers( [0-9]+)*|retag [A-Za-z0-9]+( [A-Za-z0-9-]+)+|design [A-Za-z0-9]+( [A-Za-z0-9 _-]+=[A-Za-z0-9/_.:%?&=-]+)+)$'; [[ "$A" =~ $re ]] || { echo "::error::bad input"; exit 1; }
           set -o pipefail
           command -v pdftoppm >/dev/null || sudo apt-get install -y -qq poppler-utils >/dev/null
           pip install -q pillow
           pip install -q numpy cryptography
-          if [[ "$A" == sets* ]]; then python -u tools/printkk_sets.py ci ${A#sets } 2>&1 | tee out.log; else python -u tools/printkk.py $A 2>&1 | tee out.log; fi
+          if [[ "$A" == tags* ]]; then python -u tools/printkk_tags.py ${A#tags } 2>&1 | tee out.log; elif [[ "$A" == sets* ]]; then python -u tools/printkk_sets.py ci ${A#sets } 2>&1 | tee out.log; else python -u tools/printkk.py $A 2>&1 | tee out.log; fi
       - name: Save the design list
         if: always()
         run: |
