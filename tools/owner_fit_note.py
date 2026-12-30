@@ -1,8 +1,8 @@
-"""Eric's own fit note on the men's long sleeve rash guards (Eric, 29 Dec 2026: "good information on my shop and website
-as owner/operator insights").
+"""Eric's own fit note on the men's rash guards, long and short sleeve (Eric, 29 Dec 2026: "good information on my shop and website
+as owner/operator insights", then "Short sleeve as well").
 
-Puts one paragraph, class ds-owner-fit, before "<p>Printed to order.</p>" on the 28 Signature Series men's long sleeve rash
-guards. Nothing else in a description changes. Other cuts are left alone: the note is what Eric wears. Safe to run again.
+Puts one paragraph, class ds-owner-fit, before "<p>Printed to order.</p>" on the 56 Signature Series men's rash guards
+(28 long sleeve, 28 short sleeve). Nothing else in a description changes. Other cuts are left alone: the note is what Eric wears. Safe to run again.
 The same words are on /rash-guards/ (tools/rashguards_page.py).
 Modes: dry (report only) | apply | undo (takes the paragraph out). Writes fit-note-report.json with the text before and after.
 """
@@ -16,7 +16,7 @@ NOTE = ('<p class="ds-owner-fit"><strong>How Eric wears his (owner and operator)
         'I’m hulking out of my shirt.”</p>')
 OLD = re.compile(r'<p class="ds-owner-fit">.*?</p>', re.S)
 END = '<p>Printed to order.</p>'
-Q = ('query($a:String){ products(first:100, after:$a, query:"product_type:\'Rash guard\' AND tag:\'style:mls\'"){ '
+Q = ('query($a:String){ products(first:100, after:$a, query:"product_type:\'Rash guard\'"){ '
      'nodes{ id title tags descriptionHtml } pageInfo{ hasNextPage endCursor } } }')
 M = 'mutation($p:ProductUpdateInput!){ productUpdate(product:$p){ product{ descriptionHtml } userErrors{ field message } } }'
 
@@ -34,7 +34,7 @@ def main(mode):
         d = gql(Q, {'a': a})['products']; items += d['nodes']
         if not d['pageInfo']['hasNextPage']: break
         a = d['pageInfo']['endCursor']
-    items = [p for p in items if {'style:mls', 'series:rg-sig'} <= set(p['tags'])]
+    items = [p for p in items if 'series:rg-sig' in p['tags'] and {'style:mls', 'style:mss'} & set(p['tags'])]
     rep = dict(mode=mode, total=len(items), changed=[], same=[], problems=[])
     for p in items:
         h = p['descriptionHtml'] or ''; new = change(h, mode)
@@ -54,10 +54,10 @@ def main(mode):
             if err: rep['problems'].append([p['title'], err]); continue
         rep['changed'].append(row)
     json.dump(rep, open('fit-note-report.json', 'w'), indent=1, ensure_ascii=False)
-    print(f"{mode}: {rep['total']} men's long sleeves, {'would change' if mode == 'dry' else 'changed'} {len(rep['changed'])}, "
+    print(f"{mode}: {rep['total']} men's rash guards, {'would change' if mode == 'dry' else 'changed'} {len(rep['changed'])}, "
           f"already right {len(rep['same'])}, problems {len(rep['problems'])}")
     for x in rep['problems']: print('  check:', *x)
-    if rep['problems'] or rep['total'] != 28: sys.exit(1)
+    if rep['problems'] or rep['total'] != 56: sys.exit(1)
 
 
 if __name__ == '__main__':
