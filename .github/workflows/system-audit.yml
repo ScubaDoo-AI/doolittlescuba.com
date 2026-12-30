@@ -6,7 +6,7 @@ on:
       mode:
         description: 'all = catalog, orders, Printful store · pffiles = every Printful print file · listings = every product next to its Printful link · pfpictures = the pictures Printful shows for each swimsuit'
         type: choice
-        options: [all, pffiles, pfthumbs, listings, pfpictures, pfpreview, swimlight, lightswap, sides, rgsleeve]
+        options: [all, pffiles, pfthumbs, unusedfiles, listings, pfpictures, pfpreview, swimlight, lightswap, sides, rgsleeve]
         default: all
       args: { description: 'pfpreview, swimlight and lightswap only (rgsleeve = dry|apply, the two mockup run numbers, one product): dry (default), apply, with a limit or names', default: 'dry' }
 permissions:
@@ -34,7 +34,7 @@ jobs:
             read -r what runa runb only <<< "$ARGS"; pip install -q opencv-python-headless numpy pillow scipy
             gh run download "$runa" -n rg-sleeve-mocks -D mocks & gh run download "$runb" -n rg-sleeve-mocks -D left & wait
             python tools/rg_sleeve_photos.py "$what" mocks left ${only^^}
-          elif [ "$MODE" = pfthumbs ]; then pip install -q pillow && python tools/pf_thumbs.py; elif [ "$MODE" = pfpictures ]; then python tools/pf_pictures.py; elif [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
+          elif [ "$MODE" = pfthumbs ]; then pip install -q pillow && python tools/pf_thumbs.py; elif [ "$MODE" = unusedfiles ]; then python tools/unused_files.py; elif [ "$MODE" = pfpictures ]; then python tools/pf_pictures.py; elif [ "$MODE" = pffiles ]; then python tools/system_audit.py pffiles; else python tools/system_audit.py; fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
