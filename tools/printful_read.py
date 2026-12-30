@@ -75,6 +75,10 @@ def show(path):
             diff = {json.dumps(v.get('placements'), sort_keys=True) for v in vp}
             print('  distinct placement maps across variants:', len(diff))
         return
+    if '/templates/' in path and '--sizes' in sys.argv:   # every size: which template and print file each placement uses, and the template pictures
+        for v in r.get('variant_mapping', []): print('  variant', v.get('variant_id'), json.dumps(v.get('templates')))
+        for t in r.get('templates', []): print('  template', json.dumps(t))
+        return
     if '/templates/' in path:
         vm = r.get('variant_mapping', [])
         want = {}
