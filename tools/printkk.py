@@ -48,6 +48,14 @@ def docs(pages):
 RECV = '60000'                                              # PrintKK's maximum; its servers answer slowly
 _SKEW = {}
 
+# PrintKK's servers often drop the opening handshake. Left alone, Linux keeps trying the same address for about 130 s, by which time
+# the signed timestamp is out of its 60 s window and the call is refused ("Param validation error"). Give up on an address after 6 s.
+import socket
+_connect = socket.create_connection
+def _quick_connect(address, timeout=60, *a, **k):
+    s = _connect(address, 6, *a, **k); s.settimeout(timeout if isinstance(timeout, (int, float)) else 60); return s
+socket.create_connection = _quick_connect
+
 
 def now_ms():
     """Our clock corrected to PrintKK's (GET /api/v1/general/time, unsigned), so the timestamp sits inside the window."""
@@ -78,7 +86,7 @@ def sign(method, path, params):
     return hmac.new(os.environ['PRINTKK_SECRET'].encode(), f'{method.upper()}\n{path}\n{s}'.encode(), hashlib.sha256).hexdigest()
 
 
-def call(method, path, params=None, tries=6):
+def call(method, path, params=None, tries=10):
     """Signed request. GET/DELETE: params in the query; POST/PUT: JSON body. → (status, json|text)"""
     for k in range(tries):
         p = dict(params or {}); p.update(timestamp=now_ms(), recvWindow=RECV)
@@ -268,9 +276,15 @@ def upload(url, name, keep=False):
         name = os.path.splitext(name)[0] + '.jpg'
         print('converted PDF to JPEG', len(raw) // 1024, 'KB', flush=True)
     if not keep: raw, name = shrink(raw, name)
+    return upload_raw(raw, name)
+
+
+def upload_raw(raw, name):
+    """Upload file bytes to PrintKK's image library as they are → imageId."""
+    import uuid
     path = '/api/v1/image'
     stem, ext = os.path.splitext(name); name = stem[:50 - len(ext)] + ext          # PrintKK: 50 characters, keep the extension
-    for k in range(6):
+    for k in range(14):
         f = {'fileName': name[:50], 'folderId': '0', 'timestamp': now_ms(), 'recvWindow': RECV}
         f['signature'] = sign('POST', path, f)
         b = uuid.uuid4().hex; body = b''
@@ -285,12 +299,16 @@ def upload(url, name, keep=False):
             print('upload', name, json.dumps(res)[:300], flush=True)
             d = res.get('data') or {}
             if res.get('code') not in (200, None) or not (d.get('imageId') or d.get('id')):
-                if k < 5: time.sleep(5 * (k + 1)); continue
+                if k < 13: time.sleep(min(20, 5 * (k + 1))); continue
                 return None
             return d.get('imageId') or d.get('id')
         except urllib.error.HTTPError as e:
             t = e.read().decode()[:500]; print('upload fail', e.code, t, flush=True)
-            if e.code in (400, 429) and k < 5: time.sleep(5 * (k + 1)); continue
+            if e.code in (400, 429) and k < 13: time.sleep(min(20, 5 * (k + 1))); continue
+            return None
+        except Exception as e:                                   # a hung connection: try again
+            print('upload error', repr(e)[:200], flush=True)
+            if k < 13: time.sleep(2); continue
             return None
 
 
