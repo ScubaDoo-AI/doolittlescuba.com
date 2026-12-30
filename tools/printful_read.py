@@ -118,7 +118,8 @@ def show(path):
 def order_files(word):
     """orderfiles:<word> — print files of order items whose name holds the word. No recipient, cost or parcel is read out."""
     for off in (0, 100, 200, 300):
-        rows = get(f'/orders?limit=100&offset={off}').get('result') or []
+        a = get(f'/orders?limit=100&offset={off}'); rows = a.get('result') or []
+        print('ORDERS', off, len(rows) if isinstance(rows, list) else rows, a.get('error') or '', sorted({(i.get('name') or '')[:40] for o in rows for i in o.get('items', [])}))
         for o in rows:
             for i in o.get('items', []):
                 if word.lower() not in (i.get('name') or '').lower(): continue
