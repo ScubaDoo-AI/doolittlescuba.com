@@ -26,7 +26,7 @@ jobs:
           case "$NOTE:$MODE" in
             size-up:dry|size-up:apply) python tools/fit_note.py "$MODE" ;;
             owner:dry|owner:apply|owner:undo) python tools/owner_fit_note.py "$MODE" ;;
-            catalog-codes:dry|catalog-codes:apply) python tools/catalog_codes.py "$MODE" ;;
+            catalog-codes:dry|catalog-codes:apply) pip install -q pillow numpy scipy; python tools/catalog_codes.py "$MODE" ;;
             *) echo "::error::bad note or mode"; exit 1 ;;
           esac
       - uses: actions/upload-artifact@v4
