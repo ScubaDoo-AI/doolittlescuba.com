@@ -592,6 +592,35 @@
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/BCEcleb6LMGeEEO1QiBK.jpeg",
     "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/dG2mBHcbxOJe9O3__SQQ.jpeg"
    ]
+  },
+  "R31BSWIM3-04-OPS-B": {
+   "design_code": "nOkmmFQzKBa",
+   "name": "Ruffle One-Piece DS-SWIM-04 Jelly Bloom (Pinstripe Ruffle)",
+   "product": "19CGMB",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/iKp6_wRP__vCSyB2y0Zm.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/iKp6_wRP__vCSyB2y0Zm.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/IE6CFcsuhB7ZRXJ5wfnV.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/VE_rurOfTtjorHKcWUQK.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/J5GN4BbI6DuV2WvfxHbc.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/RVnFiNMAUyq5oztJbPtS.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/PVFMq4l_tGvbp8HpV33W.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/xnSPmO73W96iElliok5x.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/wwcpJhm4PRlrGVkG3xHW.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/EnJCGg2nDXp-vNmRdJz2.jpeg"
+   ]
+  },
+  "R31BSWIM3-04-TWO": {
+   "design_code": "nOkmnJpXzGS",
+   "name": "Long Sleeve Two Piece DS-SWIM-04 Jelly Bloom",
+   "product": "WJMRN",
+   "image": "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/Jo-pCnjh-J5WIMo18pAH.jpeg",
+   "images": [
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/Jo-pCnjh-J5WIMo18pAH.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/0VR0jnE3SNQUIzGB1cXI.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/40ER6d8dPe4b3RFHjhFq.jpeg",
+    "https://cdn.printkk.com/imgs/PJTC7NEN/design/20261230/u5O32B9OwVLL5k2BLsc-.jpeg"
+   ]
   }
  },
  "images": {
@@ -853,6 +882,10 @@
   "1e531cbd9679215cba04e0de805de521": "2138346974427144193",
   "261aa4fd42478fe2433d4dcc36be30a0": "2138346988696166402",
   "563e3abeeb593e9f0fb420f969b6d2f5": "2138346995247669249",
-  "3fa4192e42a0cebf365b7cb47f58ce3f": "2138347001534930946"
+  "3fa4192e42a0cebf365b7cb47f58ce3f": "2138347001534930946",
+  "2abe6c67be7255fba948fbf9b442e476": "2138349248310329346",
+  "475034d20f212789eae520df1bb458d7": "2138349250633981954",
+  "71789d5c2810d5e4bceceb61eef44eca": "2138349256204009474",
+  "a12ed761d85bb26ae03eac0acde6f490": "2138349260289269762"
  }
 }
