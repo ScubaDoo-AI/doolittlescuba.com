@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       mode: { description: 'dry | apply | undo (owner only)', default: 'dry' }
-      note: { description: 'size-up | owner', default: 'size-up' }
+      note: { description: 'size-up | owner | catalog-codes', default: 'size-up' }
 permissions:
   contents: read
 concurrency: fit-note
@@ -26,6 +26,7 @@ jobs:
           case "$NOTE:$MODE" in
             size-up:dry|size-up:apply) python tools/fit_note.py "$MODE" ;;
             owner:dry|owner:apply|owner:undo) python tools/owner_fit_note.py "$MODE" ;;
+            catalog-codes:dry|catalog-codes:apply) python tools/catalog_codes.py "$MODE" ;;
             *) echo "::error::bad note or mode"; exit 1 ;;
           esac
       - uses: actions/upload-artifact@v4
