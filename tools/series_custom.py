@@ -27,12 +27,12 @@ SKU_RE = re.compile(r'^DS-CU-(SIG|CI|OW|N73|SIB)-([LD])-(S|M|L|XL|2XL|3XL)$')
 # series key, title, collection page on the site, catalog price S-XL (2XL/3XL +$3), the shop handle stem
 SERIES = {
     'SIG': dict(title='Signature Series', page='/signature/', price=42, handle='signature-series'),
-    'CI':  dict(title='Certified-ish', page='/certified-ish/', price=40, handle='certified-ish'),
+    'CI':  dict(title='Certified-ish', page='/certified-ish/', price=40, surcharge=0, handle='certified-ish'),
     'OW':  dict(title='Off-World Hunt Club', page='/off-world/', price=38, handle='off-world-hunt-club'),
     'N73': dict(title='1N73LL1G3NC3', page='/1n73ll1g3nc3/', price=36, handle='1n73ll1g3nc3'),
     'SIB': dict(title='Surface Interval · Boat Banter', page='/surface-interval/', price=38, surcharge=0, handle='surface-interval-boat-banter'),
 }
-SURCHARGE = 5   # Boat Banter: 0, the regular tee comes in every colour at the same price (Eric, 31 Dec 2026)
+SURCHARGE = 5   # Boat Banter and Certified-ish: 0, the regular tees come in every colour at the same price (Eric, 31 Dec 2026)
 TONE = {'L': 'Light', 'D': 'Dark'}
 
 

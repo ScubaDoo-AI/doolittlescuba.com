@@ -237,7 +237,7 @@ Eric: *"Each product shirt series should offer a custom shirt option any shirt c
 | Product (handle `…-make-it-yours-light-tee` / `-dark-tee`) | Designs | SKU | Price S–XL / 2XL–3XL |
 |---|---|---|---|
 | Signature Series | 14 | `DS-CU-SIG-<L/D>-<size>` | $47 / $50 |
-| Certified-ish | 20 | `DS-CU-CI-…` | $45 / $48 |
+| Certified-ish | 20 | `DS-CU-CI-…` | $40 / $43 (catalog price, Eric 31 Dec 2026) |
 | Off-World Hunt Club | 30 | `DS-CU-OW-…` | $43 / $46 |
 | 1N73LL1G3NC3 | 36 | `DS-CU-N73-…` | $41 / $44 |
 | Surface Interval · Boat Banter | 20 | `DS-CU-SIB-…` | $38 / $41 (catalog price, Eric 31 Dec 2026) |
