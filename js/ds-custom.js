@@ -20,7 +20,7 @@
   var byId={}; D.plates.forEach(function(p){byId[p.slug]=p}); D.certs.forEach(function(c){byId[c.slug]=c}); (D.offworld||[]).forEach(function(c){c.ow=true; byId[c.slug]=c}); (D.extra||[]).forEach(function(p){byId[p.slug]=p});
   if(K&&PAGE==='shirt'){
     K.data.si.forEach(function(d){ var o={slug:'si-'+d.c.toLowerCase(),name:d.t,code:d.c,kind:'si',f:d.f,b:d.b,g:d.g}; SI.push(o); byId[o.slug]=o; });
-    K.data.n73.forEach(function(d){ var o={slug:d.a,name:d.t,kind:'n73',w:d.w,h:d.h,sub:d.sub}; N73.push(o); byId[o.slug]=o; });
+    /* 1N73LL1G3NC3 left the editor on 31 Dec 2026 (Eric: only the catalog's standard colours); its art stays in K.data.n73 */
     K.data.ow.forEach(function(d){ if(byId[d.a]){ byId[d.a].mw=d.w; byId[d.a].mh=d.h; } });
   }
   function kindOf(){ var d=S.back!=='none'&&byId[S.back]; return d?(d.kind||(d.ow?'ow':d.flag?'sig':'cert')):''; }
@@ -46,7 +46,7 @@
     S.product=PAGE;
     if(S.back!=='none' && !byId[S.back]) S.back='black-bart';
     /* the collection tab: the line pages link here by line name; a link with a tab but no design opens that tab's first design */
-    S.tab={certifiedish:'certs','certified-ish':'certs',signature:'plates',aquatic:'si','surface-interval':'si'}[S.tab]||S.tab; if(['plates','certs','si','offworld','n73','none'].indexOf(S.tab)<0) S.tab='plates';
+    S.tab={certifiedish:'certs','certified-ish':'certs',signature:'plates',aquatic:'si','surface-interval':'si'}[S.tab]||S.tab; if(['plates','certs','si','offworld','none'].indexOf(S.tab)<0) S.tab='plates';
     if(q.has('tab')&&!q.has('back')){ var tl0=tabList(S.tab); S.back=tl0.length?tl0[0].slug:(S.tab==='none'?'none':S.back); }
     if(S.back==='none') S.tab='none'; else if(tabList(S.tab).indexOf(byId[S.back])<0){ S.tab={sig:'plates',cert:'certs',ow:'offworld',si:'si',n73:'n73'}[kindOf()]; }
     if(!byId[S.site]) S.site='black-bart';
@@ -430,9 +430,8 @@
      shirt editor"). Off-World Hunt Club, 1N73LL1G3NC3 and Surface Interval · Boat Banter designs go to the cart as the series
      custom tee (SKU DS-CU-<SER>-<L|D>-<size>, tools/series_custom.py in the custom-orders job): the catalog print, same
      placements and inks as the catalog shirt (light shirts the light-line inks, dark and red shirts the white inks), on the
-     chosen colour. Their extra placements are locked while one of them is picked. Series price + $5, +$3 in 2XL and 3XL; Boat Banter at the catalog price since the regular tee comes in every colour too (Eric, 31 Dec 2026). */
-  var SERV={OW:{p:43,L:[51117318996154,51117319028922,51117319061690,51117319094458,51117319127226,51117319159994],D:[51117319192762,51117319225530,51117319258298,51117319291066,51117319323834,51117319356602]},
-    N73:{p:41,L:[51117329023162,51117329055930,51117329088698,51117329121466,51117329154234,51117329187002],D:[51117329252538,51117329285306,51117329318074,51117329350842,51117329383610,51117329416378]},
+     chosen colour. Their extra placements are locked while one of them is picked. Series price + $5, +$3 in 2XL and 3XL; Boat Banter and Off-World at the catalog price in any colour (Eric, 31 Dec 2026). */
+  var SERV={OW:{p:38,add:0,L:[51117318996154,51117319028922,51117319061690,51117319094458,51117319127226,51117319159994],D:[51117319192762,51117319225530,51117319258298,51117319291066,51117319323834,51117319356602]},
     SIB:{p:38,add:0,L:[51117330333882,51117330366650,51117330399418,51117330432186,51117330464954,51117330497722],D:[51117330563258,51117330596026,51117330628794,51117330661562,51117330694330,51117330727098]}};
   var SERN={OW:'Off-World Hunt Club',N73:'1N73LL1G3NC3',SIB:'Surface Interval · Boat Banter'};
   var SURCHARGE_SER=5;

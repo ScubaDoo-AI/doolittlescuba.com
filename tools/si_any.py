@@ -4,6 +4,7 @@
   tools/si_any.py dry|colours CODES     add the Colour option and the fifteen new colours (90 sizes) to each listing
   tools/si_any.py dry|copy CODES        description, search description and tags
   tools/si_any.py dry|pictures CODES    photos on Chalky Mint and Red (si-any/<slug>-<aqua|red>-<view>.jpg, made by si_any_mockups)
+  tools/si_any.py prices CODES[,BW]       set every size to the price in aquatic_designs.json / bubble_watcher.json
   tools/si_any.py check CODES           read back: counts, SKUs, prices, stock, shipping profile, barcodes
 CODES: S01,S02 …, or a letter for a whole set (S, W, R, B, C, M), comma separated.
 
@@ -91,6 +92,24 @@ def pictures(d, p, go):
     return f'{len(ids)} added'
 
 
+SET = '''mutation($p: ID!, $v: [ProductVariantsBulkInput!]!) { productVariantsBulkUpdate(productId: $p, variants: $v) {
+  userErrors { field message } } }'''
+
+
+def prices(h, want, go):
+    """Put a listing's sizes on (S-XL, 2XL-3XL) and read them back. Refuses a listing priced in a way it does not know."""
+    get = lambda: AO.shopify(Q, {'h': h})['productByIdentifier'] or sys.exit('no listing ' + h)
+    goal = lambda v: want[1] if next(o['value'] for o in v['selectedOptions'] if o['name'] == 'Size') in ('2XL', '3XL') else want[0]
+    p = get(); V = p['variants']['nodes']; was = sorted({float(v['price']) for v in V})
+    if not set(was) <= {45.0, 48.0, *want}: raise RuntimeError(f'unexpected prices {was}')
+    todo = [{'id': v['id'], 'price': f'{goal(v):.2f}'} for v in V if float(v['price']) != goal(v)]
+    if go and todo:
+        call(SET, {'p': p['id'], 'v': todo})
+        V = get()['variants']['nodes']; left = [v['sku'] for v in V if float(v['price']) != goal(v)]
+        if left: raise RuntimeError(f'{len(left)} not changed: {left[:4]}')
+    return {'sizes': len(V), 'was': was, 'changed' if go else 'to change': len(todo), 'buyable': sum(v['availableForSale'] for v in V)}
+
+
 def check(d, p):
     V = {v['sku']: v for v in p['variants']['nodes']}; R = rows(d); bad = []
     for c, z, s, pr in R:
@@ -110,6 +129,14 @@ def main():
     if go and what == 'colours' and any(d['names'] for d in ds):
         if 'def name_line' not in urllib.request.urlopen(RAW_MAIN, timeout=60).read().decode(): sys.exit('name tees: the order job on main cannot read the shirt colour yet')
     bad = 0
+    if what == 'prices':   # name tees by code, and BW = the 18 Bubble Watcher tees
+        jobs = [(d['code'], AS.handle_of(d), D['price']['custom' if d['names'] else 'stock']) for d in ds]
+        if 'BW' in sys.argv[2].upper().split(','): jobs += [(c, h, PA.BW['price']) for h, c in AO.BW_HANDLE.items()]
+        for c, h, w in jobs:
+            try: r = prices(h, [float(x) for x in w], go)
+            except (Exception, SystemExit) as e: r = 'FAILED ' + str(e)[:300]; bad += 1
+            REP[c] = r; print(c, json.dumps(r, ensure_ascii=False), flush=True)
+        ds = []
     for d in ds:
         try: r = check(d, read(d)) if what == 'check' else {'colours': colours, 'copy': copy, 'pictures': pictures}[what](d, read(d), go)
         except (Exception, SystemExit) as e: r = 'FAILED ' + str(e)[:300]; bad += 1
