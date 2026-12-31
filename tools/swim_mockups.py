@@ -90,7 +90,7 @@ for at, (key, plan) in enumerate(PLAN.items()):
         w, h = A[vid][t]
         url = plan[t].replace('_clean.pdf', '_mk.jpg')
         url = url.replace('_sm-{size}.pdf', '_smk.jpg')      # one file per size: the picture has its own sheet, laid out for the seam Printful draws
-        url = re.sub(r'_(rb|v[56789])\.pdf$', r'_\1_mk.jpg', url)
+        url = re.sub(r'_(rb|v[0-9]+)\.pdf$', r'_\1_mk.jpg', url)
         files.append({'placement': t, 'image_url': url,
                       'position': {'area_width': w, 'area_height': h, 'width': w, 'height': h, 'top': 0, 'left': 0}})
     groups = ['Flat'] + ([MODEL[pid]] if pid in MODEL else [])
