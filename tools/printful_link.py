@@ -156,7 +156,7 @@ if __name__ == '__main__':
             if not sku: continue
             seen.add(sku); t = T[sku]
             if '--show' in sys.argv:   # read back what Printful stores per file (placement + position), e.g. to check a left-chest offset
-                print('stored', sku, json.dumps([{k: f.get(k) for k in ('type', 'filename', 'position')} for f in sv.get('files', [])]), flush=True)
+                print('stored', sku, json.dumps([{k: f.get(k) for k in ('type', 'filename', 'position')} for f in sv.get('files', [])]), f'ignored={sv.get("is_ignored")} synced={sv.get("synced")} blank={sv.get("variant_id")}', flush=True)
             if not apply: continue
             if '--force' not in sys.argv:
                 if t.get('ignore'):   # personalized: made per order by tools/aquatic_order.py, never by the sync
