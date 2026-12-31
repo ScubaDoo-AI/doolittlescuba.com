@@ -108,10 +108,10 @@ def main():
     cat = catalog(); items = list(base); out = os.path.join(tempfile.gettempdir(), 'sample_order')
     for sp in specs:
         sku, *names = sp.split(':')
-        m = AO.SKU_RE.match(sku)
+        m = AO.name_line(sku)
         if m:                                                    # personalized Aquatic tee
-            code, size = m.groups()
-            shirt = dict(code=code, size=size, qty=1, names=names)
+            code, organic, col, size = m
+            shirt = dict(code=code, size=size, organic=organic, colour=col, qty=1, names=names)
             nm, fp, bp = AO.render(shirt, out); shirt['names'] = list(nm.values())
             if dry: fu, bu = 'file://' + fp, 'file://' + bp
             else: fu, bu = AO.upload([fp, bp], 'sample')

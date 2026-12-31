@@ -4,9 +4,13 @@ on:
   workflow_dispatch:
     inputs:
       mode: { description: 'dry | apply | undo (owner only)', default: 'dry' }
-      note: { description: 'size-up | owner', default: 'size-up' }
+      note: { description: 'size-up | owner | si-any (tools/si_any.py: mode = dry or a step, codes)', default: 'size-up' }
+      codes: { description: 'si-any only: designs, e.g. S02 or S,W', default: 'S02' }
+      step: { description: 'si-any dry only: colours | copy | pictures', default: 'colours' }
+      runs: { description: 'si-any pictures only: Mockups HD run ids holding the pictures, comma-separated', default: '' }
 permissions:
   contents: read
+  actions: read
 concurrency: fit-note
 jobs:
   run:
@@ -22,10 +26,15 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           MODE: ${{ inputs.mode }}
           NOTE: ${{ inputs.note }}
+          CODES: ${{ inputs.codes }}
+          STEP: ${{ inputs.step }}
+          RUNS: ${{ inputs.runs }}
         run: |
+          [[ "$CODES" =~ ^[A-Za-z0-9,]*$ && "$STEP" =~ ^[a-z]*$ && "$RUNS" =~ ^[0-9,]*$ ]] || { echo "::error::bad codes or step"; exit 1; }
           case "$NOTE:$MODE" in
             size-up:dry|size-up:apply) python tools/fit_note.py "$MODE" ;;
             owner:dry|owner:apply|owner:undo) python tools/owner_fit_note.py "$MODE" ;;
+            si-any:dry|si-any:colours|si-any:copy|si-any:pictures|si-any:check) pip install -q pillow numpy scipy scikit-image; if [ "$MODE" = pictures ]; then for r in ${RUNS//,/ }; do GH_TOKEN=${{ github.token }} gh run download $r -n mockups-hd-images -D pics && mkdir -p si-any && cp pics/si-any/*.jpg si-any/ && rm -rf pics; done; ls si-any | wc -l; fi; python tools/si_any.py "$MODE" "$CODES" "$STEP" ;;
             *) echo "::error::bad note or mode"; exit 1 ;;
           esac
       - uses: actions/upload-artifact@v4
