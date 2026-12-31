@@ -5,7 +5,7 @@ Each run:
   1. Reads the store's paid orders from the last few days (Doolittle Order Bot app, read_orders).
   2. Picks out the custom lines:
        Make it yours tee        SKU DS-MY[AB]-T-<size>, the design in the line property _design (set by /custom/'s Add to cart)
-       personalized Aquatic tee SKU DS-AC[WRBCM]nn-TD(O)-<size>, the names in the line properties the product page collects
+       personalized Aquatic tee SKU DS-AC[WRBCM]nn-TD(O)-[<colour code>-]<size>, the names in the line properties the product page collects
                                 ("Name on the shirt", "Diver 1"/"Diver 2", "Husband"/"Wife"); rendered by tools/aquatic_print.py
        Make it yours cap        SKU DS-MY[AB]-C-(SM|LXL), _design as above; embroidered (tools/custom_cap.py)
        digitization fee         SKU DS-DIGI-<n>, once per cap design with "Your line", and once per Home Port (the pages
@@ -84,11 +84,11 @@ def custom_lines(o):
                           names=[n for n in AO.names_from(code, li['customAttributes'])], mockup='',
                           price=li['originalUnitPriceSet']['shopMoney']['amount'], line_id=li['id'].rsplit('/', 1)[-1], name=li['name']))
             continue
-        a = AO.SKU_RE.match(li['sku'] or '')
+        a = AO.name_line(li['sku'])
         if a:
-            code, organic, size = a.groups()
+            code, organic, col, size = a                                       # col: the shirt colour picked, None = the design's own dark shirt
             if AO.BY_CODE.get(code, {}).get('names', 0) == 0: continue          # not a name tee: Printful's sync makes it
-            L.append(dict(kind='ac', code=code, organic=bool(organic), size=size, qty=li['quantity'],
+            L.append(dict(kind='ac', code=code, organic=organic, colour=col, size=size, qty=li['quantity'],
                           names=[n for n in AO.names_from(code, li['customAttributes'])], mockup='',
                           price=li['originalUnitPriceSet']['shopMoney']['amount'], line_id=li['id'].rsplit('/', 1)[-1], name=li['name']))
             continue

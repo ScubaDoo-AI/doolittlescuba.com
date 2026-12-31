@@ -69,10 +69,10 @@ LINES = [
                ('aquatic-buddy-system', 'Buddy System'), ('aquatic-till-surface', 'Till Surface Do Us Part'), ('aquatic-master-class', 'Master Class')],
          dz=['aquatic'], og_img='img/lines/aquatic-tile.webp',
          tile='img/lines/aquatic-tile.webp', tile_alt='Plan the dive, Surface Interval preview, watermarked',
-         title='Surface Interval · jokes told on the dive deck', desc='The DS mark over the slogan on the left chest, the joke on the back, its punch words in red. Twenty to wear as they are, and five sets with your names in the joke.',
+         title='Surface Interval · jokes told on the dive deck', desc='The DS mark over the slogan on the left chest, the joke on the back, on any of sixteen shirt colors. Twenty to wear as they are, and five sets with your names in the joke.',
          tagline='Jokes told on the dive deck', count_note='jokes',
-         shirts_intro='Fifty-nine jokes on dark tees: twenty to wear as they are (Boat Banter), and five sets with names in the joke: Self-Logged, about you; Buddy Check, about your dive buddy; Buddy System, two names for a pair; Till Surface Do Us Part, for a husband-and-wife team; Master Class, for the one who has heard it all.',
-         shirts_note='Mockups on the dark palette; the named sets are printed with the names you give at checkout. <a href="/#contact" data-umami-event="shirts-contact">Get the launch email</a> to hear when they ship, or <a href="/custom/#tab=aquatic" data-umami-event="shirts-custom">make your own</a>.',
+         shirts_intro='Fifty-nine jokes, every one on any of sixteen shirt colors: twenty to wear as they are (Boat Banter), and five sets with names in the joke: Self-Logged, about you; Buddy Check, about your dive buddy; Buddy System, two names for a pair; Till Surface Do Us Part, for a husband-and-wife team; Master Class, for the one who has heard it all.',
+         shirts_note='Mockups, most on a dark shirt; pick any of the sixteen colors when you order. The named sets are printed with the names you give on the product page. <a href="/#contact" data-umami-event="shirts-contact">Get the launch email</a> to hear when they ship, or <a href="/custom/#tab=aquatic" data-umami-event="shirts-custom">make your own</a>.',
          designs_intro='Fifty-nine chest-and-back jokes. Pick a set, or search for the one about you. Tap a design for the chest lockup and the back print together.',
          make_copy='Any joke on the dark colour you choose; the named ones with your names.'),
 ]
@@ -253,7 +253,7 @@ HERO['aquatic'] = """
         <p class="eyebrow">Doolittle Scuba &middot; Surface Interval</p>
         <h1>Jokes told on the dive deck.</h1>
         <blockquote class="bubble">Plan the dive. Dive the plan. Blame the <em>current</em>.<cite>Boat Banter, No. S02</cite></blockquote>
-        <p class="lede">The DS mark over the slogan on the left chest, the joke on the back, its punch words in red. Twenty to wear as they are, and five sets with your names in the joke.</p>
+        <p class="lede">The DS mark over the slogan on the left chest, the joke on the back, on any of sixteen shirt colors. Twenty to wear as they are, and five sets with your names in the joke.</p>
         <div class="cta">
           <a class="btn" data-umami-event="hero-shirts" href="#shirts">See the shirts</a>
           <a class="btn ghost" data-umami-event="hero-named" href="#aquatic-self-logged">The named sets</a>
