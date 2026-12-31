@@ -101,7 +101,7 @@ def prices(h, want, go):
     get = lambda: AO.shopify(Q, {'h': h})['productByIdentifier'] or sys.exit('no listing ' + h)
     goal = lambda v: want[1] if next(o['value'] for o in v['selectedOptions'] if o['name'] == 'Size') in ('2XL', '3XL') else want[0]
     p = get(); V = p['variants']['nodes']; was = sorted({float(v['price']) for v in V})
-    if not set(was) <= {45.0, 48.0, *want}: raise RuntimeError(f'unexpected prices {was}')
+    if not set(was) <= ({48.0, 51.0} if h.endswith('-organic-tee') else {45.0, 48.0}) | set(want): raise RuntimeError(f'unexpected prices {was}')
     todo = [{'id': v['id'], 'price': f'{goal(v):.2f}'} for v in V if float(v['price']) != goal(v)]
     if go and todo:
         call(SET, {'p': p['id'], 'v': todo})
@@ -132,6 +132,8 @@ def main():
     if what == 'prices':   # name tees by code, and BW = the 18 Bubble Watcher tees
         jobs = [(d['code'], AS.handle_of(d), D['price']['custom' if d['names'] else 'stock']) for d in ds]
         if 'BW' in sys.argv[2].upper().split(','): jobs += [(c, h, PA.BW['price']) for h, c in AO.BW_HANDLE.items()]
+        if 'ORG' in sys.argv[2].upper().split(','):   # the organic name tees: the regular price + $3 (Eric, 31 Dec 2026)
+            jobs += [(d['code'] + '-TDO', re.sub(r'-tee$', '-organic-tee', AS.handle_of(d)), [float(x) + 3 for x in D['price']['custom']]) for d in D['designs'] if d['names']]
         for c, h, w in jobs:
             try: r = prices(h, [float(x) for x in w], go)
             except (Exception, SystemExit) as e: r = 'FAILED ' + str(e)[:300]; bad += 1
