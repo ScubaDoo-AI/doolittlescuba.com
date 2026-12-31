@@ -1726,6 +1726,18 @@
   "DS-CAV-TO-M": 43.0,
   "DS-CAV-TO-S": 43.0,
   "DS-CAV-TO-XL": 43.0,
+  "DS-CU-SIB-D-2XL": 41.0,
+  "DS-CU-SIB-D-3XL": 41.0,
+  "DS-CU-SIB-D-L": 38.0,
+  "DS-CU-SIB-D-M": 38.0,
+  "DS-CU-SIB-D-S": 38.0,
+  "DS-CU-SIB-D-XL": 38.0,
+  "DS-CU-SIB-L-2XL": 41.0,
+  "DS-CU-SIB-L-3XL": 41.0,
+  "DS-CU-SIB-L-L": 38.0,
+  "DS-CU-SIB-L-M": 38.0,
+  "DS-CU-SIB-L-S": 38.0,
+  "DS-CU-SIB-L-XL": 38.0,
   "DS-DAM-CD-LXL": 38.0,
   "DS-DAM-CD-SM": 38.0,
   "DS-DAM-CO": 40.0,
@@ -3876,5 +3888,5 @@
   "DS-WDM-CD-SM": 36.0,
   "DS-WDM-CO": 38.0
  },
- "updated": "2026-11-22 00:05 UTC"
+ "updated": "2026-12-31 19:52 UTC"
 }
