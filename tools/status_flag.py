@@ -12,20 +12,21 @@ visitors who dismissed the previous one.
 import html, pathlib, re, sys
 
 STATUS = {
-    "id": "2026-12-23-swim",
+    "id": "2026-12-31-sixteen-colors",
     "label": "Shop status",
     "state": "Open",
-    "updated": "Updated 23 Dec 2026",
-    "message": ("The shop is open. Tees, caps, rash guards, towels and more are ready to order here on the site, with checkout "
-                "through our Shopify store. Swimwear is now on sale too, in the shop. The sticker packs "
-                "are still being sampled and stay \u201cComing soon\u201d for now."),
-    "link_text": "Get word when they land",
-    "link_href": "mailto:shop@doolittlescuba.com?subject=Tell%20me%20when%20the%20Coming%20soon%20items%20land",
+    "updated": "Updated 31 Dec 2026",
+    "message": ("New: Surface Interval tees now come in sixteen shirt colors, and a Boat Banter tee with your own touch costs "
+                "the same as the regular one, from $38. Swimwear is ready to order in the shop. Sticker packs, shoes, scarves "
+                "and wrapping paper are still coming soon."),
+    "link_text": "See the sixteen colors",
+    "link_href": "/surface-interval/",
 }
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 PAGES = ["index.html", "about/index.html", "workshop/index.html", "custom/index.html", "custom/hats/index.html", "custom/swim-shirts/index.html",
          "signature/index.html", "certified-ish/index.html", "off-world/index.html", "1n73ll1g3nc3/index.html", "stickers/index.html", "towels/index.html", "swim/index.html", "body-pillows/index.html", "caps/index.html", "brand/index.html", "rash-guards/index.html", "organic/index.html", "surface-interval/index.html",
+         "answers/index.html", "bags/index.html", "blankets-pillows/index.html", "coming-soon/index.html", "luggage-covers/index.html",
          *sorted(str(p.relative_to(ROOT)) for p in ROOT.glob("sites/*/index.html"))]
 BLOCK_RE = re.compile(r"\n?<!-- STATUS:START -->.*?<!-- STATUS:END -->\n?", re.S)
 
@@ -63,7 +64,7 @@ def block():
             f'<div class="ds-status__in">'
             f'<span class="ds-status__tag">{FLAG_SVG}{s["label"]} <span class="ds-status__state">{s["state"]}</span></span>'
             f'<p class="ds-status__msg">{s["message"]} '
-            f'<a href="{s["link_href"]}" data-umami-event="status-flag-notify">{s["link_text"]}</a></p>'
+            f'<a href="{s["link_href"]}" data-umami-event="status-flag-link">{s["link_text"]}</a></p>'
             f'<span class="ds-status__when">{s["updated"]}</span>'
             f'<button type="button" class="ds-status__x" aria-label="Dismiss shop status" data-umami-event="status-flag-dismiss">&times;</button>'
             f"</div></aside>{JS}<!-- STATUS:END -->")
