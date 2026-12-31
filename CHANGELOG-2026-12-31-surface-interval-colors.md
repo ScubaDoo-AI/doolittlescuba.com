@@ -5,3 +5,4 @@
 - tools/si_any.py (shop listings) and tools/si_any_mockups.py (pictures), run from "Rash guard fit note" and "Mockups HD".
 - /surface-interval/: cards, wording and swatches for sixteen colors; the "$5 over" line is gone.
 - Organic editions are unchanged: one garment color each.
+- Fix, same day: the first push put navy-background shop pictures back on /organic/. tools/light_site.py was run again; it must always be the last step after catalog_map.py or bust.py.
