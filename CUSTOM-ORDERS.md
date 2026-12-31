@@ -238,8 +238,8 @@ Eric: *"Each product shirt series should offer a custom shirt option any shirt c
 |---|---|---|---|
 | Signature Series | 14 | `DS-CU-SIG-<L/D>-<size>` | $47 / $50 |
 | Certified-ish | 20 | `DS-CU-CI-…` | $40 / $43 (catalog price, Eric 31 Dec 2026) |
-| Off-World Hunt Club | 30 | `DS-CU-OW-…` | $43 / $46 |
-| 1N73LL1G3NC3 | 36 | `DS-CU-N73-…` | $41 / $44 |
+| Off-World Hunt Club | 30 | `DS-CU-OW-…` | $38 / $41 (catalog price, Eric 31 Dec 2026) |
+| 1N73LL1G3NC3 | 36 | `DS-CU-N73-…` | off sale since 31 Dec 2026 (drafts), standard colors only |
 | Surface Interval · Boat Banter | 20 | `DS-CU-SIB-…` | $38 / $41 (catalog price, Eric 31 Dec 2026) |
 
 - **Light** = the 17 light Make it yours colours with dark ink (the catalog light-line files); **Dark** = the 18 dark colours with white ink (the dark-line files). 1N73LL1G3NC3 and Boat Banter only exist as dark-shirt art: their light shirt is the same art recoloured (`series_custom.light_ink`: white/grey ink → navy, coloured ink a shade deeper, red kept), rendered and uploaded when the draft is made; the sleeve mark becomes the navy-and-red one.

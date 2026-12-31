@@ -61,7 +61,7 @@ LINES = [
          title='1N73LL1G3NC3 · messages hiding in plain sight', desc='Thirty-six shirts that say something once you read them right: bold characters, meter dials, bubbles, hex. Dive, utility and power, mindset, flight, code and RC cars, each printed full front on a colour picked for its theme.',
          tagline='Messages hiding in plain sight', count_note='messages',
          shirts_intro='Thirty-six full-front prints, each on the garment colour its theme asked for. Read the bold characters, the dials or the code and it speaks.',
-         shirts_note='Mockups, one garment colour each; the final run may add or swap a colour. <a href="/#contact" data-umami-event="shirts-contact">Get the launch email</a> to hear when yours ships, or <a href="/custom/#tab=n73" data-umami-event="shirts-custom">make your own</a>.',
+         shirts_note='Mockups, one garment colour each; the final run may add or swap a colour. <a href="/#contact" data-umami-event="shirts-contact">Get the launch email</a> to hear when yours ships.',
          designs_intro='The thirty-six fronts, at full size. Dive, utility and power, mindset, flight, code, RC cars. Tap one to read it properly.',
          make_copy='Any of the thirty-six on the colour you choose.'),
     dict(key='aquatic', dir='surface-interval', name='Surface Interval', short='Surface Interval', tab='aquatic',
@@ -351,7 +351,7 @@ def chips(dz_cards, line):
 
 
 SERIES_CUSTOM = {'signature': ('signature-series', 14, 'designs in this collection'), 'certified-ish': ('certified-ish', 20, 'designs in this collection'),
-                 'off-world': ('off-world-hunt-club', 30, 'designs in this collection'), 'n73': ('1n73ll1g3nc3', 36, 'designs in this collection'),
+                 'off-world': ('off-world-hunt-club', 30, 'designs in this collection'),
                  'aquatic': ('surface-interval-boat-banter', 20, 'Boat Banter designs')}
 
 
