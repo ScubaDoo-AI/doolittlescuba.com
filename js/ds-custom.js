@@ -430,10 +430,10 @@
      shirt editor"). Off-World Hunt Club, 1N73LL1G3NC3 and Surface Interval · Boat Banter designs go to the cart as the series
      custom tee (SKU DS-CU-<SER>-<L|D>-<size>, tools/series_custom.py in the custom-orders job): the catalog print, same
      placements and inks as the catalog shirt (light shirts the light-line inks, dark and red shirts the white inks), on the
-     chosen colour. Their extra placements are locked while one of them is picked. Series price + $5, +$3 in 2XL and 3XL. */
+     chosen colour. Their extra placements are locked while one of them is picked. Series price + $5, +$3 in 2XL and 3XL; Boat Banter at the catalog price since the regular tee comes in every colour too (Eric, 31 Dec 2026). */
   var SERV={OW:{p:43,L:[51117318996154,51117319028922,51117319061690,51117319094458,51117319127226,51117319159994],D:[51117319192762,51117319225530,51117319258298,51117319291066,51117319323834,51117319356602]},
     N73:{p:41,L:[51117329023162,51117329055930,51117329088698,51117329121466,51117329154234,51117329187002],D:[51117329252538,51117329285306,51117329318074,51117329350842,51117329383610,51117329416378]},
-    SIB:{p:43,L:[51117330333882,51117330366650,51117330399418,51117330432186,51117330464954,51117330497722],D:[51117330563258,51117330596026,51117330628794,51117330661562,51117330694330,51117330727098]}};
+    SIB:{p:38,add:0,L:[51117330333882,51117330366650,51117330399418,51117330432186,51117330464954,51117330497722],D:[51117330563258,51117330596026,51117330628794,51117330661562,51117330694330,51117330727098]}};
   var SERN={OW:'Off-World Hunt Club',N73:'1N73LL1G3NC3',SIB:'Surface Interval · Boat Banter'};
   var SURCHARGE_SER=5;
   function seriesRoute(){
@@ -478,8 +478,8 @@
   }
   function backTooLong(){ return S.product==='cap'&&S.cb==='line'&&S.text.trim().length>20; }
   function price(){
-    var R=seriesRoute(); if(R){ var e=SERV[R.ser].p, rn=0, rt=0; D.sizes.forEach(function(z){ var q=S.qty[z]||0; rn+=q; rt+=q*(PRICE.bigFrom.indexOf(z)>-1?e+3:e); });
-      return {each:e,big:e+3,add:SURCHARGE_SER,n:rn,total:rt,cap:false,fee:0,newp:0,why:'the '+SERN[R.ser]+' print as it comes, on your colour: the $'+(e-SURCHARGE_SER)+' tee + $'+SURCHARGE_SER}; }
+    var R=seriesRoute(); if(R){ var e=SERV[R.ser].p, sa=SERV[R.ser].add===0?0:SURCHARGE_SER, rn=0, rt=0; D.sizes.forEach(function(z){ var q=S.qty[z]||0; rn+=q; rt+=q*(PRICE.bigFrom.indexOf(z)>-1?e+3:e); });
+      return {each:e,big:e+3,add:sa,n:rn,total:rt,cap:false,fee:0,newp:0,why:'the '+SERN[R.ser]+' print as it comes, on your colour: '+(sa?'the $'+(e-sa)+' tee + $'+sa:'the same $'+e+' as the catalog tee')}; }
     var cap=S.product==='cap', add=personal()?PRICE.tierB:PRICE.tierA, base=cap?PRICE.cap:PRICE.base, each=base+add, big=PRICE.big+add, n=0, total=0;
     var newp=newPlacements(), fee=cap&&!hasLogo()?digiFee(newp):0;
     if(cap){ n=S.capqty||0; total=n*each+(n?fee:0); }

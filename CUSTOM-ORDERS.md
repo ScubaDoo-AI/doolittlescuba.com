@@ -240,7 +240,7 @@ Eric: *"Each product shirt series should offer a custom shirt option any shirt c
 | Certified-ish | 20 | `DS-CU-CI-…` | $45 / $48 |
 | Off-World Hunt Club | 30 | `DS-CU-OW-…` | $43 / $46 |
 | 1N73LL1G3NC3 | 36 | `DS-CU-N73-…` | $41 / $44 |
-| Surface Interval · Boat Banter | 20 | `DS-CU-SIB-…` | $43 / $46 |
+| Surface Interval · Boat Banter | 20 | `DS-CU-SIB-…` | $38 / $41 (catalog price, Eric 31 Dec 2026) |
 
 - **Light** = the 17 light Make it yours colours with dark ink (the catalog light-line files); **Dark** = the 18 dark colours with white ink (the dark-line files). 1N73LL1G3NC3 and Boat Banter only exist as dark-shirt art: their light shirt is the same art recoloured (`series_custom.light_ink`: white/grey ink → navy, coloured ink a shade deeper, red kept), rendered and uploaded when the draft is made; the sleeve mark becomes the navy-and-red one.
 - **Product page:** theme block `ds-series-custom` on template `product.series-custom` (tags `series-custom`, `series-custom:<sig|ci|ow|n73|sib>`, `tone:light|dark`, plus the series tag so each sits in its series tab). Data `assets/ds-series-custom.json` (`tools/series_custom.py --data`), previews `img/custom-series/<slug>-<l|d>.webp` (`--previews`). Line properties: `Design`, `Shirt colour`, `_design`, `_colour`. `?design=<slug>&colour=<slug>` preselects.
