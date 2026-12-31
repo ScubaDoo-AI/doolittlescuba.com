@@ -7,23 +7,16 @@
   "kind": "mesh sneakers",
   "items": [
    {
-    "name": "Depth Chart",
-    "desc": "Shallow sand at the toe, deeper water toward the heel.",
-    "slug": "depth-chart-mesh-sneakers",
-    "w": 600,
-    "h": 450
-   },
-   {
-    "name": "Flag Heel",
-    "desc": "Navy, turning into the dive flag at the heel.",
-    "slug": "flag-heel-mesh-sneakers",
-    "w": 600,
-    "h": 450
-   },
-   {
     "name": "Midnight Monogram",
     "desc": "Our monogram in blue, fanned around the toe.",
     "slug": "midnight-monogram-mesh-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Pearl",
+    "desc": "Ivory, with champagne scallops toward the heel.",
+    "slug": "pearl-mesh-sneakers",
     "w": 600,
     "h": 450
    },
@@ -35,9 +28,16 @@
     "h": 450
    },
    {
-    "name": "Pearl",
-    "desc": "Ivory, with champagne scallops toward the heel.",
-    "slug": "pearl-mesh-sneakers",
+    "name": "Depth Chart",
+    "desc": "Shallow sand at the toe, deeper water toward the heel.",
+    "slug": "depth-chart-mesh-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Flag Heel",
+    "desc": "Navy, turning into the dive flag at the heel.",
+    "slug": "flag-heel-mesh-sneakers",
     "w": 600,
     "h": 450
    }
@@ -51,23 +51,16 @@
   "kind": "low-top sneakers",
   "items": [
    {
-    "name": "Dive Flag Court",
-    "desc": "A red sash down both sides, red toe, navy trim.",
-    "slug": "dive-flag-court-low-top-sneakers",
-    "w": 600,
-    "h": 450
-   },
-   {
-    "name": "Descent",
-    "desc": "Surface blue at the toe, deep navy at the heel.",
-    "slug": "descent-low-top-sneakers",
-    "w": 600,
-    "h": 450
-   },
-   {
     "name": "Monogram Court",
     "desc": "Ivory, with a light gold monogram and midnight heel.",
     "slug": "monogram-court-low-top-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Regatta Club",
+    "desc": "Ivory, with racing green trim and one green stripe.",
+    "slug": "regatta-club-low-top-sneakers",
     "w": 600,
     "h": 450
    },
@@ -79,9 +72,16 @@
     "h": 450
    },
    {
-    "name": "Regatta Club",
-    "desc": "Ivory, with racing green trim and one green stripe.",
-    "slug": "regatta-club-low-top-sneakers",
+    "name": "Descent",
+    "desc": "Surface blue at the toe, deep navy at the heel.",
+    "slug": "descent-low-top-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Dive Flag Court",
+    "desc": "A red sash down both sides, red toe, navy trim.",
+    "slug": "dive-flag-court-low-top-sneakers",
     "w": 600,
     "h": 450
    }
@@ -95,23 +95,9 @@
   "kind": "retro sneakers",
   "items": [
    {
-    "name": "1970s Dive Shop",
-    "desc": "White, with navy toe and heel and twin side stripes.",
-    "slug": "1970s-dive-shop-retro-sneakers",
-    "w": 600,
-    "h": 450
-   },
-   {
-    "name": "Night Chart",
-    "desc": "A dark sea chart with a navy toe and red heel.",
-    "slug": "night-chart-retro-sneakers",
-    "w": 600,
-    "h": 450
-   },
-   {
-    "name": "Reef Toile",
-    "desc": "Reef art in pale blue on pale blue, navy toe and heel.",
-    "slug": "reef-toile-retro-sneakers",
+    "name": "Oxblood",
+    "desc": "Ivory, with an oxblood toe and one oxblood stripe.",
+    "slug": "oxblood-retro-sneakers",
     "w": 600,
     "h": 450
    },
@@ -123,9 +109,23 @@
     "h": 450
    },
    {
-    "name": "Oxblood",
-    "desc": "Ivory, with an oxblood toe and one oxblood stripe.",
-    "slug": "oxblood-retro-sneakers",
+    "name": "Reef Toile",
+    "desc": "Reef art in pale blue on pale blue, navy toe and heel.",
+    "slug": "reef-toile-retro-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Night Chart",
+    "desc": "A dark sea chart with a navy toe and red heel.",
+    "slug": "night-chart-retro-sneakers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "1970s Dive Shop",
+    "desc": "White, with navy toe and heel and twin side stripes.",
+    "slug": "1970s-dive-shop-retro-sneakers",
     "w": 600,
     "h": 450
    }
@@ -139,16 +139,16 @@
   "kind": "air cushion sneakers",
   "items": [
    {
-    "name": "Descent",
-    "desc": "Light water at the collar, deep navy at the toe.",
-    "slug": "descent-air-cushion-sneakers",
+    "name": "Descent Fade",
+    "desc": "Descent with no steps between the blues.",
+    "slug": "descent-fade-air-cushion-sneakers",
     "w": 600,
     "h": 450
    },
    {
-    "name": "Flag Toss",
-    "desc": "Four dive flags on each side, on navy.",
-    "slug": "flag-toss-air-cushion-sneakers",
+    "name": "Descent",
+    "desc": "Light water at the collar, deep navy at the toe.",
+    "slug": "descent-air-cushion-sneakers",
     "w": 600,
     "h": 450
    },
@@ -160,9 +160,9 @@
     "h": 450
    },
    {
-    "name": "Descent Fade",
-    "desc": "Descent with no steps between the blues.",
-    "slug": "descent-fade-air-cushion-sneakers",
+    "name": "Flag Toss",
+    "desc": "Four dive flags on each side, on navy.",
+    "slug": "flag-toss-air-cushion-sneakers",
     "w": 600,
     "h": 450
    }
@@ -176,16 +176,16 @@
   "kind": "women’s high tops",
   "items": [
    {
-    "name": "Reef Wall",
-    "desc": "Layered blue waves, dark blue tongue.",
-    "slug": "reef-wall-womens-high-tops",
+    "name": "Big Flag",
+    "desc": "One huge dive flag on each side.",
+    "slug": "big-flag-womens-high-tops",
     "w": 600,
     "h": 450
    },
    {
-    "name": "Big Flag",
-    "desc": "One huge dive flag on each side.",
-    "slug": "big-flag-womens-high-tops",
+    "name": "Reef Wall",
+    "desc": "Layered blue waves, dark blue tongue.",
+    "slug": "reef-wall-womens-high-tops",
     "w": 600,
     "h": 450
    },
@@ -282,16 +282,16 @@
     "h": 450
    },
    {
-    "name": "Wave Line",
-    "desc": "Layered blue waves.",
-    "slug": "wave-line-cloud-slides",
+    "name": "Palm Shade",
+    "desc": "Palm fronds on deep green.",
+    "slug": "palm-shade-cloud-slides",
     "w": 600,
     "h": 450
    },
    {
-    "name": "Palm Shade",
-    "desc": "Palm fronds on deep green.",
-    "slug": "palm-shade-cloud-slides",
+    "name": "Wave Line",
+    "desc": "Layered blue waves.",
+    "slug": "wave-line-cloud-slides",
     "w": 600,
     "h": 450
    }
@@ -328,13 +328,6 @@
   "kind": "furry collar slippers",
   "items": [
    {
-    "name": "Pressed Kisses",
-    "desc": "Kisses, cherries and hearts on plum.",
-    "slug": "pressed-kisses-furry-collar-slippers",
-    "w": 600,
-    "h": 450
-   },
-   {
     "name": "Surface Interval",
     "desc": "Surface blue fading to deep navy.",
     "slug": "surface-interval-furry-collar-slippers",
@@ -345,6 +338,13 @@
     "name": "Snow Chart",
     "desc": "A pale sea chart to match the white fur.",
     "slug": "snow-chart-furry-collar-slippers",
+    "w": 600,
+    "h": 450
+   },
+   {
+    "name": "Pressed Kisses",
+    "desc": "Kisses, cherries and hearts on plum.",
+    "slug": "pressed-kisses-furry-collar-slippers",
     "w": 600,
     "h": 450
    }
@@ -365,16 +365,16 @@
     "h": 450
    },
    {
-    "name": "Flag and Chart",
-    "desc": "A dark chart, with a dive flag at each ankle.",
-    "slug": "flag-and-chart-snow-boots",
+    "name": "Dune Lines",
+    "desc": "Warm dune layers.",
+    "slug": "dune-lines-snow-boots",
     "w": 600,
     "h": 450
    },
    {
-    "name": "Dune Lines",
-    "desc": "Warm dune layers.",
-    "slug": "dune-lines-snow-boots",
+    "name": "Flag and Chart",
+    "desc": "A dark chart, with a dive flag at each ankle.",
+    "slug": "flag-and-chart-snow-boots",
     "w": 600,
     "h": 450
    }
