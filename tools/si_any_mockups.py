@@ -9,7 +9,7 @@ from concurrent.futures import ThreadPoolExecutor
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 import cv2, numpy as np
 import printful_read as PR, mockups_hd as MH, printful_aquatic as PA, light_pairs as LP, custom_tee as CT
-BASE = 'https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/claude/project-thread-jyi9i9/renders/si-any/'
+BASE = 'https://raw.githubusercontent.com/ScubaDoo-AI/doolittlescuba.com/c567766e9de87fae79152f1b4b8795b5a05aae50/renders/si-any/'
 OUT = os.path.join(os.path.dirname(HERE), 'si-any'); os.makedirs(OUT, exist_ok=True)
 V = CT._variants(); want = sys.argv[1].upper().split(',')
 
