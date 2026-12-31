@@ -22,6 +22,7 @@ The 37 three-sticker packs (DS-PK-*) are not on Printful: Sticker Mule prints th
 
 Retail prices stay Shopify's; only the Printful variant, the files and is_ignored are sent.
 """
+from concurrent.futures import ThreadPoolExecutor
 import os, sys, json, time, urllib.request, urllib.error, importlib.util
 
 STORE = '18960047'
@@ -135,9 +136,20 @@ if __name__ == '__main__':
         picked = [sp for sp in items if any(k in (sp.get('name') or '').lower() for k in keys)]
         print(f'opening {len(picked)} of {len(items)} sync products (name match: {", ".join(keys)})', flush=True)
         if picked: items = picked
+    def put(job):   # one variant; Printful takes about 6 s for each, so four go side by side (about 40 a minute, its limit is 120)
+        sku, vid, t = job
+        r = api(token, 'PUT', f'/sync/variant/{vid}', {'is_ignored': True} if t.get('ignore') else
+                {'variant_id': t['variant_id'], 'files': t['files'], 'is_ignored': False, **({'options': t['options']} if t.get('options') else {})})   # options: embroidery thread colours ride on the variant, not the file
+        if r.get('code') != 200: print('FAILED', sku, r.get('error'), flush=True); return sku, r.get('error')
+        print('ignored ' + sku if t.get('ignore') else f'linked {sku} → {t["variant_id"]}', flush=True)
+        if '--show' in sys.argv and not t.get('ignore'):
+            print('  now', sku, json.dumps([{k: f.get(k) for k in ('type', 'filename', 'position')} for f in r['result'].get('files', [])]), flush=True)
+        time.sleep(0.6); return sku, None
+    pool = ThreadPoolExecutor(4)
     for sp in items:
         det = api(token, 'GET', f'/sync/products/{sp["id"]}'); time.sleep(0.3)
         if 'result' not in det: print('skip', sp.get('name'), det.get('code'), str(det.get('error'))[:120], flush=True); continue
+        jobs = []
         for sv in det['result']['sync_variants']:
             sku = sv.get('sku') or ''
             if sku not in T: sku = by_ext.get(str(sv.get('external_id')), '')
@@ -146,22 +158,14 @@ if __name__ == '__main__':
             if '--show' in sys.argv:   # read back what Printful stores per file (placement + position), e.g. to check a left-chest offset
                 print('stored', sku, json.dumps([{k: f.get(k) for k in ('type', 'filename', 'position')} for f in sv.get('files', [])]), flush=True)
             if not apply: continue
-            if t.get('ignore'):   # personalized: made per order by tools/aquatic_order.py, never by the sync
-                if sv.get('is_ignored') and '--force' not in sys.argv: continue
-                r = api(token, 'PUT', f'/sync/variant/{sv["id"]}', {'is_ignored': True})
-                if r.get('code') == 200: linked += 1; print('ignored', sku, flush=True)
-                else: failed.append((sku, r.get('error'))); print('FAILED', sku, r.get('error'), flush=True)
-                time.sleep(0.6); continue
-            if sv.get('synced') and sv.get('variant_id') == t['variant_id'] and '--force' not in sys.argv: continue   # already linked
-            body = {'variant_id': t['variant_id'], 'files': t['files'], 'is_ignored': False}
-            if t.get('options'): body['options'] = t['options']   # embroidery: thread colours + embroidery_type ride on the variant, not the file
-            r = api(token, 'PUT', f'/sync/variant/{sv["id"]}', body)
-            if r.get('code') == 200:
-                linked += 1; print('linked', sku, '→', t['variant_id'], flush=True)
-                if '--show' in sys.argv:
-                    print('  now', json.dumps([{k: f.get(k) for k in ('type', 'filename', 'position')} for f in r['result'].get('files', [])]), flush=True)
-            else: failed.append((sku, r.get('error'))); print('FAILED', sku, r.get('error'), flush=True)
-            time.sleep(0.6)
+            if '--force' not in sys.argv:
+                if t.get('ignore'):   # personalized: made per order by tools/aquatic_order.py, never by the sync
+                    if sv.get('is_ignored'): continue
+                elif sv.get('synced') and sv.get('variant_id') == t['variant_id']: continue   # already linked
+            jobs.append((sku, sv['id'], t))
+        for sku, err in pool.map(put, jobs):
+            if err is None: linked += 1
+            else: failed.append((sku, err))
     missing = sorted(set(T) - seen)
     by_line = {}
     for s in seen: by_line[T[s]['line']] = by_line.get(T[s]['line'], 0) + 1
