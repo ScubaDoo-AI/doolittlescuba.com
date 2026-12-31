@@ -30,14 +30,14 @@ SERIES = {
     'CI':  dict(title='Certified-ish', page='/certified-ish/', price=40, handle='certified-ish'),
     'OW':  dict(title='Off-World Hunt Club', page='/off-world/', price=38, handle='off-world-hunt-club'),
     'N73': dict(title='1N73LL1G3NC3', page='/1n73ll1g3nc3/', price=36, handle='1n73ll1g3nc3'),
-    'SIB': dict(title='Surface Interval · Boat Banter', page='/surface-interval/', price=38, handle='surface-interval-boat-banter'),
+    'SIB': dict(title='Surface Interval · Boat Banter', page='/surface-interval/', price=38, surcharge=0, handle='surface-interval-boat-banter'),
 }
-SURCHARGE = 5
+SURCHARGE = 5   # Boat Banter: 0, the regular tee comes in every colour at the same price (Eric, 31 Dec 2026)
 TONE = {'L': 'Light', 'D': 'Dark'}
 
 
 def price(ser, size):
-    return SERIES[ser]['price'] + SURCHARGE + (3 if size in ('2XL', '3XL') else 0)
+    return SERIES[ser]['price'] + SERIES[ser].get('surcharge', SURCHARGE) + (3 if size in ('2XL', '3XL') else 0)
 
 
 def colours():
@@ -154,7 +154,7 @@ def picker_data():
     out = {'colours': C, 'series': {}, 'sizes': SIZES, 'surcharge': SURCHARGE,
            'img': 'https://doolittlescuba.com/img/custom-series/'}
     for ser, meta in SERIES.items():
-        out['series'][ser] = dict(title=meta['title'], page='https://doolittlescuba.com' + meta['page'], price=meta['price'] + SURCHARGE,
+        out['series'][ser] = dict(title=meta['title'], page='https://doolittlescuba.com' + meta['page'], price=price(ser, 'S'),
                                   view='front' if ser == 'N73' else 'back',
                                   designs=[dict(slug=d['slug'], name=d['name']) for d in D[ser]])
     return out
