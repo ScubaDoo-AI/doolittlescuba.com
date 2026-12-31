@@ -91,13 +91,10 @@ def targets(only):
             sku = '6423001_22610' if n == 31 else 'DS-OI%02d-BT36' % n   # OI31 was made in Printful's Design Maker, so it keeps Printful's SKU
             out[sku] = dict(line='seek', ext='sku:' + sku, variant_id=22610, files=[{'type': 'default', 'url': cdn % n}])
     if 'aquatic' in only:   # Boat Banter S01–S20 only; the personalized Surface Interval tees are ordered by hand
-        for p in load('printful_aquatic').plan('dtg'):
+        for p in load('printful_aquatic').any_plan():   # 31 Dec 2026: 16 shirt colours; the name tees are ignored (made per order), so Shopify imports don't hold
             for v in p['variants']:
-                out[v['sku']] = dict(line='aquatic', ext='sku:' + v['sku'], variant_id=v['variant_id'], files=p['files'])
-        for p in load('printful_aquatic').plan('dtg', all_designs=True):   # name tees: ignore, so Shopify imports don't hold
-            if p['files']: continue
-            for v in p['variants']:
-                out[v['sku']] = dict(line='aquatic-ignored', ext='sku:' + v['sku'], variant_id=None, files=[], ignore=True)
+                out[v['sku']] = dict(line='aquatic', ext='sku:' + v['sku'], variant_id=v['variant_id'], files=p['files']) if p['files'] else \
+                    dict(line='aquatic-ignored', ext='sku:' + v['sku'], variant_id=None, files=[], ignore=True)
     return out
 
 

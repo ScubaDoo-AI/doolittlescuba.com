@@ -22,6 +22,7 @@ Text comes from tools/aquatic_designs.json: *word* is red; {N} one name; {A} {B}
 Usage
   tools/aquatic_print.py all <out dir>                 # 59 fronts + 59 backs (custom designs with the sample names)
   tools/aquatic_print.py bw <out dir> [A B C] [--proof-tagline]  # Bubble Watcher: 18 designs x schemes, sample names
+  tools/aquatic_print.py stock <out dir> [A B C]       # Boat Banter (S01-S20) in the ink schemes for any shirt colour (31 Dec 2026)
   tools/aquatic_print.py order <code> <out dir> --name Sam [--name2 Alex] [--colour aqua]
                                                         # one customer's files, e.g. W03 Sam, B01 Sam Alex, C02 Mike Lisa
 Assets (default /home/claude/aquatic/assets, or $AQUATIC_ASSETS): IMFellItalic.ttf, IMFellRoman.ttf (OFL),
@@ -337,7 +338,7 @@ def build(d, out, names, tag='', scheme=None, proof=False, fhead=None, bfoot=Non
     if bw and scheme not in ('A', 'B', 'C'): raise SystemExit(f'{d["code"]}: Bubble Watcher needs an ink scheme (A, B or C)')
     fh = (fhead or BW_FRONT) if bw else 'mark'; bf = (bfoot or BW_BACK) if bw else False
     f, fi = front(fill_names(d['front'], names), scheme, fh, proof); b, bi = back(fill_names(d['back'], names), scheme, bf, proof)
-    stem = f'AC-{d["code"]}' + (f'_{scheme}' if bw else '') + tag
+    stem = f'AC-{d["code"]}' + (f'_{scheme}' if scheme else '') + tag
     save(f, f'{out}/{stem}_front.png'); save(b, f'{out}/{stem}_back.png')
     return dict(code=d['code'], slug=d['slug'], names=names, scheme=scheme, front=fi, back=bi, stem=f'{out}/{stem}')
 
@@ -356,6 +357,11 @@ if __name__ == '__main__':
                 r = build(d, out, names_for(d), scheme=k, proof='--proof-tagline' in sys.argv); rep.append(r)
                 print(d['code'], k, r['front'], r['back'], flush=True)
         json.dump(rep, open(f'{out}/build_report.json', 'w'), indent=1, ensure_ascii=False)
+    elif sys.argv[1] == 'stock':
+        for d in D['designs']:
+            if d['names']: continue
+            for k in [x for x in sys.argv[3:] if x in ('A', 'B', 'C')] or ['A', 'C']:
+                r = build(d, sys.argv[2], {}, scheme=k); print(d['code'], k, r['front'], r['back'], flush=True)
     elif sys.argv[1] == 'order':
         code, out = sys.argv[2].upper(), sys.argv[3]
         d = ALL[code]
@@ -367,4 +373,4 @@ if __name__ == '__main__':
         nm = names_for(d, n1, n2)
         tag = '_' + '-'.join(re.sub(r'[^A-Za-z0-9]+', '', v) for v in nm.values()) if nm else ''
         col = a[a.index('--colour') + 1] if '--colour' in a else None
-        print(build(d, out, nm, tag, scheme_of(col) if code in BW_CODES else None))
+        print(build(d, out, nm, tag, scheme_of(col) if col else None))

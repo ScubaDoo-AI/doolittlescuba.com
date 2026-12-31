@@ -51,6 +51,41 @@ def plan(route='dtg', all_designs=False):
     return out
 
 
+# ---------- 31 Dec 2026: any design on any of the 16 shirt colours ----------
+# Eric: "Yes, open all sixteen". The colours, their codes and ink schemes are Bubble Watcher's (tools/bubble_watcher.json). Each design keeps the six
+# SKUs it had (DS-ACS02-TD-S on its own dark shirt); the other fifteen colours are DS-ACS02-TD-<colour code>-<size>, so the stem the site cart, the
+# organic map and the order jobs read stays the same.
+BW = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bubble_watcher.json'), encoding='utf-8'))
+
+
+def colour_order(d):
+    """The 16 colours with the design's own shirt first."""
+    return sorted(BW['colours'], key=lambda c: c['slug'] != d['colour'])
+
+
+def any_sku(d, c, z):
+    return f'DS-AC{d["code"]}-TD-{z}' if c['slug'] == d['colour'] else f'DS-AC{d["code"]}-TD-{c["sku"]}-{z}'
+
+
+def any_files(d, scheme):
+    """Boat Banter print files for an ink scheme: B = the white and red files on sale since November, A and C = the same art in their inks."""
+    if scheme == 'B': stem, back = f'AC-{d["code"]}', BP.url(f'{CDN}AC-{d["code"]}_back.png')
+    else: stem = f'AC-{d["code"]}_{scheme}'; back = f'{CDN}{stem}_back.png'      # built with the ink top already at 2 in
+    return [{'type': 'front', 'url': f'{CDN}{stem}_front.png', 'position': AREA}, {'type': 'back', 'url': back, 'position': AREA}]
+
+
+def any_plan():
+    """59 designs x 16 colours: one entry per design and colour. files is empty for the name tees (made per order, tools/aquatic_order.py)."""
+    import custom_tee as T
+    V = T._variants(); out = []
+    for d in D['designs']:
+        for c in colour_order(d):
+            vs = [dict(sku=any_sku(d, c, z), size=z, variant_id=V[(c['cc'], z)], cost=round(GARMENT[z] + BACK_FEE, 2), price=price(d, z)) for z in SIZES]
+            out.append(dict(code=d['code'], slug=d['slug'], name=d['name'], colour=c['cc'], colour_slug=c['slug'], scheme=c['scheme'],
+                            own=c['slug'] == d['colour'], files=[] if d['names'] else any_files(d, c['scheme']), variants=vs))
+    return out
+
+
 if __name__ == '__main__':
     prods = plan(all_designs=True)
     print(f'{"Code":5s} {"Design":20s} {"Colour":10s} {"Fulfil":22s} {"PF S…3XL":42s} {"cost":>11s} {"price":>7s} {"margin":>11s}')

@@ -57,9 +57,20 @@ BW_COL = {c['sku']: c for c in AP.BW['colours']}
 SHOP = os.environ.get('SHOPIFY_STORE', 'x00ytr-y9.myshopify.com')
 API_VER = '2026-10'
 PF_STORE = os.environ.get('PRINTFUL_STORE', '18960047')
-SKU_RE = re.compile(r'^DS-AC([WRBCM]\d\d)-TD(O?)-(S|M|L|XL|2XL|3XL)$')   # TDO = the organic edition (Stanley/Stella SATU001, tools/organic.py)
+# TDO = the organic edition (Stanley/Stella SATU001, tools/organic.py). Any shirt colour (Eric, 31 Dec 2026): DS-ACW01-TD-<colour code>-<size>;
+# without a colour code the tee is the design's own dark shirt, as before.
+SKU_RE = re.compile(r'^DS-AC([WRBCM]\d\d)-TD(O?)-(?:(' + '|'.join(BW_COL) + r')-)?(S|M|L|XL|2XL|3XL)$')
 SKU_BW = re.compile(r'^DS-ACBW-(' + '|'.join(BW_COL) + r')-(S|M|L|XL|2XL|3XL)$')
 BW_HANDLE = {'surface-interval-bubble-watcher-' + d['slug'].split('-', 2)[2] + '-tee': d['code'] for d in AP.BW['designs']}
+
+
+def name_line(sku):
+    """A name tee's SKU → (code, organic, colour slug or None, size), or None."""
+    m = SKU_RE.match(sku or '')
+    if not m: return None
+    code, organic, col, size = m.groups()
+    if organic and col: return None                      # the organic blank has its own colours, one per design
+    return code, bool(organic), BW_COL[col]['slug'] if col else None, size
 
 
 def bw_line(li):
@@ -151,10 +162,10 @@ def from_shopify(number):
             shirts.append(dict(code=code, size=size, colour=col, qty=li['quantity'],
                                names=names_from(code, li['customAttributes']), external_id=li['id'].rsplit('/', 1)[-1]))
             continue
-        m = SKU_RE.match(li['sku'] or '')
+        m = name_line(li['sku'])
         if not m: skipped.append(li['sku'] or li['name']); continue
-        code, organic, size = m.groups()
-        shirts.append(dict(code=code, size=size, organic=bool(organic), qty=li['quantity'], names=names_from(code, li['customAttributes']),
+        code, organic, col, size = m
+        shirts.append(dict(code=code, size=size, organic=organic, colour=col, qty=li['quantity'], names=names_from(code, li['customAttributes']),
                            external_id=li['id'].rsplit('/', 1)[-1]))
     return o['name'], recipient, shirts, skipped
 
@@ -167,7 +178,7 @@ def render(shirt, out):
         sys.exit(f'{shirt["code"]}: missing name(s) on the order line {shirt["names"]}. Ask the customer, then use --code mode')
     nm = AP.names_for(d, n1, n2 or None)                      # cleans quotes, enforces 12 / 10 characters
     tag = '_' + '-'.join(re.sub(r'[^A-Za-z0-9]+', '', v) for v in nm.values())
-    sch = AP.scheme_of(shirt['colour']) if d['code'] in AP.BW_CODES else None
+    sch = AP.scheme_of(shirt['colour']) if shirt.get('colour') or d['code'] in AP.BW_CODES else None
     stem = AP.build(d, out, nm, tag, sch)['stem']
     return nm, f'{stem}_front.png', f'{stem}_back.png'
 
@@ -214,11 +225,11 @@ def upload(paths, label):
 # ---------- Printful ----------
 def item(shirt, front_url, back_url):
     d = BY_CODE[shirt['code']]
-    if d['code'] in AP.BW_CODES:                       # any colour: the Comfort Colors 1717 variant for the chosen colour
+    if d['code'] in AP.BW_CODES or shirt.get('colour'):   # any colour: the Comfort Colors 1717 variant for the chosen colour
         import custom_tee as T
         c = next(x for x in AP.BW['colours'] if x['slug'] == shirt['colour'])
         vid = T._variants().get((c['cc'], shirt['size'])) or sys.exit(f'Comfort Colors 1717 {c["cc"]} {shirt["size"]} not in Printful\'s catalog')
-        var = dict(variant_id=vid, price=float(AP.BW['price'][0 if shirt['size'] in ('S', 'M', 'L', 'XL') else 1]))
+        var = dict(variant_id=vid, price=float((AP.BW['price'] if d['code'] in AP.BW_CODES else D['price']['custom'])[0 if shirt['size'] in ('S', 'M', 'L', 'XL') else 1]))
     else:
       v = next(x for x in PA.plan(all_designs=True) if x['code'] == shirt['code'])['variants']
       var = next(x for x in v if x['size'] == shirt['size'])
